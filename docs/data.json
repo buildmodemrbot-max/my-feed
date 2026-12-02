@@ -1,0 +1,1086 @@
+{
+ "updated": "2026-12-02T13:15:26.089998+00:00",
+ "categories": [
+  {
+   "id": "f1",
+   "name": "F1",
+   "subs": [
+    {
+     "id": "max",
+     "name": "Verstappen & GT",
+     "keywords": [
+      "verstappen",
+      "daytona",
+      "nürburgring",
+      "nurburgring",
+      "gt3",
+      "24 hours"
+     ]
+    },
+    {
+     "id": "race",
+     "name": "Race weekend",
+     "keywords": [
+      "grand prix",
+      "qualifying",
+      "practice",
+      "fp1",
+      "fp2",
+      "fp3",
+      "sprint",
+      "tyres"
+     ]
+    },
+    {
+     "id": "stats",
+     "name": "Stats",
+     "keywords": []
+    },
+    {
+     "id": "pad",
+     "name": "Paddock",
+     "keywords": []
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "name": "Running",
+   "subs": []
+  },
+  {
+   "id": "food",
+   "name": "Nutrition",
+   "subs": []
+  },
+  {
+   "id": "biz",
+   "name": "Digital & AI",
+   "subs": []
+  },
+  {
+   "id": "pc",
+   "name": "PC hardware",
+   "subs": []
+  },
+  {
+   "id": "sg",
+   "name": "Singapore startups",
+   "subs": []
+  }
+ ],
+ "status": [
+  {
+   "source": "Formula 1",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "source": "RacingNews365",
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "Autosport",
+   "ok": true,
+   "count": 50
+  },
+  {
+   "source": "PlanetF1",
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "BBC Sport F1",
+   "ok": true,
+   "count": 69
+  },
+  {
+   "source": "F1GuyDan's DRS Zone",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "Marathon Handbook",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "source": "BarBend",
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "TechCrunch",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "source": "PC Gamer",
+   "ok": true,
+   "count": 50
+  },
+  {
+   "source": "e27",
+   "ok": true,
+   "count": 50
+  },
+  {
+   "source": "KrASIA",
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
+  }
+ ],
+ "items": [
+  {
+   "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
+   "url": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours. Antonelli revealed he and Verstappen had been discussing plans to contest the endurance cla",
+   "image": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+   "date": "2026-12-02T13:02:01+00:00"
+  },
+  {
+   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800",
+   "date": "2026-12-02T13:01:50+00:00"
+  },
+  {
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
+   "date": "2026-12-02T13:00:00+00:00"
+  },
+  {
+   "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+   "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/4.Echo-R.jpg?resize=1200,675",
+   "date": "2026-12-02T13:00:00+00:00"
+  },
+  {
+   "title": "Motional goes driverless in Las Vegas",
+   "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+   "date": "2026-12-02T13:00:00+00:00"
+  },
+  {
+   "title": "Apple Studio Display XDR monitor review",
+   "url": "https://www.pcgamer.com/hardware/gaming-monitors/apple-studio-display-xdr-review/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Just leave now, okay? Go and read a controller review or something. The site has registered your click. The mysterious blood-red demon that feeds off SEO and other eldritch statistics will be pleased by that, and will push another skull-sha",
+   "image": "https://cdn.mos.cms.futurecdn.net/UYGiB9sZFmJXR2uDzaNEFJ-1920-80.jpg",
+   "date": "2026-12-02T12:08:46+00:00"
+  },
+  {
+   "title": "Dressmaker is getting a huge update this week—it's so good that it makes me want to finish the game",
+   "url": "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "I absolutely love Dressmaker . The only problem is that I love it so much that I've tried to make my experience last as long as possible. I've taken ages on commissioned dresses and spent way too long on my own creations to sell in the shop",
+   "image": "https://cdn.mos.cms.futurecdn.net/mprrQPBVffiHwrRQFfBXie-1920-80.png",
+   "date": "2026-12-02T11:54:43+00:00"
+  },
+  {
+   "title": "Jensen Huang 'very naive about the challenge we face from China' says US congressman – democrats target Nvidia CEO's relationship with White House",
+   "url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-very-naive-about-the-challenge-we-face-from-china-says-us-congressman-ranking-democrats-target-nvidia-ceos-relationship-with-white-house/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Jensen Huang has concluded an interview with the Select Committees on China and Foreign Affairs, and we're beginning to get an understanding of what went on behind closed doors. It's not pretty for Huang, to say the least. \"Today’s testimon",
+   "image": "https://cdn.mos.cms.futurecdn.net/BAn7qTjDYop7rCVyEqP2Fg-1920-80.jpg",
+   "date": "2026-12-02T11:27:31+00:00"
+  },
+  {
+   "title": "Keychron might give us a real competitor to Logitech's Superstrike mouse this month – analog clicks with adjustable haptic feedback",
+   "url": "https://www.pcgamer.com/hardware/gaming-mice/keychron-might-give-us-a-real-competitor-to-logitechs-superstrike-mouse-this-month-analog-clicks-with-adjustable-haptic-feedback/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Magnetic Sensing. Adjustable Haptic Feedback.Keychron G24 HE Haptic. Coming Soon.#KeychronMouse #G24HEHaptic #ComingSoon https://t.co/BG1DxBGFij December 1, 2026 Probably the biggest mouse release of the past few years came this year in the",
+   "image": "https://cdn.mos.cms.futurecdn.net/rEbxfEcPvzCTjfFeKsMxG-1920-80.jpg",
+   "date": "2026-12-02T11:09:34+00:00"
+  },
+  {
+   "title": "ASICS Novablast 6 Review and Run Test: The Most Exciting Daily Trainer of 2026",
+   "url": "https://marathonhandbook.com/asics-novablast-6-review/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Clip1 / 10 Novablast 6 · our test pairMarathon Handbook Clip 1 testerAbout 100 milesVideo review · May 2026How we test SpecsTaken apartVerdictWhat changedvs Nimbusvs MegablastBuy or skipPrices See deal » This is the Novablast 6, the most ex",
+   "image": "https://marathonhandbook.com/wp-content/uploads/rv-thumb-480-nb-studio.mp4",
+   "date": "2026-12-02T10:50:34+00:00"
+  },
+  {
+   "title": "AI is buying the news. Southeast Asia’s newsrooms aren’t on the invoice",
+   "url": "https://e27.co/ai-is-buying-the-news-southeast-asias-newsrooms-arent-on-the-invoice-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "On 30 November, Apple named 21 news organisations whose journalism will feed answers in Siri AI. Twelve are American. Three are British, three Canadian, and one each comes from Australia, New Zealand and South Korea. Southeast Asia, home to",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Siri_OpEd.png",
+   "date": "2026-12-02T09:31:43+00:00"
+  },
+  {
+   "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+   "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Planet-A.jpeg?resize=1200,927",
+   "date": "2026-12-02T07:00:00+00:00"
+  },
+  {
+   "title": "Graduated, sold or buried: The fate of 48 Southeast Asian startups that raised seed in 2023",
+   "url": "https://e27.co/graduated-sold-or-buried-the-fate-of-48-southeast-asian-startups-that-raised-seed-in-2023-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Every class has its reunion. Someone turns up in a sharper suit, someone has moved abroad, someone sold the family business, and one or two seats sit conspicuously empty. Nobody says much about those. Southeast Asia’s Class of 2023 is due f",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Class_2023_listicle.jpeg",
+   "date": "2026-12-02T05:45:50+00:00"
+  },
+  {
+   "title": "APAC’s top retail AI list leans on India. Southeast Asia sent three",
+   "url": "https://e27.co/apacs-top-retail-ai-list-leans-on-india-southeast-asia-sent-three-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Picture the room. A commercial chief from Coles, a strategy head from Swire Coca-Cola, a sales director from Hindustan Unilever and a senior adviser from FairPrice, all listening to startup pitches. When the people who sign procurement cheq",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Google_kearney_AI.jpeg",
+   "date": "2026-12-02T04:34:49+00:00"
+  },
+  {
+   "title": "Why location context matters for the next generation of AI applications",
+   "url": "https://e27.co/why-location-context-matters-for-the-next-generation-of-ai-applications-20261201/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "For years, using a digital map has largely meant doing one task at a time: searching for a place, requesting directions, or checking traffic conditions. Users have had to divide a broader goal into steps that match the app’s predefined func",
+   "image": "https://e27.co/wp-content/uploads/2026/11/ea8fe245-bc0b-486e-b032-7e0a8b68cfe0-1.png",
+   "date": "2026-12-02T04:00:04+00:00"
+  },
+  {
+   "title": "Warren Buffett died at 96. His fear and greed rule still fits crypto",
+   "url": "https://e27.co/warren-buffett-died-at-96-his-fear-and-greed-rule-still-fits-crypto-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "The crypto sector opened the week with a modest lift that hardly qualifies as a statement of conviction. Total market capitalisation rose about 0.19 per cent over 24 hours while Bitcoin gained 0.672 per cent and Ethereum added 0.28 per cent",
+   "image": "https://e27.co/wp-content/uploads/2026/12/e27-66.png",
+   "date": "2026-12-02T03:27:27+00:00"
+  },
+  {
+   "title": "December is a surprisingly good month for updates and expansions to PC games you already own",
+   "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It's beginning to look a lot like Christmas, but I hope you weren't expecting a ton of new game releases under our imaginary PC gaming tree. It's not unusual for this time of year to look a little light, but December 2026 feels especially s",
+   "image": "https://cdn.mos.cms.futurecdn.net/sqGnuy7ebzdE7fTajXPoDD-1920-80.jpg",
+   "date": "2026-12-02T03:23:38+00:00"
+  },
+  {
+   "title": "Retailers let 98 per cent of AI shopping agents in. That openness won’t last",
+   "url": "https://e27.co/retailers-let-98-per-cent-of-ai-shopping-agents-in-that-openness-wont-last-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "A new kind of shopper turned up at online stores over the Black Friday weekend. It did not queue, did not abandon carts out of guilt, and never noticed a banner ad. It was a personal AI agent, sent out by a human to browse, compare and, now",
+   "image": "https://e27.co/wp-content/uploads/2026/12/cloudfare_AI_report.jpeg",
+   "date": "2026-12-02T03:15:36+00:00"
+  },
+  {
+   "title": "What happens after a CEO is forced out",
+   "url": "https://e27.co/what-happens-after-a-ceo-is-forced-out-20261129/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Nvidia’s board was preparing to vote on removing Jensen Huang when he resigned on November 12. The trigger was an admitted affair with a businesswoman US officials allege was a Chinese spy, plus a second report that Nvidia has not confirmed",
+   "image": "https://e27.co/wp-content/uploads/2026/11/e409733d-72aa-498b-b616-02b3c13cd02f.png",
+   "date": "2026-12-02T03:00:36+00:00"
+  },
+  {
+   "title": "Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both Tibias",
+   "url": "https://marathonhandbook.com/sabastian-sawe-stress-fractures-both-tibias/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The marathon world record holder told reporters in Monaco he has no idea when he will race again, and for now his only training is on a stationary bike. The post Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both",
+   "image": "https://marathonhandbook.com/wp-content/uploads/3-13-75.jpg",
+   "date": "2026-12-02T02:16:49+00:00"
+  },
+  {
+   "title": "Chile Arrests 14 French Runners Accused of Trespassing at the Atacama Giant",
+   "url": "https://marathonhandbook.com/french-runners-arrested-atacama-giant/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Their sponsor, the Paris retailer Shinzo, posted video of the group on the summit of Cerro Unita during The Speed Project's Atacama relay. A court in northern Chile takes up the case Wednesday. The post Chile Arrests 14 French Runners Accus",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Chile-runners-1.jpg",
+   "date": "2026-12-02T02:03:05+00:00"
+  },
+  {
+   "title": "The most impressive AI number this month is also the least checked",
+   "url": "https://e27.co/the-most-impressive-ai-number-this-month-is-also-the-least-checked-20261201/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "On 17 September, Singapore’s trade data produced a number that travelled fast: non-oil domestic exports (NODX) rose 46.2 per cent year-on-year in August, driven by a 131.8 per cent surge in electronics shipments. Personal computers were up ",
+   "image": "https://e27.co/wp-content/uploads/2026/09/abcd3114-a1c7-4a88-8645-7d0335d12f55.png",
+   "date": "2026-12-02T02:00:15+00:00"
+  },
+  {
+   "title": "Huang is back but has NVIDIA already peaked?",
+   "url": "https://e27.co/huang-is-back-but-has-nvidia-already-peaked-20261128/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Jensen Huang is back at NVIDIA, and investors have welcomed his return. Its shares rose roughly one-third in early trading on November 23, although the wider technology market was also rallying. NVIDIA has become one of the biggest AI winne",
+   "image": "https://e27.co/wp-content/uploads/2026/11/e27-69.png",
+   "date": "2026-12-02T01:00:44+00:00"
+  },
+  {
+   "title": "GTA 6 Legendary Animals: How to find the unique buck",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Hunting legendary animals in GTA 6 for Bret Vogel will take you all over the map, but the first Snapmatic animal he texts you about, the unique buck, can be found near the coastal town of Grayson. Vogel mentions he thought he saw a deer wit",
+   "image": "https://cdn.mos.cms.futurecdn.net/59wUMHG5fdoeJbPeQ5oaBf-1920-80.jpg",
+   "date": "2026-12-02T00:19:07+00:00"
+  },
+  {
+   "title": "GTA 6 Legendary Animals: How to find the unique black bear",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The legendary animal called the \"unique black bear\" is one of the Snapmatic animals in GTA 6 . Killtelligence founder Bret Vogel will text you about this killer bear no hunter has been able to put down. Bret mentions you should look south o",
+   "image": "https://cdn.mos.cms.futurecdn.net/w7AKo5g83FhnDcp4SzpHjB-1920-80.jpg",
+   "date": "2026-12-02T00:14:18+00:00"
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
+   "date": "2026-12-01T23:45:58+00:00"
+  },
+  {
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "image": "",
+   "date": "2026-12-01T23:25:16+00:00"
+  },
+  {
+   "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+   "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+   "image": "",
+   "date": "2026-12-01T23:00:00+00:00"
+  },
+  {
+   "title": "The North Face 50-Mile Championship Is Returning to the Marin Headlands",
+   "url": "https://marathonhandbook.com/tnf-trail-championships-2027-return/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "A Bay Area running store will stage the revived race on Nov. 19 to 21, 2027, with more than $200,000 in prize money and $40,000 for each 50-mile winner, four times what the race last paid. The post The North Face 50-Mile Championship Is Ret",
+   "image": "https://marathonhandbook.com/wp-content/uploads/tonywithasony_tnf50_run_TDC09563-V2-1300x867.jpg",
+   "date": "2026-12-01T22:38:12+00:00"
+  },
+  {
+   "title": "Strength Training Is Now the Third Most Popular Sport on Strava",
+   "url": "https://marathonhandbook.com/strava-year-in-sport-2026/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Strava's 13th Year in Sport report shows more than twice as many Gen Z users lifting as a year ago, and the Adidas Adizero Evo SL taking the Nike Pegasus' place among its top three running shoes. The post Strength Training Is Now the Third ",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Strava-1.jpg",
+   "date": "2026-12-01T22:37:20+00:00"
+  },
+  {
+   "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+   "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+   "image": "",
+   "date": "2026-12-01T21:34:28+00:00"
+  },
+  {
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "image": "",
+   "date": "2026-12-01T21:31:12+00:00"
+  },
+  {
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+   "image": "",
+   "date": "2026-12-01T21:21:29+00:00"
+  },
+  {
+   "title": "MindsEye studio reportedly sues YouTuber for nearly $200 million over sabotage allegations",
+   "url": "https://www.pcgamer.com/games/action/mindseye-studio-reportedly-sues-youtuber-for-nearly-usd200-million-over-sabotage-allegations/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Just a couple weeks after MindsEye developer Build a Rocket Boy revealed its plan to essentially sue its way out of debt (at least partly, anyway), the other shoe has dropped. Cyber Boi, the YouTuber at the center of the studio's allegation",
+   "image": "https://cdn.mos.cms.futurecdn.net/wVNDmKCJ4JNVAVdzfHU5Gd-1920-80.jpg",
+   "date": "2026-12-01T21:05:39+00:00"
+  },
+  {
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+   "image": "",
+   "date": "2026-12-01T20:50:04+00:00"
+  },
+  {
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+   "image": "",
+   "date": "2026-12-01T20:16:23+00:00"
+  },
+  {
+   "title": "Meta’s Muse Charm is officially on sale",
+   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+   "image": "",
+   "date": "2026-12-01T20:11:18+00:00"
+  },
+  {
+   "title": "AI data startup Eon raises $250M at $7B valuation",
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+   "image": "",
+   "date": "2026-12-01T19:38:52+00:00"
+  },
+  {
+   "title": "'We are getting more deranged': Caves of Qud's upcoming DLC is letting its devs get even weirder",
+   "url": "https://www.pcgamer.com/games/roguelike/we-are-getting-more-deranged-caves-of-quds-upcoming-dlc-is-letting-its-devs-get-even-weirder/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Caves of Qud's 1.0 launch earned it a place as our favorite roguelike of 2024 , culminating 17 years of development in one of the weirdest, wildest, richest simulation sandboxes ever produced: one where you can grant sentience to doors, imp",
+   "image": "https://cdn.mos.cms.futurecdn.net/b5so2tzrV2KXj8GnQKr7Mm-1920-80.jpg",
+   "date": "2026-12-01T19:01:52+00:00"
+  },
+  {
+   "title": "How to get Tar Graphene in Subnautica 2",
+   "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tar-graphene-location/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "You'll need Tar Graphene in Subnautica 2 's new Tar Trek update to craft the Tadpole Depth Module MK.2 , giving you the depth rating necessary to explore the new biomes properly. Thankfully, as shown in the video above, you can find this mi",
+   "image": "https://cdn.mos.cms.futurecdn.net/Zbtc9CuGGqVr5nnuyJgtkE-1920-80.jpg",
+   "date": "2026-12-01T18:25:32+00:00"
+  },
+  {
+   "title": "How to get the Tadpole Depth Module MK.2 in Subnautica 2",
+   "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tadpole-depth-module-mk-2-location/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Subnautica 2 's Tar Trek update is here, but if you want to explore the new Tar Delta region and recover the Frog mech, your first step should be grabbing the Tadpole Depth Module Mk.2, which lets you descend to a whopping 800 meters—I'm su",
+   "image": "https://cdn.mos.cms.futurecdn.net/qyaUXy4xo4TE2YgYr9es5j-1920-80.jpg",
+   "date": "2026-12-01T18:25:28+00:00"
+  },
+  {
+   "title": "Active Surfaces raises US$8M to stick solar on the roofs silicon can’t reach",
+   "url": "https://e27.co/active-surfaces-raises-us8m-to-stick-solar-on-the-roofs-silicon-cant-reach-20261201/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Most of the world’s rooftops are not short of sunshine. They are short of strength. A conventional solar array, with its glass, aluminium frames, racking and ballast, weighs about six pounds per square foot (roughly 29kg per square metre). ",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Active_Surface.jpeg",
+   "date": "2026-12-01T17:59:26+00:00"
+  },
+  {
+   "title": "Just 4 months after putting its first Payday game on Fortnite, Starbreeze releases a sequel that looks like basically the same thing with a '2' added to it",
+   "url": "https://www.pcgamer.com/games/fps/just-4-months-after-putting-its-first-payday-game-on-fortnite-starbreeze-releases-a-sequel-that-looks-like-basically-the-same-thing-with-a-2-added-to-it/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Less than four months after Payday came to Fortnite as the UEFN game Heist Escape Roguelike: Payday Experience , Starbreeze has released a sequel, also on Fortnite, called—get ready for it—Heist Escape 2 Roguelike: A Payday Experience. \"Con",
+   "image": "https://cdn.mos.cms.futurecdn.net/wA28gvm5JX44j2VFVTUo8C-1920-80.png",
+   "date": "2026-12-01T17:27:48+00:00"
+  },
+  {
+   "title": "Someone completed an Ironman race in GTA 6 in just over 12 hours, but laments 'there were few supporters and the roads were not blocked'",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/someone-completed-an-ironman-race-in-gta-6-in-just-over-12-hours-but-laments-there-were-few-supporters-and-the-roads-were-not-blocked/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "You can really do anything in Grand Theft Auto 6 : go bird watching, hijack planes, and run a hell of a long way, if you want to. I haven't done the last thing, but one GTA 6 player has. Actually, they did even more than that—they sent Jaso",
+   "image": "https://cdn.mos.cms.futurecdn.net/pgTwJvucXFLqqu5Xn4TNQV-1920-80.jpg",
+   "date": "2026-12-01T17:08:42+00:00"
+  },
+  {
+   "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
+   "url": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry. The Silver Arrows were dominant in Sunday’s r",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
+   "date": "2026-12-01T17:00:38+00:00"
+  },
+  {
+   "title": "Megaspeed reportedly had over $13 billion in Nvidia contracts for export-restricted AI hardware, with some linked to a subsidiary of Chinese firm Alibaba",
+   "url": "https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It can be difficult to know, or even imagine, what might go on behind closed doors of agency investigations into the legality of operations of multi-billion-dollar companies. That's especially the case when it comes to such a new and comple",
+   "image": "https://cdn.mos.cms.futurecdn.net/8N9tGF8SW8x4iuVV9hNLRR-1920-80.jpg",
+   "date": "2026-12-01T15:24:26+00:00"
+  },
+  {
+   "title": "How to steal the Grotti Itali RSX in GTA 6",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Grotti Itali RSX in GTA 6 is one of the many cars Randy asks you to steal for his important overseas client. Unlike the Pegassi Infernus or Andrew Node's hard-to-get Truffade Thrax , this car is much easier to find. You can generally gr",
+   "image": "https://cdn.mos.cms.futurecdn.net/kvapyvTLiqGSbVBuTsAntE-1920-80.jpg",
+   "date": "2026-12-01T15:19:04+00:00"
+  },
+  {
+   "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
+   "url": "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the whole story. For all the struggles Ferrari fa",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-3.jpg",
+   "date": "2026-12-01T11:50:32+00:00"
+  },
+  {
+   "title": "What would you like to ask Juan Pablo Montoya?",
+   "url": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "As the 2026 Formula 1 campaign comes to a close at the Abu Dhabi Grand Prix, so does the maiden season of You Ask The Questions, and our final guest will be Juan Pablo Montoya this weekend. Montoya was a frontrunner throughout his five-and-",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVokDzY/s6/juan-pablo-montoya-2.jpg",
+   "date": "2026-12-01T10:07:47+00:00"
+  },
+  {
+   "title": "Malaysia dodges the worst of the US tariff net, but not Washington’s questions",
+   "url": "https://e27.co/malaysia-dodges-the-worst-of-the-us-tariff-net-but-not-washingtons-questions-20261201/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Headline numbers in trade wars rarely tell the whole story, and Washington’s latest broadside at Malaysia is a case in point. On paper, an 18 per cent tariff is a heavy blow for an export-driven economy. On the spreadsheet, it barely regist",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Malaysia_RHB.jpeg",
+   "date": "2026-12-01T10:04:02+00:00"
+  },
+  {
+   "title": "The China+1 escape hatch is narrowing as the US tariff net sweeps across ASEAN",
+   "url": "https://e27.co/the-china1-escape-hatch-is-narrowing-as-the-us-tariff-net-sweeps-across-asean-20261201/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "For the better part of a decade, the advice to manufacturers fleeing China came with a Southeast Asian postcode. Move the factory to Ho Chi Minh City, Penang or Rayong, the thinking went, and Washington’s tariffs would stay aimed at Beijing",
+   "image": "https://e27.co/wp-content/uploads/2026/12/UOB_report.jpeg",
+   "date": "2026-12-01T09:03:51+00:00"
+  },
+  {
+   "title": "Ecosystem Roundup: One front door, no new money: Singapore rewires its startup support",
+   "url": "https://e27.co/ecosystem-roundup-one-front-door-no-new-money-singapore-rewires-its-startup-support-20261201/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Singapore has rearranged its startup furniture again. ACE.SG will merge with SGInnovate’s talent and community teams to form Startup Central Singapore , while SGInnovate’s investment team moves to SG Growth Capital, the investment platform ",
+   "image": "https://e27.co/wp-content/uploads/2020/07/SGInnovate_DeepTechForGood_Singapore.jpg",
+   "date": "2026-12-01T08:25:40+00:00"
+  },
+  {
+   "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6b7/live/01440890-ecce-11f1-9bde-a990e3a760d4.jpg",
+   "date": "2026-12-01T07:35:39+00:00"
+  },
+  {
+   "title": "Choosing a Future-Ready Transport Management System for Large Enterprises in Malaysia",
+   "url": "https://e27.co/transport-management-system-large-enterprises-malaysia-20261201/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Why Do Large Enterprises in Malaysia Need Unified Warehouse and Transport Control? Large corporate groups operating across Peninsular and East Malaysia manage intricate freight networks connecting Port Klang, Penang, and Johor ports with ce",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Gemini_Generated_Image_10h50l10h50l10h5-1024x572.jpeg",
+   "date": "2026-12-01T06:15:26+00:00"
+  },
+  {
+   "title": "From cap tables to courtrooms: The 50 Asian founders who defined 2026",
+   "url": "https://e27.co/from-cap-tables-to-courtrooms-the-50-asian-founders-who-defined-2026-20261201/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "If you had told me on 1 January that the most consequential founder story of 2026 would involve Jensen Huang, a suspected intelligence asset, a congressional subpoena and a board chair named Harvey, I would have politely asked you to lay of",
+   "image": "https://e27.co/wp-content/uploads/2026/12/50_Asian_founders_listicle.jpeg",
+   "date": "2026-12-01T05:33:28+00:00"
+  },
+  {
+   "title": "ASICS Metasleek Review",
+   "url": "https://marathonhandbook.com/asics-metasleek-review/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Clip1 / 10 Metasleek · lateral sideMarathon Handbook, from our video review ClipClip 1 testerVideo review · Jul 2026How we test SpecsVerdictNo plateFoam and uppervs MetaspeedWhich racesFitPrices See deal » This is one of the lightest racing",
+   "image": "https://marathonhandbook.com/wp-content/uploads/rv-thumb-480-sl-run.mp4",
+   "date": "2026-11-30T21:30:56+00:00"
+  },
+  {
+   "title": "ASICS Gel-Slowcush Review: The Nimbus Killer?",
+   "url": "https://marathonhandbook.com/asics-gel-slowcush-review/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Clip1 / 12 Gel-Slowcush · lateral sidePhoto: Marathon Handbook ClipClip 1 testerVideo review · Oct 2026How we test SpecsVerdictBuilt forFoams and buildStabilityvs NimbusWorth $200?Prices See deal » The Gel-Slowcush: a Nimbus killer? This is",
+   "image": "https://marathonhandbook.com/wp-content/uploads/rv-thumb-480-sc-run.mp4",
+   "date": "2026-11-30T21:05:24+00:00"
+  },
+  {
+   "title": "Bangkok Marathon Race Director Apologizes for Remark About Eliud Kipchoge’s Skin Color",
+   "url": "https://marathonhandbook.com/bangkok-marathon-director-kipchoge-skin-color-apology/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Kobkiat Sangwanich says he was the announcer on the microphone before Sunday's 10K, and Kipchoge has since written back calling him a friend. The post Bangkok Marathon Race Director Apologizes for Remark About Eliud Kipchoge’s Skin Color ap",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Kipchoge-1-3.jpg",
+   "date": "2026-11-30T15:59:07+00:00"
+  },
+  {
+   "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
+   "url": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally made it",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
+   "date": "2026-11-30T14:56:30+00:00"
+  },
+  {
+   "title": "Adidas Unveils the Adizero Evo SL 2",
+   "url": "https://marathonhandbook.com/adidas-adizero-evo-sl-2/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The follow-up to the $150 trainer that sold 10 million pairs goes on sale Dec. 1 at the same price, with a wider midfoot, a padded gusseted tongue and a reworked Lightstrike Pro midsole. The post Adidas Unveils the Adizero Evo SL 2 appeared",
+   "image": "https://marathonhandbook.com/wp-content/uploads/1-14-81.jpg",
+   "date": "2026-11-30T13:41:05+00:00"
+  },
+  {
+   "title": "WADA President Says Doping Will Never Be Eliminated From Sport",
+   "url": "https://marathonhandbook.com/wada-banka-doping-free-sport-does-not-exist/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Bańka spoke in Astana, where WADA's board approved a $56.3 million budget for 2027 with $11.4 million in U.S. dues still unpaid. The post WADA President Says Doping Will Never Be Eliminated From Sport appeared first on Marathon Handbook .",
+   "image": "",
+   "date": "2026-11-30T13:19:03+00:00"
+  },
+  {
+   "title": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
+   "url": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57 laps at Lusail Interna",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg",
+   "date": "2026-11-30T10:36:11+00:00"
+  },
+  {
+   "title": "The Chequered Flag Podcast",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0032wf2?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Harry Benjamin, Abbi Pulling and Andrew Benson analyse how the Qatar GP unfolded",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqk52m.png",
+   "date": "2026-11-29T23:00:00+00:00"
+  },
+  {
+   "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
+   "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixth and seve",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
+   "date": "2026-11-29T22:12:58+00:00"
+  },
+  {
+   "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2de4/live/6bb3e2a0-ec3c-11f1-be29-e31c0c0834eb.jpg",
+   "date": "2026-11-29T21:39:57+00:00"
+  },
+  {
+   "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebf5/live/ed47a9e0-ec33-11f1-8af5-9744093ca9e9.jpg",
+   "date": "2026-11-29T20:50:07+00:00"
+  },
+  {
+   "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
+   "url": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start o",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
+   "date": "2026-11-29T20:49:15+00:00"
+  },
+  {
+   "title": "What more could Russell have done? Driver ratings",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the Qatar Grand Prix.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fda/live/4ec0d910-ec31-11f1-8af5-9744093ca9e9.jpg",
+   "date": "2026-11-29T20:36:52+00:00"
+  },
+  {
+   "title": "Antonelli wins in Qatar despite offering victory to Russell",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
+   "date": "2026-11-29T18:40:36+00:00"
+  },
+  {
+   "title": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
+   "url": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Kimi Antonelli has snared his 10th victory of the Formula 1 season at the Qatar Grand Prix, defeating an ailing Mercedes team-mate George Russell, as Max Verstappen claimed second in the championship. Antonelli passed long-time leader Russe",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKamyY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+   "date": "2026-11-29T17:44:44+00:00"
+  },
+  {
+   "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
+   "url": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored more points than both Mercedes drivers combi",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-11-29T12:35:32+00:00"
+  },
+  {
+   "title": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
+   "url": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted to maximum stint lengths of 27 laps during",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK15yDO0/s6/oscar-piastri-mclaren-2.jpg",
+   "date": "2026-11-29T11:29:29+00:00"
+  },
+  {
+   "title": "Russell looks to change 'rubbish' race performances",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "George Russell admits his race performances have been \"pretty rubbish\" and he \"needs to try and convert\" his Qatar Grand Prix pole position into victory.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc06/live/f2ab6370-eb77-11f1-a458-2fccb488f36e.jpg",
+   "date": "2026-11-28T22:13:20+00:00"
+  },
+  {
+   "title": "Verstappen points out why Mercedes has dominated in Qatar",
+   "url": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix. After four victories in the past six grands prix",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
+   "date": "2026-11-28T21:16:14+00:00"
+  },
+  {
+   "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
+   "url": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix. The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of",
+   "image": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+   "date": "2026-11-28T19:59:06+00:00"
+  },
+  {
+   "title": "Russell beats champion Antonelli to Qatar pole",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e154/live/a0c68de0-eb64-11f1-810a-596661ce907b.jpg",
+   "date": "2026-11-28T19:17:57+00:00"
+  },
+  {
+   "title": "F1 Qatar GP: Russell beats Antonelli to pole",
+   "url": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "George Russell has grabbed an emphatic pole for Formula 1's Qatar Grand Prix, defeating team-mate Kimi Antonelli as Mercedes blitzed the competition in Doha. On the demanding, high-downforce circuit of Lusail, Mercedes proved a step ahead o",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDagl0/s6/george-russell-mercedes-2.jpg",
+   "date": "2026-11-28T19:15:17+00:00"
+  },
+  {
+   "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
+   "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar Grand Prix practice sessions as the Silver Arrows head to Formula 1 qualifying with a huge advantage. George Russell went quickest before halfway as teams embarked on soft-tyre runs ",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8mQ86/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+   "date": "2026-11-28T15:36:53+00:00"
+  },
+  {
+   "title": "Ferrari facing 'very challenging times' - Hamilton",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6j9mw2dkzrxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lewis Hamilton says Ferrari are facing \"very, very challenging times\" as a result of the series of on-track incidents between himself and team-mate Charles Leclerc.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ab7/live/09442e30-e9bd-11f1-8d2a-f5d2aabc11cb.jpg",
+   "date": "2026-11-26T17:30:01+00:00"
+  },
+  {
+   "title": "Russell finds Verstappen's criticism 'quite amusing'",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c5lykr98yd88o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "George Russell says Max Verstappen can \"say what he wants\" and that he found the Red Bull driver's criticisms of him after the Las Vegas Grand Prix \"quite amusing\".",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8256/live/ae2c5130-e9ad-11f1-859a-37130cd3a1d7.jpg",
+   "date": "2026-11-26T16:10:58+00:00"
+  },
+  {
+   "title": "Bearman to continue with Haas in 2027",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cqx2wxyk7343o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Britain's Oliver Bearman will continue to race for the Haas team in Formula 1 in 2027.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ea6/live/eec7eb70-e979-11f1-acd8-af22a7ebb474.jpg",
+   "date": "2026-11-26T09:30:22+00:00"
+  },
+  {
+   "title": "Williams exceeded F1 cost cap by £627,000",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cxj05mv79z0do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Williams \"unintentially\" broke Formula 1's cost cap during the 2025 season, governing body the FIA finds.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73ee/live/00ebc900-e8f5-11f1-8808-1d4222955d7e.jpg",
+   "date": "2026-11-25T17:37:34+00:00"
+  },
+  {
+   "title": "Is Hamilton and Leclerc's Ferrari partnership sustainable? F1 Q&A",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cw30gq2633ljo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the Las Vegas Grand Prix.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34c/live/e0b9a770-e7e0-11f1-82bb-6b3be4dcbf70.jpg",
+   "date": "2026-11-24T08:10:15+00:00"
+  },
+  {
+   "title": "Camara to continue with Haas for final two races",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe9k29y7z44o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Brazilian Rafael Camara will continue to race for the Haas team for the final two grands prix of the Formula 1 season.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f95c/live/39cf8220-e6ac-11f1-b45e-bf1e220bd648.jpg",
+   "date": "2026-11-22T19:51:49+00:00"
+  },
+  {
+   "title": "'Russell is living rent free in Verstappen's head!'",
+   "url": "https://www.bbc.co.uk/sport/formula1/videos/cr2klvl8zz8jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "BBC Sport's Harry Benjamin, Rebecca Clancy and Abbi Pulling discuss the clash between George Russell and Max Verstappen as their rivalry heats up both on and off the track.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b81d/live/ce793ff0-e69e-11f1-99b6-a35a62fa4264.jpg",
+   "date": "2026-11-22T18:05:40+00:00"
+  },
+  {
+   "title": "5 storylines we're excited about ahead of the Abu Dhabi GP",
+   "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "With 22 race weekends down, there is just one more to go. The 2026 Formula 1 season will come to a close at the Yas Marina Circuit after a year of thrilling racing, dramatic incidents and a new World Champion being crowned. The top two posi",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250542834.webp",
+   "date": ""
+  },
+  {
+   "title": "What tyres will the teams have for the Abu Dhabi Grand Prix?",
+   "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "The final race weekend of the 2026 season comes from the Yas Marina Circuit in Abu Dhabi, and tyre suppliers Pirelli have confirmed which compounds the teams and drivers will have to play with for the 23rd Grand Prix of the year.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Pirelli/Tyres%202.webp",
+   "date": ""
+  },
+  {
+   "title": "What is the weather forecast for the Abu Dhabi Grand Prix?",
+   "url": "https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-abu-dhabi-grand-prix.7qCffDhaIvrG4aZCJekQOT",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Abu Dhabi is set to host the final round of a record-breaking 2026 season, but what kind of weather conditions will the drivers enjoy at the Yas Marina Circuit?",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2250519928.webp",
+   "date": ""
+  },
+  {
+   "title": "How to stream the 2026 Abu Dhabi Grand Prix on F1 TV Premium",
+   "url": "https://www.formula1.com/en/latest/article/how-to-stream-the-formula-1-2026-abu-dhabi-grand-prix-on-f1-tv-premium.7LHc1zWGr0nP9nsgG3Iz97",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Here is all the information you need to follow the Abu Dhabi Grand Prix weekend live on F1 TV.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2025/F1%20TV/F1TVPREMIUM_CANADA_MULTISCREEN_PRODUCT1_ENGLISH_726947_1920x1080.webp",
+   "date": ""
+  },
+  {
+   "title": "Slater to drive for Audi in Abu Dhabi post-season test",
+   "url": "https://www.formula1.com/en/latest/article/slater-to-drive-for-audi-in-abu-dhabi-post-season-test.vpzPMVWHL9FedzM0uZF9m",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Audi Driver Development Programme member Freddie Slater will take part in the Abu Dhabi post-season test with the German manufacturer next week.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Brazil___Previews/2303705334.webp",
+   "date": ""
+  },
+  {
+   "title": "The 5 drivers to back in Qualifying in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "We have looked at the betting markets for Qualifying at the Yas Marina Circuit and assessed the chances of the leading contenders for pole position.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Qatar/GettyImages-2307396154.webp",
+   "date": ""
+  },
+  {
+   "title": "The 5 drivers most likely to win in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/the-5-drivers-most-likely-to-win-the-abu-dhabi-grand-prix-according-to-the-betting-markets.5hDRHzIBhkz1oEoyKM5Jbx",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Our team look at the betting odds to find out who is most likely to win the 2026 season finale in Abu Dhabi.",
+   "image": "",
+   "date": ""
+  },
+  {
+   "title": "What time is the 2026 Abu Dhabi GP and how can I watch it?",
+   "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Here are all the timings – along with all the additional information you need – for the 23nd Grand Prix weekend of the 2026 season from Abu Dhabi.",
+   "image": "",
+   "date": ""
+  },
+  {
+   "title": "Was Antonelli’s offer to give up Qatar win for Russell genuine?",
+   "url": "https://www.formula1.com/en/latest/article/was-antonellis-offer-to-give-up-qatar-win-for-russell-genuine.1nSmW55966lY1BdnEYxB3i",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "F1 TV analyst and former Renault F1 driver Jolyon Palmer explores whether Mercedes could have handled Russell's race differently, and whether Antonelli's radio calls represented a genuine offer.",
+   "image": "",
+   "date": ""
+  },
+  {
+   "title": "5 unusual ways an F1 driver missed out on victory",
+   "url": "https://www.formula1.com/en/latest/article/from-a-loose-camera-to-flicking-the-wrong-switch-5-unusual-ways-an-f1-driver-missed-out-on-victory.7KTTXuirHDh4urjwmMCJj7",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Debris underneath his car put paid to George Russell's victory hopes at the Qatar Grand Prix, but he isn't the first driver to lose out on a win through unusual circumstances.",
+   "image": "",
+   "date": ""
+  }
+ ]
+}
