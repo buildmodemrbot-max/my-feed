@@ -1,0 +1,33 @@
+{
+  "categories": [
+    {
+      "id": "f1", "name": "F1",
+      "subs": [
+        {"id": "max", "name": "Verstappen & GT", "keywords": ["verstappen", "daytona", "nürburgring", "nurburgring", "gt3", "24 hours"]},
+        {"id": "race", "name": "Race weekend", "keywords": ["grand prix", "qualifying", "practice", "fp1", "fp2", "fp3", "sprint", "tyres"]},
+        {"id": "stats", "name": "Stats", "keywords": []},
+        {"id": "pad", "name": "Paddock", "keywords": []}
+      ]
+    },
+    {"id": "run", "name": "Running", "subs": []},
+    {"id": "food", "name": "Nutrition", "subs": []},
+    {"id": "biz", "name": "Digital & AI", "subs": []},
+    {"id": "pc", "name": "PC hardware", "subs": []},
+    {"id": "sg", "name": "Singapore startups", "subs": []}
+  ],
+  "sources": [
+    {"name": "Formula 1", "url": "https://www.formula1.com/content/fom-website/en/latest/all.xml", "category": "f1", "sub": "pad"},
+    {"name": "RacingNews365", "url": "https://racingnews365.com/feed/news", "category": "f1", "sub": "pad"},
+    {"name": "Autosport", "url": "https://www.autosport.com/rss/f1/news", "category": "f1", "sub": "pad"},
+    {"name": "PlanetF1", "url": "https://www.planetf1.com/feed", "category": "f1", "sub": "pad"},
+    {"name": "BBC Sport F1", "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml", "category": "f1", "sub": "pad"},
+    {"name": "F1GuyDan's DRS Zone", "url": "https://f1guydan.substack.com/feed", "category": "f1", "sub": "stats", "force_sub": true},
+    {"name": "Marathon Handbook", "url": "https://marathonhandbook.com/feed/", "category": "run"},
+    {"name": "BarBend", "url": "https://barbend.com/feed/", "category": "food"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/feed/", "category": "biz"},
+    {"name": "PC Gamer", "url": "https://www.pcgamer.com/rss/", "category": "pc"},
+    {"name": "e27", "url": "https://e27.co/feed/", "category": "sg"},
+    {"name": "KrASIA", "url": "https://kr-asia.com/feed", "category": "sg"}
+  ],
+  "settings": {"items_per_source": 15, "max_total": 300, "og_image_lookups_per_source": 6}
+}
