@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:46:09.307136+00:00",
+ "updated": "2026-12-02T22:40:44.330252+00:00",
  "categories": [
   {
    "id": "f1",
@@ -133,6 +133,86 @@
  ],
  "items": [
   {
+   "title": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
+   "url": "https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Gamers are famously passionate, multi-hobby individuals. We don't just half-watch a show and forget about it. We pour our hearts and souls into the games we love, and anything that helps us enjoy them more, or lets us remember them, can qui",
+   "image": "https://cdn.mos.cms.futurecdn.net/y27emgMMv5yPZk5xxaxNcd-1920-80.png",
+   "date": "2026-12-02T21:50:56+00:00"
+  },
+  {
+   "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
+   "date": "2026-12-02T21:42:03+00:00"
+  },
+  {
+   "title": "Waymo is opening its robotaxi services to teens in six more cities",
+   "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg?resize=1200,800",
+   "date": "2026-12-02T21:41:32+00:00"
+  },
+  {
+   "title": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
+   "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Absurd Ventures, a multimedia studio founded by Rockstar co-founder Dan Houser, has announced that Smilegate (best known for MMO Lost Ark) will be publishing another one of its forthcoming \"untitled open-world action-adventure\" games. House",
+   "image": "https://cdn.mos.cms.futurecdn.net/TGnMkngHyqVbn7UkeTz2tf-1920-80.jpg",
+   "date": "2026-12-02T21:13:12+00:00"
+  },
+  {
+   "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+   "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/wonder-twins-1536x1001-1.jpg?resize=1200,782",
+   "date": "2026-12-02T20:53:33+00:00"
+  },
+  {
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+   "date": "2026-12-02T20:46:53+00:00"
+  },
+  {
+   "title": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
+   "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The first part of Marathon's big transformation plans start next week with the Symbiosis update, introducing a permanent PvE mode and social space aimed at less hardcore players. Ever since Bungie laid out these ambitious plans to make Mara",
+   "image": "https://cdn.mos.cms.futurecdn.net/pP7o5Hxg8SXqCBNXL74x2c-1920-80.jpg",
+   "date": "2026-12-02T20:30:15+00:00"
+  },
+  {
+   "title": "The cozy game launches in December are sparse but there are several DLCs for games I already love",
+   "url": "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Winter Burrow (Image credit: Pine Creek Games) December cozy game forecast: 🧊 The yearly freeze Something's in the air with this month's release calendar. Partly I think it's a post-GTA 6 effect. Nobody wanted to launch too close behind it.",
+   "image": "https://cdn.mos.cms.futurecdn.net/pCgiyR3Kyn8QbUBnHuWRj6-1920-80.jpg",
+   "date": "2026-12-02T20:19:40+00:00"
+  },
+  {
    "title": "Flock to lay off 28% of its staff",
    "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
    "source": "TechCrunch",
@@ -159,7 +239,7 @@
    "category": "biz",
    "sub": "",
    "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hero.png?resize=1200,750",
+   "image": "",
    "date": "2026-12-02T19:10:51+00:00"
   },
   {
@@ -169,7 +249,7 @@
    "category": "biz",
    "sub": "",
    "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/10/telehealth.jpg?resize=1200,675",
+   "image": "",
    "date": "2026-12-02T19:08:06+00:00"
   },
   {
@@ -189,7 +269,7 @@
    "category": "biz",
    "sub": "",
    "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/twitch-ceo-getty.jpg?resize=1200,800",
+   "image": "",
    "date": "2026-12-02T18:35:45+00:00"
   },
   {
@@ -229,7 +309,7 @@
    "category": "biz",
    "sub": "",
    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801",
+   "image": "",
    "date": "2026-12-02T17:02:00+00:00"
   },
   {
@@ -388,39 +468,9 @@
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
    "image": "",
    "date": "2026-12-02T14:35:00+00:00"
-  },
-  {
-   "title": "Upcoming OLED gaming monitors look to be cheaper, brighter, and just generally more awesome, so roll on 2027",
-   "url": "https://www.pcgamer.com/hardware/gaming-monitors/upcoming-oled-gaming-monitors-look-to-be-cheaper-brighter-and-just-generally-more-awesome-so-roll-on-2027/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Amidst soaring hardware prices, I'll jump at any chance I can to talk about gaming monitors. They're one of the few pieces of PC gaming hardware, alongside peripherals, that don't require remortgaging your house to afford. I get doubly exci",
-   "image": "https://cdn.mos.cms.futurecdn.net/GjGArGQvVC82mT2LRupjG4-1920-80.jpg",
-   "date": "2026-12-02T14:31:55+00:00"
-  },
-  {
-   "title": "Finally some CPU action: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs – more to come at CES '27",
-   "url": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Intel has dropped a teaser for its upcoming Core Ultra 4 processors. That's Nova Lake to you or I, as the architecture is set to span both mobile and desktop chips in the coming year. Sooner rather than later by the looks of things. Intel p",
-   "image": "https://cdn.mos.cms.futurecdn.net/PMoa2WGKet4vA7bkuGN6EA-1920-80.jpg",
-   "date": "2026-12-02T14:07:14+00:00"
-  },
-  {
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-   "image": "",
-   "date": "2026-12-02T14:00:00+00:00"
   },
   {
    "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
@@ -431,56 +481,6 @@
    "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours. Antonelli revealed he and Verstappen had been discussing plans to contest the endurance cla",
    "image": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
    "date": "2026-12-02T13:02:01+00:00"
-  },
-  {
-   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-   "image": "",
-   "date": "2026-12-02T13:01:50+00:00"
-  },
-  {
-   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-   "image": "",
-   "date": "2026-12-02T13:00:00+00:00"
-  },
-  {
-   "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
-   "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
-   "image": "",
-   "date": "2026-12-02T13:00:00+00:00"
-  },
-  {
-   "title": "Apple Studio Display XDR monitor review",
-   "url": "https://www.pcgamer.com/hardware/gaming-monitors/apple-studio-display-xdr-review/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Just leave now, okay? Go and read a controller review or something. The site has registered your click. The mysterious blood-red demon that feeds off SEO and other eldritch statistics will be pleased by that, and will push another skull-sha",
-   "image": "https://cdn.mos.cms.futurecdn.net/UYGiB9sZFmJXR2uDzaNEFJ-1920-80.jpg",
-   "date": "2026-12-02T12:08:46+00:00"
-  },
-  {
-   "title": "Dressmaker is getting a huge update this week—it's so good that it makes me want to finish the game",
-   "url": "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "I absolutely love Dressmaker . The only problem is that I love it so much that I've tried to make my experience last as long as possible. I've taken ages on commissioned dresses and spent way too long on my own creations to sell in the shop",
-   "image": "https://cdn.mos.cms.futurecdn.net/mprrQPBVffiHwrRQFfBXie-1920-80.png",
-   "date": "2026-12-02T11:54:43+00:00"
   },
   {
    "title": "ASICS Novablast 6 Review and Run Test: The Most Exciting Daily Trainer of 2026",
