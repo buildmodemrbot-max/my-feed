@@ -3,6 +3,7 @@
 source and writes docs/data.json, which the web page then displays.
 Uses only Python's standard library, so there is nothing to install."""
 import json, re, sys, html, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from xml.etree import ElementTree as ET
@@ -25,6 +26,13 @@ def get(url, timeout=15):
 def strip_html(text):
     text = re.sub(r"<[^>]+>", " ", text or "")
     return re.sub(r"\s+", " ", html.unescape(text)).strip()
+
+
+def short(text, n):
+    """Cut long text at a word boundary and add an ellipsis."""
+    if len(text) <= n:
+        return text
+    return text[:n].rsplit(" ", 1)[0] + "…"
 
 
 def parse_date(s):
@@ -122,8 +130,8 @@ def main():
     cfg = json.load(open("feeds.json", encoding="utf-8"))
     cats = {c["id"]: c for c in cfg["categories"]}
     st = cfg.get("settings", {})
-    per, cap, og_n = st.get("items_per_source", 15), st.get("max_total", 300), st.get("og_image_lookups_per_source", 6)
-    items, status, seen = [], [], set()
+    per, cap = st.get("items_per_source", 15), st.get("max_total", 300)
+    items, status, seen, pending = [], [], set(), []
     for src in cfg["sources"]:
         try:
             raw = parse_items(get(src["url"]))
@@ -133,23 +141,31 @@ def main():
             continue
         raw = [r for r in raw if r["title"] and r["link"]]
         raw.sort(key=lambda r: r["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
-        lookups = 0
         for r in raw[:per]:
             if r["link"] in seen:
                 continue
             seen.add(r["link"])
-            if not r["image"] and lookups < og_n:
-                r["image"] = og_image(r["link"])
-                lookups += 1
             cat = cats.get(src["category"], {"subs": []})
-            items.append({
+            item = {
                 "title": r["title"], "url": r["link"], "source": src["name"],
                 "category": src["category"],
                 "sub": pick_sub(cat, src, r["title"] + " " + r["summary"]),
-                "summary": r["summary"][:240], "image": r["image"],
+                "summary": short(r["summary"], 700), "image": r["image"],
                 "date": r["date"].isoformat() if r["date"] else "",
-            })
+            }
+            items.append(item)
+            pending.append(item)
         status.append({"source": src["name"], "ok": True, "count": len(raw)})
+
+    # RSS thumbnails are often tiny and look blurry. Each article page also has a
+    # full-size preview picture (og:image), so fetch that for every item, 8 at a time.
+    # If a page has none, the item keeps its RSS thumbnail.
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        bigger = list(pool.map(lambda it: og_image(it["url"]), pending))
+    for it, big in zip(pending, bigger):
+        if big:
+            it["image"] = big
+
     items.sort(key=lambda i: i["date"], reverse=True)
     out = {"updated": datetime.now(timezone.utc).isoformat(),
            "categories": cfg["categories"], "status": status, "items": items[:cap]}
