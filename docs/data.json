@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:00:22.653347+00:00",
+ "updated": "2026-12-03T08:11:25.209150+00:00",
  "categories": [
   {
    "id": "f1",
@@ -67,9 +67,56 @@
    "id": "sg",
    "name": "Singapore startups",
    "subs": []
+  },
+  {
+   "id": "tamil",
+   "name": "Tamil cinema",
+   "subs": [
+    {
+     "id": "ott",
+     "name": "OTT releases",
+     "keywords": [
+      "ott",
+      "netflix",
+      "prime video",
+      "amazon prime",
+      "hotstar",
+      "jiocinema",
+      "zee5",
+      "sonyliv",
+      "sun nxt",
+      "aha",
+      "streaming",
+      "digital release",
+      "digital premiere"
+     ]
+    },
+    {
+     "id": "news",
+     "name": "Kollywood news",
+     "keywords": [
+      "kollywood",
+      "tamil",
+      "teaser",
+      "trailer",
+      "box office"
+     ]
+    }
+   ],
+   "keywords": []
   }
  ],
  "status": [
+  {
+   "source": "DT Next Cinema",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "source": "The Hindu Cinema",
+   "ok": true,
+   "count": 60
+  },
   {
    "source": "Formula 1",
    "ok": true,
@@ -97,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "source": "Marathon Handbook",
@@ -133,14 +180,144 @@
  ],
  "items": [
   {
+   "title": "Manikandan: Makkal Kavalan director Santhosh Kumar doubted me so much that he accompanied me to the gym",
+   "url": "https://www.dtnext.in/entertainment/cinema/manikandan-makkal-kavalan-director-santhosh-kumar-doubted-me-so-much-that-he-accompanied-me-to-the-gym",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: One of Tamil cinema's fastest rising stars Manikandan, who will next be seen playing the lead in director Santhosh Kumar's eagerly awaited cop drama 'Makkal Kavalan', has now, in a lighter vein, narrated a funny incident about how his director had little faith in him and insisted on accompanying him to the gym to ensure he worked out to gain a beefed up look for his role in the film. Participating in a pre-release event organised by the makers of the film, Manikandan, who spoke highly of director Santhosh Kumar's passion for excellence and his obsession with precision, said, \"One day, he (the director) told me to put on weight. I agreed. Normally, when someone asks another person…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2Foxpxa6ft%2FCMS-Template-6.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-03T07:49:06+00:00"
+  },
+  {
+   "title": "Supreme Court dismisses plea seeking to suspend certification of movie 'Ramayana: Rise of a Legend'",
+   "url": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
+   "image": "https://th-i.thgim.com/public/incoming/gufldp/article71750843.ece/alternates/LANDSCAPE_1200/Film_Ramayana_56921.jpg",
+   "date": "2026-12-03T07:43:47+00:00"
+  },
+  {
+   "title": "Aditya Roy Kapur starts shooting for director Milap Milan Zaveri’s ‘Parwaana’",
+   "url": "https://www.dtnext.in/entertainment/cinema/aditya-roy-kapur-starts-shooting-for-director-milap-milan-zaveris-parwaana",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "MUMBAI: Bollywood star Aditya Roy Kapur has started shooting for his upcoming film “Parwaana” directed by filmmaker Milap Milan Zaveri. The official Instagram handle of TSeries Films shared a picture of the film’s clapboard with the title written on it. The caption read: “#BhushanKumar and @milapzaveri ’s next film is titled #Parwaana, shoot begins with @adityaroykapur. The film also casts @tarasutaria in their first on-screen collaboration! The film is co-produced by @shivchanana. #TSeries produces a gritty, hard-hitting love story, and is slated for a 2027 theatrical release.” A gritty, hard-hitting action drama, the film promises to explore love in its rawest and most passionate form,…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2Fcwt8dot1%2FCMS-Template-7.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-03T07:15:08+00:00"
+  },
+  {
+   "title": "‘To Die a Frenchman’: How Pankaj Rishi Kumar’s documentary explores Puducherry’s postcolonial legacy",
+   "url": "https://www.thehindu.com/entertainment/movies/to-die-a-frenchman-how-pankaj-rishi-kumars-documentary-explores-puducherrys-postcolonial-legacy/article71772002.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Director Pankaj Rishi Kumar’s new film, ‘To Die A Frenchman’, which had its world premiere at the International Film Festival Rotterdam (IFFR), explores the fractured identities and loyalties of Puducherry’s inhabitants and the insidiousness of red-tapism",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/99xd5i/article71772152.ece/alternates/LANDSCAPE_1200/Pankaj%20Kumar%20and%20a%20still%20from%20%E2%80%98To%20Die%20a%20Frenchman%E2%80%99",
+   "date": "2026-12-03T07:04:36+00:00"
+  },
+  {
+   "title": "Malayalam film ‘Band of Brothers’ by IT professional Bijoy PI is a family drama set against gun trade",
+   "url": "https://www.thehindu.com/entertainment/movies/bijoy-pi-film-band-of-brothers-gun-trade-kerala/article71770253.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Bijoy PI, who works with an MNC in Technopark, has taken inspiration from certain real-life incidents to arrive at the fictional narrative in Band of Brothers, which releases in theatres on December 11",
+   "image": "https://th-i.thgim.com/public/incoming/rfpb85/article71771879.ece/alternates/LANDSCAPE_1200/03tvm%20band4.jpg",
+   "date": "2026-12-03T06:50:50+00:00"
+  },
+  {
+   "title": "F1 quiz: How well do you remember the 2026 season?",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c5rmg7dxklmjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "The 2026 Formula 1 season is drawing to close, so why not test your knowledge of the campaign before the finale at the Abu Dhabi Grand Prix.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2255/live/7ebb8ee0-e9a6-11f1-99b6-a35a62fa4264.png",
+   "date": "2026-12-03T06:42:14+00:00"
+  },
+  {
+   "title": "How to get the Benefactor Dubsta in GTA 6",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Rockstar Rockstar Randy often calls with tips on where to find the expensive cars on his wishlist, but he won't say much to help you get the Benefactor Dubsta in GTA 6. Unlike the Infernus at the police station, it doesn't have a guaranteed spawn location triggered by a conversation with him, but it's an easy car to find if you're in the right area. Look for the Benefactor Dubsta in rich areas like Capri, Vice Beach, or Peacock Bay. The Dubsta is one of the few hulking SUVs on the list, and hard to miss with its long and boxy three-window body. Randy offers you $6,215 for the Dubsta and a $5,000 bonus if you can bring it to him without banging it up. Since this is one of the more common…",
+   "image": "https://cdn.mos.cms.futurecdn.net/upmFbmuJxWD4vQAet4NfaB-2000-80.jpg",
+   "date": "2026-12-03T06:22:40+00:00"
+  },
+  {
+   "title": "‘The One Piece’ trailer: Netflix sets February 2027 premiere for anime remake of Eiichiro Oda’s manga",
+   "url": "https://www.thehindu.com/entertainment/movies/the-one-piece-trailer-netflix-sets-february-2027-premiere-for-anime-remake-of-eiichiro-odas-manga/article71772106.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Netflix is taking audiences back to the beginning of the ‘One Piece’ adventure with a fresh anime adaptation, revisiting Monkey D. Luffy’s origins and the formation of the Straw Hat Pirates",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/5rgqox/article71772100.ece/alternates/LANDSCAPE_1200/the-one-piece-full-english-cast-netflix.jpg",
+   "date": "2026-12-03T06:07:16+00:00"
+  },
+  {
+   "title": "Ranjith Sajeev, Aishwarya Raj, Amala Paul-starrer Half's teaser unveiled",
+   "url": "https://www.dtnext.in/entertainment/cinema/ranjith-sajeev-aishwarya-raj-amala-paul-starrer-halfs-teaser-unveiled",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: The makers of director Samjad's eagerly awaited big scale vampire action thriller in Malayalam, 'Half', featuring actors Ranjith Sajeev and Aishwarya Raj in the lead, have now released an intense teaser to the film, much to the delight of fans and film buffs. The teaser features striking visuals, raw action sequences and a gripping background score. The teaser, which was launched on the official YouTube channel of Fragrant Nature Film Creations, is far from being conventional in nature. It seems to be a visual invitation to a distinctly different cinematic experience. Rich visuals, intense action and hints of a larger conflict to come set the film's distinctive style of filmmaking…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2Fro3hxjpe%2F1-8.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-03T06:00:18+00:00"
+  },
+  {
+   "title": "Girish Kasaravalli interview: On 50 years in cinema and what makes his films timeless",
+   "url": "https://www.thehindu.com/entertainment/movies/girish-kasaravalli-birthday-kasaravalli-ghatashraddha-kasaravalli-film-festival-kannada-cinema-kannada-film-industry-dweepa/article71770465.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Acclaimed Kannada filmmaker Girish Kasaravalli, who turns 75, looks back on five decades of cinema, the enduring relevance of his films and the challenges faced by the Kannada film industry",
+   "image": "https://th-i.thgim.com/public/newsletter/61od16/article71770689.ece/alternates/LANDSCAPE_1200/Girish%20Kasaravalli.jpeg",
+   "date": "2026-12-03T05:57:16+00:00"
+  },
+  {
+   "title": "11 million reached, under 1 million trained: Inside AI Ready ASEAN’s numbers",
+   "url": "https://e27.co/11-million-reached-under-1-million-trained-inside-ai-ready-aseans-numbers-20261203/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Two years ago, the ASEAN Foundation set out to make 5.5 million people across Southeast Asia “AI-ready”. It now says it has reached more than 11 million. On paper, that is double the target. Look a little closer and the story changes. More than nine in ten of those beneficiaries were reached through what the programme now calls “foundational AI literacy” activities. Until recently, that label had a plainer name: awareness-raising campaigns. Fewer than one million people went through in-depth training. Also Read: Why AI literacy may become the new financial literacy The programme’s next phase is meant to close that gap between reach and depth. Unveiled at the fourth Regional Convening of AI…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/AI_ready.jpeg",
+   "date": "2026-12-03T05:52:55+00:00"
+  },
+  {
+   "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+   "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/bharatpe-app.jpg?resize=1200,800",
+   "date": "2026-12-03T05:00:00+00:00"
+  },
+  {
    "title": "One in six Southeast Asian shoppers now finds products via AI. The rest are waiting for a sale",
    "url": "https://e27.co/one-in-six-southeast-asian-shoppers-now-finds-products-via-ai-the-rest-are-waiting-for-a-sale-20261203/",
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "The chatbot has made it into the Southeast Asian shopping basket, but it is not yet at the front of the queue. Some 16 per cent of consumers in the region discovered a new product through an AI assistant in the past three months, according ",
+   "summary": "The chatbot has made it into the Southeast Asian shopping basket, but it is not yet at the front of the queue. Some 16 per cent of consumers in the region discovered a new product through an AI assistant in the past three months, according to Milieu Insight’s Consumer Outlook Report 2027. The Singapore-based research firm surveyed 3,000 people aged 16 and above, 500 each in Singapore, Malaysia, Indonesia, Thailand, Vietnam and the Philippines, between 16 and 22 October. Also Read: The invisible shopper rewriting Asia’s e-commerce playbook One in six is a respectable number for a habit that barely existed two years ago. It also tempers some of the louder claims going around. In October, a…",
    "image": "https://e27.co/wp-content/uploads/2026/12/AI_survey.jpeg",
    "date": "2026-12-03T04:56:15+00:00"
+  },
+  {
+   "title": "Mohanlal's 'Athimanoharam' teaser promises a gripping cop drama on the cards",
+   "url": "https://www.dtnext.in/entertainment/cinema/mohanlals-athimanoharam-teaser-promises-a-gripping-cop-drama-on-the-cards",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: The makers of director Tharun Moorthy's eagerly awaited upcoming Malayalam film 'Athimanoharam', featuring Malayalam star Mohanlal in the lead, have now released a gripping teaser of the film, much to the delight of fans and film buffs. Taking to his X timeline to share the link to the just released teaser, Mohanlal wrote, \"Proudly presenting the official teaser of Athimanoharam. TS Lovelajan reporting on duty from this month 24th in theatres worldwide. #Athimanoharam #TharunMoorthy #AshiqUsman #AshiqUsmanProductions.\" The teaser shows TS Lovelajan (Mohanlal), a sub-inspector with the Kerala police, taking an oath to serve the country and its constitution in a loyal and faithful…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2Fupi68zty%2F1-4.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-03T04:09:59+00:00"
   },
   {
    "title": "Qualcomm showcases edge AI innovations at Qualcomm AI Program for Innovators 2026 – APAC Demo Day",
@@ -148,7 +325,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "Qualcomm’s QAIPI-APAC 2026 Demo Day was held in Tokyo. From right: O.H. Kwon, Senior Vice President and President, Qualcomm APAC; Sudeepto Roy, Vice President of Engineering and Lead of Qualcomm’s Global Ecosystem Development Program; Yasum",
+   "summary": "Qualcomm’s QAIPI-APAC 2026 Demo Day was held in Tokyo. From right: O.H. Kwon, Senior Vice President and President, Qualcomm APAC; Sudeepto Roy, Vice President of Engineering and Lead of Qualcomm’s Global Ecosystem Development Program; Yasumasa Nakayama, Vice President and President of Qualcomm Japan; and Yvie Tai, Director of Business Development and Lead of Ecosystem Development Programs in APAC Tokyo — December 3, 2026 — Qualcomm Technologies, Inc. hosted the Qualcomm AI Program for Innovators (QAIPI) 2026 Demo Day in Tokyo, showcasing edge AI innovations developed by 15 startups from Japan, Singapore, and South Korea. The event also featured live demonstrations of AI-powered robotics and…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-72.png",
    "date": "2026-12-03T03:36:34+00:00"
   },
@@ -158,7 +335,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "The digital-asset sector opened December under pressure, and the numbers point to a broad risk repricing rather than a single coin-specific shock. Bitcoin traded at US$59,016.61 after losing 1.21 per cent in 24 hours. Ether changed hands at",
+   "summary": "The digital-asset sector opened December under pressure, and the numbers point to a broad risk repricing rather than a single coin-specific shock. Bitcoin traded at US$59,016.61 after losing 1.21 per cent in 24 hours. Ether changed hands at US$1,648.94 after a 0.86 per cent decline. The aggregate value of all tokens stood at US$2.04 trillion, down 0.70 per cent. Those moves lined up with the same forces pressing technology shares and pushing oil higher, which makes this session a macro story more than a crypto story. Institutional demand gave Bitcoin its clearest headwind. US spot Bitcoin ETFs saw US$314.4 million in outflows on December 1, following record monthly outflows of US$6.2…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-70.png",
    "date": "2026-12-03T03:35:36+00:00"
   },
@@ -168,7 +345,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "Ritesh Toshniwal Most venture capitalists pitching deeptech lead with the science. Ritesh Toshniwal leads with the buyer. “A PhD investor might spend an hour on the science. I’ll spend that hour on the buyer,” says the founder and Managing ",
+   "summary": "Ritesh Toshniwal Most venture capitalists pitching deeptech lead with the science. Ritesh Toshniwal leads with the buyer. “A PhD investor might spend an hour on the science. I’ll spend that hour on the buyer,” says the founder and Managing Partner of Tribuana Capital, a newly launched Singapore-based fund for accredited investors with deeptech written into its mandate. “Both matter, but in my experience more deeptech companies stall on go-to-market than on the technology.” Also Read: Why Singapore’s deeptech founders need more than good science — and how National GRIP is filling that gap It is a contrarian stance in a sector that romanticises the lab, and it invites awkward questions about…",
    "image": "https://e27.co/wp-content/uploads/2026/12/Tribuana_interview.jpeg",
    "date": "2026-12-03T03:02:10+00:00"
   },
@@ -178,7 +355,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "Last month, a made-to-order fashion house in Colombo sat down to work out why it was short of cash in a season when sales were climbing. Demand was not the problem. Timing was. Fabric was booked in one period and paid for in another, so the",
+   "summary": "Last month, a made-to-order fashion house in Colombo sat down to work out why it was short of cash in a season when sales were climbing. Demand was not the problem. Timing was. Fabric was booked in one period and paid for in another, so the net cash figure the team steered by was simply wrong. Once true production cost was counted, some product lines were losing money on every order. Around the same time, an engineering manufacturer in India found the same fault from the other side. Its gross profit tracking left out fixed costs, so a delayed work order still looked profitable while it quietly absorbed overhead. Meanwhile, vendors were holding finished components until they were paid, and…",
    "image": "https://e27.co/wp-content/uploads/2026/11/e27-65-1.png",
    "date": "2026-12-03T03:00:51+00:00"
   },
@@ -188,7 +365,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "People judge a fortune-telling reading partly by who delivers it: a practitioner’s manner, a well-used almanac or a temple’s reputation. Generative AI lets a new app imitate that authority immediately. A model can write a warm, fluent parag",
+   "summary": "People judge a fortune-telling reading partly by who delivers it: a practitioner’s manner, a well-used almanac or a temple’s reputation. Generative AI lets a new app imitate that authority immediately. A model can write a warm, fluent paragraph about a birth chart in seconds, and it sounds like expertise whether or not anything underneath holds up. That makes categories built on belief a strange place to build with AI. Over-claiming is the cheapest growth tactic available, and the fastest way to lose the users who care most. I think the products that last will do three unglamorous things: refuse to over-claim, show their method, and get local language right, market by market. Decide what…",
    "image": "https://e27.co/wp-content/uploads/2026/11/958f7fcf-7602-4bed-aea1-dd9cb115732d.png",
    "date": "2026-12-03T03:00:00+00:00"
   },
@@ -208,7 +385,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "On 1 August 2026, two things happened a few thousand kilometres apart. In Indonesia, listings without a valid business licence started coming down from the big booking sites, after the Ministry of Tourism asked OTAs to check each property’s",
+   "summary": "On 1 August 2026, two things happened a few thousand kilometres apart. In Indonesia, listings without a valid business licence started coming down from the big booking sites, after the Ministry of Tourism asked OTAs to check each property’s NIB and KBLI code, as Kontan reported. On the same day, Penang began requiring a council licence for short-term rentals and barred stratified residential property on the island. Neither change made much noise outside the hosting community. Together they show where the region is heading: the rules are local, they are getting stricter, and the person expected to follow them is the host, not the platform. We spent the past months compiling the rules for…",
    "image": "https://e27.co/wp-content/uploads/2026/11/57573691-5660-437d-8487-bfe8ad02ca68.png",
    "date": "2026-12-03T02:00:35+00:00"
   },
@@ -218,7 +395,7 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "Employees sold shares to Durable Capital Partners, Sequoia Capital and TCV in a tender announced as Strava passed 250 million users, 10 months after it confirmed a confidential filing to go public. The post Strava Is Now Valued at $3.2 Bill",
+   "summary": "Employees sold shares to Durable Capital Partners, Sequoia Capital and TCV in a tender announced as Strava passed 250 million users, 10 months after it confirmed a confidential filing to go public. The post Strava Is Now Valued at $3.2 Billion, $1 Billion More Than Last Year appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Strava-1.jpg",
    "date": "2026-12-03T01:47:00+00:00"
   },
@@ -238,8 +415,8 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Last week, Rockstar staff voted against unionizing with the Independent Workers' Union of Great Britain. 75% of the nearly 1,600 workers who voted opted against IWGB representation. Citing anonymous sources within the company, a new report ",
-   "image": "https://cdn.mos.cms.futurecdn.net/TcFVwuQmRu6d2VqgDavGM3-1920-80.jpg",
+   "summary": "Last week, Rockstar staff voted against unionizing with the Independent Workers' Union of Great Britain. 75% of the nearly 1,600 workers who voted opted against IWGB representation. Citing anonymous sources within the company, a new report by Bloomberg's Jason Schreier outlines some of the reasons the vote went the way it did, describing both staunch anti-union sentiment among some senior staff members as well as concerns from more amenable workers about the IWGB's ability to meet their needs. One point of contention was Rockstar's firing of 34 staff members who had been involved in union organizing. Rockstar said they were fired for leaking confidential information, while the IWGB has…",
+   "image": "https://cdn.mos.cms.futurecdn.net/TcFVwuQmRu6d2VqgDavGM3-2560-80.jpg",
    "date": "2026-12-03T01:06:17+00:00"
   },
   {
@@ -248,7 +425,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "Southeast Asia’s food delivery market looks like one story from a distance. Momentum Works’ latest report puts regional GMV at US$22.7 billion in 2025, up 18 per cent. It argues that growth now comes from more people ordering more often, no",
+   "summary": "Southeast Asia’s food delivery market looks like one story from a distance. Momentum Works’ latest report puts regional GMV at US$22.7 billion in 2025, up 18 per cent. It argues that growth now comes from more people ordering more often, not from bigger baskets, and that discovery is shifting from search to content-led, voucher-driven feeds. That second point deserves more attention than it gets. If the feed is where people now decide what to order, then the feed is where the competition happens. And when you read what the platforms actually publish, market by market, the single regional story splits into six. We read 47,951 food and delivery posts and ads published between June and…",
    "image": "https://e27.co/wp-content/uploads/2026/11/72199c80-9984-4010-bf88-b783dcf403bf.png",
    "date": "2026-12-03T01:00:11+00:00"
   },
@@ -258,7 +435,7 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "In 2024, after a historic 33-year run, Game Informer magazine was closed down by its owner GameStop . While Game Informer was subsequently acquired and relaunched by Gunzilla Games , GameStop still had access to a valuable part of the magaz",
+   "summary": "In 2024, after a historic 33-year run, Game Informer magazine was closed down by its owner GameStop . While Game Informer was subsequently acquired and relaunched by Gunzilla Games , GameStop still had access to a valuable part of the magazine's history: the Game Informer Vault, a collection of videogames, hardware, collectibles, strategy guides, posters, and other promotional material as well as an archive of the magazine itself. GameStop has now put the entire vault up as a single listing on eBay , and the bidding is currently over $100,000 and rising. Andy McNamara, former editor-in-chief of Game Informer, has spoken out against the collection being sold to a private bidder. \"When…",
    "image": "https://cdn.mos.cms.futurecdn.net/MQTZYPGYDviwA8Q5ibRT9N-1920-80.jpg",
    "date": "2026-12-03T00:59:41+00:00"
   },
@@ -268,7 +445,7 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "The 25-year-old was running his first marathon and had just stopped for water when he went down on the Benjamin Franklin Parkway, his mother said. His funeral is Friday in Aston. The post Anthony Ellis’ Parents Describe His Collapse at the ",
+   "summary": "The 25-year-old was running his first marathon and had just stopped for water when he went down on the Benjamin Franklin Parkway, his mother said. His funeral is Friday in Aston. The post Anthony Ellis’ Parents Describe His Collapse at the Philadelphia Marathon appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Anthony-Ellis-1.jpg",
    "date": "2026-12-03T00:06:23+00:00"
   },
@@ -278,7 +455,7 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "Ndikumwenayo faces his own training partner, Rodrigue Kwizera, in his first championship for Spain, and three-time champion Karoline Bjerkeli Grøvdal returns in her first race since having a baby in May. The post Nadia Battocletti and Thier",
+   "summary": "Ndikumwenayo faces his own training partner, Rodrigue Kwizera, in his first championship for Spain, and three-time champion Karoline Bjerkeli Grøvdal returns in her first race since having a baby in May. The post Nadia Battocletti and Thierry Ndikumwenayo Will Defend Their European Cross-Country Titles in Belgrade appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Nadia-Battocletti.jpg",
    "date": "2026-12-03T00:01:43+00:00"
   },
@@ -288,7 +465,7 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "The first test is due by March 26, 24 weeks before the championships open, and 162 of Kenya's likely team members are already in the Athletics Integrity Unit's testing pool. The post Kenyan Athletes Need Three Surprise Doping Tests to Make ",
+   "summary": "The first test is due by March 26, 24 weeks before the championships open, and 162 of Kenya's likely team members are already in the Athletics Integrity Unit's testing pool. The post Kenyan Athletes Need Three Surprise Doping Tests to Make the Beijing World Championships Team appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Jepchirchir.jpg",
    "date": "2026-12-03T00:00:41+00:00"
   },
@@ -308,8 +485,8 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Gamers are famously passionate, multi-hobby individuals. We don't just half-watch a show and forget about it. We pour our hearts and souls into the games we love, and anything that helps us enjoy them more, or lets us remember them, can qui",
-   "image": "https://cdn.mos.cms.futurecdn.net/y27emgMMv5yPZk5xxaxNcd-1920-80.png",
+   "summary": "Gamers are famously passionate, multi-hobby individuals. We don't just half-watch a show and forget about it. We pour our hearts and souls into the games we love, and anything that helps us enjoy them more, or lets us remember them, can quickly grow precious. That makes gamers easy to shop for if you know what they like, but on the other hand, there's just so much stuff . You could be stuck scrolling Amazon for hours, looking for inspiration, and we're here to help you out of that pickle. Check out all the latest Black Friday PC gaming deals right here. Our favorite hardware is thoroughly reviewed All of our favorite hardware in this guide was tested by PC Gamer experts. We put hardware and…",
+   "image": "https://cdn.mos.cms.futurecdn.net/y27emgMMv5yPZk5xxaxNcd-2178-80.png",
    "date": "2026-12-02T21:50:56+00:00"
   },
   {
@@ -338,8 +515,8 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Absurd Ventures, a multimedia studio founded by Rockstar co-founder Dan Houser, has announced that Smilegate (best known for MMO Lost Ark) will be publishing another one of its forthcoming \"untitled open-world action-adventure\" games. House",
-   "image": "https://cdn.mos.cms.futurecdn.net/TGnMkngHyqVbn7UkeTz2tf-1920-80.jpg",
+   "summary": "Absurd Ventures, a multimedia studio founded by Rockstar co-founder Dan Houser, has announced that Smilegate (best known for MMO Lost Ark) will be publishing another one of its forthcoming \"untitled open-world action-adventure\" games. Houser founded Rockstar with his brother, Sam Houser, in the '90s, and was a key creative force behind the Grand Theft Auto games and Rockstar's other series until his departure in 2020. He founded Absurd Ventures the next year, and among other things has been producing comic book series American Caper alongside GTA series veteran Lazlow Jones. Absurd Ventures is also making two open world videogames. One of them, set in \"the mind-bending science-fiction A…",
+   "image": "https://cdn.mos.cms.futurecdn.net/TGnMkngHyqVbn7UkeTz2tf-1570-80.jpg",
    "date": "2026-12-02T21:13:12+00:00"
   },
   {
@@ -359,7 +536,7 @@
    "category": "biz",
    "sub": "",
    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "image": "",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
    "date": "2026-12-02T20:46:53+00:00"
   },
   {
@@ -368,7 +545,7 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "The first part of Marathon's big transformation plans start next week with the Symbiosis update, introducing a permanent PvE mode and social space aimed at less hardcore players. Ever since Bungie laid out these ambitious plans to make Mara",
+   "summary": "The first part of Marathon's big transformation plans start next week with the Symbiosis update, introducing a permanent PvE mode and social space aimed at less hardcore players. Ever since Bungie laid out these ambitious plans to make Marathon a bigger deal to more people, the medium-sized elephant in the room has been the fate of its marquee extraction mode—the basis of the shooter as it exists now. \"The Future of Extraction Mode\" is the focus of a follow-up blog published today. Penned by senior combat designer Danny Nanni, the post laid out a handful of significant changes coming to PvPvE and reinforced Bungie's commitment to extraction as not only a core pillar of Marathon, but the…",
    "image": "https://cdn.mos.cms.futurecdn.net/pP7o5Hxg8SXqCBNXL74x2c-1920-80.jpg",
    "date": "2026-12-02T20:30:15+00:00"
   },
@@ -378,9 +555,19 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Winter Burrow (Image credit: Pine Creek Games) December cozy game forecast: 🧊 The yearly freeze Something's in the air with this month's release calendar. Partly I think it's a post-GTA 6 effect. Nobody wanted to launch too close behind it.",
+   "summary": "Winter Burrow (Image credit: Pine Creek Games) December cozy game forecast: 🧊 The yearly freeze Something's in the air with this month's release calendar. Partly I think it's a post-GTA 6 effect. Nobody wanted to launch too close behind it. Partly it's just the usual end of year slowdown. Any game without a release date locked in for December 2026 is probably about to announce a delay to 2027 and nobody's too keen on launching into the teeth of the holidays either so the second half of December is pretty dry. That's alright, I've got plenty of cozy games from earlier this year to catch up on. My cozy game picks for December The Regreening This post-apocalypse farm sim is actually more like…",
    "image": "https://cdn.mos.cms.futurecdn.net/pCgiyR3Kyn8QbUBnHuWRj6-1920-80.jpg",
    "date": "2026-12-02T20:19:40+00:00"
+  },
+  {
+   "title": "‘Blade Runner 2099’ series review: Stunning visuals and sound do the heavy lifting",
+   "url": "https://www.thehindu.com/entertainment/movies/blade-runner-2099-series-review-michelle-yeoh-hunter-schafer/article71770399.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Michelle Yeoh and Hunter Schafer strive to elevate this beautiful-looking but muddled spin-off to the heights it hints at",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/vamx2k/article71770814.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-03%20014148.png",
+   "date": "2026-12-02T20:14:33+00:00"
   },
   {
    "title": "Flock to lay off 28% of its staff",
@@ -389,7 +576,7 @@
    "category": "biz",
    "sub": "",
    "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
-   "image": "",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/55589673156_64963eb090_o.jpg?resize=1200,800",
    "date": "2026-12-02T19:39:10+00:00"
   },
   {
@@ -399,7 +586,7 @@
    "category": "biz",
    "sub": "",
    "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "image": "",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
    "date": "2026-12-02T19:29:16+00:00"
   },
   {
@@ -409,7 +596,7 @@
    "category": "biz",
    "sub": "",
    "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-   "image": "",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hero.png?resize=1200,750",
    "date": "2026-12-02T19:10:51+00:00"
   },
   {
@@ -419,7 +606,7 @@
    "category": "biz",
    "sub": "",
    "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-   "image": "",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/10/telehealth.jpg?resize=1200,675",
    "date": "2026-12-02T19:08:06+00:00"
   },
   {
@@ -428,8 +615,8 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Dan Clancy, CEO of Amazon-owned streaming platform Twitch, has announced that he will be stepping down from the role after the company appoints a successor. Clancy joined Twitch in 2019, and was made CEO in 2023. It's been a turbulent decad",
-   "image": "https://cdn.mos.cms.futurecdn.net/7X22t5JdfdjLDvvptckum4-1920-80.jpg",
+   "summary": "Dan Clancy, CEO of Amazon-owned streaming platform Twitch, has announced that he will be stepping down from the role after the company appoints a successor. Clancy joined Twitch in 2019, and was made CEO in 2023. It's been a turbulent decade for the platform, which has faced new competition from TikTok and other emergent video apps and streaming rivals. Prior to his ascension to CEO, Clancy fielded controversy over Twitch's 50/50 creator-platform revenue share split, which streamers argued should match the 70/30 offered by YouTube. As CEO, he oversaw hundreds of layoffs at the company, the implementation of a controversial generative AI training arrangement , and much-discussed tweaks to…",
+   "image": "https://cdn.mos.cms.futurecdn.net/7X22t5JdfdjLDvvptckum4-2560-80.jpg",
    "date": "2026-12-02T19:02:09+00:00"
   },
   {
@@ -439,7 +626,7 @@
    "category": "biz",
    "sub": "",
    "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-   "image": "",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/twitch-ceo-getty.jpg?resize=1200,800",
    "date": "2026-12-02T18:35:45+00:00"
   },
   {
@@ -449,7 +636,7 @@
    "category": "f1",
    "sub": "max",
    "summary": "Four-time Formula 1 world champion Max Verstappen will try to win one of American motorsport's biggest events during the F1 off-season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3493/live/1a395250-ee73-11f1-b90e-97940d1d4fba.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3493/live/1a395250-ee73-11f1-b90e-97940d1d4fba.jpg",
    "date": "2026-12-02T17:31:31+00:00"
   },
   {
@@ -458,7 +645,7 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Did you know not all text looks the same to an AI bot? One might assume that you could simply grab text in a plain text format and throw it at an LLM, but researchers have uploaded a plugin for a font that is specifically resistant to scrub",
+   "summary": "Did you know not all text looks the same to an AI bot? One might assume that you could simply grab text in a plain text format and throw it at an LLM, but researchers have uploaded a plugin for a font that is specifically resistant to scrubbing. Creatively titled Sans AI (sans meaning without), the Royal Melbourne Institute of Technology (RMIT) has a text plugin giving you \"a practical way to make your work harder to scrape while keeping it available to readers.\" RMIT explains: \"The font works by changing what’s behind the letters. Each character is swapped for a random, hidden code that only your document’s unique copy of the font can turn back into the right shape. To a reader, it looks…",
    "image": "https://cdn.mos.cms.futurecdn.net/Mowyvm8YPFjFY4wrX9G62U-1920-80.jpg",
    "date": "2026-12-02T17:22:11+00:00"
   },
@@ -468,8 +655,8 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "After months in purgatory, Arkane might be about to escape Xbox alive, along with its enigmatic Blade adaptation. The Verge reports that a deal is close to being finalised to sell Arkane Lyon, which will also allow it to continue developing",
-   "image": "https://cdn.mos.cms.futurecdn.net/9myP8AsVi8BsvzaJUUNaH4-1920-80.jpg",
+   "summary": "After months in purgatory, Arkane might be about to escape Xbox alive, along with its enigmatic Blade adaptation. The Verge reports that a deal is close to being finalised to sell Arkane Lyon, which will also allow it to continue developing Blade, the launch of which has apparently been pushed all the way back to 2028. Ever since Microsoft gobbled up Bethesda and added it to its Xbox stable, things have been rough for Arkane. Even before the brutal Xbox reset that saw the publisher close and sell off various studios, as well as laying off 1,600 employees in a single day, the developer was in its crosshairs. Arkane Austin was killed off back in 2024 , for instance, as a bitter reward for…",
+   "image": "https://cdn.mos.cms.futurecdn.net/9myP8AsVi8BsvzaJUUNaH4-1917-80.jpg",
    "date": "2026-12-02T17:15:16+00:00"
   },
   {
@@ -479,7 +666,7 @@
    "category": "biz",
    "sub": "",
    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-   "image": "",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801",
    "date": "2026-12-02T17:02:00+00:00"
   },
   {
@@ -488,7 +675,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "race",
-   "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign. The 2026 season finishes this weekend and it’s been rather positive",
+   "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign. The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to finish third after recovering from a slow start with its Baku upgrade in September. Red Bull has won four ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/2y7Q4qp6/s6/max-verstappen-red-bull-racing-2.jpg",
    "date": "2026-12-02T17:00:03+00:00"
   },
@@ -499,18 +686,8 @@
    "category": "biz",
    "sub": "",
    "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
-   "image": "",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/los-angeles-metro.jpg?resize=1200,800",
    "date": "2026-12-02T17:00:02+00:00"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-   "image": "",
-   "date": "2026-12-02T16:55:23+00:00"
   },
   {
    "title": "Call of Duty: Modern Warfare 4 has added a PvE option to DMZ, but it'll have fewer incentives than its PvP counterpart",
@@ -518,8 +695,8 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Call of Duty: Modern Warfare 4's mid-season patch just added PvE to the DMZ map Hajin. It's something players have asked for way before Modern Warfare 4 came out. But until now it's just been a pipe dream. \"New to DMZ, players can now choos",
-   "image": "https://cdn.mos.cms.futurecdn.net/4y7D5vsqdcXqybVk8Gsrji-1920-80.jpg",
+   "summary": "Call of Duty: Modern Warfare 4's mid-season patch just added PvE to the DMZ map Hajin. It's something players have asked for way before Modern Warfare 4 came out. But until now it's just been a pipe dream. \"New to DMZ, players can now choose whether or not they want to engage in player versus player combat when deploying to Hajin,\" the update notes say. \"When signing up for your next deployment, choose between a Contested PvP lobby or a Neutral PvE lobby.\" (Image credit: Activision Blizzard) Operator combat is forbidden in Neutral lobbies, so you don't have to worry about being taken out by another player. This means players will be able to \"complete story missions, fulfill DMZ orders, and…",
+   "image": "https://cdn.mos.cms.futurecdn.net/4y7D5vsqdcXqybVk8Gsrji-2000-80.jpg",
    "date": "2026-12-02T16:38:23+00:00"
   },
   {
@@ -528,8 +705,8 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Need to know What is it One of the best stealth games ever made gets a facelift and a whole lot more. Release date December 3, 2026 Expect to pay $30 (£25) Publisher Atari, Eidos Developer Nightdive Studios, Looking Glass Studios Reviewed o",
-   "image": "https://cdn.mos.cms.futurecdn.net/fp2fSL895EjxKsshuVwgtd-1920-80.jpg",
+   "summary": "Need to know What is it One of the best stealth games ever made gets a facelift and a whole lot more. Release date December 3, 2026 Expect to pay $30 (£25) Publisher Atari, Eidos Developer Nightdive Studios, Looking Glass Studios Reviewed on Intel Core i5 12600K, Radeon RX 9070 XT, 32 GB of RAM, and Steam Deck Steam Deck Verified Link Steam , GOG Thief is one of my very favorite videogames and a PC gaming Criterion classic⁠— #70 on our Top 100 list this year, while the original game or sequel The Metal Age have been fixtures on that list since 1998. I was always primed to enjoy its inevitable remaster from the specialists at Nightdive, but I was also liable to have an aneurysm or picket…",
+   "image": "https://cdn.mos.cms.futurecdn.net/fp2fSL895EjxKsshuVwgtd-2560-80.jpg",
    "date": "2026-12-02T16:28:38+00:00"
   },
   {
@@ -538,9 +715,19 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "I could probably sum up this review in just a sentence, given I've already looked at the SteelSeries Rival Pro: the Sensei Pro is essentially the same mouse, just with a symmetrical rather than ergonomic shape. Thankfully for the Sensei, th",
+   "summary": "I could probably sum up this review in just a sentence, given I've already looked at the SteelSeries Rival Pro: the Sensei Pro is essentially the same mouse, just with a symmetrical rather than ergonomic shape. Thankfully for the Sensei, that means it's just as impressive. If you want a more thorough look at the tech inside these mice and how it stacks up, check out my SteelSeries Rival Pro review . That mouse quickly became my favourite to use, bar none, for playing Counter-Strike with a palm grip. This one, I'm sure, would just as easily be my favourite if I preferred an even more relaxed palm grip, or a claw grip. It's lightweight, comfy to hold, feels very satisfying to use, and has…",
    "image": "https://cdn.mos.cms.futurecdn.net/Scn4pmbp8RqJeubWfMQenk-1920-80.jpg",
    "date": "2026-12-02T16:20:55+00:00"
+  },
+  {
+   "title": "‘The Rings of Power’ Season 3 review: A spectacular genesis of The Doom of Men",
+   "url": "https://www.thehindu.com/entertainment/movies/the-rings-of-power-season-3-review-charlie-vickers-sauron-the-one-ring/article71770005.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "After two seasons of Sauronic overture, ‘The Rings of Power’ finally makes good on its promise of One Ring to rule them all, delivering a mythic spectacle even as Middle-earth buckles under the weight of its many subplots",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/e9bv4e/article71770189.ece/alternates/LANDSCAPE_1200/HX-xUs1aUAAGmSD.jpg",
+   "date": "2026-12-02T16:19:37+00:00"
   },
   {
    "title": "Epic gets Fortnite’s anti-cheat working on Linux, but gets passive aggressive with Valve over SteamOS",
@@ -548,8 +735,8 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "With 2026 being the year of Linux and all, it feels like Epic has been leaving a lot on the table by not letting its cash cow (Fortnite) into less Windows-friendly pastures (Linux). Well, today that changes. You can now beat up Lil Uzi as H",
-   "image": "https://cdn.mos.cms.futurecdn.net/cWaeScep2aeFbZDsFN7Wo-1920-80.jpg",
+   "summary": "With 2026 being the year of Linux and all, it feels like Epic has been leaving a lot on the table by not letting its cash cow (Fortnite) into less Windows-friendly pastures (Linux). Well, today that changes. You can now beat up Lil Uzi as Hatsune Miku or whatever even on Bazzite. Epic has launched Easy Anti-Cheat for Linux V2 , a new version of the company's anti-cheat software designed for Linux operating systems. It says this has been made possible in part to support from \"the maintainers of Bazzite, CachyOS, Fedora, Nobara, Omarchy, and Ubuntu, who provided valuable feedback.\" So one might assume that the Steam Deck or Steam Machine, both Linux-powered devices, would be able to play the…",
+   "image": "https://cdn.mos.cms.futurecdn.net/cWaeScep2aeFbZDsFN7Wo-416-80.jpg",
    "date": "2026-12-02T16:08:12+00:00"
   },
   {
@@ -558,19 +745,19 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "State of Decay studio Undead Labs entered choppy and uncharted waters earlier this year, when it fell victim to Xbox's studio-cutting spree and found itself \"operating as an independent, employee-owned game development studio \". Development",
+   "summary": "State of Decay studio Undead Labs entered choppy and uncharted waters earlier this year, when it fell victim to Xbox's studio-cutting spree and found itself \"operating as an independent, employee-owned game development studio \". Development of State of Decay 3 continued, it said, but it also found itself having to lay off \"a significant number\" of employees. Nevertheless, it seems the studio has muddled through. State of Decay 3 now has a publisher and an early access release date (via IGN ). The game hits Steam and Xbox's PC Gaming Preview on the 2nd of March 2027. It's coming via Secret Mode, the publisher behind Star Wars: Galactic Racer and Still Wakes The Deep, among others. The studio…",
    "image": "https://cdn.mos.cms.futurecdn.net/28xGPbRvCYzWc8PecC6P5j-1920-80.png",
    "date": "2026-12-02T15:55:56+00:00"
   },
   {
-   "title": "New Steam Frame OS update packs in 48 improvements as Valve's VR headset just keep getting better and better",
-   "url": "https://www.pcgamer.com/hardware/vr-hardware/new-steam-frame-os-update-packs-in-48-improvements-as-valves-vr-headset-just-keep-getting-better-and-better/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The Steam Frame's bespoke operating system has had yet another update , and this one offers a bunch of significant improvements for the VR headset. SteamOS 0.5 for Steam Frame gives improvements to image quality, room view, audio, connectiv",
-   "image": "https://cdn.mos.cms.futurecdn.net/oKvebbkBzQt69UNYmB2DTn-1920-80.jpg",
-   "date": "2026-12-02T15:37:09+00:00"
+   "title": "Kabir Bedi on Michael Caine: ‘He had a gift of reaching to you at a human level’",
+   "url": "https://www.thehindu.com/entertainment/movies/kabir-bedi-on-michael-caine-he-had-a-gift-of-reaching-to-you-at-a-human-level/article71769882.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Veteran actor Kabir Bedi worked with Michael Caine in the 1979 action-adventure film, ‘Ashanti’. In a conversation, Bedi talks about his relationship with the legendary British actor",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/dk5xt2/article71769930.ece/alternates/LANDSCAPE_1200/Kabir%20Khan%20and%20Michael%20Caine",
+   "date": "2026-12-02T15:28:41+00:00"
   },
   {
    "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
@@ -578,7 +765,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "max",
-   "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027. The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddoc",
+   "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027. The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Autosport asked him about a visit to Daytona ahead of that grand prix. Verstappen indicated that he was exploring the possibility of adding the ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg",
    "date": "2026-12-02T15:05:09+00:00"
   },
@@ -588,9 +775,19 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "Watch or listen to the latest episode of For Better Or For Worse below. More From For Better Or For Worse The post Training for My First Marathon: 100-Mile Weeks, Fueling & Gut Training | For Better or For Worse appeared first on Marathon H",
+   "summary": "Watch or listen to the latest episode of For Better Or For Worse below. More From For Better Or For Worse The post Training for My First Marathon: 100-Mile Weeks, Fueling & Gut Training | For Better or For Worse appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/training-for-my-first-marathon-100-mile-weeks-fueling-gut-training-for-better-or-for-worse-4A3RfJwHPnw.jpg",
    "date": "2026-12-02T14:58:06+00:00"
+  },
+  {
+   "title": "Ravi Mohan launches teaser of 13 starring GV Prakash ,GVM",
+   "url": "https://www.dtnext.in/entertainment/cinema/ravi-mohan-launches-teaser-of-13-starring-gv-prakash-gvm",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI : Actor Ravi Mohan launched the teaser of 13, starring G V Prakash Kumar and Gautham Vasudev Menon in the lead roles. Produced by Madras Studios, the film is written and directed by Vivekh K. The teaser, which was released on Wednesday, gives a glimpse into a world of mystery and suspense. The teaser looks scary, with eerie visuals set against the backdrop of a dense forest. Unexplained occurrences and supernatural forces linked to the mysterious number 13 form the core of the story. Inspired by real-life incidents, 13 combines horror, investigation and psychological suspense. The cast also includes Bhavya Trikha, Adithya Kathir, Aishwarya and Aadhya Prasad. Siddhu Kumar has…",
+   "image": "https://media.assettype.com/dt-next%2F2026-05-20%2Fvowoz76b%2FWhatsApp-Image-2026-05-20-at-2.36.00-PM.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-02T14:18:00+00:00"
   },
   {
    "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
@@ -598,9 +795,49 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "max",
-   "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours. Antonelli revealed he and Verstappen had been discussing plans to contest the endurance cla",
+   "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours. Antonelli revealed he and Verstappen had been discussing plans to contest the endurance classic together, with the four-time world champion making his debut in May aboard a Mercedes GT3. The 2026 F1 champion also has some sportscar experience ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
    "date": "2026-12-02T13:02:01+00:00"
+  },
+  {
+   "title": "Michael Caine, Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
+   "url": "https://www.dtnext.in/entertainment/cinema/michael-caine-oscar-winning-actor-whose-career-spanned-nearly-8-decades-has-died-at-93",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "LONDON : Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in “Alfie,” “Educating Rita” and dozens of other films, has died at 93. Caine died at his London home, his family said in a statement. “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished, at home, surrounded by his family -- his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much,” the statement said. Caine sustained a long career by sometimes appearing in three or four movies a year, so many that comedian Dennis Miller once joked that he was sure he saw him in someone's…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-02%2Fa036kp1y%2F1-7.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-02T11:41:11+00:00"
+  },
+  {
+   "title": "Editor Chaman Chakko: A project can be saved on the edit table",
+   "url": "https://www.thehindu.com/entertainment/movies/editor-chaman-chakko-cosmic-samson-hail-mary/article71767859.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Editor Chaman Chakko, whose films Cosmic Samson and Hail Mary are now in theatres, talks about his introduction to editing and making his mark with it",
+   "image": "https://th-i.thgim.com/public/incoming/d4ppre/article71768671.ece/alternates/LANDSCAPE_1200/Chaman%20Chakko.jpg",
+   "date": "2026-12-02T11:28:17+00:00"
+  },
+  {
+   "title": "007 Returns: Can James Bond keep up with Robert Pattinson?",
+   "url": "https://www.thehindu.com/entertainment/movies/007-returns-james-bond-robert-pattinson-denis-villeneuve-steven-knight-amazon-mgm/article71757289.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The boy who once had to escape Edward Cullen now inherits cinema’s most fiercely guarded identity. Perhaps this time, it is Bond who will have to learn how to change",
+   "image": "https://th-i.thgim.com/public/incoming/yc1nse/article71764512.ece/alternates/LANDSCAPE_1200/Robert_Pattinson__59_1.jpg",
+   "date": "2026-12-02T11:12:23+00:00"
+  },
+  {
+   "title": "‘The Take’ trailer: Robert Pattinson and Denzel Washington headline Netflix’s new heist thriller",
+   "url": "https://www.thehindu.com/entertainment/movies/the-take-trailer-robert-pattinson-and-denzel-washington-headline-netflixs-new-heist-thriller/article71768889.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Directed by Fernando Meirelles and written by Simon Kinberg, the film also stars Daisy Edgar-Jones, Danai Gurira, Sean Harris, Moisés Arias, and Justin Kirk",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/uw9n3g/article71768898.ece/alternates/LANDSCAPE_1200/Robert%20Pattinson%20in%20the%20trailer%20of%20%E2%80%98The%20Take%E2%80%99",
+   "date": "2026-12-02T11:07:00+00:00"
   },
   {
    "title": "ASICS Novablast 6 Review and Run Test: The Most Exciting Daily Trainer of 2026",
@@ -608,9 +845,29 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "Clip1 / 10 Novablast 6 · our test pairMarathon Handbook Clip 1 testerAbout 100 milesVideo review · May 2026How we test SpecsTaken apartVerdictWhat changedvs Nimbusvs MegablastBuy or skipPrices See deal » This is the Novablast 6, the most ex",
-   "image": "https://marathonhandbook.com/wp-content/uploads/rv-thumb-480-nb-studio.mp4",
+   "summary": "Clip1 / 10 Novablast 6 · our test pairMarathon Handbook Clip 1 testerAbout 100 milesVideo review · May 2026How we test SpecsTaken apartVerdictWhat changedvs Nimbusvs MegablastBuy or skipPrices See deal » This is the Novablast 6, the most exciting daily trainer of 2026 so far. The knock that remains on the Novablast is that while it’s fun and lightweight, and has a ... Read more The post ASICS Novablast 6 Review and Run Test: The Most Exciting Daily Trainer of 2026 appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/novablast-6-review-featured.jpg",
    "date": "2026-12-02T10:50:34+00:00"
+  },
+  {
+   "title": "‘Mayile’ from ‘Moonwalk’ showcases Prabhudeva and AR Rahman’s musical collaboration",
+   "url": "https://www.dtnext.in/entertainment/cinema/mayile-from-moonwalk-showcases-prabhudeva-and-ar-rahmans-musical-collaboration",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: The video song of ‘Mayile’, featuring Prabhudeva and AR Rahman, from the upcoming film ‘Moonwalk’ has been released in Tamil, Telugu and Hindi. Composed by AR Rahman, the song brings together the actor-dancer’s choreography and the music composer’s performance, making it one of the key musical highlights of the film. Prabhudeva reportedly rehearsed for nearly a month to perfect the choreography, while choreographer Sekhar Master spent 10 days in Chennai working with him and the dancers. Directed by Manoj Nirmala Sreedharan, the song is set in a futuristic world featuring buildings shaped like musical instruments. The team shot the sequence twice, first to plan and lock the frames,…",
+   "image": "https://media.assettype.com/dt-next%2F2026-09-02%2F9qm9tib6%2F1-9.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-02T10:28:29+00:00"
+  },
+  {
+   "title": "'Goodbye, Sir Michael': 15 Michael Caine performances that stand the test of time",
+   "url": "https://www.thehindu.com/entertainment/movies/michael-caine-actor-death-obituary-biography-movies-alfie-batman-trilogy-zulu-15-memorable-performances/article71768357.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "From the suave womaniser in 'Alfie' and the quick-witted crook in 'The Italian Job' to the loyal Alfred Pennyworth in Christopher Nolan’s Batman trilogy, Michael Caine built a remarkable screen legacy across seven decades. Following the legendary British actor’s death at 93, we revisit 15 of his most memorable performances that continue to define his extraordinary career",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/p3htq7/article71768319.ece/alternates/LANDSCAPE_1200/skynews-zulu-michael-caine_6083128.jpg",
+   "date": "2026-12-02T09:38:26+00:00"
   },
   {
    "title": "AI is buying the news. Southeast Asia’s newsrooms aren’t on the invoice",
@@ -618,9 +875,59 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "On 30 November, Apple named 21 news organisations whose journalism will feed answers in Siri AI. Twelve are American. Three are British, three Canadian, and one each comes from Australia, New Zealand and South Korea. Southeast Asia, home to",
+   "summary": "On 30 November, Apple named 21 news organisations whose journalism will feed answers in Siri AI. Twelve are American. Three are British, three Canadian, and one each comes from Australia, New Zealand and South Korea. Southeast Asia, home to roughly 680 million people and some of the world’s most mobile-first news audiences, did not make the press release. It did get a footnote. The same day, SPH Media announced that The Straits Times, Lianhe Zaobao, The Business Times, Berita Harian and Tamil Murasu would also supply Siri AI, describing itself as one of the first newsrooms in Asia Pacific to sign up. Apple disclosed no terms. In August, The Wall Street Journal reported that the company had…",
    "image": "https://e27.co/wp-content/uploads/2026/12/Siri_OpEd.png",
    "date": "2026-12-02T09:31:43+00:00"
+  },
+  {
+   "title": "‘The Studio’ Season 2 teaser: Seth Rogen returns with Madonna, Emma Stone, Michael Keaton and more",
+   "url": "https://www.thehindu.com/entertainment/movies/the-studio-season-2-teaser-seth-rogen-returns-with-madonna-emma-stone-michael-keaton-and-more/article71768486.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Seth Rogen’s award-winning Hollywood satire is back with another dose of industry chaos, as the first look at ‘The Studio’ Season 2 teases a star-studded new season featuring Madonna, Emma Stone and several other celebrities",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/sghll1/article71768509.ece/alternates/LANDSCAPE_1200/images.jpg",
+   "date": "2026-12-02T09:03:08+00:00"
+  },
+  {
+   "title": "Muralikanth Devasoth interview: ‘Alias Rukmini’ is a story of a couple, not a larger-than-life film",
+   "url": "https://www.thehindu.com/entertainment/movies/muralikanth-devasoth-interview-alias-rukmini-is-a-story-of-a-couple-not-a-larger-than-life-film/article71764517.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The director opens up on his journey from IT sector to cinema, and working with Nithiin and Aafiya Sayed for his new Telugu film produced by Nani and Deepthi Ganta",
+   "image": "https://th-i.thgim.com/public/incoming/x5w5u5/article71768390.ece/alternates/LANDSCAPE_1200/alias%20rukmini1.jpg",
+   "date": "2026-12-02T08:46:57+00:00"
+  },
+  {
+   "title": "Sai Abhyankkar’s ‘Pavazha Malli’ crosses 400 million views",
+   "url": "https://www.dtnext.in/entertainment/cinema/sai-abhyankkars-pavazha-malli-crosses-400-million-views",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Music composer Sai Abhyankkar’s independent single ‘Pavazha Malli’, featuring Kayadu Lohar, has crossed 400 million views on YouTube. Released by Think Music, the song is the first Tamil music video released in 2026 to reach the milestone. The song features vocals by Sai Abhyankkar and Shruti Haasan, while Kayadu Lohar appears in the music video. Directed by Tejo Bharathwaj, it has received a strong response for its music and visuals. Cinematographer Niketh Bommireddy was also part of the team. Sai Abhyankkar’s busy year in music Sai has had a busy year, composing music for films such as ‘Karuppu’, ‘Baththa’ and ‘O.M: Operation Mole’. He also continued his work in independent music…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-02%2F63ndmrlf%2F79460467-049d-4ddf-8a66-56620c3c100b.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-02T08:45:42+00:00"
+  },
+  {
+   "title": "German filmmaker Werner Herzog to tour India for a retrospective showcase in 2027",
+   "url": "https://www.thehindu.com/entertainment/movies/german-filmmaker-werner-herzog-to-tour-india-for-a-retrospective-showcase-in-2027/article71768330.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The showcase features 23 films from his career, including world premieres of newly restored 4K classics across select cities",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/pcq0uj/article71768431.ece/alternates/LANDSCAPE_1200/The%20promotional%20poster%20featuring%20Werner%20Herzog",
+   "date": "2026-12-02T08:40:18+00:00"
+  },
+  {
+   "title": "Kalidas Jayaram's 'Many Many Happy Returns' cleared for release with U/A certificate",
+   "url": "https://www.dtnext.in/entertainment/cinema/kalidas-jayarams-many-many-happy-returns-cleared-for-release-with-ua-certificate",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "CHENNAI: The Central Board of Film Certification(CBFC) has now cleared director Ahammed Khabeer's upcoming Malayalam slice of life drama 'Many Many Happy Returns', featuring actor Kalidas Jayaram in the lead, for release with a U/A 16+ certificate. Director Ahammed Khabeer took to his social media timelines to make the announcement. He wrote, \"‘Many Many Happy Returns’ Officially Gets UA 16+ Certification. In Theatres from December 4th. #ManyManyHappyReturns #LoveReturns.\" The makers have already revealed that actor Renjit Shekar plays a character called Rohit in the film while Sosamma plays a character called Ruby. Sanju Sanichen plays Sunny in the film. It may be recalled that Kalidas…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-02%2Frx61k52l%2F202612024031975.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-02T06:18:53+00:00"
   },
   {
    "title": "Graduated, sold or buried: The fate of 48 Southeast Asian startups that raised seed in 2023",
@@ -628,9 +935,19 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "Every class has its reunion. Someone turns up in a sharper suit, someone has moved abroad, someone sold the family business, and one or two seats sit conspicuously empty. Nobody says much about those. Southeast Asia’s Class of 2023 is due f",
+   "summary": "Every class has its reunion. Someone turns up in a sharper suit, someone has moved abroad, someone sold the family business, and one or two seats sit conspicuously empty. Nobody says much about those. Southeast Asia’s Class of 2023 is due for exactly that kind of roll call. These are the tech startups that raised seed money in the year the music stopped, when interest rates were climbing, late-stage investors were sitting on their hands, and the region’s venture market was learning that a Zoom pitch and a hockey-stick slide no longer guaranteed a term sheet. Raising a seed round in 2023 was a small act of defiance. The question is what that defiance bought. Using data from market…",
    "image": "https://e27.co/wp-content/uploads/2026/12/Class_2023_listicle.jpeg",
    "date": "2026-12-02T05:45:50+00:00"
+  },
+  {
+   "title": "Vijay Sethupathi's 'Pocket Novel' makers release first single 'Aasa Aththan'; Wamiqa Gabbi hogs the limelight in sizzling number",
+   "url": "https://www.dtnext.in/entertainment/cinema/vijay-sethupathis-pocket-novel-makers-release-first-single-aasa-aththan-wamiqa-gabbi-hogs-the-limelight-in-sizzling-number",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: The makers of director Thiagarajan Kumararaja's eagerly-awaited upcoming film, 'Pocket Novel', featuring actor Vijay Sethupathi in the lead, have now released the first single of the film 'Aasa Aththan', much to the delight of fans and film buffs. Taking to his X timeline to share the link to the just released first single, music director of the film, G V Prakash Kumar wrote, \"My latest song release for the sensational Kumarraja’s #pocketnovel …. Here is our first single #aasaaththan.\" The song, a gentle melliflous number, has lyrics by Yuga Bharathi. It has been set to tune by G V Prakash Kumar and rendered by Shivani Panneerselvam. Although the song is catchy and has high…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-02%2Fjxqku5qp%2F202612024031904.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-02T05:12:48+00:00"
   },
   {
    "title": "APAC’s top retail AI list leans on India. Southeast Asia sent three",
@@ -638,7 +955,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "Picture the room. A commercial chief from Coles, a strategy head from Swire Coca-Cola, a sales director from Hindustan Unilever and a senior adviser from FairPrice, all listening to startup pitches. When the people who sign procurement cheq",
+   "summary": "Picture the room. A commercial chief from Coles, a strategy head from Swire Coca-Cola, a sales director from Hindustan Unilever and a senior adviser from FairPrice, all listening to startup pitches. When the people who sign procurement cheques pick the winners, an awards list starts to look a lot like a vendor shortlist. That is the most useful way to read the list Kearney and Google Cloud published in Singapore on 2 December. The consulting firm and the cloud provider named 15 AI innovations to watch in Asia Pacific consumer goods and retail, chosen from more than 40 entries for their use of AI, measurable business impact and potential to scale. Also Read: How a 39-store retail chain in…",
    "image": "https://e27.co/wp-content/uploads/2026/12/Google_kearney_AI.jpeg",
    "date": "2026-12-02T04:34:49+00:00"
   },
@@ -648,7 +965,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "For years, using a digital map has largely meant doing one task at a time: searching for a place, requesting directions, or checking traffic conditions. Users have had to divide a broader goal into steps that match the app’s predefined func",
+   "summary": "For years, using a digital map has largely meant doing one task at a time: searching for a place, requesting directions, or checking traffic conditions. Users have had to divide a broader goal into steps that match the app’s predefined functions. AI is changing that, and in doing so it is exposing a gap between understanding what someone wants and knowing what is actually possible in the physical world. Artificial intelligence (AI) makes it possible for users to describe what they want in their own words instead. For example, someone might ask: “Help me find a quiet café with outdoor seating near an EV charging station halfway along my route.” For a person, the intent is fairly easy to…",
    "image": "https://e27.co/wp-content/uploads/2026/11/ea8fe245-bc0b-486e-b032-7e0a8b68cfe0-1.png",
    "date": "2026-12-02T04:00:04+00:00"
   },
@@ -658,7 +975,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "The crypto sector opened the week with a modest lift that hardly qualifies as a statement of conviction. Total market capitalisation rose about 0.19 per cent over 24 hours while Bitcoin gained 0.672 per cent and Ethereum added 0.28 per cent",
+   "summary": "The crypto sector opened the week with a modest lift that hardly qualifies as a statement of conviction. Total market capitalisation rose about 0.19 per cent over 24 hours while Bitcoin gained 0.672 per cent and Ethereum added 0.28 per cent. Bitcoin outperformed, but its 24-hour trading volume grew only 0.84 per cent, a whisper of participation that undercuts any suggestion of a volume-backed surge. No clear catalyst explained the move. This is a tape drifting upward on light positioning, not one charging forward on fresh demand. That distinction matters enormously as December’s macro calendar comes into focus. On the technical side, Bitcoin sits just above a daily pivot at US$59,301.…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-66.png",
    "date": "2026-12-02T03:27:27+00:00"
   },
@@ -668,19 +985,9 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "A new kind of shopper turned up at online stores over the Black Friday weekend. It did not queue, did not abandon carts out of guilt, and never noticed a banner ad. It was a personal AI agent, sent out by a human to browse, compare and, now",
+   "summary": "A new kind of shopper turned up at online stores over the Black Friday weekend. It did not queue, did not abandon carts out of guilt, and never noticed a banner ad. It was a personal AI agent, sent out by a human to browse, compare and, now and then, buy. Cloudflare, whose network sits in front of a large slice of the world’s websites, has started counting these agents. Its new Radar dashboard, updated hourly, offers the first network-level look at how assistants such as Meta’s Muse, OpenAI’s dots and Google’s Gemini Tasks behaved between Thanksgiving and Cyber Monday. Also Read: AI agents broke into 100 firms for pocket change. SEA’s online shops fit the target profile The headline numbers…",
    "image": "https://e27.co/wp-content/uploads/2026/12/cloudfare_AI_report.jpeg",
    "date": "2026-12-02T03:15:36+00:00"
-  },
-  {
-   "title": "What happens after a CEO is forced out",
-   "url": "https://e27.co/what-happens-after-a-ceo-is-forced-out-20261129/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Nvidia’s board was preparing to vote on removing Jensen Huang when he resigned on November 12. The trigger was an admitted affair with a businesswoman US officials allege was a Chinese spy, plus a second report that Nvidia has not confirmed",
-   "image": "https://e27.co/wp-content/uploads/2026/11/e409733d-72aa-498b-b616-02b3c13cd02f.png",
-   "date": "2026-12-02T03:00:36+00:00"
   },
   {
    "title": "Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both Tibias",
@@ -688,7 +995,7 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "The marathon world record holder told reporters in Monaco he has no idea when he will race again, and for now his only training is on a stationary bike. The post Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both",
+   "summary": "The marathon world record holder told reporters in Monaco he has no idea when he will race again, and for now his only training is on a stationary bike. The post Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both Tibias appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/3-13-75.jpg",
    "date": "2026-12-02T02:16:49+00:00"
   },
@@ -698,9 +1005,19 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "Their sponsor, the Paris retailer Shinzo, posted video of the group on the summit of Cerro Unita during The Speed Project's Atacama relay. A court in northern Chile takes up the case Wednesday. The post Chile Arrests 14 French Runners Accus",
-   "image": "",
+   "summary": "Their sponsor, the Paris retailer Shinzo, posted video of the group on the summit of Cerro Unita during The Speed Project's Atacama relay. A court in northern Chile takes up the case Wednesday. The post Chile Arrests 14 French Runners Accused of Trespassing at the Atacama Giant appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Chile-runners-1.jpg",
    "date": "2026-12-02T02:03:05+00:00"
+  },
+  {
+   "title": "Beyond fandom: Chennai's Tamil cinema lovers find their people",
+   "url": "https://www.dtnext.in/news/chennai/beyond-fandom-chennais-tamil-cinema-lovers-find-their-people",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "CHENNAI : For some, it is dressing up as a favourite film character, complete with the hairstyle, accessories and signature props. For others, it is sitting with fellow enthusiasts, revisiting a favourite scene and discovering an interpretation they may never have considered. In Chennai, the love for Tamil cinema is bringing people together through film discussions, themed gatherings and shared memories. From Uraiyaadal, a film discussion community that encourages audiences to look beyond the surface of cinema, to Ulaatribe, which organises Kollywood-themed events featuring games, trivia and costume recreations, these initiatives are creating spaces for people to connect over a shared…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-02%2Figwwrk30%2FWhatsApp-Image-2026-12-01-at-5.45.10-PM.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-02T01:51:39+00:00"
   },
   {
    "title": "The North Face 50-Mile Championship Is Returning to the Marin Headlands",
@@ -708,8 +1025,8 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "A Bay Area running store will stage the revived race on Nov. 19 to 21, 2027, with more than $200,000 in prize money and $40,000 for each 50-mile winner, four times what the race last paid. The post The North Face 50-Mile Championship Is Ret",
-   "image": "",
+   "summary": "A Bay Area running store will stage the revived race on Nov. 19 to 21, 2027, with more than $200,000 in prize money and $40,000 for each 50-mile winner, four times what the race last paid. The post The North Face 50-Mile Championship Is Returning to the Marin Headlands appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/tonywithasony_tnf50_run_TDC09563-V2-1300x867.jpg",
    "date": "2026-12-01T22:38:12+00:00"
   },
   {
@@ -718,8 +1035,8 @@
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "Strava's 13th Year in Sport report shows more than twice as many Gen Z users lifting as a year ago, and the Adidas Adizero Evo SL taking the Nike Pegasus' place among its top three running shoes. The post Strength Training Is Now the Third ",
-   "image": "",
+   "summary": "Strava's 13th Year in Sport report shows more than twice as many Gen Z users lifting as a year ago, and the Adidas Adizero Evo SL taking the Nike Pegasus' place among its top three running shoes. The post Strength Training Is Now the Third Most Popular Sport on Strava appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Strava-1.jpg",
    "date": "2026-12-01T22:37:20+00:00"
   },
   {
@@ -728,9 +1045,29 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "race",
-   "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry. The Silver Arrows were dominant in Sunday’s r",
+   "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry. The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and Antonelli in second; both streaked at least seven seconds clear in the opening 11 laps at Lusail. That was ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
    "date": "2026-12-01T17:00:38+00:00"
+  },
+  {
+   "title": "Goethe-Institut to host Alexander Kluge film retrospective",
+   "url": "https://www.dtnext.in/entertainment/cinema/goethe-institut-to-host-alexander-kluge-film-retrospective",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI : Goethe-Institut / Max Mueller Bhavan will present Alexander Kluge: History in Fragments, a two-day film workshop and screening programme on December 4 and 5. The event will focus on the works of German filmmaker, writer and public intellectual Alexander Kluge, a leading figure in the New German Cinema movement. Alexander was a filmmaker, writer, philosopher and lawyer, known for his experimental approach to cinema. He was among the signatories of the 1962 Oberhausen Manifesto, which called for a new direction in German filmmaking. His films often combined historical documents, fictional episodes and philosophical reflections, challenging conventional storytelling. His work…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-01%2F6gcwc32d%2F1-7.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-01T14:02:43+00:00"
+  },
+  {
+   "title": "Chennai: Woman killed after actor Yogi Babu’s car hits her on Maduravoyal road; driver held",
+   "url": "https://www.dtnext.in/news/chennai/chennai-woman-killed-after-actor-yogi-babus-car-hits-her-on-maduravoyal-road-driver-held",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI : A 38-year-old woman was killed after being hit by a car belonging to Tamil actor Yogi Babu in the city on Saturday (November 28). Police have arrested the driver, Naveen Kumar, in connection with the accident. The incident took place on Mettukuppam Main Road in Maduravoyal, Yogi Babu's wife, Manju Bhargavi, was travelling in the car with her children when it allegedly hit M Kalaivani, a woman walking along the road. The impact threw Kalaivani onto the road, leaving her seriously injured. She was rushed to a nearby private hospital but was declared dead. Following the incident, personnel from the Maduravoyal Traffic Investigation Wing reached the spot, recovered the body and sent…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-01%2Fwgyb7ne5%2F1-6.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-01T11:59:38+00:00"
   },
   {
    "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
@@ -738,9 +1075,29 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "max",
-   "summary": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the whole story. For all the struggles Ferrari fa",
+   "summary": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the whole story. For all the struggles Ferrari faced in getting the SF-26 into its operating window, the outcome was also shaped by some episodes, and the performance gap to Red Bull's Max Verstappen and ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-3.jpg",
    "date": "2026-12-01T11:50:32+00:00"
+  },
+  {
+   "title": "'Octopus' web series review: Engaging tale of a warm neighbourhood hiding a disturbing truth",
+   "url": "https://www.dtnext.in/entertainment/cinema/octopus-web-series-review-engaging-tale-of-a-warm-neighbourhood-hiding-a-disturbing-truth",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "CHENNAI : Directed by Jeyachandra Hashmi, the seven-episode Tamil web series Octopus, streaming on ZEE5, is set in Anbunagar, a small residential area which is home to a close-knit community. At a time when urban living has increasingly shifted towards high-rise apartments and gated communities, the depiction of such a neighbourhood evokes a sense of nostalgia. It is also beautifully captured through several everyday interactions and small details. When newlyweds Varun (Ashwin Kumar) and Nikitha (Sidhu Kumaresan) move into this neighbourhood, their affectionate morning ritual draws curious glances. But their seemingly happy marriage soon reveals a darker side, with Varun turning aggressive…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-01%2F76zmcxqf%2FUntitled-Design.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-01T11:45:21+00:00"
+  },
+  {
+   "title": "‘Makkal Kaavalan’ trailer showcases Manikandan as an underdog cop",
+   "url": "https://www.dtnext.in/entertainment/cinema/makkal-kaavalan-trailer-showcases-manikandan-as-an-underdog-cop",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI : The trailer of Manikandan-starrer ‘Makkal Kaavalan’, produced by Birla Studios and Neelam Studios, has been unveiled ahead of its worldwide theatrical release on December 4. Written and directed by Santhosh Kumar, the film revolves around an ordinary policeman who takes on a corrupt system and stands up for what he believes is right. The trailer introduces Manikandan as a sub-inspector caught in a challenging situation following the theft of a temple donation box. When he refuses to abandon the investigation despite pressure from his superiors, he finds himself surrounded by enemies, turning the case into a fight for his survival and integrity. The story traces his transformation…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-01%2Fdy8161nt%2F1-3.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-01T11:08:07+00:00"
   },
   {
    "title": "What would you like to ask Juan Pablo Montoya?",
@@ -748,7 +1105,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "race",
-   "summary": "As the 2026 Formula 1 campaign comes to a close at the Abu Dhabi Grand Prix, so does the maiden season of You Ask The Questions, and our final guest will be Juan Pablo Montoya this weekend. Montoya was a frontrunner throughout his five-and-",
+   "summary": "As the 2026 Formula 1 campaign comes to a close at the Abu Dhabi Grand Prix, so does the maiden season of You Ask The Questions, and our final guest will be Juan Pablo Montoya this weekend. Montoya was a frontrunner throughout his five-and-a-half years in F1, during which he claimed 13 pole positions, seven grand prix victories, and made a mark as an uncompromising driver on track and ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/YBVokDzY/s6/juan-pablo-montoya-2.jpg",
    "date": "2026-12-01T10:07:47+00:00"
   },
@@ -759,8 +1116,18 @@
    "category": "f1",
    "sub": "race",
    "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6b7/live/01440890-ecce-11f1-9bde-a990e3a760d4.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d6b7/live/01440890-ecce-11f1-9bde-a990e3a760d4.jpg",
    "date": "2026-12-01T07:35:39+00:00"
+  },
+  {
+   "title": "2026 Abu Dhabi F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. If you’d like to participate, just fill out the survey by clicking here or the button…",
+   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
+   "date": "2026-11-30T18:31:51+00:00"
   },
   {
    "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
@@ -768,7 +1135,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "pad",
-   "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally made it",
+   "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally made its long-awaited F1 debut this year following a protracted entry process, in which Toto Wolff and others stakeholders were sceptical of the prospective team's ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
    "date": "2026-11-30T14:56:30+00:00"
   },
@@ -778,7 +1145,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "race",
-   "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57 laps at Lusail Interna",
+   "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57 laps at Lusail International Circuit on Sunday with the same pain that is understood to have bothered him since Friday. So it is a waiting game for Stroll with such a quick ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg",
    "date": "2026-11-30T10:36:11+00:00"
   },
@@ -798,7 +1165,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "pad",
-   "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixth and seve",
+   "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixth and seventh at the Lusail International Circuit, with the latter being asked to hold position in the closing stages, primarily to prevent another battle between the ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
    "date": "2026-11-29T22:12:58+00:00"
   },
@@ -809,7 +1176,7 @@
    "category": "f1",
    "sub": "race",
    "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2de4/live/6bb3e2a0-ec3c-11f1-be29-e31c0c0834eb.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2de4/live/6bb3e2a0-ec3c-11f1-be29-e31c0c0834eb.jpg",
    "date": "2026-11-29T21:39:57+00:00"
   },
   {
@@ -819,7 +1186,7 @@
    "category": "f1",
    "sub": "race",
    "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebf5/live/ed47a9e0-ec33-11f1-8af5-9744093ca9e9.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ebf5/live/ed47a9e0-ec33-11f1-8af5-9744093ca9e9.jpg",
    "date": "2026-11-29T20:50:07+00:00"
   },
   {
@@ -828,7 +1195,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "race",
-   "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start o",
+   "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris field which included Linblad’s front-wing endplate as well as various pieces of polystyrene advertising hoardings ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
    "date": "2026-11-29T20:49:15+00:00"
   },
@@ -839,7 +1206,7 @@
    "category": "f1",
    "sub": "race",
    "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the Qatar Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fda/live/4ec0d910-ec31-11f1-8af5-9744093ca9e9.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3fda/live/4ec0d910-ec31-11f1-8af5-9744093ca9e9.jpg",
    "date": "2026-11-29T20:36:52+00:00"
   },
   {
@@ -849,7 +1216,7 @@
    "category": "f1",
    "sub": "pad",
    "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
    "date": "2026-11-29T18:40:36+00:00"
   },
   {
@@ -858,7 +1225,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "max",
-   "summary": "Kimi Antonelli has snared his 10th victory of the Formula 1 season at the Qatar Grand Prix, defeating an ailing Mercedes team-mate George Russell, as Max Verstappen claimed second in the championship. Antonelli passed long-time leader Russe",
+   "summary": "Kimi Antonelli has snared his 10th victory of the Formula 1 season at the Qatar Grand Prix, defeating an ailing Mercedes team-mate George Russell, as Max Verstappen claimed second in the championship. Antonelli passed long-time leader Russell during the final round of pitstops as Russell suffered early car damage, with McLaren's Oscar Piastri taking the final step on the podium. Polesitter ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0qgKamyY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
    "date": "2026-11-29T17:44:44+00:00"
   },
@@ -868,7 +1235,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "max",
-   "summary": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored more points than both Mercedes drivers combi",
+   "summary": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored more points than both Mercedes drivers combined, and the same applies when comparing his tally with those of Ferrari and McLaren. Ahead of the Qatar Grand Prix, Verstappen had already said that things ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
    "date": "2026-11-29T12:35:32+00:00"
   },
@@ -878,7 +1245,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "race",
-   "summary": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted to maximum stint lengths of 27 laps during",
+   "summary": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted to maximum stint lengths of 27 laps during Sunday’s race at Lusail International Circuit, which is two more per stint than 2025’s limit for the 57-lap contest. It is due to tyre wear ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/YK15yDO0/s6/oscar-piastri-mclaren-2.jpg",
    "date": "2026-11-29T11:29:29+00:00"
   },
@@ -889,7 +1256,7 @@
    "category": "f1",
    "sub": "race",
    "summary": "George Russell admits his race performances have been \"pretty rubbish\" and he \"needs to try and convert\" his Qatar Grand Prix pole position into victory.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc06/live/f2ab6370-eb77-11f1-a458-2fccb488f36e.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fc06/live/f2ab6370-eb77-11f1-a458-2fccb488f36e.jpg",
    "date": "2026-11-28T22:13:20+00:00"
   },
   {
@@ -898,7 +1265,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "max",
-   "summary": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix. After four victories in the past six grands prix",
+   "summary": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix. After four victories in the past six grands prix for Verstappen, Mercedes is once again the dominant force in Qatar. The extent of its advantage is somewhat reminiscent of the start of this season ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
    "date": "2026-11-28T21:16:14+00:00"
   },
@@ -908,7 +1275,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "race",
-   "summary": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix. The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of",
+   "summary": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix. The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate by 0.128s while McLaren’s Lando Norris took third. Despite it being a strong performance from Mercedes ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
    "date": "2026-11-28T19:59:06+00:00"
   },
@@ -919,7 +1286,7 @@
    "category": "f1",
    "sub": "race",
    "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e154/live/a0c68de0-eb64-11f1-810a-596661ce907b.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e154/live/a0c68de0-eb64-11f1-810a-596661ce907b.jpg",
    "date": "2026-11-28T19:17:57+00:00"
   },
   {
@@ -929,7 +1296,7 @@
    "category": "f1",
    "sub": "pad",
    "summary": "Lewis Hamilton says Ferrari are facing \"very, very challenging times\" as a result of the series of on-track incidents between himself and team-mate Charles Leclerc.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ab7/live/09442e30-e9bd-11f1-8d2a-f5d2aabc11cb.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4ab7/live/09442e30-e9bd-11f1-8d2a-f5d2aabc11cb.jpg",
    "date": "2026-11-26T17:30:01+00:00"
   },
   {
@@ -939,7 +1306,7 @@
    "category": "f1",
    "sub": "max",
    "summary": "George Russell says Max Verstappen can \"say what he wants\" and that he found the Red Bull driver's criticisms of him after the Las Vegas Grand Prix \"quite amusing\".",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8256/live/ae2c5130-e9ad-11f1-859a-37130cd3a1d7.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8256/live/ae2c5130-e9ad-11f1-859a-37130cd3a1d7.jpg",
    "date": "2026-11-26T16:10:58+00:00"
   },
   {
@@ -949,7 +1316,7 @@
    "category": "f1",
    "sub": "pad",
    "summary": "Britain's Oliver Bearman will continue to race for the Haas team in Formula 1 in 2027.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ea6/live/eec7eb70-e979-11f1-acd8-af22a7ebb474.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1ea6/live/eec7eb70-e979-11f1-acd8-af22a7ebb474.jpg",
    "date": "2026-11-26T09:30:22+00:00"
   },
   {
@@ -959,8 +1326,18 @@
    "category": "f1",
    "sub": "pad",
    "summary": "Williams \"unintentially\" broke Formula 1's cost cap during the 2025 season, governing body the FIA finds.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73ee/live/00ebc900-e8f5-11f1-8808-1d4222955d7e.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/73ee/live/00ebc900-e8f5-11f1-8808-1d4222955d7e.jpg",
    "date": "2026-11-25T17:37:34+00:00"
+  },
+  {
+   "title": "2026 Qatar F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
+   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
+   "date": "2026-11-24T12:04:51+00:00"
   },
   {
    "title": "Is Hamilton and Leclerc's Ferrari partnership sustainable? F1 Q&A",
@@ -969,18 +1346,138 @@
    "category": "f1",
    "sub": "race",
    "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the Las Vegas Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34c/live/e0b9a770-e7e0-11f1-82bb-6b3be4dcbf70.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c34c/live/e0b9a770-e7e0-11f1-82bb-6b3be4dcbf70.jpg",
    "date": "2026-11-24T08:10:15+00:00"
   },
   {
-   "title": "Camara to continue with Haas for final two races",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe9k29y7z44o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "2026 Las Vegas F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
    "category": "f1",
-   "sub": "pad",
-   "summary": "Brazilian Rafael Camara will continue to race for the Haas team for the final two grands prix of the Formula 1 season.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f95c/live/39cf8220-e6ac-11f1-b45e-bf1e220bd648.jpg",
-   "date": "2026-11-22T19:51:49+00:00"
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
+   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
+   "date": "2026-11-15T13:23:19+00:00"
+  },
+  {
+   "title": "2026 Interlagos F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
+   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
+   "date": "2026-11-04T19:26:53+00:00"
+  },
+  {
+   "title": "2026 Mexico F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
+   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
+   "date": "2026-10-27T11:51:15+00:00"
+  },
+  {
+   "title": "2026 Austin F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
+   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
+   "date": "2026-10-19T11:50:12+00:00"
+  },
+  {
+   "title": "2026 Singapore F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
+   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
+   "date": "2026-10-06T10:03:40+00:00"
+  },
+  {
+   "title": "2026 Malaysia F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
+   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
+   "date": "2026-09-28T08:51:29+00:00"
+  },
+  {
+   "title": "2026 Baku F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
+   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
+   "date": "2026-09-21T10:16:18+00:00"
+  },
+  {
+   "title": "2026 Madring F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
+   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
+   "date": "2026-09-09T09:21:15+00:00"
+  },
+  {
+   "title": "2026 Zandvoort F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
+   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
+   "date": "2026-08-17T11:04:53+00:00"
+  },
+  {
+   "title": "2026 Hungary F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
+   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
+   "date": "2026-07-21T12:25:23+00:00"
+  },
+  {
+   "title": "2026 Spa F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
+   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
+   "date": "2026-07-13T07:56:32+00:00"
+  },
+  {
+   "title": "2026 Austria F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
+   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
+   "date": "2026-06-22T08:59:57+00:00"
+  },
+  {
+   "title": "2026 Barcelona Driver Power Rankings",
+   "url": "https://f1guydan.substack.com/p/2026-barcelona-driver-power-rankings",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis & Subscribe To Alerts At : theScore Support : Donate! 👋 Goodbye Barcelona SPOILER ALERT - YOU SHOULD ALREADY KNOW THERE IS ONLY 1 OPTION FOR THE TOP SPOT Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Driver Power Rankings 30 years after Michael Schumacher got his first win for Ferrari in Barcelona, Hamilton followed in his footsteps at the very same circuit. Like that magical 1996 moment in Barcelona, this felt like the start of something truly special. In a race that tested tyre management, peak pace, and consistency, Hamilton was in a class of…",
+   "image": "https://substackcdn.com/image/fetch/$s_!GFbY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c8969d-a5a3-472a-8d38-957aae65ccaf_4096x2591.jpeg",
+   "date": "2026-06-16T10:19:05+00:00"
   },
   {
    "title": "Verstappen to race at Daytona 24 Hours in 2027",
@@ -1028,7 +1525,7 @@
    "source": "Formula 1",
    "category": "f1",
    "sub": "pad",
-   "summary": "With 22 race weekends down, there is just one more to go. The 2026 Formula 1 season will come to a close at the Yas Marina Circuit after a year of thrilling racing, dramatic incidents and a new World Champion being crowned. The top two posi",
+   "summary": "With 22 race weekends down, there is just one more to go. The 2026 Formula 1 season will come to a close at the Yas Marina Circuit after a year of thrilling racing, dramatic incidents and a new World Champion being crowned. The top two positions in each championship might be confirmed, but there is still plenty to play for as we make our final stop in Abu Dhabi.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250542834.webp",
    "date": ""
   },
@@ -1049,7 +1546,7 @@
    "category": "f1",
    "sub": "race",
    "summary": "Abu Dhabi is set to host the final round of a record-breaking 2026 season, but what kind of weather conditions will the drivers enjoy at the Yas Marina Circuit?",
-   "image": "",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2250519928.webp",
    "date": ""
   },
   {
@@ -1059,7 +1556,7 @@
    "category": "f1",
    "sub": "race",
    "summary": "Here is all the information you need to follow the Abu Dhabi Grand Prix weekend live on F1 TV.",
-   "image": "",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2025/F1%20TV/F1TVPREMIUM_CANADA_MULTISCREEN_PRODUCT1_ENGLISH_726947_1920x1080.webp",
    "date": ""
   },
   {
@@ -1069,7 +1566,7 @@
    "category": "f1",
    "sub": "pad",
    "summary": "Audi Driver Development Programme member Freddie Slater will take part in the Abu Dhabi post-season test with the German manufacturer next week.",
-   "image": "",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Brazil___Previews/2303705334.webp",
    "date": ""
   },
   {
@@ -1079,7 +1576,7 @@
    "category": "f1",
    "sub": "race",
    "summary": "We have looked at the betting markets for Qualifying at the Yas Marina Circuit and assessed the chances of the leading contenders for pole position.",
-   "image": "",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Qatar/GettyImages-2307396154.webp",
    "date": ""
   }
  ]
