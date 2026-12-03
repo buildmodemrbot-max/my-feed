@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:54:02.789802+00:00",
+ "updated": "2026-12-03T16:54:18.620263+00:00",
  "categories": [
   {
    "id": "f1",
@@ -140,7 +140,7 @@
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 67
+   "count": 66
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -180,6 +180,126 @@
  ],
  "items": [
   {
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+   "date": "2026-12-03T16:40:08+00:00"
+  },
+  {
+   "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
+   "url": "https://www.autosport.com/f1/news/why-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880218/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Following what the FIA called 'refinements' for the Miami Grand Prix, racing has become slightly more natural, but Formula 1 drivers are still eagerly awaiting the further changes for 2027. F1 is moving towards a 60/40 split between the internal combustion engine and electrical power in two steps, with the first step being taken next year. This will be achieved by increasing the fuel flow by 5% ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7B3yA2/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-03T16:34:27+00:00"
+  },
+  {
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
+   "date": "2026-12-03T16:27:49+00:00"
+  },
+  {
+   "title": "I can do better when racing Leclerc, says Hamilton",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
+   "date": "2026-12-03T15:48:27+00:00"
+  },
+  {
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672",
+   "date": "2026-12-03T15:48:02+00:00"
+  },
+  {
+   "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+   "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/6841066a2bdf10300d9ff436_holdme-big.jpg?resize=1200,1063",
+   "date": "2026-12-03T15:44:54+00:00"
+  },
+  {
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777",
+   "date": "2026-12-03T15:17:42+00:00"
+  },
+  {
+   "title": "GOG wants photos of your big box PC games",
+   "url": "https://www.pcgamer.com/software/platforms/gog-wants-photos-of-your-big-box-pc-games/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It was just a month ago that the old-game retailers and preservationists at GOG were saying how neat it'd be to bring back PC games in their most perfect, hallowed form: the big boxes you used to get in the '90s. Now, the storefront is once again here to remind us how cool it was when Thief came in a big trapezoid. GOG has launched Boxes Of The World , a three-week project to get users of the site (or anyone willing to make an account, I suppose) to snap some photos of the game boxes they still have taking up space in a closet somewhere—or displayed proudly on a shelf—and send them in. GOG will then pin the photos they receive to a big ol' world map for the old and nostalgic, like you and…",
+   "image": "https://cdn.mos.cms.futurecdn.net/qF6XqXSRCGmUV2NEYDBmPA-2556-80.jpg",
+   "date": "2026-12-03T14:53:55+00:00"
+  },
+  {
+   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+   "date": "2026-12-03T14:20:33+00:00"
+  },
+  {
+   "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
+   "url": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ford_Latitude.jpg?resize=1200,675",
+   "date": "2026-12-03T14:09:00+00:00"
+  },
+  {
+   "title": "Live: Jensen Huang is under question at US Congress right now",
+   "url": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Jensen Huang is the only witness before the US Senate Committee on Banking, Housing, and Urban Affairs today, in a full committee hearing titled: Protecting America’s AI Advantage: Oversight of U.S. Export Controls . This public hearing is being broadcast live at 7am PT / 10am EST / 3 PM GMT , and we'll be following along to see what comes out of this latest set of interviews. The public hearing follows on from a behind-closed-doors interview on Tuesday December 1, where Huang appeared before the Select Committees on China and Foreign Affairs. It is also happening after Nvidia general counsel, Tim Teter, appeared for his own closed-door Congressional interview, after which the head of the…",
+   "image": "https://cdn.mos.cms.futurecdn.net/dtzvGmqHFonMM9aQK7rbV-2560-80.jpg",
+   "date": "2026-12-03T14:01:46+00:00"
+  },
+  {
+   "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+   "url": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Copy-of-Flo-App-3.jpg?resize=1200,800",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
    "title": "‘I won’t be a mouthpiece for the system’: Anurag Kashyap",
    "url": "https://www.thehindu.com/entertainment/movies/anurag-kashyap-mani-ratnam-girish-kasaravalli-inji-vellam-censorship-social-media-hate/article71772915.ece",
    "source": "The Hindu Cinema",
@@ -208,16 +328,6 @@
    "summary": "CHENNAI: The makers of director Vetri Maaran’s upcoming Tamil film Rajan Vagaiyaraa, featuring actor Ken Karunaas in the lead, have officially announced the title of the film along with a video. The film is said to be a prequel to Vetri Maaran’s critically acclaimed gangster drama Vada Chennai (2018), which featured Dhanush and Aishwarya Rajesh in the lead. Ken Karunaas will portray the younger version of Rajan, a character played by director Ameer in the original film. The video offers a glimpse into the film’s world, with Ken Karunaas seen arriving at a police station along with a group of young men to rescue his loved one, played by Shehnaz, who has been detained by the police. The group…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-03%2F77xc79wk%2Fimages.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-03T13:28:27+00:00"
-  },
-  {
-   "title": "I can do better when racing Leclerc, says Hamilton",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
-   "date": "2026-12-03T13:15:14+00:00"
   },
   {
    "title": "Herta will not be Cadillac reserve driver in F1 2027",
@@ -310,12 +420,12 @@
    "date": "2026-12-03T11:02:43+00:00"
   },
   {
-   "title": "Woman killed in road accident: Probe reveals actor Yogi Babu's wife was behind the wheels",
+   "title": "Yogi Babu’s wife arrested for accident that killed woman pedestrian",
    "url": "https://www.dtnext.in/entertainment/cinema/yogi-babus-wife-arrested-after-woman-dies-in-chennai-road-accident-released-on-bail",
    "source": "DT Next Cinema",
    "category": "tamil",
    "sub": "news",
-   "summary": "CHENNAI: Chennai Police have arrested Actor Yogi Babu's wife, Manju Bhargavi for driving a car that hit a pedestrian, a 38 year old woman in Maduravoyal leading to her death. She was subsequently let off on bail. The accident happened on Saturday and it was initially claimed that a driver was behind the wheels. However, Police perused the CCTV footage and found that the actor's wife was driving the car. Her children too were in the car, police said. The deceased was identified as M Kalaivani. She was returning home after visiting a shop near her residence when she was struck by the car at the junction of Mettukuppam Main Road. Local residents rushed to her aid and took her to KMC Hospital,…",
+   "summary": "CHENNAI: Four days after a 38-year-old woman pedestrian died in Maduravoyal after being hit by a car owned by popular actor Yogi Babu, the Greater Chennai Police arrested his wife, who was allegedly driving the car at the time of the accident. She was subsequently let off on bail. On November 28, the day of the accident, Yogi Babu's driver Naveen Kumar (29) of Ranipet, who was sitting on the rear seat, told the police that he was behind the wheel. However, when they checked the CCTV footage from the accident spot, the police allegedly found that Yogi Babu's wife, Manju Bhargavi, was driving the car. She got out of the driver's seat after the car hit the pedestrian, said the police, adding…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-03%2F6lgtqumh%2Fdailythanthi2026-12-03px354c7dyogione33.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-03T11:00:52+00:00"
   },
@@ -770,16 +880,6 @@
    "date": "2026-12-02T21:42:03+00:00"
   },
   {
-   "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-   "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/waymo-teens-2.jpg?resize=1200,800",
-   "date": "2026-12-02T21:41:32+00:00"
-  },
-  {
    "title": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
    "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
    "source": "PC Gamer",
@@ -788,26 +888,6 @@
    "summary": "Absurd Ventures, a multimedia studio founded by Rockstar co-founder Dan Houser, has announced that Smilegate (best known for MMO Lost Ark) will be publishing another one of its forthcoming \"untitled open-world action-adventure\" games. Houser founded Rockstar with his brother, Sam Houser, in the '90s, and was a key creative force behind the Grand Theft Auto games and Rockstar's other series until his departure in 2020. He founded Absurd Ventures the next year, and among other things has been producing comic book series American Caper alongside GTA series veteran Lazlow Jones. Absurd Ventures is also making two open world videogames. One of them, set in \"the mind-bending science-fiction A…",
    "image": "https://cdn.mos.cms.futurecdn.net/TGnMkngHyqVbn7UkeTz2tf-1570-80.jpg",
    "date": "2026-12-02T21:13:12+00:00"
-  },
-  {
-   "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-   "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/wonder-twins-1536x1001-1.jpg?resize=1200,782",
-   "date": "2026-12-02T20:53:33+00:00"
-  },
-  {
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
-   "date": "2026-12-02T20:46:53+00:00"
   },
   {
    "title": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
@@ -840,46 +920,6 @@
    "date": "2026-12-02T20:14:33+00:00"
   },
   {
-   "title": "Flock to lay off 28% of its staff",
-   "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/55589673156_64963eb090_o.jpg?resize=1200,800",
-   "date": "2026-12-02T19:39:10+00:00"
-  },
-  {
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
-   "date": "2026-12-02T19:29:16+00:00"
-  },
-  {
-   "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-   "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hero.png?resize=1200,750",
-   "date": "2026-12-02T19:10:51+00:00"
-  },
-  {
-   "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-   "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/10/telehealth.jpg?resize=1200,675",
-   "date": "2026-12-02T19:08:06+00:00"
-  },
-  {
    "title": "Twitch CEO Dan Clancy is stepping down",
    "url": "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/",
    "source": "PC Gamer",
@@ -888,16 +928,6 @@
    "summary": "Dan Clancy, CEO of Amazon-owned streaming platform Twitch, has announced that he will be stepping down from the role after the company appoints a successor. Clancy joined Twitch in 2019, and was made CEO in 2023. It's been a turbulent decade for the platform, which has faced new competition from TikTok and other emergent video apps and streaming rivals. Prior to his ascension to CEO, Clancy fielded controversy over Twitch's 50/50 creator-platform revenue share split, which streamers argued should match the 70/30 offered by YouTube. As CEO, he oversaw hundreds of layoffs at the company, the implementation of a controversial generative AI training arrangement , and much-discussed tweaks to…",
    "image": "https://cdn.mos.cms.futurecdn.net/7X22t5JdfdjLDvvptckum4-2560-80.jpg",
    "date": "2026-12-02T19:02:09+00:00"
-  },
-  {
-   "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
-   "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/twitch-ceo-getty.jpg?resize=1200,800",
-   "date": "2026-12-02T18:35:45+00:00"
   },
   {
    "title": "Verstappen to make debut at Daytona 24-hour race",
@@ -920,16 +950,6 @@
    "date": "2026-12-02T17:22:11+00:00"
   },
   {
-   "title": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
-   "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "After months in purgatory, Arkane might be about to escape Xbox alive, along with its enigmatic Blade adaptation. The Verge reports that a deal is close to being finalised to sell Arkane Lyon, which will also allow it to continue developing Blade, the launch of which has apparently been pushed all the way back to 2028. Ever since Microsoft gobbled up Bethesda and added it to its Xbox stable, things have been rough for Arkane. Even before the brutal Xbox reset that saw the publisher close and sell off various studios, as well as laying off 1,600 employees in a single day, the developer was in its crosshairs. Arkane Austin was killed off back in 2024 , for instance, as a bitter reward for…",
-   "image": "https://cdn.mos.cms.futurecdn.net/9myP8AsVi8BsvzaJUUNaH4-1917-80.jpg",
-   "date": "2026-12-02T17:15:16+00:00"
-  },
-  {
    "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
    "url": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -938,16 +958,6 @@
    "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign. The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to finish third after recovering from a slow start with its Baku upgrade in September. Red Bull has won four ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/2y7Q4qp6/s6/max-verstappen-red-bull-racing-2.jpg",
    "date": "2026-12-02T17:00:03+00:00"
-  },
-  {
-   "title": "Call of Duty: Modern Warfare 4 has added a PvE option to DMZ, but it'll have fewer incentives than its PvP counterpart",
-   "url": "https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Call of Duty: Modern Warfare 4's mid-season patch just added PvE to the DMZ map Hajin. It's something players have asked for way before Modern Warfare 4 came out. But until now it's just been a pipe dream. \"New to DMZ, players can now choose whether or not they want to engage in player versus player combat when deploying to Hajin,\" the update notes say. \"When signing up for your next deployment, choose between a Contested PvP lobby or a Neutral PvE lobby.\" (Image credit: Activision Blizzard) Operator combat is forbidden in Neutral lobbies, so you don't have to worry about being taken out by another player. This means players will be able to \"complete story missions, fulfill DMZ orders, and…",
-   "image": "https://cdn.mos.cms.futurecdn.net/4y7D5vsqdcXqybVk8Gsrji-2000-80.jpg",
-   "date": "2026-12-02T16:38:23+00:00"
   },
   {
    "title": "‘The Rings of Power’ Season 3 review: A spectacular genesis of The Doom of Men",
@@ -1240,16 +1250,6 @@
    "date": "2026-11-29T21:39:57+00:00"
   },
   {
-   "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
-   "url": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris field which included Linblad’s front-wing endplate as well as various pieces of polystyrene advertising hoardings ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
-   "date": "2026-11-29T20:49:15+00:00"
-  },
-  {
    "title": "What more could Russell have done? Driver ratings",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1330,6 +1330,56 @@
    "date": "2026-11-25T17:37:34+00:00"
   },
   {
+   "title": "Russell ‘can’t wait for this year to be over’",
+   "url": "https://www.formula1.com/en/latest/article/russell-cant-wait-for-this-year-to-be-over-as-he-explains-mercedes-testing-plan-for-abu-dhabi.66aXUfLiaj4K8XzjA9uZlj",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ahead of the 2026 season finale in Abu Dhabi, George Russell is keen to wrap the campaign up after a challenging year for the Mercedes driver.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308039607.webp",
+   "date": ""
+  },
+  {
+   "title": "Hadjar confident of being ‘back in the mix’ in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/hadjar-confident-of-being-back-in-the-mix-in-abu-dhabi-as-he-assesses-red-bulls-qatar-struggles.5Wtxw4PlHmHCLNvFKWZFJ4",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "After picking up damage last time out in Qatar, Isack Hadjar is hopeful for what he and Red Bull can achieve at this weekend's Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/HadjarAbuDhabiThursday.webp",
+   "date": ""
+  },
+  {
+   "title": "'Everything is very clear' on Ferrari team orders – Leclerc",
+   "url": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Charles Leclerc has stated that \"everything is very clear\" regarding Ferrari's team orders between himself and team mate Lewis Hamilton ahead of the Abu Dhabi Grand Prix this weekend.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308074962.webp",
+   "date": ""
+  },
+  {
+   "title": "Abu Dhabi a 'different story compared to Qatar' – Antonelli",
+   "url": "https://www.formula1.com/en/latest/article/different-story-compared-to-qatar-antonelli-downplays-mercedes-pace-advantage-in-abu-dhabi.1kRF1x8Dzsabq1qP3mxUMp",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "World Champion Kimi Antonelli believes that this weekend's Abu Dhabi Grand Prix will be \"a very different story compared to what we had in Qatar\" after Mercedes dominated a week ago.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308054015.webp",
+   "date": ""
+  },
+  {
+   "title": "Norris explains why 2026 feels like his ‘best year in F1’",
+   "url": "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lando Norris will embark on his last race with the number 1 on his car for the time being in Abu Dhabi, but the McLaren driver feels positive about the level he has personally performed at in 2026.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308045678.webp",
+   "date": ""
+  },
+  {
    "title": "'Hope we can be more in the fight' in Abu Dhabi – Verstappen",
    "url": "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna",
    "source": "Formula 1",
@@ -1377,56 +1427,6 @@
    "sub": "race",
    "summary": "We've selected our pick of early bets offering the best value for F1 bettors at the Yas Marina Circuit.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250543451.webp",
-   "date": ""
-  },
-  {
-   "title": "Our early Bet Builder for the Abu Dhabi Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/our-early-bet-builder-selections-for-the-abu-dhabi-grand-prix.43cPWMK7gOy49DhdbUdcxo",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Our expert betting writers have picked a four-leg Bet Builder for the Abu Dhabi Grand Prix, including podium finish and top-six selections.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250538756.webp",
-   "date": ""
-  },
-  {
-   "title": "Facts, stats and trivia ahead of the 2026 Abu Dhabi GP",
-   "url": "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-abu-dhabi-grand-prix.2VoPE7vh4aYnpjowln9nOf",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "As the 2026 F1 season concludes at the Abu Dhabi Grand Prix, Need to Know is your all-in-one guide with statistics, driving pointers, strategy tips and more.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/NEEDTOKNOWheadertemplateAbuDhabi.webp",
-   "date": ""
-  },
-  {
-   "title": "LIVE COVERAGE: Build-up ahead of the Abu Dhabi Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/live-coverage-thursday-build-up-in-abu-dhabi-2026.6tLBYQYt6UrI9AxJrU4mLh",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Live coverage of all the build-up ahead of the 2026 Abu Dhabi Grand Prix weekend.",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308012326.webp",
-   "date": ""
-  },
-  {
-   "title": "Everything you need to know about the Yas Marina Circuit",
-   "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-yas-marina-circuit.1aaIXECMvzP6cSYaC79vaf",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The teams and drivers embark on the final round of the 2026 season this weekend, with Abu Dhabi playing host to the final race of the year. But how much do you know about the Yas Marina Circuit? F1.com has your all-in-one guide…",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250522161.webp",
-   "date": ""
-  },
-  {
-   "title": "Verstappen to race at Daytona 24 Hours in 2027",
-   "url": "https://www.formula1.com/en/latest/article/verstappen-to-race-at-daytona-24-hours-in-2027-aboard-mercedes-gt3.1wEpAl0aqQJ6J6d1y31a7e",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen will take part in the IMSA 24 Hours of Daytona next year at the wheel of a Mercedes-AMG GT3.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Red%20Bull/SI202612011020_hires_jpeg_24bit_rgb.webp",
    "date": ""
   }
  ]
