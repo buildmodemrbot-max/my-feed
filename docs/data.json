@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:11:25.209150+00:00",
+ "updated": "2026-12-03T11:16:28.771381+00:00",
  "categories": [
   {
    "id": "f1",
@@ -144,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Marathon Handbook",
@@ -180,6 +180,176 @@
  ],
  "items": [
   {
+   "title": "The RTX 5070 is the most popular graphics card right now, for really reals this time",
+   "url": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The new Steam Hardware Survey results are out for November and they make for some interesting reading in GPU land. Primarily for the fact that the Nvidia RTX 5070 is now taking pride of place as the most popular graphics card on Steam. Which, honestly, feels a little odd because that is an expensive ol' GPU and for the past few years that top honour has been split between either the RTX 3060 or the RTX 4060. Those are two (very similar) affordable graphics cards, and it's no surprise that both could be sat at the top of Valve's charts given they will have been picked up by a whole bunch of PC gamers. The RTX 5070, however, now retails for $950 at its cheapest and wasn't a particularly well…",
+   "image": "https://cdn.mos.cms.futurecdn.net/CzLesRH75N6X7cYkf4ytq4-2560-80.jpg",
+   "date": "2026-12-03T11:02:43+00:00"
+  },
+  {
+   "title": "Yogi Babu’s wife arrested after woman dies in Chennai road accident; released on bail",
+   "url": "https://www.dtnext.in/entertainment/cinema/yogi-babus-wife-arrested-after-woman-dies-in-chennai-road-accident-released-on-bail",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Manju Bhargavi, wife of actor Yogi Babu, was arrested on Wednesday in connection with a road accident in Maduravoyal that claimed the life of a 38-year-old woman. She was later released on station bail. According to a Daily Thanthi report , Manju Bhargavi was driving the car to pick up her children from school when it hit M Kalaivani on November 28. She was reportedly learning to drive at the time of the accident. Woman dies after being hit by car Kalaivani lived with her husband Murali at Mettukuppam in Maduravoyal. On the night of November 28, she was returning home after visiting a nearby shop when the car hit her near the junction of Mettukuppam Main Road and Ayyavu First Main…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2F6lgtqumh%2Fdailythanthi2026-12-03px354c7dyogione33.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-03T11:00:52+00:00"
+  },
+  {
+   "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+   "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1452392871.jpeg?resize=1200,800",
+   "date": "2026-12-03T11:00:00+00:00"
+  },
+  {
+   "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ebf5/live/ed47a9e0-ec33-11f1-8af5-9744093ca9e9.jpg",
+   "date": "2026-12-03T10:50:01+00:00"
+  },
+  {
+   "title": "‘Voltron’ trailer: Henry Cavill leads a universal battle against evil in Prime Video’s live-action film adaptation",
+   "url": "https://www.thehindu.com/entertainment/movies/voltron-trailer-henry-cavill-prime-video-sterling-k-brown-daniel-quinn-toye-alba-baptista-rawson-marshall-thurber/article71772664.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Directed by Rawson Marshall Thurber, the film is set to release in Prime Video on May 5, 2027",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/cew71o/article71772678.ece/alternates/LANDSCAPE_1200/King_Alrin_Henry_Cavill_Courtesy_of_Amazon_Content_Services_3000.jpg",
+   "date": "2026-12-03T10:38:31+00:00"
+  },
+  {
+   "title": "How to steal the Piccia Furia in GTA 6",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Piccia Furia in GTA 6 is one of the cars you have to collect for Randy's giant list, and though it isn't quite as involved as Andrew Node's Truffade Thrax, you'll still have to track it down. The best place to find a Piccia Furia (similar to the Grotti Itali RSX ) is at NINE1NINE, the club next door to The Vault in Downtown Vice City. As in the video, I found mine just to the right of the club's entrance in the row of cars parked there. Simply clone the key and make off with it. If one doesn't spawn there, or you're willing to wait, you'll randomly encounter one in Chapter 4 at the main story's Y Hotel. When exiting the front entrance (which you'll do frequently), you'll see a Piccia…",
+   "image": "https://cdn.mos.cms.futurecdn.net/Z6D53PJphdJPArjRj5SAfE-2560-80.jpg",
+   "date": "2026-12-03T10:37:03+00:00"
+  },
+  {
+   "title": "2026 Running Recap (and Predictions for 2027)",
+   "url": "https://marathonhandbook.com/2026-running-recap-and-predictions-for-2027/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast The post 2026 Running Recap (and Predictions for 2027) appeared first on Marathon Handbook .",
+   "image": "",
+   "date": "2026-12-03T10:15:21+00:00"
+  },
+  {
+   "title": "Our 2026 Running Recap (and Predictions for 2027)",
+   "url": "https://marathonhandbook.com/our-2026-running-recap-and-predictions-for-2027/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast The post Our 2026 Running Recap (and Predictions for 2027) appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/our-2026-running-recap-and-predictions-for-2027-kt5t-hgE_ec.jpg",
+   "date": "2026-12-03T10:15:18+00:00"
+  },
+  {
+   "title": "‘You Can See Everything’: The blue-eyed romance of Nathan Fielder and Elizabeth Holmes",
+   "url": "https://www.thehindu.com/entertainment/movies/you-can-see-everything-nathan-fielder-elizabeth-holmes-lance-oppenheim-a24-theranos-documentary/article71772446.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Nathan Fielder’s attempt to chronicle Elizabeth Holmes becomes an unlikely love story, one that reveals as much about the filmmaker’s gaze as it does about his subject",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/ta9wuq/article71772482.ece/alternates/LANDSCAPE_1200/you%20can%20see%20everything.png",
+   "date": "2026-12-03T10:14:19+00:00"
+  },
+  {
+   "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
+   "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "With both Formula 1 world titles already wrapped up, Mercedes can afford to dedicate part of its Abu Dhabi weekend to preparations for 2027. Kimi Antonelli and George Russell will run different aerodynamic configurations at Yas Marina, as the Brackley squad seeks a clearer understanding of the upgrade package introduced at the Malaysian Grand Prix. Russell will run the same car ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg",
+   "date": "2026-12-03T10:06:58+00:00"
+  },
+  {
+   "title": "‘The Take’ trailer: Robert Pattinson and Denzel Washington headline Netflix’s new heist thriller",
+   "url": "https://www.thehindu.com/entertainment/movies/the-take-trailer-robert-pattinson-and-denzel-washington-headline-netflixs-new-heist-thriller/article71768889.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Directed by Fernando Meirelles and written by Simon Kinberg, the film also stars Daisy Edgar-Jones, Danai Gurira, Sean Harris, Moisés Arias, and Justin Kirk",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/uw9n3g/article71768898.ece/alternates/LANDSCAPE_1200/Robert%20Pattinson%20in%20the%20trailer%20of%20%E2%80%98The%20Take%E2%80%99",
+   "date": "2026-12-03T09:53:02+00:00"
+  },
+  {
+   "title": "PC Gamer magazine's new issue is on sale now: RuneScape, coming with a huge A1 poster and a glossy 2027 calendar",
+   "url": "https://www.pcgamer.com/games/pc-gamer-magazines-new-issue-is-on-sale-now-runescape-coming-with-a-huge-a1-poster-and-a-glossy-2027-calendar/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "This month, PC Gamer celebrates the landmark 25th anniversary of RuneScape, the long-running fantasy MMO with one of gaming's most passionate fan bases. And, with unprecedented behind-the-scenes access to RuneScape's key developers, this is a fantastic celebration of RuneScape's past, present, and exciting future. This issue also comes with a huge A1-size RuneScape poster, too. Issue 430 UK / 418 US PC Gamer magazine: $4.99 Cover story: RuneScape | Secondary feature: Game of the Year Awards This month, PC Gamer celebrates RuneScape's landmark 25th anniversary. Plus, WH40K: Dawn of War IV previewed, Ace Combat 8: Wings of Theve reviewed, and top PC cases tested. Buy this issue in print:…",
+   "image": "https://cdn.mos.cms.futurecdn.net/8Ph8vSnnmpCvJdaauc7aB9-1920-80.jpg",
+   "date": "2026-12-03T09:46:14+00:00"
+  },
+  {
+   "title": "Supreme Court refuses to entertain plea alleging ‘Ramayana’ film distorts Valmiki’s epic",
+   "url": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
+   "image": "https://th-i.thgim.com/public/incoming/gufldp/article71750843.ece/alternates/LANDSCAPE_1200/Film_Ramayana_56921.jpg",
+   "date": "2026-12-03T09:42:14+00:00"
+  },
+  {
+   "title": "Malaysia’s 5.2 per cent growth forecast runs on servers it may not be allowed to ship",
+   "url": "https://e27.co/malaysias-5-2-per-cent-growth-forecast-runs-on-servers-it-may-not-be-allowed-to-ship-20261203/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Malaysia’s economy has rarely looked better on a spreadsheet. Oxford Economics has raised its 2027 growth forecast to 5.2 per cent from 5 per cent. It now expects the AI-driven export cycle to last longer than it first thought and Johor’s data centre sites to keep spending as they move from pouring concrete to installing servers. The catch sits half a world away. Since November 19, every shipment of advanced AI chips into Malaysia has needed a US licence. A 90-day transition period softens the blow, but it ends in mid-February 2027. The consultancy’s upbeat number rests on one assumption: that the disruption is temporary. Also Read: Johor’s data-centre future is being decided in Ohio and…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Malaysia_AI.jpeg",
+   "date": "2026-12-03T09:22:17+00:00"
+  },
+  {
+   "title": "‘To Die a Frenchman’: How Pankaj Rishi Kumar’s documentary explores Puducherry’s postcolonial legacy",
+   "url": "https://www.thehindu.com/entertainment/movies/to-die-a-frenchman-how-pankaj-rishi-kumars-documentary-explores-puducherrys-postcolonial-legacy/article71772002.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Director Pankaj Rishi Kumar’s new film, ‘To Die A Frenchman’, which had its world premiere at the International Film Festival Rotterdam (IFFR), explores the fractured identities and loyalties of Puducherry’s inhabitants and the insidiousness of red-tapism",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/99xd5i/article71772152.ece/alternates/LANDSCAPE_1200/Pankaj%20Kumar%20and%20a%20still%20from%20%E2%80%98To%20Die%20a%20Frenchman%E2%80%99",
+   "date": "2026-12-03T09:15:15+00:00"
+  },
+  {
+   "title": "Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100-million-device milestone",
+   "url": "https://e27.co/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone-20261203/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Richard Yu, Huawei’s Executive Director of the Board, Chairman of the Investment Review Board, and Chairman of the Board of Directors of the Consumer BG, delivering a speech Dongguan, China — December 2, 2026 — Today, Huawei hosted the Collective Achievement Award Ceremony for HarmonyOS Ecosystem Development to honour 61,987 Huawei employees and 9,356 outsourced R&D personnel who contributed to the development of HarmonyOS, while expressing gratitude to all ecosystem partners, developers, and users for their long-standing support. By December 2, 2026, the number of devices running on HarmonyOS 5, 6, and 7 had exceeded 103 million, a milestone marking the ecosystem’s arrival at critical mass…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/hua.png",
+   "date": "2026-12-03T08:39:59+00:00"
+  },
+  {
+   "title": "'Kabhi Khushi Kabhie Gham' to re-release in cinemas on December 11",
+   "url": "https://www.dtnext.in/entertainment/cinema/kabhi-khushi-kabhie-gham-to-re-release-in-cinemas-on-december-11",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "NEW DELHI: Filmmaker Karan Johar's 2001 film \"Kabhi Khushi Kabhie Gham\" is set to return to cinemas on December 11 as part of its 25th anniversary celebrations. According to a press release, the re-release will celebrate the film's enduring popularity among audiences across generations. “The love for the Raichands continues, and we're bringing them back to where they belong - the big screen! Relive the magic, the music and all the emotions as Kabhi Khushi Kabhie Gham re-releases in theatres on 11th December to celebrate its 25th anniversary. #25YearsOfK3G #KabhiKhushiKabhieGham,” the makers posted on X. Featuring an ensemble cast led by Amitabh Bachchan, Jaya Bachchan, Shah Rukh Khan,…",
+   "image": "https://media.assettype.com/dt-next%2Fimport%2Fh-upload%2F2023%2F12%2F14%2F786560-nation.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-03T08:24:16+00:00"
+  },
+  {
    "title": "Manikandan: Makkal Kavalan director Santhosh Kumar doubted me so much that he accompanied me to the gym",
    "url": "https://www.dtnext.in/entertainment/cinema/manikandan-makkal-kavalan-director-santhosh-kumar-doubted-me-so-much-that-he-accompanied-me-to-the-gym",
    "source": "DT Next Cinema",
@@ -190,16 +360,6 @@
    "date": "2026-12-03T07:49:06+00:00"
   },
   {
-   "title": "Supreme Court dismisses plea seeking to suspend certification of movie 'Ramayana: Rise of a Legend'",
-   "url": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
-   "image": "https://th-i.thgim.com/public/incoming/gufldp/article71750843.ece/alternates/LANDSCAPE_1200/Film_Ramayana_56921.jpg",
-   "date": "2026-12-03T07:43:47+00:00"
-  },
-  {
    "title": "Aditya Roy Kapur starts shooting for director Milap Milan Zaveri’s ‘Parwaana’",
    "url": "https://www.dtnext.in/entertainment/cinema/aditya-roy-kapur-starts-shooting-for-director-milap-milan-zaveris-parwaana",
    "source": "DT Next Cinema",
@@ -208,16 +368,6 @@
    "summary": "MUMBAI: Bollywood star Aditya Roy Kapur has started shooting for his upcoming film “Parwaana” directed by filmmaker Milap Milan Zaveri. The official Instagram handle of TSeries Films shared a picture of the film’s clapboard with the title written on it. The caption read: “#BhushanKumar and @milapzaveri ’s next film is titled #Parwaana, shoot begins with @adityaroykapur. The film also casts @tarasutaria in their first on-screen collaboration! The film is co-produced by @shivchanana. #TSeries produces a gritty, hard-hitting love story, and is slated for a 2027 theatrical release.” A gritty, hard-hitting action drama, the film promises to explore love in its rawest and most passionate form,…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-03%2Fcwt8dot1%2FCMS-Template-7.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-03T07:15:08+00:00"
-  },
-  {
-   "title": "‘To Die a Frenchman’: How Pankaj Rishi Kumar’s documentary explores Puducherry’s postcolonial legacy",
-   "url": "https://www.thehindu.com/entertainment/movies/to-die-a-frenchman-how-pankaj-rishi-kumars-documentary-explores-puducherrys-postcolonial-legacy/article71772002.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Director Pankaj Rishi Kumar’s new film, ‘To Die A Frenchman’, which had its world premiere at the International Film Festival Rotterdam (IFFR), explores the fractured identities and loyalties of Puducherry’s inhabitants and the insidiousness of red-tapism",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/99xd5i/article71772152.ece/alternates/LANDSCAPE_1200/Pankaj%20Kumar%20and%20a%20still%20from%20%E2%80%98To%20Die%20a%20Frenchman%E2%80%99",
-   "date": "2026-12-03T07:04:36+00:00"
   },
   {
    "title": "Malayalam film ‘Band of Brothers’ by IT professional Bijoy PI is a family drama set against gun trade",
@@ -680,16 +830,6 @@
    "date": "2026-12-02T17:00:03+00:00"
   },
   {
-   "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
-   "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/05/los-angeles-metro.jpg?resize=1200,800",
-   "date": "2026-12-02T17:00:02+00:00"
-  },
-  {
    "title": "Call of Duty: Modern Warfare 4 has added a PvE option to DMZ, but it'll have fewer incentives than its PvP counterpart",
    "url": "https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/",
    "source": "PC Gamer",
@@ -710,16 +850,6 @@
    "date": "2026-12-02T16:28:38+00:00"
   },
   {
-   "title": "SteelSeries Sensei Pro review",
-   "url": "https://www.pcgamer.com/hardware/gaming-mice/steelseries-sensei-pro-review/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "I could probably sum up this review in just a sentence, given I've already looked at the SteelSeries Rival Pro: the Sensei Pro is essentially the same mouse, just with a symmetrical rather than ergonomic shape. Thankfully for the Sensei, that means it's just as impressive. If you want a more thorough look at the tech inside these mice and how it stacks up, check out my SteelSeries Rival Pro review . That mouse quickly became my favourite to use, bar none, for playing Counter-Strike with a palm grip. This one, I'm sure, would just as easily be my favourite if I preferred an even more relaxed palm grip, or a claw grip. It's lightweight, comfy to hold, feels very satisfying to use, and has…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Scn4pmbp8RqJeubWfMQenk-1920-80.jpg",
-   "date": "2026-12-02T16:20:55+00:00"
-  },
-  {
    "title": "‘The Rings of Power’ Season 3 review: A spectacular genesis of The Doom of Men",
    "url": "https://www.thehindu.com/entertainment/movies/the-rings-of-power-season-3-review-charlie-vickers-sauron-the-one-ring/article71770005.ece",
    "source": "The Hindu Cinema",
@@ -728,26 +858,6 @@
    "summary": "After two seasons of Sauronic overture, ‘The Rings of Power’ finally makes good on its promise of One Ring to rule them all, delivering a mythic spectacle even as Middle-earth buckles under the weight of its many subplots",
    "image": "https://th-i.thgim.com/public/entertainment/movies/e9bv4e/article71770189.ece/alternates/LANDSCAPE_1200/HX-xUs1aUAAGmSD.jpg",
    "date": "2026-12-02T16:19:37+00:00"
-  },
-  {
-   "title": "Epic gets Fortnite’s anti-cheat working on Linux, but gets passive aggressive with Valve over SteamOS",
-   "url": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "With 2026 being the year of Linux and all, it feels like Epic has been leaving a lot on the table by not letting its cash cow (Fortnite) into less Windows-friendly pastures (Linux). Well, today that changes. You can now beat up Lil Uzi as Hatsune Miku or whatever even on Bazzite. Epic has launched Easy Anti-Cheat for Linux V2 , a new version of the company's anti-cheat software designed for Linux operating systems. It says this has been made possible in part to support from \"the maintainers of Bazzite, CachyOS, Fedora, Nobara, Omarchy, and Ubuntu, who provided valuable feedback.\" So one might assume that the Steam Deck or Steam Machine, both Linux-powered devices, would be able to play the…",
-   "image": "https://cdn.mos.cms.futurecdn.net/cWaeScep2aeFbZDsFN7Wo-416-80.jpg",
-   "date": "2026-12-02T16:08:12+00:00"
-  },
-  {
-   "title": "6 years and 1 Xbox divorce later, State of Decay 3 has an early access release date",
-   "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "State of Decay studio Undead Labs entered choppy and uncharted waters earlier this year, when it fell victim to Xbox's studio-cutting spree and found itself \"operating as an independent, employee-owned game development studio \". Development of State of Decay 3 continued, it said, but it also found itself having to lay off \"a significant number\" of employees. Nevertheless, it seems the studio has muddled through. State of Decay 3 now has a publisher and an early access release date (via IGN ). The game hits Steam and Xbox's PC Gaming Preview on the 2nd of March 2027. It's coming via Secret Mode, the publisher behind Star Wars: Galactic Racer and Still Wakes The Deep, among others. The studio…",
-   "image": "https://cdn.mos.cms.futurecdn.net/28xGPbRvCYzWc8PecC6P5j-1920-80.png",
-   "date": "2026-12-02T15:55:56+00:00"
   },
   {
    "title": "Kabir Bedi on Michael Caine: ‘He had a gift of reaching to you at a human level’",
@@ -830,16 +940,6 @@
    "date": "2026-12-02T11:12:23+00:00"
   },
   {
-   "title": "‘The Take’ trailer: Robert Pattinson and Denzel Washington headline Netflix’s new heist thriller",
-   "url": "https://www.thehindu.com/entertainment/movies/the-take-trailer-robert-pattinson-and-denzel-washington-headline-netflixs-new-heist-thriller/article71768889.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Directed by Fernando Meirelles and written by Simon Kinberg, the film also stars Daisy Edgar-Jones, Danai Gurira, Sean Harris, Moisés Arias, and Justin Kirk",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/uw9n3g/article71768898.ece/alternates/LANDSCAPE_1200/Robert%20Pattinson%20in%20the%20trailer%20of%20%E2%80%98The%20Take%E2%80%99",
-   "date": "2026-12-02T11:07:00+00:00"
-  },
-  {
    "title": "ASICS Novablast 6 Review and Run Test: The Most Exciting Daily Trainer of 2026",
    "url": "https://marathonhandbook.com/asics-novablast-6-review/",
    "source": "Marathon Handbook",
@@ -890,16 +990,6 @@
    "date": "2026-12-02T09:03:08+00:00"
   },
   {
-   "title": "Muralikanth Devasoth interview: ‘Alias Rukmini’ is a story of a couple, not a larger-than-life film",
-   "url": "https://www.thehindu.com/entertainment/movies/muralikanth-devasoth-interview-alias-rukmini-is-a-story-of-a-couple-not-a-larger-than-life-film/article71764517.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The director opens up on his journey from IT sector to cinema, and working with Nithiin and Aafiya Sayed for his new Telugu film produced by Nani and Deepthi Ganta",
-   "image": "https://th-i.thgim.com/public/incoming/x5w5u5/article71768390.ece/alternates/LANDSCAPE_1200/alias%20rukmini1.jpg",
-   "date": "2026-12-02T08:46:57+00:00"
-  },
-  {
    "title": "Sai Abhyankkar’s ‘Pavazha Malli’ crosses 400 million views",
    "url": "https://www.dtnext.in/entertainment/cinema/sai-abhyankkars-pavazha-malli-crosses-400-million-views",
    "source": "DT Next Cinema",
@@ -908,16 +998,6 @@
    "summary": "CHENNAI: Music composer Sai Abhyankkar’s independent single ‘Pavazha Malli’, featuring Kayadu Lohar, has crossed 400 million views on YouTube. Released by Think Music, the song is the first Tamil music video released in 2026 to reach the milestone. The song features vocals by Sai Abhyankkar and Shruti Haasan, while Kayadu Lohar appears in the music video. Directed by Tejo Bharathwaj, it has received a strong response for its music and visuals. Cinematographer Niketh Bommireddy was also part of the team. Sai Abhyankkar’s busy year in music Sai has had a busy year, composing music for films such as ‘Karuppu’, ‘Baththa’ and ‘O.M: Operation Mole’. He also continued his work in independent music…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-02%2F63ndmrlf%2F79460467-049d-4ddf-8a66-56620c3c100b.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-02T08:45:42+00:00"
-  },
-  {
-   "title": "German filmmaker Werner Herzog to tour India for a retrospective showcase in 2027",
-   "url": "https://www.thehindu.com/entertainment/movies/german-filmmaker-werner-herzog-to-tour-india-for-a-retrospective-showcase-in-2027/article71768330.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The showcase features 23 films from his career, including world premieres of newly restored 4K classics across select cities",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/pcq0uj/article71768431.ece/alternates/LANDSCAPE_1200/The%20promotional%20poster%20featuring%20Werner%20Herzog",
-   "date": "2026-12-02T08:40:18+00:00"
   },
   {
    "title": "Kalidas Jayaram's 'Many Many Happy Returns' cleared for release with U/A certificate",
@@ -970,26 +1050,6 @@
    "date": "2026-12-02T04:00:04+00:00"
   },
   {
-   "title": "Warren Buffett died at 96. His fear and greed rule still fits crypto",
-   "url": "https://e27.co/warren-buffett-died-at-96-his-fear-and-greed-rule-still-fits-crypto-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "The crypto sector opened the week with a modest lift that hardly qualifies as a statement of conviction. Total market capitalisation rose about 0.19 per cent over 24 hours while Bitcoin gained 0.672 per cent and Ethereum added 0.28 per cent. Bitcoin outperformed, but its 24-hour trading volume grew only 0.84 per cent, a whisper of participation that undercuts any suggestion of a volume-backed surge. No clear catalyst explained the move. This is a tape drifting upward on light positioning, not one charging forward on fresh demand. That distinction matters enormously as December’s macro calendar comes into focus. On the technical side, Bitcoin sits just above a daily pivot at US$59,301.…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/e27-66.png",
-   "date": "2026-12-02T03:27:27+00:00"
-  },
-  {
-   "title": "Retailers let 98 per cent of AI shopping agents in. That openness won’t last",
-   "url": "https://e27.co/retailers-let-98-per-cent-of-ai-shopping-agents-in-that-openness-wont-last-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "A new kind of shopper turned up at online stores over the Black Friday weekend. It did not queue, did not abandon carts out of guilt, and never noticed a banner ad. It was a personal AI agent, sent out by a human to browse, compare and, now and then, buy. Cloudflare, whose network sits in front of a large slice of the world’s websites, has started counting these agents. Its new Radar dashboard, updated hourly, offers the first network-level look at how assistants such as Meta’s Muse, OpenAI’s dots and Google’s Gemini Tasks behaved between Thanksgiving and Cyber Monday. Also Read: AI agents broke into 100 firms for pocket change. SEA’s online shops fit the target profile The headline numbers…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/cloudfare_AI_report.jpeg",
-   "date": "2026-12-02T03:15:36+00:00"
-  },
-  {
    "title": "Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both Tibias",
    "url": "https://marathonhandbook.com/sabastian-sawe-stress-fractures-both-tibias/",
    "source": "Marathon Handbook",
@@ -1018,26 +1078,6 @@
    "summary": "CHENNAI : For some, it is dressing up as a favourite film character, complete with the hairstyle, accessories and signature props. For others, it is sitting with fellow enthusiasts, revisiting a favourite scene and discovering an interpretation they may never have considered. In Chennai, the love for Tamil cinema is bringing people together through film discussions, themed gatherings and shared memories. From Uraiyaadal, a film discussion community that encourages audiences to look beyond the surface of cinema, to Ulaatribe, which organises Kollywood-themed events featuring games, trivia and costume recreations, these initiatives are creating spaces for people to connect over a shared…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-02%2Figwwrk30%2FWhatsApp-Image-2026-12-01-at-5.45.10-PM.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-02T01:51:39+00:00"
-  },
-  {
-   "title": "The North Face 50-Mile Championship Is Returning to the Marin Headlands",
-   "url": "https://marathonhandbook.com/tnf-trail-championships-2027-return/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "A Bay Area running store will stage the revived race on Nov. 19 to 21, 2027, with more than $200,000 in prize money and $40,000 for each 50-mile winner, four times what the race last paid. The post The North Face 50-Mile Championship Is Returning to the Marin Headlands appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/tonywithasony_tnf50_run_TDC09563-V2-1300x867.jpg",
-   "date": "2026-12-01T22:38:12+00:00"
-  },
-  {
-   "title": "Strength Training Is Now the Third Most Popular Sport on Strava",
-   "url": "https://marathonhandbook.com/strava-year-in-sport-2026/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Strava's 13th Year in Sport report shows more than twice as many Gen Z users lifting as a year ago, and the Adidas Adizero Evo SL taking the Nike Pegasus' place among its top three running shoes. The post Strength Training Is Now the Third Most Popular Sport on Strava appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Strava-1.jpg",
-   "date": "2026-12-01T22:37:20+00:00"
   },
   {
    "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
@@ -1080,26 +1120,6 @@
    "date": "2026-12-01T11:50:32+00:00"
   },
   {
-   "title": "'Octopus' web series review: Engaging tale of a warm neighbourhood hiding a disturbing truth",
-   "url": "https://www.dtnext.in/entertainment/cinema/octopus-web-series-review-engaging-tale-of-a-warm-neighbourhood-hiding-a-disturbing-truth",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "CHENNAI : Directed by Jeyachandra Hashmi, the seven-episode Tamil web series Octopus, streaming on ZEE5, is set in Anbunagar, a small residential area which is home to a close-knit community. At a time when urban living has increasingly shifted towards high-rise apartments and gated communities, the depiction of such a neighbourhood evokes a sense of nostalgia. It is also beautifully captured through several everyday interactions and small details. When newlyweds Varun (Ashwin Kumar) and Nikitha (Sidhu Kumaresan) move into this neighbourhood, their affectionate morning ritual draws curious glances. But their seemingly happy marriage soon reveals a darker side, with Varun turning aggressive…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-01%2F76zmcxqf%2FUntitled-Design.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-01T11:45:21+00:00"
-  },
-  {
-   "title": "‘Makkal Kaavalan’ trailer showcases Manikandan as an underdog cop",
-   "url": "https://www.dtnext.in/entertainment/cinema/makkal-kaavalan-trailer-showcases-manikandan-as-an-underdog-cop",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI : The trailer of Manikandan-starrer ‘Makkal Kaavalan’, produced by Birla Studios and Neelam Studios, has been unveiled ahead of its worldwide theatrical release on December 4. Written and directed by Santhosh Kumar, the film revolves around an ordinary policeman who takes on a corrupt system and stands up for what he believes is right. The trailer introduces Manikandan as a sub-inspector caught in a challenging situation following the theft of a temple donation box. When he refuses to abandon the investigation despite pressure from his superiors, he finds himself surrounded by enemies, turning the case into a fight for his survival and integrity. The story traces his transformation…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-01%2Fdy8161nt%2F1-3.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-01T11:08:07+00:00"
-  },
-  {
    "title": "What would you like to ask Juan Pablo Montoya?",
    "url": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1118,16 +1138,6 @@
    "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d6b7/live/01440890-ecce-11f1-9bde-a990e3a760d4.jpg",
    "date": "2026-12-01T07:35:39+00:00"
-  },
-  {
-   "title": "2026 Abu Dhabi F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. If you’d like to participate, just fill out the survey by clicking here or the button…",
-   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
-   "date": "2026-11-30T18:31:51+00:00"
   },
   {
    "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
@@ -1178,16 +1188,6 @@
    "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2de4/live/6bb3e2a0-ec3c-11f1-be29-e31c0c0834eb.jpg",
    "date": "2026-11-29T21:39:57+00:00"
-  },
-  {
-   "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ebf5/live/ed47a9e0-ec33-11f1-8af5-9744093ca9e9.jpg",
-   "date": "2026-11-29T20:50:07+00:00"
   },
   {
    "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
@@ -1270,16 +1270,6 @@
    "date": "2026-11-28T21:16:14+00:00"
   },
   {
-   "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
-   "url": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix. The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate by 0.128s while McLaren’s Lando Norris took third. Despite it being a strong performance from Mercedes ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "date": "2026-11-28T19:59:06+00:00"
-  },
-  {
    "title": "Russell beats champion Antonelli to Qatar pole",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1330,16 +1320,6 @@
    "date": "2026-11-25T17:37:34+00:00"
   },
   {
-   "title": "2026 Qatar F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
-   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
-   "date": "2026-11-24T12:04:51+00:00"
-  },
-  {
    "title": "Is Hamilton and Leclerc's Ferrari partnership sustainable? F1 Q&A",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cw30gq2633ljo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1350,134 +1330,64 @@
    "date": "2026-11-24T08:10:15+00:00"
   },
   {
-   "title": "2026 Las Vegas F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "What could shake up the Abu Dhabi betting markets?",
+   "url": "https://www.formula1.com/en/latest/article/what-could-turn-the-race-on-its-head-during-the-abu-dhabi-grand-prix.6npxk6FyjWchXNSeYN3reh",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
-   "date": "2026-11-15T13:23:19+00:00"
+   "sub": "pad",
+   "summary": "After the lights go out in Yas Marina, clued-up bettors will be poised to make smart betting decisions in real-time markets.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar/2307379987.webp",
+   "date": ""
   },
   {
-   "title": "2026 Interlagos F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Best value early bets for the Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/best-value-early-bets-to-consider-for-the-abu-dhabi-grand-prix.4vjiv518A8VOKZagULGsiK",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
-   "date": "2026-11-04T19:26:53+00:00"
+   "sub": "race",
+   "summary": "We've selected our pick of early bets offering the best value for F1 bettors at the Yas Marina Circuit.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250543451.webp",
+   "date": ""
   },
   {
-   "title": "2026 Mexico F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Our early Bet Builder for the Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/our-early-bet-builder-selections-for-the-abu-dhabi-grand-prix.43cPWMK7gOy49DhdbUdcxo",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
-   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
-   "date": "2026-10-27T11:51:15+00:00"
+   "sub": "race",
+   "summary": "Our expert betting writers have picked a four-leg Bet Builder for the Abu Dhabi Grand Prix, including podium finish and top-six selections.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250538756.webp",
+   "date": ""
   },
   {
-   "title": "2026 Austin F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Facts, stats and trivia ahead of the 2026 Abu Dhabi GP",
+   "url": "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-abu-dhabi-grand-prix.2VoPE7vh4aYnpjowln9nOf",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
-   "date": "2026-10-19T11:50:12+00:00"
+   "sub": "race",
+   "summary": "As the 2026 F1 season concludes at the Abu Dhabi Grand Prix, Need to Know is your all-in-one guide with statistics, driving pointers, strategy tips and more.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/NEEDTOKNOWheadertemplateAbuDhabi.webp",
+   "date": ""
   },
   {
-   "title": "2026 Singapore F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "LIVE COVERAGE: Build-up ahead of the Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/live-coverage-thursday-build-up-in-abu-dhabi-2026.6tLBYQYt6UrI9AxJrU4mLh",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
-   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
-   "date": "2026-10-06T10:03:40+00:00"
+   "sub": "race",
+   "summary": "Live coverage of all the build-up ahead of the 2026 Abu Dhabi Grand Prix weekend.",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308012326.webp",
+   "date": ""
   },
   {
-   "title": "2026 Malaysia F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Everything you need to know about the Yas Marina Circuit",
+   "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-yas-marina-circuit.1aaIXECMvzP6cSYaC79vaf",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
-   "date": "2026-09-28T08:51:29+00:00"
-  },
-  {
-   "title": "2026 Baku F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
-   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
-   "date": "2026-09-21T10:16:18+00:00"
-  },
-  {
-   "title": "2026 Madring F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
-   "date": "2026-09-09T09:21:15+00:00"
-  },
-  {
-   "title": "2026 Zandvoort F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
-   "date": "2026-08-17T11:04:53+00:00"
-  },
-  {
-   "title": "2026 Hungary F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
-   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
-   "date": "2026-07-21T12:25:23+00:00"
-  },
-  {
-   "title": "2026 Spa F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
-   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
-   "date": "2026-07-13T07:56:32+00:00"
-  },
-  {
-   "title": "2026 Austria F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
-   "date": "2026-06-22T08:59:57+00:00"
-  },
-  {
-   "title": "2026 Barcelona Driver Power Rankings",
-   "url": "https://f1guydan.substack.com/p/2026-barcelona-driver-power-rankings",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis & Subscribe To Alerts At : theScore Support : Donate! 👋 Goodbye Barcelona SPOILER ALERT - YOU SHOULD ALREADY KNOW THERE IS ONLY 1 OPTION FOR THE TOP SPOT Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Driver Power Rankings 30 years after Michael Schumacher got his first win for Ferrari in Barcelona, Hamilton followed in his footsteps at the very same circuit. Like that magical 1996 moment in Barcelona, this felt like the start of something truly special. In a race that tested tyre management, peak pace, and consistency, Hamilton was in a class of…",
-   "image": "https://substackcdn.com/image/fetch/$s_!GFbY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c8969d-a5a3-472a-8d38-957aae65ccaf_4096x2591.jpeg",
-   "date": "2026-06-16T10:19:05+00:00"
+   "sub": "pad",
+   "summary": "The teams and drivers embark on the final round of the 2026 season this weekend, with Abu Dhabi playing host to the final race of the year. But how much do you know about the Yas Marina Circuit? F1.com has your all-in-one guide…",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250522161.webp",
+   "date": ""
   },
   {
    "title": "Verstappen to race at Daytona 24 Hours in 2027",
@@ -1517,66 +1427,6 @@
    "sub": "pad",
    "summary": "Fernando Alonso has explained why he believes Aston Martin and Honda can turn their fortunes around after a difficult 2026 campaign.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Las_Vegas___Qualifying/2306144763.webp",
-   "date": ""
-  },
-  {
-   "title": "5 storylines we're excited about ahead of the Abu Dhabi GP",
-   "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "With 22 race weekends down, there is just one more to go. The 2026 Formula 1 season will come to a close at the Yas Marina Circuit after a year of thrilling racing, dramatic incidents and a new World Champion being crowned. The top two positions in each championship might be confirmed, but there is still plenty to play for as we make our final stop in Abu Dhabi.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2025/F1_Grand_Prix_of_Abu_Dhabi/2250542834.webp",
-   "date": ""
-  },
-  {
-   "title": "What tyres will the teams have for the Abu Dhabi Grand Prix?",
-   "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "The final race weekend of the 2026 season comes from the Yas Marina Circuit in Abu Dhabi, and tyre suppliers Pirelli have confirmed which compounds the teams and drivers will have to play with for the 23rd Grand Prix of the year.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Pirelli/Tyres%202.webp",
-   "date": ""
-  },
-  {
-   "title": "What is the weather forecast for the Abu Dhabi Grand Prix?",
-   "url": "https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-abu-dhabi-grand-prix.7qCffDhaIvrG4aZCJekQOT",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Abu Dhabi is set to host the final round of a record-breaking 2026 season, but what kind of weather conditions will the drivers enjoy at the Yas Marina Circuit?",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2250519928.webp",
-   "date": ""
-  },
-  {
-   "title": "How to stream the 2026 Abu Dhabi Grand Prix on F1 TV Premium",
-   "url": "https://www.formula1.com/en/latest/article/how-to-stream-the-formula-1-2026-abu-dhabi-grand-prix-on-f1-tv-premium.7LHc1zWGr0nP9nsgG3Iz97",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Here is all the information you need to follow the Abu Dhabi Grand Prix weekend live on F1 TV.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2025/F1%20TV/F1TVPREMIUM_CANADA_MULTISCREEN_PRODUCT1_ENGLISH_726947_1920x1080.webp",
-   "date": ""
-  },
-  {
-   "title": "Slater to drive for Audi in Abu Dhabi post-season test",
-   "url": "https://www.formula1.com/en/latest/article/slater-to-drive-for-audi-in-abu-dhabi-post-season-test.vpzPMVWHL9FedzM0uZF9m",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Audi Driver Development Programme member Freddie Slater will take part in the Abu Dhabi post-season test with the German manufacturer next week.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Brazil___Previews/2303705334.webp",
-   "date": ""
-  },
-  {
-   "title": "The 5 drivers to back in Qualifying in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "We have looked at the betting markets for Qualifying at the Yas Marina Circuit and assessed the chances of the leading contenders for pole position.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Qatar/GettyImages-2307396154.webp",
    "date": ""
   }
  ]
