@@ -13,12 +13,18 @@
     {"id": "food", "name": "Nutrition", "subs": []},
     {"id": "biz", "name": "Digital & AI", "subs": []},
     {"id": "pc", "name": "PC hardware", "subs": []},
-    {"id": "sg", "name": "Singapore startups", "subs": []}
+    {"id": "sg", "name": "Singapore startups", "subs": []},
+        {"id": "tamil", "name": "Tamil cinema", "subs": [
+      {"id": "ott", "name": "OTT releases", "keywords": ["ott", "netflix", "prime video", "amazon prime", "hotstar", "jiocinema", "zee5", "sonyliv", "sun nxt", "aha", "streaming", "digital release", "digital premiere"]},
+      {"id": "news", "name": "Kollywood news", "keywords": ["kollywood", "tamil", "teaser", "trailer", "box office"]}
+       ], "keywords": []}
   ],
   "sources": [
-    {"name": "Formula 1", "url": "https://www.formula1.com/content/fom-website/en/latest/all.xml", "category": "f1", "sub": "pad"},
+    {"name": "DT Next Cinema", "url": "https://www.dtnext.in/api/v1/collections/entertainmentcinema-entertainment.rss", "category": "tamil", "sub": "news"},
+    {"name": "The Hindu Cinema", "url": "https://www.thehindu.com/entertainment/movies/feeder/default.rss", "category": "tamil", "sub": "news"},
+    {"name": "Formula 1", "url": "https://www.formula1.com/en/latest/all.xml", "category": "f1", "sub": "pad"},
     {"name": "RacingNews365", "url": "https://racingnews365.com/feed/news", "category": "f1", "sub": "pad"},
-    {"name": "Autosport", "url": "https://www.autosport.com/rss/f1/news", "category": "f1", "sub": "pad"},
+    {"name": "Autosport", "url": "https://www.autosport.com/rss/feed/f1", "category": "f1", "sub": "pad"},
     {"name": "PlanetF1", "url": "https://www.planetf1.com/feed", "category": "f1", "sub": "pad"},
     {"name": "BBC Sport F1", "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml", "category": "f1", "sub": "pad"},
     {"name": "F1GuyDan's DRS Zone", "url": "https://f1guydan.substack.com/feed", "category": "f1", "sub": "stats", "force_sub": true},
