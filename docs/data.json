@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:16:28.771381+00:00",
+ "updated": "2026-12-03T13:54:02.789802+00:00",
  "categories": [
   {
    "id": "f1",
@@ -140,7 +140,7 @@
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 66
+   "count": 67
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -180,6 +180,126 @@
  ],
  "items": [
   {
+   "title": "‘I won’t be a mouthpiece for the system’: Anurag Kashyap",
+   "url": "https://www.thehindu.com/entertainment/movies/anurag-kashyap-mani-ratnam-girish-kasaravalli-inji-vellam-censorship-social-media-hate/article71772915.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "At the Kasaravalli at 50 event, a film festival celebrating Kannada filmmaker Girish Kasaravalli’s glorious 50 years in cinema, Anurag Kashyap and Mani Ratnam spoke of the challenges faced by Indian filmmakers in today’s times",
+   "image": "https://th-i.thgim.com/public/incoming/zb0504/article71773257.ece/alternates/LANDSCAPE_1200/Kashyap.JPEG",
+   "date": "2026-12-03T13:44:59+00:00"
+  },
+  {
+   "title": "IFFI 2026 | ‘Everytime’ movie review: Sandra Wollner conjures a shattering technicolour afterlife in one of the year’s most unforgettable films",
+   "url": "https://www.thehindu.com/entertainment/movies/iffi-2026-everytime-movie-review-sandra-wollner-conjures-a-shattering-technicolour-afterlife-in-one-of-the-years-most-unforgettable-films/article71773155.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "A ghost story for the digital age, Sandra Wollner’s Un Certain Regard-winning excavation of grief and the afterlife of memory, is a mesmerising punch to the gut",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/xp57yq/article71773232.ece/alternates/LANDSCAPE_1200/MV5BMGYzZGRmMDYtMGRmZC00NDRiLWE3ZTItNzhjNDY5YjkzNjJlXkEyXkFqcGc._V1_.jpg",
+   "date": "2026-12-03T13:38:34+00:00"
+  },
+  {
+   "title": "Vada Chennai prequel Rajan Vagaiyaraa announced",
+   "url": "https://www.dtnext.in/entertainment/cinema/vada-chennai-prequel-rajan-vagaiyaraa-announced",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: The makers of director Vetri Maaran’s upcoming Tamil film Rajan Vagaiyaraa, featuring actor Ken Karunaas in the lead, have officially announced the title of the film along with a video. The film is said to be a prequel to Vetri Maaran’s critically acclaimed gangster drama Vada Chennai (2018), which featured Dhanush and Aishwarya Rajesh in the lead. Ken Karunaas will portray the younger version of Rajan, a character played by director Ameer in the original film. The video offers a glimpse into the film’s world, with Ken Karunaas seen arriving at a police station along with a group of young men to rescue his loved one, played by Shehnaz, who has been detained by the police. The group…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2F77xc79wk%2Fimages.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-03T13:28:27+00:00"
+  },
+  {
+   "title": "I can do better when racing Leclerc, says Hamilton",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
+   "date": "2026-12-03T13:15:14+00:00"
+  },
+  {
+   "title": "Herta will not be Cadillac reserve driver in F1 2027",
+   "url": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role. The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part of his plan to obtain an FIA superlicence to compete in F1. Although he has earned the superlicence, helped by ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
+   "date": "2026-12-03T13:03:37+00:00"
+  },
+  {
+   "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+   "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/05/nif-laser-preamplifier.jpeg?resize=1200,800",
+   "date": "2026-12-03T13:00:00+00:00"
+  },
+  {
+   "title": "Verstappen names the main challenge of racing in the Daytona 24 Hours",
+   "url": "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio. Under the Verstappen Racing banner and in conjunction with Lone Star Racing, Verstappen will drive a Mercedes-AMG GT3 in the GTD category of the Daytona enduro, alongside ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
+   "date": "2026-12-03T12:31:49+00:00"
+  },
+  {
+   "title": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc",
+   "url": "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Lewis Hamilton has revealed he “presented a plan” to Ferrari after the Italian Grand Prix on how he and Formula 1 team-mate Charles Leclerc can battle each other fairly. The Ferrari duo have made headlines since the August summer break for their repeated on-track clashes amid a lack of team orders, as both drivers are given equal treatment. Zandvoort, Monza, Mexico and Las Vegas are all ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis--2.jpg",
+   "date": "2026-12-03T12:16:06+00:00"
+  },
+  {
+   "title": "Makkal Kaavalan gets CBFC clearance in last minute; film to release on December 4 as scheduled",
+   "url": "https://www.dtnext.in/entertainment/cinema/makkal-kaavalan-release-in-doubt-as-censor-board-seeks-changes-to-key-scene",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Manikandan-starrer Makkal Kaavalan has received clearance in the last minute from the Central Board of Film Certification (CBFC) and is set to hit theatres as scheduled on December 4. Speaking to DT Next, actor Manikandan confirmed that the film had received censor clearance and said it would be released as planned. The clearance comes amid concerns over the film's release after the censor board raised objections to a key scene. A day ago, director Pa Ranjith, who produced the film under the Neelam Studios banner, said the objections concerned a scene that forms the emotional core of the film. He explained that in one of the film's pivotal scenes, several characters ask…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2Fe4edy20q%2FKaavalan.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-03T12:07:47+00:00"
+  },
+  {
+   "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
+   "url": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Cadillac Formula 1 team boss Marcin Budkowski says Mercedes chief Toto Wolff's criticism of his squad's ownership status is \"unnecessary noise\". The American squad's majority owner TWG Global is known to be considering a sale of at least part of its stake in the squad, amid a legal probe in the US into owner Mark Walter's business dealings. Cadillac only joined F1 as an 11th team this year ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZAXr2/s6/valtteri-bottas-cadillac-racin-3.jpg",
+   "date": "2026-12-03T11:58:40+00:00"
+  },
+  {
+   "title": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It's rather telling that a good deal of Grand Theft Auto 6 players are upset about the fact that you need to put a shred of effort into maintaining a relationship between the two protagonists in a crime story based on Bonnie and Clyde. It isn't even that hard. I've spent most of my time crawling around swamps looking for critters, and I've got the highest relationship score you can get. Seriously, just give your partner a smoothie or something; they absolutely love it. But there are some very vocal players who still think that maintaining a shell of a healthy relationship is too much work. They want to rewind the clock to Trevor and Michael's shenanigans back in GTA 5, but unlike them,…",
+   "image": "https://cdn.mos.cms.futurecdn.net/uxBdsVoZjcXFvCfxTNzXWK-1920-80.jpg",
+   "date": "2026-12-03T11:57:51+00:00"
+  },
+  {
+   "title": "Vijay Sethupathi-starrer Train's first shows to begin only at 9 am, say makers",
+   "url": "https://www.dtnext.in/entertainment/cinema/vijay-sethupathi-starrer-trains-first-shows-to-begin-only-at-9-am-say-makers",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: The makers of director Mysskin’s eagerly awaited action thriller ‘Train’, featuring actor Vijay Sethupathi in the lead, have now made it clear that the first shows of the film, which is to hit screens on Friday, will begin at only 9 am and that there will be no shows prior to that. The clarification from the makers comes in the wake of several fans eagerly waiting to book tickets for the 6 am show of the film on Friday. It may be recalled that the Tamil Nadu government in November this year had announced that Chief Minister C Joseph Vijay had passed an order, granting permission to all theatres in the state for holding six shows for newly released Tamil films, everyday for a week…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2F39mar75h%2F202612034033973.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-03T11:29:48+00:00"
+  },
+  {
    "title": "The RTX 5070 is the most popular graphics card right now, for really reals this time",
    "url": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time/",
    "source": "PC Gamer",
@@ -190,12 +310,12 @@
    "date": "2026-12-03T11:02:43+00:00"
   },
   {
-   "title": "Yogi Babu’s wife arrested after woman dies in Chennai road accident; released on bail",
+   "title": "Woman killed in road accident: Probe reveals actor Yogi Babu's wife was behind the wheels",
    "url": "https://www.dtnext.in/entertainment/cinema/yogi-babus-wife-arrested-after-woman-dies-in-chennai-road-accident-released-on-bail",
    "source": "DT Next Cinema",
    "category": "tamil",
    "sub": "news",
-   "summary": "CHENNAI: Manju Bhargavi, wife of actor Yogi Babu, was arrested on Wednesday in connection with a road accident in Maduravoyal that claimed the life of a 38-year-old woman. She was later released on station bail. According to a Daily Thanthi report , Manju Bhargavi was driving the car to pick up her children from school when it hit M Kalaivani on November 28. She was reportedly learning to drive at the time of the accident. Woman dies after being hit by car Kalaivani lived with her husband Murali at Mettukuppam in Maduravoyal. On the night of November 28, she was returning home after visiting a nearby shop when the car hit her near the junction of Mettukuppam Main Road and Ayyavu First Main…",
+   "summary": "CHENNAI: Chennai Police have arrested Actor Yogi Babu's wife, Manju Bhargavi for driving a car that hit a pedestrian, a 38 year old woman in Maduravoyal leading to her death. She was subsequently let off on bail. The accident happened on Saturday and it was initially claimed that a driver was behind the wheels. However, Police perused the CCTV footage and found that the actor's wife was driving the car. Her children too were in the car, police said. The deceased was identified as M Kalaivani. She was returning home after visiting a shop near her residence when she was struck by the car at the junction of Mettukuppam Main Road. Local residents rushed to her aid and took her to KMC Hospital,…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-03%2F6lgtqumh%2Fdailythanthi2026-12-03px354c7dyogione33.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-03T11:00:52+00:00"
   },
@@ -216,7 +336,7 @@
    "category": "f1",
    "sub": "race",
    "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ebf5/live/ed47a9e0-ec33-11f1-8af5-9744093ca9e9.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/51fa/live/06c95d00-ef09-11f1-bd44-5519a705eaf5.jpg",
    "date": "2026-12-03T10:50:01+00:00"
   },
   {
@@ -335,7 +455,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "Richard Yu, Huawei’s Executive Director of the Board, Chairman of the Investment Review Board, and Chairman of the Board of Directors of the Consumer BG, delivering a speech Dongguan, China — December 2, 2026 — Today, Huawei hosted the Collective Achievement Award Ceremony for HarmonyOS Ecosystem Development to honour 61,987 Huawei employees and 9,356 outsourced R&D personnel who contributed to the development of HarmonyOS, while expressing gratitude to all ecosystem partners, developers, and users for their long-standing support. By December 2, 2026, the number of devices running on HarmonyOS 5, 6, and 7 had exceeded 103 million, a milestone marking the ecosystem’s arrival at critical mass…",
+   "summary": "Richard Yu, Huawei’s Executive Director of the Board, Chairman of the Investment Review Board, and Chairman of the Board of Directors of the Consumer BG, delivering a speech On December 2, 2026, Huawei hosted the Collective Achievement Award Ceremony for HarmonyOS Ecosystem Development in Dongguan, China, to honour 61,987 Huawei employees and 9,356 outsourced R&D personnel who contributed to the development of HarmonyOS, while expressing gratitude to all ecosystem partners, developers, and users for their long-standing support. As of that date, the number of devices running on HarmonyOS 5, 6, and 7 had exceeded 103 million, a milestone marking the ecosystem’s arrival at critical mass and…",
    "image": "https://e27.co/wp-content/uploads/2026/12/hua.png",
    "date": "2026-12-03T08:39:59+00:00"
   },
@@ -810,16 +930,6 @@
    "date": "2026-12-02T17:15:16+00:00"
   },
   {
-   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801",
-   "date": "2026-12-02T17:02:00+00:00"
-  },
-  {
    "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
    "url": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -838,16 +948,6 @@
    "summary": "Call of Duty: Modern Warfare 4's mid-season patch just added PvE to the DMZ map Hajin. It's something players have asked for way before Modern Warfare 4 came out. But until now it's just been a pipe dream. \"New to DMZ, players can now choose whether or not they want to engage in player versus player combat when deploying to Hajin,\" the update notes say. \"When signing up for your next deployment, choose between a Contested PvP lobby or a Neutral PvE lobby.\" (Image credit: Activision Blizzard) Operator combat is forbidden in Neutral lobbies, so you don't have to worry about being taken out by another player. This means players will be able to \"complete story missions, fulfill DMZ orders, and…",
    "image": "https://cdn.mos.cms.futurecdn.net/4y7D5vsqdcXqybVk8Gsrji-2000-80.jpg",
    "date": "2026-12-02T16:38:23+00:00"
-  },
-  {
-   "title": "Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved",
-   "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Need to know What is it One of the best stealth games ever made gets a facelift and a whole lot more. Release date December 3, 2026 Expect to pay $30 (£25) Publisher Atari, Eidos Developer Nightdive Studios, Looking Glass Studios Reviewed on Intel Core i5 12600K, Radeon RX 9070 XT, 32 GB of RAM, and Steam Deck Steam Deck Verified Link Steam , GOG Thief is one of my very favorite videogames and a PC gaming Criterion classic⁠— #70 on our Top 100 list this year, while the original game or sequel The Metal Age have been fixtures on that list since 1998. I was always primed to enjoy its inevitable remaster from the specialists at Nightdive, but I was also liable to have an aneurysm or picket…",
-   "image": "https://cdn.mos.cms.futurecdn.net/fp2fSL895EjxKsshuVwgtd-2560-80.jpg",
-   "date": "2026-12-02T16:28:38+00:00"
   },
   {
    "title": "‘The Rings of Power’ Season 3 review: A spectacular genesis of The Doom of Men",
@@ -960,16 +1060,6 @@
    "date": "2026-12-02T10:28:29+00:00"
   },
   {
-   "title": "'Goodbye, Sir Michael': 15 Michael Caine performances that stand the test of time",
-   "url": "https://www.thehindu.com/entertainment/movies/michael-caine-actor-death-obituary-biography-movies-alfie-batman-trilogy-zulu-15-memorable-performances/article71768357.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "From the suave womaniser in 'Alfie' and the quick-witted crook in 'The Italian Job' to the loyal Alfred Pennyworth in Christopher Nolan’s Batman trilogy, Michael Caine built a remarkable screen legacy across seven decades. Following the legendary British actor’s death at 93, we revisit 15 of his most memorable performances that continue to define his extraordinary career",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/p3htq7/article71768319.ece/alternates/LANDSCAPE_1200/skynews-zulu-michael-caine_6083128.jpg",
-   "date": "2026-12-02T09:38:26+00:00"
-  },
-  {
    "title": "AI is buying the news. Southeast Asia’s newsrooms aren’t on the invoice",
    "url": "https://e27.co/ai-is-buying-the-news-southeast-asias-newsrooms-arent-on-the-invoice-20261202/",
    "source": "e27",
@@ -978,16 +1068,6 @@
    "summary": "On 30 November, Apple named 21 news organisations whose journalism will feed answers in Siri AI. Twelve are American. Three are British, three Canadian, and one each comes from Australia, New Zealand and South Korea. Southeast Asia, home to roughly 680 million people and some of the world’s most mobile-first news audiences, did not make the press release. It did get a footnote. The same day, SPH Media announced that The Straits Times, Lianhe Zaobao, The Business Times, Berita Harian and Tamil Murasu would also supply Siri AI, describing itself as one of the first newsrooms in Asia Pacific to sign up. Apple disclosed no terms. In August, The Wall Street Journal reported that the company had…",
    "image": "https://e27.co/wp-content/uploads/2026/12/Siri_OpEd.png",
    "date": "2026-12-02T09:31:43+00:00"
-  },
-  {
-   "title": "‘The Studio’ Season 2 teaser: Seth Rogen returns with Madonna, Emma Stone, Michael Keaton and more",
-   "url": "https://www.thehindu.com/entertainment/movies/the-studio-season-2-teaser-seth-rogen-returns-with-madonna-emma-stone-michael-keaton-and-more/article71768486.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Seth Rogen’s award-winning Hollywood satire is back with another dose of industry chaos, as the first look at ‘The Studio’ Season 2 teases a star-studded new season featuring Madonna, Emma Stone and several other celebrities",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/sghll1/article71768509.ece/alternates/LANDSCAPE_1200/images.jpg",
-   "date": "2026-12-02T09:03:08+00:00"
   },
   {
    "title": "Sai Abhyankkar’s ‘Pavazha Malli’ crosses 400 million views",
@@ -1070,16 +1150,6 @@
    "date": "2026-12-02T02:03:05+00:00"
   },
   {
-   "title": "Beyond fandom: Chennai's Tamil cinema lovers find their people",
-   "url": "https://www.dtnext.in/news/chennai/beyond-fandom-chennais-tamil-cinema-lovers-find-their-people",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "CHENNAI : For some, it is dressing up as a favourite film character, complete with the hairstyle, accessories and signature props. For others, it is sitting with fellow enthusiasts, revisiting a favourite scene and discovering an interpretation they may never have considered. In Chennai, the love for Tamil cinema is bringing people together through film discussions, themed gatherings and shared memories. From Uraiyaadal, a film discussion community that encourages audiences to look beyond the surface of cinema, to Ulaatribe, which organises Kollywood-themed events featuring games, trivia and costume recreations, these initiatives are creating spaces for people to connect over a shared…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-02%2Figwwrk30%2FWhatsApp-Image-2026-12-01-at-5.45.10-PM.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-02T01:51:39+00:00"
-  },
-  {
    "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
    "url": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1088,26 +1158,6 @@
    "summary": "Mercedes Formula 1 boss Toto Wolff stopped Kimi Antonelli attacking team-mate George Russell at the Qatar Grand Prix - as it reminded him of the infamous Lewis Hamilton and NIco Rosberg rivalry. The Silver Arrows were dominant in Sunday’s race with Russell starting from pole and Antonelli in second; both streaked at least seven seconds clear in the opening 11 laps at Lusail. That was ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
    "date": "2026-12-01T17:00:38+00:00"
-  },
-  {
-   "title": "Goethe-Institut to host Alexander Kluge film retrospective",
-   "url": "https://www.dtnext.in/entertainment/cinema/goethe-institut-to-host-alexander-kluge-film-retrospective",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI : Goethe-Institut / Max Mueller Bhavan will present Alexander Kluge: History in Fragments, a two-day film workshop and screening programme on December 4 and 5. The event will focus on the works of German filmmaker, writer and public intellectual Alexander Kluge, a leading figure in the New German Cinema movement. Alexander was a filmmaker, writer, philosopher and lawyer, known for his experimental approach to cinema. He was among the signatories of the 1962 Oberhausen Manifesto, which called for a new direction in German filmmaking. His films often combined historical documents, fictional episodes and philosophical reflections, challenging conventional storytelling. His work…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-01%2F6gcwc32d%2F1-7.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-01T14:02:43+00:00"
-  },
-  {
-   "title": "Chennai: Woman killed after actor Yogi Babu’s car hits her on Maduravoyal road; driver held",
-   "url": "https://www.dtnext.in/news/chennai/chennai-woman-killed-after-actor-yogi-babus-car-hits-her-on-maduravoyal-road-driver-held",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI : A 38-year-old woman was killed after being hit by a car belonging to Tamil actor Yogi Babu in the city on Saturday (November 28). Police have arrested the driver, Naveen Kumar, in connection with the accident. The incident took place on Mettukuppam Main Road in Maduravoyal, Yogi Babu's wife, Manju Bhargavi, was travelling in the car with her children when it allegedly hit M Kalaivani, a woman walking along the road. The impact threw Kalaivani onto the road, leaving her seriously injured. She was rushed to a nearby private hospital but was declared dead. Following the incident, personnel from the Maduravoyal Traffic Investigation Wing reached the spot, recovered the body and sent…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-01%2Fwgyb7ne5%2F1-6.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-01T11:59:38+00:00"
   },
   {
    "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
@@ -1220,36 +1270,6 @@
    "date": "2026-11-29T18:40:36+00:00"
   },
   {
-   "title": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
-   "url": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Kimi Antonelli has snared his 10th victory of the Formula 1 season at the Qatar Grand Prix, defeating an ailing Mercedes team-mate George Russell, as Max Verstappen claimed second in the championship. Antonelli passed long-time leader Russell during the final round of pitstops as Russell suffered early car damage, with McLaren's Oscar Piastri taking the final step on the podium. Polesitter ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgKamyY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "date": "2026-11-29T17:44:44+00:00"
-  },
-  {
-   "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
-   "url": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored more points than both Mercedes drivers combined, and the same applies when comparing his tally with those of Ferrari and McLaren. Ahead of the Qatar Grand Prix, Verstappen had already said that things ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-11-29T12:35:32+00:00"
-  },
-  {
-   "title": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
-   "url": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted to maximum stint lengths of 27 laps during Sunday’s race at Lusail International Circuit, which is two more per stint than 2025’s limit for the 57-lap contest. It is due to tyre wear ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK15yDO0/s6/oscar-piastri-mclaren-2.jpg",
-   "date": "2026-11-29T11:29:29+00:00"
-  },
-  {
    "title": "Russell looks to change 'rubbish' race performances",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1258,16 +1278,6 @@
    "summary": "George Russell admits his race performances have been \"pretty rubbish\" and he \"needs to try and convert\" his Qatar Grand Prix pole position into victory.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fc06/live/f2ab6370-eb77-11f1-a458-2fccb488f36e.jpg",
    "date": "2026-11-28T22:13:20+00:00"
-  },
-  {
-   "title": "Verstappen points out why Mercedes has dominated in Qatar",
-   "url": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix. After four victories in the past six grands prix for Verstappen, Mercedes is once again the dominant force in Qatar. The extent of its advantage is somewhat reminiscent of the start of this season ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
-   "date": "2026-11-28T21:16:14+00:00"
   },
   {
    "title": "Russell beats champion Antonelli to Qatar pole",
@@ -1320,14 +1330,34 @@
    "date": "2026-11-25T17:37:34+00:00"
   },
   {
-   "title": "Is Hamilton and Leclerc's Ferrari partnership sustainable? F1 Q&A",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cw30gq2633ljo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "'Hope we can be more in the fight' in Abu Dhabi – Verstappen",
+   "url": "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen is hopeful that he and Red Bull \"can be more in the fight\" for victory during the season finale at the Abu Dhabi Grand Prix this weekend.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308051753.webp",
+   "date": ""
+  },
+  {
+   "title": "Hamilton explains Ferrari stance on team orders after Qatar",
+   "url": "https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lewis Hamilton has reflected back on Ferrari's use of team orders for himself and Charles Leclerc last time out in Qatar – and whether he expects this to become a regular occurrence going forward.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308045689.webp",
+   "date": ""
+  },
+  {
+   "title": "Stroll confident that he’ll be fit to race in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/stroll-confident-that-hell-be-fit-as-aston-martin-run-reserves-in-abu-dhabi-fp1.3ObsIm2uSrERjAEkdaN0NV",
+   "source": "Formula 1",
    "category": "f1",
    "sub": "race",
-   "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the Las Vegas Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c34c/live/e0b9a770-e7e0-11f1-82bb-6b3be4dcbf70.jpg",
-   "date": "2026-11-24T08:10:15+00:00"
+   "summary": "Lance Stroll has shared more details about the back injury that led to his retirement from the Qatar Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308018290.webp",
+   "date": ""
   },
   {
    "title": "What could shake up the Abu Dhabi betting markets?",
@@ -1397,36 +1427,6 @@
    "sub": "max",
    "summary": "Max Verstappen will take part in the IMSA 24 Hours of Daytona next year at the wheel of a Mercedes-AMG GT3.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Red%20Bull/SI202612011020_hires_jpeg_24bit_rgb.webp",
-   "date": ""
-  },
-  {
-   "title": "How F1 drivers and strategists tackle the Abu Dhabi Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/the-risk-perspective-how-f1-drivers-engineers-and-strategists-tackle-the-abu-dhabi-grand-prix.7FiKwkE7oWSAx3fqwdzDUZ",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "In Formula 1, performance is decided in moments where conditions change instantly, and decisions carry consequence. The difference isn’t just speed – it’s perspective.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Partner%20+%20commercial/Marsh%20risk%20perspective%20Abu%20Dhabi%20v1.webp",
-   "date": ""
-  },
-  {
-   "title": "What’s still at stake at the season finale in Abu Dhabi?",
-   "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "There’s still plenty to be decided at the final round of the 2026 season in Abu Dhabi, from the Red Bull-McLaren contest to George Russell’s hold on P3.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/Abu%20Dhabi%20stakes%20header.webp",
-   "date": ""
-  },
-  {
-   "title": "Alonso has 'more hope now' with Aston Martin and Honda",
-   "url": "https://www.formula1.com/en/latest/article/i-have-more-hope-now-alonso-on-why-he-believes-aston-martin-and-honda-can-turn-their-fortunes-around.4cVMnfMaWaV1hG6GAQUrsO",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Fernando Alonso has explained why he believes Aston Martin and Honda can turn their fortunes around after a difficult 2026 campaign.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Las_Vegas___Qualifying/2306144763.webp",
    "date": ""
   }
  ]
