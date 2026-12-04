@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:06:16.898104+00:00",
+ "updated": "2026-12-04T15:54:56.130275+00:00",
  "categories": [
   {
    "id": "f1",
@@ -140,7 +140,7 @@
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 66
+   "count": 67
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -180,14 +180,114 @@
  ],
  "items": [
   {
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "World of Warcraft: Forever's somewhat redefined what a \"hotfix\" actually means this week—in a recent patch , likely intended to sort out PvP balance, Blizzard increased the amount of HP that Stamina gives you from 10 per point to 15 per point, bumped up open world damage by around 20% and in-dungeon damage (past level 50) by 10%. This is, simply put, a little bit like treating a scratch on a leg with a full cast. Players in PvP were one-tapping each other, sure, but the wide-reaching consequences of these changes are… well, let me just rattle off the list: Healing is now less effective (debatably a good thing, it was very easy) Warlock pets are now far squishier While bandages, food, and…",
+   "image": "https://cdn.mos.cms.futurecdn.net/9MviixFtL2uKjrGW4rRVsA-1920-80.png",
+   "date": "2026-12-04T15:21:24+00:00"
+  },
+  {
+   "title": "Norris heads Verstappen in Abu Dhabi practice",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "date": "2026-12-04T15:19:52+00:00"
+  },
+  {
+   "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d7d5/live/1c2aa670-eff1-11f1-94e8-f5fc2bd6120d.jpg",
+   "date": "2026-12-04T14:49:30+00:00"
+  },
+  {
+   "title": "‘Makkal Kaavalan’ movie review: A brilliant Manikandan in a heroic act of defiance",
+   "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-movie-review-manikandan-pa-ranjith-neelam-productions-santhosh-kumar-nivas-prasanna/article71777554.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "With a fearless voice that should make casteism tremble, debutant Santhosh Kumar’s razor-sharp ‘Makkal Kaavalan’ pays a heroic tribute to BR Ambedkar this Mahaparinirvan Diwas",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/wgsc7j/article71777642.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
+   "date": "2026-12-04T14:39:12+00:00"
+  },
+  {
+   "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+   "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
-   "date": "2026-12-04T13:00:00+00:00"
+   "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800",
+   "date": "2026-12-04T14:29:53+00:00"
+  },
+  {
+   "title": "Data centers and startups face big changes with new permitting bill",
+   "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+   "date": "2026-12-04T14:14:01+00:00"
+  },
+  {
+   "title": "Andrew Benson Q&A: Send us your questions",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Our F1 correspondent Andrew Benson is doing a weekly Q&A this season, so get your questions in now.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0892/live/e16baa60-f8ea-11ef-9e61-71ee71f26eb1.png",
+   "date": "2026-12-04T14:10:57+00:00"
+  },
+  {
+   "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
+   "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Lando Norris was almost a tenth and a half faster than Max Verstappen during Formula 1's second practice session for the Abu Dhabi Grand Prix, with the two teams fighting for third in the constructors’ championship – McLaren and Red Bull – leading the way. After an opening session that had been anything but representative – something that also largely applies to the third practice ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg",
+   "date": "2026-12-04T14:06:20+00:00"
+  },
+  {
+   "title": "‘Above the Below’ movie review: Idris Elba is at the helm of a trim, taut survival thriller",
+   "url": "https://www.thehindu.com/entertainment/movies/above-the-below-movie-review-idris-elba-taut-survival-thriller-martin-owen/article71777104.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Idris Elba, Caitlin FitzGerald and Hero Fiennes Tiffin play astronauts surviving a catastrophic re-entry to Earth and give it their all in this claustrophobic little shocker",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/2sytye/article71777531.ece/alternates/LANDSCAPE_1200/Above%20the%20Below.jpeg",
+   "date": "2026-12-04T13:44:18+00:00"
+  },
+  {
+   "title": "Train movie review: Mysskin’s film begins on an intriguing note but loses steam midway",
+   "url": "https://www.dtnext.in/entertainment/cinema/train-movie-review-mysskins-film-begins-on-an-intriguing-note-but-loses-steam-midway-2",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "CHENNAI: Director Mysskin returns to the director’s chair after six years with Train, starring Vijay Sethupathi. Set almost entirely inside a moving train, the film attempts to weave a murder mystery around an ensemble of unusual characters while exploring human greed. The film opens at a railway station, introducing passengers boarding the Blue Mountain Express. Among them are a wealthy pharmaceutical company owner (Nassar) and his associates, a group of transgender passengers, a heavily pregnant woman and a blind man. Vijay Sethupathi also boards the train, and Mysskin introduces the characters through a ticket-checking sequence. Each has a distinct identity, suggesting that everyone…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-04%2Fqenw9mcv%2FUntitled-Design-3.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-04T13:34:01+00:00"
+  },
+  {
+   "title": "'Makkal Kaavalan' movie review: Manikandan impresses in story about cop facing caste discrimination",
+   "url": "https://www.dtnext.in/entertainment/cinema/makkal-kaavalan-movie-review-manikandan-impresses-in-story-about-cop-facing-caste-discrimination",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Even a police uniform can sometimes not be a shield against caste bias or discrimination. Makkal Kaavalan explores this through the experiences of a trainee sub-inspector (Manikandan) who struggles to earn respect within the police force. The film opens in a hilly region where people from four villages belonging to different communities come together to build a temple. However, caste differences soon lead to clashes between them. The situation worsens when the head of the Ayyanar idol is smashed, leading to further tension among the villagers. Years later, Mani, played by Manikandan, joins the police force as a trainee sub-inspector at the Chethanur police station. The director…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-04%2Flbd302uc%2FUntitled-Design-2.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-04T13:20:29+00:00"
   },
   {
    "title": "‘Maatrubhumi’ movie review: A leaner Salman Khan makes a fervent plea for peace",
@@ -196,8 +296,18 @@
    "category": "tamil",
    "sub": "news",
    "summary": "Director Apoorva Lakhia’s sobering look at the human cost of border conflict is weighed down by a thin plot, banner-like messaging, and the leading star’s stiff dialogue delivery.",
-   "image": "https://th-i.thgim.com/public/newsletter/first-day-first-show/8tqtci/article71777161.ece/alternates/LANDSCAPE_1200/Salman%20Khan%20in%20%E2%80%98Maatrubhumi%E2%80%99",
-   "date": "2026-12-04T12:53:54+00:00"
+   "image": "https://th-i.thgim.com/public/newsletter/first-day-first-show/t2tpf8/article71777161.ece/alternates/LANDSCAPE_1200/Salman%20Khan%20in%20%E2%80%98Maatrubhumi%E2%80%99",
+   "date": "2026-12-04T13:08:55+00:00"
+  },
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+   "date": "2026-12-04T13:00:00+00:00"
   },
   {
    "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
@@ -318,16 +428,6 @@
    "summary": "Director Karthik Varma Dandu’s Telugu film, led by Naga Chaitanya, Sparsh Srivastava, and child actor Kiara Khanna, scores on several fronts, but the final act’s visual effects fall short of its ambition",
    "image": "https://th-i.thgim.com/public/incoming/gb3a6c/article71776530.ece/alternates/LANDSCAPE_1200/TRAILER%20AN%20PLAIN.jpg.jpeg",
    "date": "2026-12-04T10:56:59+00:00"
-  },
-  {
-   "title": "Verstappen heads Ferraris in Abu Dhabi practice",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Red Bull's Max Verstappen sets the pace in first practice at the Abu Dhabi Grand Prix despite not running on the fastest tyres.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ee92/live/85037840-efcc-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-12-04T10:45:30+00:00"
   },
   {
    "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
@@ -730,16 +830,6 @@
    "date": "2026-12-03T22:11:17+00:00"
   },
   {
-   "title": "Everything announced at the PC Gaming Show: Most Wanted 2026",
-   "url": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "This year's PC Gaming Show: Most Wanted had over 15 world premieres, dozens of games, a handful of demoes, and a whole bunch of DLC to get excited about. If you watched it live, thank you. If you didn't, you can watch it all above. Here's a handy breakdown of everything we showed off, starting with a countdown of The Council's top 20 Most Wanted games, and finishing with everything else as it was revealed. You can also see everything on our Steam page , where you can wishlist, buy, and download to your heart's content. #20: The Expanse: Osiris Reborn The Expanse: Osiris Reborn's combat looks snappy and explosive in its latest trailer, and I'm more reassured than ever that Owlcat's spinoff…",
-   "image": "https://cdn.mos.cms.futurecdn.net/PdjqDpDpv3yYGPNiyPZPj5-1920-80.png",
-   "date": "2026-12-03T22:11:09+00:00"
-  },
-  {
    "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
    "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
    "source": "TechCrunch",
@@ -790,26 +880,6 @@
    "date": "2026-12-03T19:52:11+00:00"
   },
   {
-   "title": "YouTube TV’s base plan price is increasing by $7",
-   "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
-   "image": "https://techcrunch.com/wp-content/uploads/2021/12/GettyImages-1184040131.jpg?w=1024",
-   "date": "2026-12-03T19:10:41+00:00"
-  },
-  {
-   "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-   "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/tesla-cybercab-getty.jpg?resize=1200,834",
-   "date": "2026-12-03T19:02:41+00:00"
-  },
-  {
    "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
    "url": "https://www.autosport.com/f1/news/why-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880218/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -838,16 +908,6 @@
    "summary": "At the Kasaravalli at 50 event, a film festival celebrating Kannada filmmaker Girish Kasaravalli’s glorious 50 years in cinema, Anurag Kashyap and Mani Ratnam spoke of the challenges faced by Indian filmmakers in today’s times",
    "image": "https://th-i.thgim.com/public/incoming/zb0504/article71773257.ece/alternates/LANDSCAPE_1200/Kashyap.JPEG",
    "date": "2026-12-03T13:44:59+00:00"
-  },
-  {
-   "title": "IFFI 2026 | ‘Everytime’ movie review: Sandra Wollner conjures a shattering technicolour afterlife in one of the year’s most unforgettable films",
-   "url": "https://www.thehindu.com/entertainment/movies/iffi-2026-everytime-movie-review-sandra-wollner-conjures-a-shattering-technicolour-afterlife-in-one-of-the-years-most-unforgettable-films/article71773155.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "A ghost story for the digital age, Sandra Wollner’s Un Certain Regard-winning excavation of grief and the afterlife of memory, is a mesmerising punch to the gut",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/xp57yq/article71773232.ece/alternates/LANDSCAPE_1200/MV5BMGYzZGRmMDYtMGRmZC00NDRiLWE3ZTItNzhjNDY5YjkzNjJlXkEyXkFqcGc._V1_.jpg",
-   "date": "2026-12-03T13:38:34+00:00"
   },
   {
    "title": "Vada Chennai prequel Rajan Vagaiyaraa announced",
@@ -928,26 +988,6 @@
    "summary": "CHENNAI: Four days after a 38-year-old woman pedestrian died in Maduravoyal after being hit by a car owned by popular actor Yogi Babu, the Greater Chennai Police arrested his wife, who was allegedly driving the car at the time of the accident. She was subsequently let off on bail. On November 28, the day of the accident, Yogi Babu's driver Naveen Kumar (29) of Ranipet, who was sitting on the rear seat, told the police that he was behind the wheel. However, when they checked the CCTV footage from the accident spot, the police allegedly found that Yogi Babu's wife, Manju Bhargavi, was driving the car. She got out of the driver's seat after the car hit the pedestrian, said the police, adding…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-03%2F6lgtqumh%2Fdailythanthi2026-12-03px354c7dyogione33.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-03T11:00:52+00:00"
-  },
-  {
-   "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/51fa/live/06c95d00-ef09-11f1-bd44-5519a705eaf5.jpg",
-   "date": "2026-12-03T10:50:01+00:00"
-  },
-  {
-   "title": "‘Voltron’ trailer: Henry Cavill leads a universal battle against evil in Prime Video’s live-action film adaptation",
-   "url": "https://www.thehindu.com/entertainment/movies/voltron-trailer-henry-cavill-prime-video-sterling-k-brown-daniel-quinn-toye-alba-baptista-rawson-marshall-thurber/article71772664.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Directed by Rawson Marshall Thurber, the film is set to release in Prime Video on May 5, 2027",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/cew71o/article71772678.ece/alternates/LANDSCAPE_1200/King_Alrin_Henry_Cavill_Courtesy_of_Amazon_Content_Services_3000.jpg",
-   "date": "2026-12-03T10:38:31+00:00"
   },
   {
    "title": "2026 Running Recap (and Predictions for 2027)",
@@ -1070,16 +1110,6 @@
    "date": "2026-12-03T04:56:15+00:00"
   },
   {
-   "title": "Mohanlal's 'Athimanoharam' teaser promises a gripping cop drama on the cards",
-   "url": "https://www.dtnext.in/entertainment/cinema/mohanlals-athimanoharam-teaser-promises-a-gripping-cop-drama-on-the-cards",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: The makers of director Tharun Moorthy's eagerly awaited upcoming Malayalam film 'Athimanoharam', featuring Malayalam star Mohanlal in the lead, have now released a gripping teaser of the film, much to the delight of fans and film buffs. Taking to his X timeline to share the link to the just released teaser, Mohanlal wrote, \"Proudly presenting the official teaser of Athimanoharam. TS Lovelajan reporting on duty from this month 24th in theatres worldwide. #Athimanoharam #TharunMoorthy #AshiqUsman #AshiqUsmanProductions.\" The teaser shows TS Lovelajan (Mohanlal), a sub-inspector with the Kerala police, taking an oath to serve the country and its constitution in a loyal and faithful…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2Fupi68zty%2F1-4.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-03T04:09:59+00:00"
-  },
-  {
    "title": "Qualcomm showcases edge AI innovations at Qualcomm AI Program for Innovators 2026 – APAC Demo Day",
    "url": "https://e27.co/qualcomm-showcases-edge-ai-innovations-at-qualcomm-ai-program-for-innovators-2026-apac-demo-day-20261203/",
    "source": "e27",
@@ -1180,16 +1210,6 @@
    "date": "2026-12-02T15:05:09+00:00"
   },
   {
-   "title": "Ravi Mohan launches teaser of 13 starring GV Prakash ,GVM",
-   "url": "https://www.dtnext.in/entertainment/cinema/ravi-mohan-launches-teaser-of-13-starring-gv-prakash-gvm",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI : Actor Ravi Mohan launched the teaser of 13, starring G V Prakash Kumar and Gautham Vasudev Menon in the lead roles. Produced by Madras Studios, the film is written and directed by Vivekh K. The teaser, which was released on Wednesday, gives a glimpse into a world of mystery and suspense. The teaser looks scary, with eerie visuals set against the backdrop of a dense forest. Unexplained occurrences and supernatural forces linked to the mysterious number 13 form the core of the story. Inspired by real-life incidents, 13 combines horror, investigation and psychological suspense. The cast also includes Bhavya Trikha, Adithya Kathir, Aishwarya and Aadhya Prasad. Siddhu Kumar has…",
-   "image": "https://media.assettype.com/dt-next%2F2026-05-20%2Fvowoz76b%2FWhatsApp-Image-2026-05-20-at-2.36.00-PM.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-02T14:18:00+00:00"
-  },
-  {
    "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
    "url": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1238,16 +1258,6 @@
    "summary": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d6b7/live/01440890-ecce-11f1-9bde-a990e3a760d4.jpg",
    "date": "2026-12-01T07:35:39+00:00"
-  },
-  {
-   "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
-   "url": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally made its long-awaited F1 debut this year following a protracted entry process, in which Toto Wolff and others stakeholders were sceptical of the prospective team's ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
-   "date": "2026-11-30T14:56:30+00:00"
   },
   {
    "title": "A Spielberg war epic starring Tom Hanks",
@@ -1320,17 +1330,47 @@
    "date": "2026-11-28T19:17:57+00:00"
   },
   {
-   "title": "Ferrari facing 'very challenging times' - Hamilton",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6j9mw2dkzrxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "How Mercedes knew Abu Dhabi would be ‘a bit of a challenge’",
+   "url": "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "pad",
-   "summary": "Lewis Hamilton says Ferrari are facing \"very, very challenging times\" as a result of the series of on-track incidents between himself and team-mate Charles Leclerc.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4ab7/live/09442e30-e9bd-11f1-8d2a-f5d2aabc11cb.jpg",
-   "date": "2026-11-26T17:30:01+00:00"
+   "sub": "race",
+   "summary": "Mercedes were significantly off the pace set by McLaren and Red Bull during practice in Abu Dhabi, leading George Russell to admit that they had anticipated the lack of performance.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308080352.webp",
+   "date": ""
   },
   {
-   "title": "LIVE COVERAGE: Second practice for the Abu Dhabi Grand Prix",
+   "title": "Norris beats Verstappen to top spot in Abu Dhabi FP2",
+   "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "McLaren's Lando Norris returned to the top of the times in the second hour of practice at the Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308239258.webp",
+   "date": ""
+  },
+  {
+   "title": "Wolff explains key lessons learned in managing drivers",
+   "url": "https://www.formula1.com/en/latest/article/i-love-ego-if-its-channelled-in-the-right-way-wolff-explains-key-lessons-learned-in-managing-drivers.1Oufo5tQF6MyV1tnsDveFv",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Having gained experience of managing two competitive drivers within a team, Mercedes Team Principal Toto Wolff has shared his reflections on how to deal with such a situation.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308225785.webp",
+   "date": ""
+  },
+  {
+   "title": "F2: Slater takes dominant pole in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/f2-slater-takes-dominant-pole-dunne-third-and-tsolov-seventh-in-title-battle.1IaGBRRFmiw1uYua7CA81I",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Freddie Slater secured his first pole position in Formula 2 in dominant fashion on Friday around Yas Marina Circuit.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Formula%202/GettyImages-2308238091.webp",
+   "date": ""
+  },
+  {
+   "title": "AS IT HAPPENED: Second practice for the Abu Dhabi Grand Prix",
    "url": "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-abu-dhabi-2026.1L8ctJI3T6pt8aQeASSkZL",
    "source": "Formula 1",
    "category": "f1",
@@ -1340,7 +1380,7 @@
    "date": ""
   },
   {
-   "title": "Gasly honours Prost as he reaches his 200th Grand Prix start",
+   "title": "Gasly honours Prost as he prepares for 200th Grand Prix start",
    "url": "https://www.formula1.com/en/latest/article/its-been-a-wild-journey-gasly-honours-prost-as-he-reaches-his-200th-grand-prix-start.5lj6Vspjh9A6wtqxFmC10I",
    "source": "Formula 1",
    "category": "f1",
@@ -1387,46 +1427,6 @@
    "sub": "pad",
    "summary": "Just two points separate Haas and Audi heading into the Abu Dhabi season finale, with both teams determined to secure seventh in the constructors' standings.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar/2307385104.webp",
-   "date": ""
-  },
-  {
-   "title": "The state of play in F2 as title-deciding weekend awaits",
-   "url": "https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Find out all you need to know about the close battle between Alexander Dunne and Nikola Tsolov for the Formula 2 crown.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Formula%202/Dunne%20Tsolov%20Abu%20Dhabi.webp",
-   "date": ""
-  },
-  {
-   "title": "Inside the F1 drivers' end-of-season dinner",
-   "url": "https://www.formula1.com/en/latest/article/inside-the-f1-drivers-dinner-that-became-a-season-ending-tradition-from-lewis-hamiltons-idea-to-george-russell-being-pranked.2r4TH6PIj8CC7I1ykWY2Rk",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "From seating plans to who gets the bill, take a deep dive into why this annual tradition started and what the Formula 1 drivers discuss round the table.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/2026%20drivers%20dinner%20hamilton%20post.webp",
-   "date": ""
-  },
-  {
-   "title": "All the stories that got the Abu Dhabi paddock talking",
-   "url": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Formula 1 drivers and teams regrouped at the Yas Marina Circuit on Thursday ahead of this weekend’s Abu Dhabi Grand Prix – the 23rd and final stop on the 2026 calendar. As always, there was plenty to talk about...",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308042691.webp",
-   "date": ""
-  },
-  {
-   "title": "Russell ‘can’t wait for this year to be over’",
-   "url": "https://www.formula1.com/en/latest/article/russell-cant-wait-for-this-year-to-be-over-as-he-explains-mercedes-testing-plan-for-abu-dhabi.66aXUfLiaj4K8XzjA9uZlj",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Ahead of the 2026 season finale in Abu Dhabi, George Russell is keen to wrap the campaign up after a challenging year for the Mercedes driver.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308039607.webp",
    "date": ""
   }
  ]
