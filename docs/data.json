@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:34:43.471947+00:00",
+ "updated": "2026-12-04T01:58:08.483251+00:00",
  "categories": [
   {
    "id": "f1",
@@ -180,6 +180,116 @@
  ],
  "items": [
   {
+   "title": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'",
+   "url": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "At an eventful US Senate hearing today, Nvidia CEO Jensen Huang—back at the head of the company after a brief resignation—was grilled by US lawmakers over suspicions that Nvidia violated export control laws and that Huang's affair with Alice Huang (no relation) may have been orchestrated by Chinese intelligence. The most memorable exchange was initiated by Republican Senator John Kennedy, who deployed a barrage of his trademark folksy slams to insinuate that Huang has not been forthcoming about his awareness of the risk involved in the affair. Read the full exchange below. For a full recap of what went down, head to our archived liveblog in which we covered the hearing front-to-back .…",
+   "image": "https://cdn.mos.cms.futurecdn.net/jA5mTs85wTdzH2E3GLmgWh-2560-80.jpg",
+   "date": "2026-12-04T01:50:30+00:00"
+  },
+  {
+   "title": "Why small business software should start with what the owner knows",
+   "url": "https://e27.co/why-small-business-software-should-start-with-what-the-owner-knows-20261201/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Ask a business owner what happened to the money on Tuesday and you might get a precise answer. “We bought a van. I paid from the business account. The supplier invoice is in my email.” Put a blank journal entry in front of that same person and they have a different problem. They know the answer. Now they have to work out what question the software is asking. I’ve spent more than a decade in purchasing and business operations. If I’m trying to resolve a supplier query, I want to know what we ordered, what arrived and what we paid. I can ask a colleague those questions in that order. I think founders building software for small firms should give the person at the keyboard the same…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/d95eb92a-d3f2-4434-980f-64f0a173b941.png",
+   "date": "2026-12-04T01:30:15+00:00"
+  },
+  {
+   "title": "Our Best Daily Running Shoes: Tested and Rated, After Thousands of Miles Run",
+   "url": "https://marathonhandbook.com/best-daily-running-shoes-reviewed/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Our shoe editor picks all the best running shoes, across each category and for every type of runner, on the market right now The post Our Best Daily Running Shoes: Tested and Rated, After Thousands of Miles Run appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/best-daily-running-shoes-2026-featured-grid.jpg",
+   "date": "2026-12-04T01:17:51+00:00"
+  },
+  {
+   "title": "What The Devil Wears Prada’s cerulean speech teaches us about ASEAN finance",
+   "url": "https://e27.co/what-the-devil-wears-pradas-cerulean-speech-teaches-us-about-asean-finance-20261123/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "There is a moment in The Devil Wears Prada (the 2006 film, now 20 years old this year, with a long-anticipated sequel in production) where Miranda Priestly, the imperious editor-in-chief of Runway magazine, dismantles her assistant Andy’s belief that fashion is irrelevant to her life. Andy has just dismissed two nearly identical belts as “stuff.” Miranda’s response, delivered with the cool precision the film made iconic, traces the colour of Andy’s modest blue sweater back through years of designer collections, editorial decisions, manufacturer adoption, and finally a discount retailer’s clearance bin. The monologue is famous for what it reveals about fashion. It is more interesting for…",
+   "image": "https://e27.co/wp-content/uploads/2026/05/05f56f3c-d07b-421c-a862-6e3b3c385675.png",
+   "date": "2026-12-04T01:00:14+00:00"
+  },
+  {
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
+   "date": "2026-12-04T00:38:56+00:00"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+   "date": "2026-12-04T00:35:52+00:00"
+  },
+  {
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
+   "date": "2026-12-04T00:14:12+00:00"
+  },
+  {
+   "title": "Inference startup Baseten raises $3B at $30B valuation",
+   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+   "date": "2026-12-03T23:49:46+00:00"
+  },
+  {
+   "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Look, everyone knows Grand Theft Auto 6 is coming to PC at some point and the only question is when it will happen. I am banking on sooner rather than later, for *does the finger thing that means money* reasons. But until now, the existence of a PC port hadn't even been confirmed by Rockstar or Take-Two. What changed is that Cyberleek released an executable for the Xbox build , and then the race was on to recompile a playable version . On December 1, the gears on Take-Two's legal machine completed a turn and DMCA takedowns were sent to several of those projects on Github, as well as one remaking Street Trash 3: Dezombifier, the game you can play in GTA 6 on Jason's JoySystem console (via…",
+   "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
+   "date": "2026-12-03T23:18:34+00:00"
+  },
+  {
+   "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+   "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297774940.jpg?resize=1200,832",
+   "date": "2026-12-03T22:46:02+00:00"
+  },
+  {
+   "title": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
+   "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "One day after Dan Clancy announced that he's stepping down as CEO of Twitch , it's time to meet the new boss: Stephen Gillett, currently chairman of the board at Discord and also chairman and CEO of healthcare technology company Verily Health, will take over the top job at Twitch in January. In an introductory message , Gillett said he's been a gamer since the mid-1980s, beginning with King's Quest on his parents' IBM PC Jr and moving from there \"through pretty much every console, PC and mobile era.\" He eventually became a World of Warcraft guild master (and is now playing WoW: Forever), and also competed on Google's internal Overwatch esports team. Gillett said that he'll be stepping down…",
+   "image": "https://cdn.mos.cms.futurecdn.net/EFzhkPyLjvvYRPGhJn4MpZ-2560-80.jpg",
+   "date": "2026-12-03T22:38:07+00:00"
+  },
+  {
    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
    "source": "TechCrunch",
@@ -205,7 +315,7 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "As part of our Divinity development mini-documentary for the PC Gaming Show: Most Wanted, Larian head of design Nick Pechenin dished on some of what we can expect from the RPG's combat and character building. The upshot: The studio is leaning into the systemic interactions that really set it apart in the RPG space. Baldur's Gate 3 romance : Who to pursue Baldur's Gate 3 multiplayer : How co-op works Baldur's Gate 3 endings : For better or worse Baldur's Gate 3 multiclass builds : Coolest combos Best RPGs : The greatest you can play now",
+   "summary": "As part of our Divinity development mini-documentary for the PC Gaming Show: Most Wanted, Larian head of design Nick Pechenin dished on some of what we can expect from the RPG's combat and character building. The upshot: The studio is leaning into the systemic interactions that really set it apart in the RPG space. More Divinity details from the PC Gaming Show: Most Wanted 🪾 Divinity's choices make Baldur's Gate 3 'look like it was a linear game,' says Larian boss Swen Vincke 🌍 Larian says Divinity will go hard on 'world changes,' and it sounds to me like: What if you could see BG3's Shadow-Cursed Lands after you uncurse them 🦎 Divinity makes an intoxicating character creation promise : 'If…",
    "image": "https://cdn.mos.cms.futurecdn.net/q9vFKYV8Bi8rBajQEA7zWM-1920-80.png",
    "date": "2026-12-03T22:11:17+00:00"
   },
@@ -255,7 +365,7 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "As part of our Divinity development mini-documentary for the PC Gaming Show: Most Wanted, Larian boss Swen Vincke and writing director Adam Smith talked about how seriously they're taking worldbuilding. Vincke admitted that, \"in the past, the Divinity universe was fairly thin,\" with individual games more concerned about the events at hand than the sort of consistent continuity that wiki editors love. Here's Smith's words on the subject, including the new, lore-supervising storytelling team at Larian: Baldur's Gate 3 romance : Who to pursue Baldur's Gate 3 multiplayer : How co-op works Baldur's Gate 3 endings : For better or worse Baldur's Gate 3 multiclass builds : Coolest combos Best RPGs…",
+   "summary": "As part of our Divinity development mini-documentary for the PC Gaming Show: Most Wanted, Larian boss Swen Vincke and writing director Adam Smith talked about how seriously they're taking worldbuilding. Vincke admitted that, \"in the past, the Divinity universe was fairly thin,\" with individual games more concerned about the events at hand than the sort of consistent continuity that wiki editors love. Here's Smith's words on the subject, including the new, lore-supervising storytelling team at Larian: More Divinity details from the PC Gaming Show: Most Wanted 🪾 Divinity's choices make Baldur's Gate 3 'look like it was a linear game,' says Larian boss Swen Vincke 🌍 Larian says Divinity will…",
    "image": "https://cdn.mos.cms.futurecdn.net/yNe9regFxWJgvXny6acqkX-1920-80.png",
    "date": "2026-12-03T22:05:46+00:00"
   },
@@ -286,7 +396,7 @@
    "category": "pc",
    "sub": "",
    "summary": "Larian's talking a big game about Divinity , the humungo-RPG it's making now it's ( mostly ) finished patching Baldur's Gate 3. In a documentary at the PC Gaming Show: Most Wanted , studio big boss Swen Vincke said the leap between BG3 and Divinity is \"the same leap as you saw from Divinity: Original Sin 2 to Baldur's Gate 3\". That is, if you're not sure, a pretty goshdang dramatic leap. \"We've always tried to give you lots of systems to play with that interconnected with the narrative, that allowed you to express your identity and your freedom\", said Vincke, and that's more the case in Divinity than ever. Vincke touts improvements to pretty much every aspect of the game, but the stuff that…",
-   "image": "https://cdn.mos.cms.futurecdn.net/usEwBpwaqs4v74caHDFzMS-2446-80.jpg",
+   "image": "https://cdn.mos.cms.futurecdn.net/Kk4JM7qnmPouuoQN2V9cjd-1214-80.jpg",
    "date": "2026-12-03T22:01:49+00:00"
   },
   {
@@ -328,36 +438,6 @@
    "summary": "Have you ever wanted to run a gladiator school in ancient Rome? It's not something that had ever crossed my mind before I saw the trailer for Gladiatoria , a new management game unveiled at the PC Gaming Show: Most Wanted 2026—but now I’m about 30 seconds away from trying to make a toga out of my curtains. Published by strategy titans Hooded Horse, Gladiatoria will have you running your own Ludus (that's the official term for a gladiator school, apparently), starting out by hiring a motley crew of debtors and criminals and training them to become potential champions. Wishlist Gladiatoria on Steam Release date: 2027 Gladiatoria is a blood-soaked strategy game that challenges you to run the…",
    "image": "https://cdn.mos.cms.futurecdn.net/gRBCMrqvs2zow9Cszmc8Hd-1920-80.png",
    "date": "2026-12-03T21:55:23+00:00"
-  },
-  {
-   "title": "Roguelike shoot 'em up Maximum Thunderness looks like a playable Saturday morning cartoon, and it's out in January",
-   "url": "https://www.pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "There are a few subtle clues in the PC Gaming Show: Most Wanted's trailer for Maximum Thunderness that suggest it's inspired by Saturday morning cartoons. There's the way a chorus of men repeatedly ululate the game's title, as well as the fact that the whole video is basically a title sequence for a show that would have sold shedloads of toys in the mid-1980s. As a professional critic, you're trained to spot such minor details, so I just thought I'd point them out. But what exactly is Maximum Thunderness, apart from an excellent title? Well , it's a cooperative, side-scrolling shoot 'em up where you play a team of superheroes fighting an alien menace known as S.K.U.L.L. These dastardly…",
-   "image": "https://cdn.mos.cms.futurecdn.net/urHpjzzcRXMWZQqxoYSVif-1920-80.png",
-   "date": "2026-12-03T21:49:59+00:00"
-  },
-  {
-   "title": "The creator of Roadwarden is back with an 'open world text RPG': Roadless",
-   "url": "https://www.pcgamer.com/games/rpg/the-creator-of-roadwarden-is-back-with-an-open-world-text-rpg-roadless/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "In a time beyond living memory (2022), our Lauren Morton brought you word of a curious videogame : a text-based RPG, the playing of which felt to her like cracking open a damn fine fantasy novel, and that was more than deserving of a place among the classics of the genre that take up space on her actual, physical bookshelves. That was Roadwarden , and it was a banger. Now its creator is back and all out of roads to ward— Roadless just broke cover at the PC Gaming Show: Most Wanted 2026, and it's an \"open world text RPG\". Great. Perfect. Thank you; don't need to hear anymore. I will take the videogame now please. Wishlist Roadless on Steam Release date: 2028 There is a very specific kind of…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Fe6FfWT85LHpzEtgcfETWS-903-80.png",
-   "date": "2026-12-03T21:49:01+00:00"
-  },
-  {
-   "title": "This new PvE survival game is basically like Valheim if you were six inches tall, and you can try it for free now",
-   "url": "https://www.pcgamer.com/games/survival-crafting/this-new-pve-survival-game-is-basically-like-valheim-if-you-were-six-inches-tall-and-you-can-try-it-for-free-now/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "You know what really sucks? When you have to leave Earth to make a new home in a mythical realm, all because the god Odin keeps corrupting everything. We’ve all been there. You haven’t? Oh, well you might find it harder to relate to the critters in Trollheim: Gnomes , then. Shown off in new trailer at our PC Gaming Show: Most Wanted 2026, Trollheim is a survival game about making your way as a tiny gnome in the eponymous realm, which is full of other beings of Nordic mythology. These little guys are straight out of a fairytale—smaller than mushrooms with adorable wee caps on their heads. Which only serves to make the Dark Forest they now inhabit look even bigger and more foreboding.…",
-   "image": "https://cdn.mos.cms.futurecdn.net/6PYTWPD8F9pjsBTCi9GUxY-2560-80.png",
-   "date": "2026-12-03T21:47:51+00:00"
   },
   {
    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
@@ -430,26 +510,6 @@
    "date": "2026-12-03T17:40:44+00:00"
   },
   {
-   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715",
-   "date": "2026-12-03T17:36:34+00:00"
-  },
-  {
-   "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-   "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tori_18_Phone-16x9-Crop.png?resize=1200,675",
-   "date": "2026-12-03T17:25:40+00:00"
-  },
-  {
    "title": "‘Mayan: Chapter 1’ movie review: Dated treatment drags down an engaging narrative",
    "url": "https://www.thehindu.com/entertainment/movies/mayan-chapter-1-movie-review-dated-treatment-drags-down-an-engaging-narrative/article71773706.ece",
    "source": "The Hindu Cinema",
@@ -458,16 +518,6 @@
    "summary": "Mayan is aimed at cashing in on the revived interest for occult rituals and folkloric figures like Karuthachan, owing much to the popularity of novels such as Francis Itty Cora, Karuthachan and Korapappanu Sthuthiyayirikatte",
    "image": "https://th-i.thgim.com/public/news/national/kerala/f0qqia/article71773699.ece/alternates/LANDSCAPE_1200/mayan.jpg",
    "date": "2026-12-03T17:11:32+00:00"
-  },
-  {
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-   "date": "2026-12-03T16:40:08+00:00"
   },
   {
    "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
@@ -480,16 +530,6 @@
    "date": "2026-12-03T16:34:27+00:00"
   },
   {
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
-   "date": "2026-12-03T16:27:49+00:00"
-  },
-  {
    "title": "I can do better when racing Leclerc, says Hamilton",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -498,16 +538,6 @@
    "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
    "date": "2026-12-03T15:48:27+00:00"
-  },
-  {
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672",
-   "date": "2026-12-03T15:48:02+00:00"
   },
   {
    "title": "‘I won’t be a mouthpiece for the system’: Anurag Kashyap",
@@ -1120,26 +1150,6 @@
    "date": "2026-12-02T05:12:48+00:00"
   },
   {
-   "title": "APAC’s top retail AI list leans on India. Southeast Asia sent three",
-   "url": "https://e27.co/apacs-top-retail-ai-list-leans-on-india-southeast-asia-sent-three-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Picture the room. A commercial chief from Coles, a strategy head from Swire Coca-Cola, a sales director from Hindustan Unilever and a senior adviser from FairPrice, all listening to startup pitches. When the people who sign procurement cheques pick the winners, an awards list starts to look a lot like a vendor shortlist. That is the most useful way to read the list Kearney and Google Cloud published in Singapore on 2 December. The consulting firm and the cloud provider named 15 AI innovations to watch in Asia Pacific consumer goods and retail, chosen from more than 40 entries for their use of AI, measurable business impact and potential to scale. Also Read: How a 39-store retail chain in…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/Google_kearney_AI.jpeg",
-   "date": "2026-12-02T04:34:49+00:00"
-  },
-  {
-   "title": "Why location context matters for the next generation of AI applications",
-   "url": "https://e27.co/why-location-context-matters-for-the-next-generation-of-ai-applications-20261201/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "For years, using a digital map has largely meant doing one task at a time: searching for a place, requesting directions, or checking traffic conditions. Users have had to divide a broader goal into steps that match the app’s predefined functions. AI is changing that, and in doing so it is exposing a gap between understanding what someone wants and knowing what is actually possible in the physical world. Artificial intelligence (AI) makes it possible for users to describe what they want in their own words instead. For example, someone might ask: “Help me find a quiet café with outdoor seating near an EV charging station halfway along my route.” For a person, the intent is fairly easy to…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/ea8fe245-bc0b-486e-b032-7e0a8b68cfe0-1.png",
-   "date": "2026-12-02T04:00:04+00:00"
-  },
-  {
    "title": "Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both Tibias",
    "url": "https://marathonhandbook.com/sabastian-sawe-stress-fractures-both-tibias/",
    "source": "Marathon Handbook",
@@ -1148,16 +1158,6 @@
    "summary": "The marathon world record holder told reporters in Monaco he has no idea when he will race again, and for now his only training is on a stationary bike. The post Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both Tibias appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/3-13-75.jpg",
    "date": "2026-12-02T02:16:49+00:00"
-  },
-  {
-   "title": "Chile Arrests 14 French Runners Accused of Trespassing at the Atacama Giant",
-   "url": "https://marathonhandbook.com/french-runners-arrested-atacama-giant/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Their sponsor, the Paris retailer Shinzo, posted video of the group on the summit of Cerro Unita during The Speed Project's Atacama relay. A court in northern Chile takes up the case Wednesday. The post Chile Arrests 14 French Runners Accused of Trespassing at the Atacama Giant appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Chile-runners-1.jpg",
-   "date": "2026-12-02T02:03:05+00:00"
   },
   {
    "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
