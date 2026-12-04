@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:00:20.806345+00:00",
+ "updated": "2026-12-04T09:59:27.914068+00:00",
  "categories": [
   {
    "id": "f1",
@@ -140,12 +140,12 @@
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 66
+   "count": 65
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Marathon Handbook",
@@ -179,6 +179,126 @@
   }
  ],
  "items": [
+  {
+   "title": "Do Carbs Do More Than Fuel Your Muscles?",
+   "url": "https://marathonhandbook.com/do-carbs-do-more-than-fuel-your-muscles/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Most runners think of a gel as fuel for their muscles. A new hypothesis paper asks whether carbohydrates might also help preserve the signals that keep those muscles working effectively late in a race.1Laursen, P. B., Prins, P. J., Buga, A., Volek, J. S., & Noakes, T. D. (2027). Beyond the oxidation ceiling: A proposed ... Read more The post Do Carbs Do More Than Fuel Your Muscles? appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/RLRH-76.jpg",
+   "date": "2026-12-04T09:55:00+00:00"
+  },
+  {
+   "title": "Heat Acclimation Explained: How Many Sessions Do You Need?",
+   "url": "https://marathonhandbook.com/heat-acclimation-explained-how-many-sessions-do-you-need/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "When a race will be hot, the practical question is how to build heat exposure into your training: how many sessions, how long, and how hard? A large systematic review assembled 232 papers on exercise-based heat acclimation, with 211 contributing to its main analysis. The average protocol involved eight exposures lasting about 90 minutes each. ... Read more The post Heat Acclimation Explained: How Many Sessions Do You Need? appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/RLRH-78.jpg",
+   "date": "2026-12-04T09:55:00+00:00"
+  },
+  {
+   "title": "Are Super Shoes Changing Where Bone Injuries Occur?",
+   "url": "https://marathonhandbook.com/are-super-shoes-changing-where-bone-injuries-occur/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "As super shoes become a bigger part of training, an obvious question follows: could they also change where runners get injured? A new study describes an unusual pattern of bone stress injuries that deserves a closer look. Researchers reviewed three years of injury and training records from 98 male runners, ages 18–22, on one nationally ... Read more The post Are Super Shoes Changing Where Bone Injuries Occur? appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Screenshot-2026-12-03-at-6.00.55-PM.jpg",
+   "date": "2026-12-04T09:55:00+00:00"
+  },
+  {
+   "title": "Does Your Menstrual Cycle Predict How Fast You’ll Run?",
+   "url": "https://marathonhandbook.com/does-your-menstrual-cycle-predict-how-fast-youll-run/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "If you’ve ever adjusted a workout because of menstrual symptoms, you probably don’t need convincing that they can affect how a run feels. The harder question is whether the calendar predicts how fast you’ll actually run. A new study of 20 trained, naturally menstruating women compared two visits within one cycle: day two of menstruation ... Read more The post Does Your Menstrual Cycle Predict How Fast You’ll Run? appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/RLRH-75.jpg",
+   "date": "2026-12-04T09:55:00+00:00"
+  },
+  {
+   "title": "Are Runners’ Brains Wired Differently? What The Scans Reveal",
+   "url": "https://marathonhandbook.com/are-runners-brains-wired-differently-what-the-scans-reveal/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Running involves a lot of coordination: interpreting the terrain, sensing effort, and keeping thousands of steps organized. It’s reasonable to wonder whether years of endurance training are associated with differences in the brain systems doing that work. In a new brain-imaging study, researchers compared 62 male amateur endurance runners with 42 men who didn’t regularly ... Read more The post Are Runners’ Brains Wired Differently? What The Scans Reveal appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/RLRH-74.jpg",
+   "date": "2026-12-04T09:55:00+00:00"
+  },
+  {
+   "title": "How Much Fitness Is Left Late in an Ultra?",
+   "url": "https://marathonhandbook.com/how-much-fitness-is-left-late-in-an-ultra/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Your laboratory test might say you’re fit. The last third of an ultra asks how much of that fitness you can still use after hours of climbing, descending, eating, and managing fatigue. A new review of ultramarathon performance develops the idea of “ecological durability”: preserving physiological function under the interacting demands of an actual race. ... Read more The post How Much Fitness Is Left Late in an Ultra? appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/RLRH-77.jpg",
+   "date": "2026-12-04T09:55:00+00:00"
+  },
+  {
+   "title": "‘O Saathi Re’ series review: A haunting portrait of suffocated desire, a bruising tale of letting go",
+   "url": "https://www.thehindu.com/entertainment/movies/o-saathi-re-series-review-aditi-rao-hydari-arjun-rampal-imtiaz-ali-avinash-tiwary-netflix/article71776406.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Anchored by Aditi Rao Hydari’s enigmatic gaze, in ‘O Saathi Re’, Imtiaz Ali dismantles the mythic romance of Bollywood to make disquieting observations about modern relationships, class, and human ego",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/xo8y0m/article71776431.ece/alternates/LANDSCAPE_1200/Avinash%20Tiwary%20and%20Aditi%20Rao%20Hydari%20in%20%E2%80%98O%20Saathi%20Re%E2%80%99",
+   "date": "2026-12-04T09:45:18+00:00"
+  },
+  {
+   "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
+   "url": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "With its pomp and oval-stye overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in the club at 6am to usher people towards the exit. With everyone tired and weary from a packed season, a few barbs ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-04T09:40:16+00:00"
+  },
+  {
+   "title": "‘Eetha’ movie review: Shraddha Kapoor falters in overlong, tight-lipped biopic of Tamasha legend",
+   "url": "https://www.thehindu.com/entertainment/movies/eetha-shraddha-kapoor-vithabhai-narayangaonkar-laxmna-utekar-randeep-hooda/article71776268.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The Laxman Utekar directorial has a palatable Bollywood-meets-folk aesthetic that settles for a generic linearity, progressing with the agility of a Wikipedia page, while stopping in between for some song and dance",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/njvru2/article71776307.ece/alternates/LANDSCAPE_1200/Shraddha%20Kapoor%20in%20%E2%80%98Eetha%E2%80%99",
+   "date": "2026-12-04T09:06:48+00:00"
+  },
+  {
+   "title": "Ajith Kumar's docufilm 'Gladiators' to hit screens for Pongal next year",
+   "url": "https://www.dtnext.in/entertainment/cinema/ajith-kumars-docufilm-gladiators-to-hit-screens-for-pongal-next-year",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "CHENNAI: Director Vijay's eagerly awaited docufilm 'Gladiators', which will showcase actor Ajith Kumar's efforts on the racetracks, is to hit screens for Pongal next year, its makers announced on Friday. On Friday, the makers of the docu-film released a poster that confirmed the development. It may be recalled that the makers had announced the title of the docu-film in August this year. The docu-film, which has been produced by Ajith Kumar's wife Shalini Ajith Kumar under the banner of Golden Trophy Film Production LLP, has the tag line, \"In pursuit of Challenges.\" National Award winning music director G V Prakash has scored the music for this docu-series, which has been edited by one of…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-04%2Fz4q7imtq%2FCMS-Template-4.5.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-04T09:03:34+00:00"
+  },
+  {
+   "title": "Aditi Rao Hydari: I want to work in spaces where I am valued as an artiste",
+   "url": "https://www.thehindu.com/entertainment/movies/aditi-rao-hydari-o-saathi-re-imtiaz-ali-avinash-tiwary-netflix-arif-ali-love-stories/article71772621.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Aditi Rao Hydari, Avinash Tiwary and director Arif Ali discuss their upcoming series ‘O Saathi Re’, the ideas of love, building on-screen chemistry, and Aditi’s tryst with working in projects that give agency to women",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/u77480/article71772769.ece/alternates/LANDSCAPE_1200/Aditi%20Rao%20Hydari",
+   "date": "2026-12-04T08:58:49+00:00"
+  },
+  {
+   "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+   "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182",
+   "date": "2026-12-04T08:50:43+00:00"
+  },
   {
    "title": "How to get the Gallivanter Baller ST-D in GTA 6",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
@@ -358,6 +478,16 @@
    "summary": "Look, everyone knows Grand Theft Auto 6 is coming to PC at some point and the only question is when it will happen. I am banking on sooner rather than later, for *does the finger thing that means money* reasons. But until now, the existence of a PC port hadn't even been confirmed by Rockstar or Take-Two. What changed is that Cyberleek released an executable for the Xbox build , and then the race was on to recompile a playable version . On December 1, the gears on Take-Two's legal machine completed a turn and DMCA takedowns were sent to several of those projects on Github, as well as one remaking Street Trash 3: Dezombifier, the game you can play in GTA 6 on Jason's JoySystem console (via…",
    "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
    "date": "2026-12-03T23:18:34+00:00"
+  },
+  {
+   "title": "F1: Chequered Flag",
+   "url": "https://www.bbc.co.uk/sounds/play/p0prcxf2?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lewis Hamilton on his rivalry with Charles Leclerc and what comes next at Ferrari.",
+   "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0n5q1dv.jpg",
+   "date": "2026-12-03T22:51:00+00:00"
   },
   {
    "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
@@ -558,16 +688,6 @@
    "summary": "Pillowfort will be available to users aged 18 and above at launch.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/06/google-logo.jpg?resize=1200,800",
    "date": "2026-12-03T18:00:00+00:00"
-  },
-  {
-   "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-   "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2166753274.jpg?resize=1200,800",
-   "date": "2026-12-03T17:40:44+00:00"
   },
   {
    "title": "‘Mayan: Chapter 1’ movie review: Dated treatment drags down an engaging narrative",
@@ -990,46 +1110,6 @@
    "date": "2026-12-03T01:47:00+00:00"
   },
   {
-   "title": "Anthony Ellis’ Parents Describe His Collapse at the Philadelphia Marathon",
-   "url": "https://marathonhandbook.com/anthony-ellis-parents-philadelphia-marathon/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The 25-year-old was running his first marathon and had just stopped for water when he went down on the Benjamin Franklin Parkway, his mother said. His funeral is Friday in Aston. The post Anthony Ellis’ Parents Describe His Collapse at the Philadelphia Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Anthony-Ellis-1.jpg",
-   "date": "2026-12-03T00:06:23+00:00"
-  },
-  {
-   "title": "Nadia Battocletti and Thierry Ndikumwenayo Will Defend Their European Cross-Country Titles in Belgrade",
-   "url": "https://marathonhandbook.com/european-cross-country-championships-2026-entries/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Ndikumwenayo faces his own training partner, Rodrigue Kwizera, in his first championship for Spain, and three-time champion Karoline Bjerkeli Grøvdal returns in her first race since having a baby in May. The post Nadia Battocletti and Thierry Ndikumwenayo Will Defend Their European Cross-Country Titles in Belgrade appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Nadia-Battocletti.jpg",
-   "date": "2026-12-03T00:01:43+00:00"
-  },
-  {
-   "title": "Kenyan Athletes Need Three Surprise Doping Tests to Make the Beijing World Championships Team",
-   "url": "https://marathonhandbook.com/kenya-three-doping-tests-beijing-2027-world-championships/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The first test is due by March 26, 24 weeks before the championships open, and 162 of Kenya's likely team members are already in the Athletics Integrity Unit's testing pool. The post Kenyan Athletes Need Three Surprise Doping Tests to Make the Beijing World Championships Team appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Jepchirchir.jpg",
-   "date": "2026-12-03T00:00:41+00:00"
-  },
-  {
-   "title": "‘Blade Runner 2099’ series review: Stunning visuals and sound do the heavy lifting",
-   "url": "https://www.thehindu.com/entertainment/movies/blade-runner-2099-series-review-michelle-yeoh-hunter-schafer/article71770399.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Michelle Yeoh and Hunter Schafer strive to elevate this beautiful-looking but muddled spin-off to the heights it hints at",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/vamx2k/article71770814.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-03%20014148.png",
-   "date": "2026-12-02T20:14:33+00:00"
-  },
-  {
    "title": "Verstappen to make debut at Daytona 24-hour race",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1050,26 +1130,6 @@
    "date": "2026-12-02T17:00:03+00:00"
   },
   {
-   "title": "‘The Rings of Power’ Season 3 review: A spectacular genesis of The Doom of Men",
-   "url": "https://www.thehindu.com/entertainment/movies/the-rings-of-power-season-3-review-charlie-vickers-sauron-the-one-ring/article71770005.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "After two seasons of Sauronic overture, ‘The Rings of Power’ finally makes good on its promise of One Ring to rule them all, delivering a mythic spectacle even as Middle-earth buckles under the weight of its many subplots",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/e9bv4e/article71770189.ece/alternates/LANDSCAPE_1200/HX-xUs1aUAAGmSD.jpg",
-   "date": "2026-12-02T16:19:37+00:00"
-  },
-  {
-   "title": "Kabir Bedi on Michael Caine: ‘He had a gift of reaching to you at a human level’",
-   "url": "https://www.thehindu.com/entertainment/movies/kabir-bedi-on-michael-caine-he-had-a-gift-of-reaching-to-you-at-a-human-level/article71769882.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Veteran actor Kabir Bedi worked with Michael Caine in the 1979 action-adventure film, ‘Ashanti’. In a conversation, Bedi talks about his relationship with the legendary British actor",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/dk5xt2/article71769930.ece/alternates/LANDSCAPE_1200/Kabir%20Khan%20and%20Michael%20Caine",
-   "date": "2026-12-02T15:28:41+00:00"
-  },
-  {
    "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
    "url": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1078,16 +1138,6 @@
    "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027. The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Autosport asked him about a visit to Daytona ahead of that grand prix. Verstappen indicated that he was exploring the possibility of adding the ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg",
    "date": "2026-12-02T15:05:09+00:00"
-  },
-  {
-   "title": "Training for My First Marathon: 100-Mile Weeks, Fueling & Gut Training | For Better or For Worse",
-   "url": "https://marathonhandbook.com/training-for-my-first-marathon-100-mile-weeks-fueling-gut-training-for-better-or-for-worse/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Watch or listen to the latest episode of For Better Or For Worse below. More From For Better Or For Worse The post Training for My First Marathon: 100-Mile Weeks, Fueling & Gut Training | For Better or For Worse appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/training-for-my-first-marathon-100-mile-weeks-fueling-gut-training-for-better-or-for-worse-4A3RfJwHPnw.jpg",
-   "date": "2026-12-02T14:58:06+00:00"
   },
   {
    "title": "Ravi Mohan launches teaser of 13 starring GV Prakash ,GVM",
@@ -1120,16 +1170,6 @@
    "date": "2026-12-02T11:41:11+00:00"
   },
   {
-   "title": "ASICS Novablast 6 Review and Run Test: The Most Exciting Daily Trainer of 2026",
-   "url": "https://marathonhandbook.com/asics-novablast-6-review/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Clip1 / 10 Novablast 6 · our test pairMarathon Handbook Clip 1 testerAbout 100 milesVideo review · May 2026How we test SpecsTaken apartVerdictWhat changedvs Nimbusvs MegablastBuy or skipPrices See deal » This is the Novablast 6, the most exciting daily trainer of 2026 so far. The knock that remains on the Novablast is that while it’s fun and lightweight, and has a ... Read more The post ASICS Novablast 6 Review and Run Test: The Most Exciting Daily Trainer of 2026 appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/novablast-6-review-featured.jpg",
-   "date": "2026-12-02T10:50:34+00:00"
-  },
-  {
    "title": "‘Mayile’ from ‘Moonwalk’ showcases Prabhudeva and AR Rahman’s musical collaboration",
    "url": "https://www.dtnext.in/entertainment/cinema/mayile-from-moonwalk-showcases-prabhudeva-and-ar-rahmans-musical-collaboration",
    "source": "DT Next Cinema",
@@ -1138,26 +1178,6 @@
    "summary": "CHENNAI: The video song of ‘Mayile’, featuring Prabhudeva and AR Rahman, from the upcoming film ‘Moonwalk’ has been released in Tamil, Telugu and Hindi. Composed by AR Rahman, the song brings together the actor-dancer’s choreography and the music composer’s performance, making it one of the key musical highlights of the film. Prabhudeva reportedly rehearsed for nearly a month to perfect the choreography, while choreographer Sekhar Master spent 10 days in Chennai working with him and the dancers. Directed by Manoj Nirmala Sreedharan, the song is set in a futuristic world featuring buildings shaped like musical instruments. The team shot the sequence twice, first to plan and lock the frames,…",
    "image": "https://media.assettype.com/dt-next%2F2026-09-02%2F9qm9tib6%2F1-9.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-02T10:28:29+00:00"
-  },
-  {
-   "title": "Sai Abhyankkar’s ‘Pavazha Malli’ crosses 400 million views",
-   "url": "https://www.dtnext.in/entertainment/cinema/sai-abhyankkars-pavazha-malli-crosses-400-million-views",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Music composer Sai Abhyankkar’s independent single ‘Pavazha Malli’, featuring Kayadu Lohar, has crossed 400 million views on YouTube. Released by Think Music, the song is the first Tamil music video released in 2026 to reach the milestone. The song features vocals by Sai Abhyankkar and Shruti Haasan, while Kayadu Lohar appears in the music video. Directed by Tejo Bharathwaj, it has received a strong response for its music and visuals. Cinematographer Niketh Bommireddy was also part of the team. Sai Abhyankkar’s busy year in music Sai has had a busy year, composing music for films such as ‘Karuppu’, ‘Baththa’ and ‘O.M: Operation Mole’. He also continued his work in independent music…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-02%2F63ndmrlf%2F79460467-049d-4ddf-8a66-56620c3c100b.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-02T08:45:42+00:00"
-  },
-  {
-   "title": "Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both Tibias",
-   "url": "https://marathonhandbook.com/sabastian-sawe-stress-fractures-both-tibias/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The marathon world record holder told reporters in Monaco he has no idea when he will race again, and for now his only training is on a stationary bike. The post Marathon Goat Sabastian Sawe Is Out Indefinitely With Stress Fractures in Both Tibias appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/3-13-75.jpg",
-   "date": "2026-12-02T02:16:49+00:00"
   },
   {
    "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
@@ -1200,16 +1220,6 @@
    "date": "2026-12-01T07:35:39+00:00"
   },
   {
-   "title": "2026 Abu Dhabi F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. If you’d like to participate, just fill out the survey by clicking here or the button…",
-   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
-   "date": "2026-11-30T18:31:51+00:00"
-  },
-  {
    "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
    "url": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1238,16 +1248,6 @@
    "summary": "Harry Benjamin, Abbi Pulling and Andrew Benson analyse how the Qatar GP unfolded",
    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqk52m.png",
    "date": "2026-11-29T23:00:00+00:00"
-  },
-  {
-   "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
-   "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixth and seventh at the Lusail International Circuit, with the latter being asked to hold position in the closing stages, primarily to prevent another battle between the ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
-   "date": "2026-11-29T22:12:58+00:00"
   },
   {
    "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
@@ -1330,154 +1330,24 @@
    "date": "2026-11-26T09:30:22+00:00"
   },
   {
-   "title": "Williams exceeded F1 cost cap by £627,000",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cxj05mv79z0do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "LIVE COVERAGE: First practice in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/live-coverage-first-practice-in-abu-dhabi-2026.5vSbqBrqEfFGFkqVPEEjh6",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Live coverage of Friday's first practice session for the 2026 Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308056762.webp",
+   "date": ""
+  },
+  {
+   "title": "Why P7 matters to Haas and Audi",
+   "url": "https://www.formula1.com/en/latest/article/haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi.4bVAsSTGPW2LwuaxfDZ2M0",
+   "source": "Formula 1",
    "category": "f1",
    "sub": "pad",
-   "summary": "Williams \"unintentially\" broke Formula 1's cost cap during the 2025 season, governing body the FIA finds.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/73ee/live/00ebc900-e8f5-11f1-8808-1d4222955d7e.jpg",
-   "date": "2026-11-25T17:37:34+00:00"
-  },
-  {
-   "title": "2026 Qatar F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
-   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
-   "date": "2026-11-24T12:04:51+00:00"
-  },
-  {
-   "title": "2026 Las Vegas F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
-   "date": "2026-11-15T13:23:19+00:00"
-  },
-  {
-   "title": "2026 Interlagos F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
-   "date": "2026-11-04T19:26:53+00:00"
-  },
-  {
-   "title": "2026 Mexico F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
-   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
-   "date": "2026-10-27T11:51:15+00:00"
-  },
-  {
-   "title": "2026 Austin F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
-   "date": "2026-10-19T11:50:12+00:00"
-  },
-  {
-   "title": "2026 Singapore F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
-   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
-   "date": "2026-10-06T10:03:40+00:00"
-  },
-  {
-   "title": "2026 Malaysia F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
-   "date": "2026-09-28T08:51:29+00:00"
-  },
-  {
-   "title": "2026 Baku F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
-   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
-   "date": "2026-09-21T10:16:18+00:00"
-  },
-  {
-   "title": "2026 Madring F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
-   "date": "2026-09-09T09:21:15+00:00"
-  },
-  {
-   "title": "2026 Zandvoort F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
-   "date": "2026-08-17T11:04:53+00:00"
-  },
-  {
-   "title": "2026 Hungary F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
-   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
-   "date": "2026-07-21T12:25:23+00:00"
-  },
-  {
-   "title": "2026 Spa F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
-   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
-   "date": "2026-07-13T07:56:32+00:00"
-  },
-  {
-   "title": "2026 Austria F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
-   "date": "2026-06-22T08:59:57+00:00"
-  },
-  {
-   "title": "2026 Barcelona Driver Power Rankings",
-   "url": "https://f1guydan.substack.com/p/2026-barcelona-driver-power-rankings",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis & Subscribe To Alerts At : theScore Support : Donate! 👋 Goodbye Barcelona SPOILER ALERT - YOU SHOULD ALREADY KNOW THERE IS ONLY 1 OPTION FOR THE TOP SPOT Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Driver Power Rankings 30 years after Michael Schumacher got his first win for Ferrari in Barcelona, Hamilton followed in his footsteps at the very same circuit. Like that magical 1996 moment in Barcelona, this felt like the start of something truly special. In a race that tested tyre management, peak pace, and consistency, Hamilton was in a class of…",
-   "image": "https://substackcdn.com/image/fetch/$s_!GFbY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c8969d-a5a3-472a-8d38-957aae65ccaf_4096x2591.jpeg",
-   "date": "2026-06-16T10:19:05+00:00"
+   "summary": "Just two points separate Haas and Audi heading into the Abu Dhabi season finale, with both teams determined to secure seventh in the constructors' standings.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar/2307385104.webp",
+   "date": ""
   },
   {
    "title": "The state of play in F2 as title-deciding weekend awaits",
@@ -1496,7 +1366,7 @@
    "category": "f1",
    "sub": "pad",
    "summary": "From seating plans to who gets the bill, take a deep dive into why this annual tradition started and what the Formula 1 drivers discuss round the table.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/abu%20dhabi%20f1%20drivers%20dinner.webp",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/2026%20drivers%20dinner%20hamilton%20post.webp",
    "date": ""
   },
   {
@@ -1557,26 +1427,6 @@
    "sub": "pad",
    "summary": "Lando Norris will embark on his last race with the number 1 on his car for the time being in Abu Dhabi, but the McLaren driver feels positive about the level he has personally performed at in 2026.",
    "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308045678.webp",
-   "date": ""
-  },
-  {
-   "title": "'Hope we can be more in the fight' in Abu Dhabi – Verstappen",
-   "url": "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen is hopeful that he and Red Bull \"can be more in the fight\" for victory during the season finale at the Abu Dhabi Grand Prix this weekend.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308051753.webp",
-   "date": ""
-  },
-  {
-   "title": "Hamilton explains Ferrari stance on team orders after Qatar",
-   "url": "https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lewis Hamilton has reflected back on Ferrari's use of team orders for himself and Charles Leclerc last time out in Qatar – and whether he expects this to become a regular occurrence going forward.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308045689.webp",
    "date": ""
   }
  ]
