@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:59:27.914068+00:00",
+ "updated": "2026-12-04T13:06:16.898104+00:00",
  "categories": [
   {
    "id": "f1",
@@ -140,7 +140,7 @@
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 65
+   "count": 66
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -179,6 +179,186 @@
   }
  ],
  "items": [
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+   "date": "2026-12-04T13:00:00+00:00"
+  },
+  {
+   "title": "‘Maatrubhumi’ movie review: A leaner Salman Khan makes a fervent plea for peace",
+   "url": "https://www.thehindu.com/entertainment/movies/maatrubhumi-movie-review-a-leaner-salman-khan-makes-a-fervent-plea-for-peace/article71777118.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Director Apoorva Lakhia’s sobering look at the human cost of border conflict is weighed down by a thin plot, banner-like messaging, and the leading star’s stiff dialogue delivery.",
+   "image": "https://th-i.thgim.com/public/newsletter/first-day-first-show/8tqtci/article71777161.ece/alternates/LANDSCAPE_1200/Salman%20Khan%20in%20%E2%80%98Maatrubhumi%E2%80%99",
+   "date": "2026-12-04T12:53:54+00:00"
+  },
+  {
+   "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
+   "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "If you are unlucky enough to have downloaded the late October Windows update ( KB5127936 ) and also have Adobe Photoshop Elements 9, or \"older versions of Roxio, Corel, or Sonic disc-burning software\", there's a chance your PC is now refusing to turn on. Turns out it's not just you. Microsoft has confirmed that version 3.1.16 of the PxHlpa64.sys driver, which is installed with any of the above programs, is running into a problem, meaning \"affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen.\" If you don't yet have the latest Windows version and want to prevent this issue, you can find the driver by going to…",
+   "image": "https://cdn.mos.cms.futurecdn.net/zyVbUadgdCMF66LuN3cMge-1920-80.jpg",
+   "date": "2026-12-04T12:53:18+00:00"
+  },
+  {
+   "title": "‘Mayan: Chapter 1’ movie review: Dated treatment drags down an engaging narrative",
+   "url": "https://www.thehindu.com/entertainment/movies/mayan-chapter-1-movie-review-dated-treatment-drags-down-an-engaging-narrative/article71773706.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "‘Mayan: Chapter 1’, starring Jayasurya, is aimed at cashing in on the revived interest in occult rituals and folkloric figures like Karuthachan, owing much to the popularity of novels such as ‘Francis Itty Cora’, ‘Karuthachan’ and ‘Korapappanu Sthuthiyayirikatte’",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/m8fvus/article71773699.ece/alternates/LANDSCAPE_1200/mayan.jpeg",
+   "date": "2026-12-04T12:42:44+00:00"
+  },
+  {
+   "title": "Sree Vishnu-starrer 'Family Pack' shooting wrapped up",
+   "url": "https://www.dtnext.in/entertainment/cinema/sree-vishnu-starrer-family-pack-shooting-wrapped-up",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "HYDERABAD: The makers of director Ram Abbaraju's eagerly awaited Telugu comedy entertainer 'Family Pack', featuring actors Sree Vishnu and Sakkshi Mhadolkar in the lead, on Friday announced that shooting for the film had now been wrapped up. Taking to its social media timelines, well known production house Mythri Movie Makers wrote,\"Shoot wrapped, entertainment packed, Sankranthi loaded.#FamilyPack is all set to hit theatres this SANKRANTHI, JANUARY 14th, 2027! #FamilyPackTeaser. #FamilyPackOnJan14th #FamilyPackedSankranthi.\" Sree Vishnu too, for his part, shared a wrap up video put out by the makers and wrote, \"That's a wrap on #FamilyPack. See you all in theatres this Sankranthi, January…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-04%2Fwze3utlg%2F1-13.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-04T12:29:32+00:00"
+  },
+  {
+   "title": "One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster",
+   "url": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It finally happened. After all the hubbub, all the PR glitz and glamour, all the frenzied speculation and hushed conjecture, the biggest and coolest videogame event of the year—perhaps ever—is here. Thief: The Dark Project Remastered is out, and our Ted (licensed Thief expert) thinks it's ace, scoring it 92% in his Thief Remastered review . And whaddaya know? It comes with a delightful bonus: popular Thief megamod The Black Parade is right there in the Steam Workshop for the game's remaster, and it's had an update too. Arkane Lyon designer and Black Parade project lead Romain Barrilliot announced on Bluesky that \"As one last treat, we've updated The Black Parade to 1.1 with fixes to a few…",
+   "image": "https://cdn.mos.cms.futurecdn.net/JhduTjq5c4BdXhQFz9BFfZ-1920-80.jpg",
+   "date": "2026-12-04T12:19:34+00:00"
+  },
+  {
+   "title": "All Genshin Impact 7.3 livestream codes",
+   "url": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Genshin Impact 7.3 livestream codes are here, commemorating the fourth version since the Traveler arrived in the snowy climes of Snezhnaya. As usual with these special programs, there are three codes to claim, giving you a little booster of Primogems to help when wishing for the new update's characters. This time we're apparently getting Anastasya, the Cryo Archon and Tsaritsa of Snezhnaya, and I'm sure (as is usually the case for Archons), it'll be a popular banner to pull. Oh and we're also getting Danica, though nothing is confirmed on the rerun front. As usual, I'll add the codes as they drop during the stream—redeem them asap if you want them, since livestream codes generally…",
+   "image": "https://cdn.mos.cms.futurecdn.net/zg86g4hA873Px3DW5bbW46-1387-80.jpg",
+   "date": "2026-12-04T12:08:02+00:00"
+  },
+  {
+   "title": "'FWICE was not created to fight Pakistan': Hansal Mehta on FWICE's demand of banning Pakistani content",
+   "url": "https://www.dtnext.in/news/national/fwice-was-not-created-to-fight-pakistan-hansal-mehta-on-fwices-demand-of-banning-pakistani-content",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "NEW DELHI: Filmmaker Hansal Mehta has criticised the Federation of Western Cine Employees (FWICE) for focusing on banning Pakistan-origin content across Netflix and YouTube instead of addressing core issues like the poor working conditions faced by film and television crew members in India. In an Instagram post on Thursday, Mehta said FWICE, which has written letters to the government demanding a ban on Pakistani content, was straying from its core mandate as a labour union, accompanied by an eight-slide post underscoring the challenges faced by Indian crew members on sets. \"FWICE. Federation of Western India Cine Employees. Read the last word again. Employees,\" he began his post. \"Not the…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-04%2Fvzhxx4z6%2FCMS-Template-4.10.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-04T11:59:55+00:00"
+  },
+  {
+   "title": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
+   "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Some encryption standards may be on their way out due to the threat of AI and quantum computing. Now, there are already new standards of encryption to replace them, known as Post-Quantum Cryptography (PQC), and those should be implemented post-haste according to new guidance from the Cybersecurity and Infrastructure Security Agency (CISA) and the NSA . You might've seen more dramatic language being used to describe this announcement. In classic Big Tech style, one CEO had to be the main character for the day and decided to vaguepost weird inflammatory statements on X before everyone had all the details. Really helpful. Thanks, Matt. The Cyber Defense Agency states that the recent advances…",
+   "image": "https://cdn.mos.cms.futurecdn.net/8NaUUUYSKGJEUWdEkRLAoD-1920-80.jpg",
+   "date": "2026-12-04T11:26:44+00:00"
+  },
+  {
+   "title": "‘Srimathi’ movie review: Nivetha Thomas sparkles in an effective adaptation",
+   "url": "https://www.thehindu.com/entertainment/movies/srimathi-movie-review-nivetha-thomas-sparkles-in-an-effective-adaptation/article71776027.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Retaining the urgency of its Malayalam original, ‘The Great Indian Kitchen’, director Vishvak Khanderao’s Telugu adaptation, now streaming on Zee5, benefits from the cultural specificity the film brings to a new audience",
+   "image": "https://th-i.thgim.com/public/incoming/dzlcll/article71776078.ece/alternates/LANDSCAPE_1200/srimathi.jpg",
+   "date": "2026-12-04T11:05:38+00:00"
+  },
+  {
+   "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
+   "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "I cannot believe that Resident Evil Requiem came out 10 whole months ago. It seems like only yesterday that I was fighting mortar zombies and gazing into Leon's aged, tired eyes. Time sure does fly. Yet after all these months, we've heard practically nothing about Requiem's DLC. We first found out that \"extra story content\" for Requiem was in the works all the way back in March. Director Koshi Nakanishi revealed to us that the DLC will \"delve deeper into the world of Requiem\"—pretty standard stuff. He also explained that it would take the team some time to get sorted, \"so we ask for your patience\". And patience we have had because since then there hasn't been any more news on the subject,…",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg",
+   "date": "2026-12-04T11:05:20+00:00"
+  },
+  {
+   "title": "Independent feature ‘Kochu Lokavum Kunju Manushyarum’ pans in on the many shades of grief",
+   "url": "https://www.thehindu.com/entertainment/movies/independent-feature-kochu-lokavum-kunju-manushyarum-pans-in-on-the-many-shades-of-grief/article71768968.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Director Ritwik Baiju attempts to explore the idea of grief and how a family holds it",
+   "image": "https://th-i.thgim.com/public/incoming/y8c3lu/article71768985.ece/alternates/LANDSCAPE_1200/03.jpg.jpeg",
+   "date": "2026-12-04T11:01:05+00:00"
+  },
+  {
+   "title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
+   "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Dispatch was one of my favorite games of 2025—a well-written, funny, charming little Telltale-like with a genuinely engaging management game tucked in there for interludes. It was also just a really damn good superhero story to boot, with Mecha Man finding a way into my heart as one of my favorite capes of any medium. Which is why I'm glad, and a little nervous, to see it getting a sequel, as announced on the AdHoc-Studio YouTube channel . The actual video teaser doesn't give us all too much, but an announcement to the AdHoc Discord does provide a bit more in the way of information: \"Here’s what we can share today,\" it reads, \"the story of Dispatch continues in Season 2, your choices from…",
+   "image": "https://cdn.mos.cms.futurecdn.net/65bx2jmZHJ6ibaxNKfwxFX-1920-80.png",
+   "date": "2026-12-04T10:58:49+00:00"
+  },
+  {
+   "title": "‘Vrushakarma’ movie review: Naga Chaitanya’s supernatural thriller is engaging despite weak VFX",
+   "url": "https://www.thehindu.com/entertainment/movies/vrushakarma-movie-review-naga-chaitanyas-supernatural-thriller-is-engaging-despite-weak-vfx/article71776526.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Director Karthik Varma Dandu’s Telugu film, led by Naga Chaitanya, Sparsh Srivastava, and child actor Kiara Khanna, scores on several fronts, but the final act’s visual effects fall short of its ambition",
+   "image": "https://th-i.thgim.com/public/incoming/gb3a6c/article71776530.ece/alternates/LANDSCAPE_1200/TRAILER%20AN%20PLAIN.jpg.jpeg",
+   "date": "2026-12-04T10:56:59+00:00"
+  },
+  {
+   "title": "Verstappen heads Ferraris in Abu Dhabi practice",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Red Bull's Max Verstappen sets the pace in first practice at the Abu Dhabi Grand Prix despite not running on the fastest tyres.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ee92/live/85037840-efcc-11f1-99b6-a35a62fa4264.jpg",
+   "date": "2026-12-04T10:45:30+00:00"
+  },
+  {
+   "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
+   "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen once again voiced his dissatisfaction over the team radio, but was still two and a half tenths faster than Charles Leclerc in Formula 1’s Abu Dhabi Grand Prix opening practice. A week after tackling the succession of high-speed corners at the Lusail International Circuit, the drivers faced a different challenge in Abu Dhabi on a more balanced circuit. The opening practice ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-04T10:38:24+00:00"
+  },
+  {
+   "title": "‘Panchayat’ Season 5 review: A saccharine farewell to Phulera’s sacheev",
+   "url": "https://www.thehindu.com/entertainment/movies/panchayat-season-5-review-jitendra-kumar-prime-video-neena-gupta-tvf/article71776635.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Where the comfort of ‘Panchayat’ was earlier tied to its ability to confront the mundane, it now finds itself chasing melodrama, and sidelining much of its ensemble cast.",
+   "image": "https://th-i.thgim.com/public/newsletter/first-day-first-show/eudd0o/article71776656.ece/alternates/LANDSCAPE_1200/cvr%20-%202026-12-04T155932.221.jpg",
+   "date": "2026-12-04T10:33:04+00:00"
+  },
+  {
+   "title": "‘Alias Rukmini’ movie review: Nithiin, Aafiya Sayed shine in a brave relationship drama",
+   "url": "https://www.thehindu.com/entertainment/movies/alias-rukmini-movie-review-nithiin-aafiya-sayeds-performances-power-a-brave-relationship-drama/article71776350.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Director Muralikanth Devasoth’s Telugu relationship drama may be uneven, but it tackles taboo subjects and sparks conversations that mainstream cinema often shies away from",
+   "image": "https://th-i.thgim.com/public/incoming/8pzsgd/article71776540.ece/alternates/LANDSCAPE_1200/alias%20rukmini%203%20new.jpg",
+   "date": "2026-12-04T09:59:57+00:00"
+  },
   {
    "title": "Do Carbs Do More Than Fuel Your Muscles?",
    "url": "https://marathonhandbook.com/do-carbs-do-more-than-fuel-your-muscles/",
@@ -255,7 +435,7 @@
    "source": "Autosport",
    "category": "f1",
    "sub": "pad",
-   "summary": "With its pomp and oval-stye overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in the club at 6am to usher people towards the exit. With everyone tired and weary from a packed season, a few barbs ... Keep reading",
+   "summary": "With its pomp and oval-style overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in the club at 6am to usher people towards the exit. With everyone tired and weary from a packed season, a few barbs ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
    "date": "2026-12-04T09:40:16+00:00"
   },
@@ -358,6 +538,16 @@
    "summary": "Another GTA 6 car request from Randy sends you to the northern edge of Belville in search of the Ascot Paragon. If you've already completed Lucia's side mission with Andy, then you're familiar with Chateau Cellerica. If not, just be aware they've got money, and it shows. The chateau grounds are massive, well staffed, and protected by stone walls and fences. You'll find the Ascot Paragon parked in an unattached garage next to the main Cellerica mansion —just look for the giant house in the north-central grounds. It only spawns here after a conversation with Randy marks it on your map, and he'll reward you with $16,555 upon its safe delivery, with a $5,000 bonus if the Paragon is in pristine…",
    "image": "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-2000-80.jpg",
    "date": "2026-12-04T04:09:36+00:00"
+  },
+  {
+   "title": "Rahi Masoom Reza at 100: the pen that refused to yield",
+   "url": "https://www.thehindu.com/entertainment/rahi-masoom-reza-at-100-the-pen-that-refused-to-yield/article71773111.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "In his centenary year, Rahi’s voice endures as a fearless reminder that our truest home is built not from the walls of sect or script, but from the tenderness of human kinship; he challenged communalism, caste hierarchies, and linguistic divides through his novels, films, and essays",
+   "image": "https://th-i.thgim.com/public/news/national/lllu2w/article71774469.ece/alternates/LANDSCAPE_1200/MV5BMGM3NDQyMzUtOThlNS00NDU4LWJiYTEtNWE4YTVlMmY1ZjM2XkEyXkFqcGc._V1_.jpg",
+   "date": "2026-12-04T04:08:45+00:00"
   },
   {
    "title": "No key was broken. So why did post-quantum warnings send Bitcoin down 10.71%?",
@@ -560,66 +750,6 @@
    "date": "2026-12-03T22:10:01+00:00"
   },
   {
-   "title": "Divinity's story 'touches on a lot of dark fantasy' and will take 'big influence' from folk horror films like The Wicker Man and Witchfinder General",
-   "url": "https://www.pcgamer.com/games/rpg/divinitys-story-touches-on-a-lot-of-dark-fantasy-and-will-take-big-influence-from-folk-horror-films-like-the-wicker-man-and-witchfinder-general/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "We've just got a new look during tonight's PC Gaming Show: Most Wanted at Larian's next project, Divinity . Labelled as the studio's \"biggest, most ambitious PRG yet\", Larian is set to bring the traditionally high fantasy series a bit of grotesque horror. We got a good look at some of the yuckier details back when Divinity was first teased during The Game Awards last year, where we saw plenty of body horror like meat obelisks and Burning Man gone wrong. The latter of which I saw and went, \"Huh, that sure does look like a scene out of The Wicker Man\". Well, you'd never guess it, but I was right. (Image credit: Larian) During the short documentary aired during the PC Gaming Show , Larian's…",
-   "image": "https://cdn.mos.cms.futurecdn.net/2TDfpYxWuFzoyEevKuGEKX-2560-80.png",
-   "date": "2026-12-03T22:08:44+00:00"
-  },
-  {
-   "title": "Larian's making big improvements to Divinity's mocap, lighting and crowd tech: 'It's night and day from what we had on Baldur's Gate'",
-   "url": "https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Fresh off making Baldur's Gate 3—the highest-scoring game in 16 years here at PCG—the mad lads, ladettes, and lxds of Larian say they're going even bigger with Divinity , the studio's upcoming return to the RPG fantasy world that first kicked off with Divine Divinity back in 2002. In a documentary aired during the PC Gaming Show: Most Wanted , Larian head honcho Swen Vincke said it was making all sorts of tech improvements when it comes to Divinity, particularly to performance capture. \"One of the big things we wanted to do, also, is to bring in-house everything that was related to motion capture, performance capture: the voice recordings, voice direction\" and so on. Writing director Adam…",
-   "image": "https://cdn.mos.cms.futurecdn.net/kSFZgd3KhburHc9srqoxrf-1920-80.png",
-   "date": "2026-12-03T22:07:08+00:00"
-  },
-  {
-   "title": "Larian is pulling out all the stops to finally wrangle Divinity's worldbuilding 'because lore is in service of stories'",
-   "url": "https://www.pcgamer.com/games/rpg/larian-is-pulling-out-all-the-stops-to-finally-wrangle-divinitys-worldbuilding-because-lore-is-in-service-of-stories/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "As part of our Divinity development mini-documentary for the PC Gaming Show: Most Wanted, Larian boss Swen Vincke and writing director Adam Smith talked about how seriously they're taking worldbuilding. Vincke admitted that, \"in the past, the Divinity universe was fairly thin,\" with individual games more concerned about the events at hand than the sort of consistent continuity that wiki editors love. Here's Smith's words on the subject, including the new, lore-supervising storytelling team at Larian: More Divinity details from the PC Gaming Show: Most Wanted 🪾 Divinity's choices make Baldur's Gate 3 'look like it was a linear game,' says Larian boss Swen Vincke 🌍 Larian says Divinity will…",
-   "image": "https://cdn.mos.cms.futurecdn.net/yNe9regFxWJgvXny6acqkX-1920-80.png",
-   "date": "2026-12-03T22:05:46+00:00"
-  },
-  {
-   "title": "Divinity has more lines of dialogue than Baldur's Gate 3 and will let you customise your lizard character's genitals, so it's no surprise it's topped the PC Gaming Show: Most Wanted list for 2026",
-   "url": "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "It's the end of the PC Gaming Show: Most Wanted 2026, and The Council's most anticipated game is, of course, Divinity. Baldur's Gate 3 is PC Gamer's top PC game , so it's no surprise that Larian's upcoming RPG is the videogame everyone is looking forward to. Prepare to get even more hyped, because we have a ten-minute behind-the-scenes look to show you. The Council sent a clandestine team to Ghent, Belgium, and Guildford, here in England, to get the rundown on everything going on with Divinity—a game we haven't heard much about since its Game Awards reveal. We spoke to Larian founder and game director, Swen Vincke, writing director Adam Smith, lead cinematic artist Ellen Grant, art director…",
-   "image": "https://cdn.mos.cms.futurecdn.net/vLxWu72wz3kyBxV5poEgKd-1442-80.jpg",
-   "date": "2026-12-03T22:05:25+00:00"
-  },
-  {
-   "title": "Larian says Divinity will go hard on 'world changes', and it sounds to me like: What if you could see BG3's Shadow-Cursed Lands after you uncurse them",
-   "url": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "We got a hearty helping of Divinity at the PC Gaming Show: Most Wanted—our intrepid adventurers journeyed to Larian's Ghent studio to put the screws to (have a polite conversation with) Swen Vincke and co about just what we can expect from the studio's first post-Baldur's-Gate-3 game, our number one most wanted game right now. What we can expect is a hell of a lot, the way Larian is talking about this thing. In the documentary aired at PCGSMW, Larian boss Swen Vincke promised some \"very big world changes\" that would take place over the course of Divinity when it's finally in our hands. \"Actually, the entire world changes as a result of things the player is going to do\", said Vincke. Will…",
-   "image": "https://cdn.mos.cms.futurecdn.net/VRii3KGakd2sv2GzPvP884-1920-80.jpg",
-   "date": "2026-12-03T22:04:04+00:00"
-  },
-  {
-   "title": "Divinity's choices make Baldur's Gate 3 'look like it was a linear game', says Larian boss Swen Vincke",
-   "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Larian's talking a big game about Divinity , the humungo-RPG it's making now it's ( mostly ) finished patching Baldur's Gate 3. In a documentary at the PC Gaming Show: Most Wanted , studio big boss Swen Vincke said the leap between BG3 and Divinity is \"the same leap as you saw from Divinity: Original Sin 2 to Baldur's Gate 3\". That is, if you're not sure, a pretty goshdang dramatic leap. \"We've always tried to give you lots of systems to play with that interconnected with the narrative, that allowed you to express your identity and your freedom\", said Vincke, and that's more the case in Divinity than ever. Vincke touts improvements to pretty much every aspect of the game, but the stuff that…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Kk4JM7qnmPouuoQN2V9cjd-1214-80.jpg",
-   "date": "2026-12-03T22:01:49+00:00"
-  },
-  {
    "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
    "source": "TechCrunch",
@@ -678,26 +808,6 @@
    "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/10/tesla-cybercab-getty.jpg?resize=1200,834",
    "date": "2026-12-03T19:02:41+00:00"
-  },
-  {
-   "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-   "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Pillowfort will be available to users aged 18 and above at launch.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/google-logo.jpg?resize=1200,800",
-   "date": "2026-12-03T18:00:00+00:00"
-  },
-  {
-   "title": "‘Mayan: Chapter 1’ movie review: Dated treatment drags down an engaging narrative",
-   "url": "https://www.thehindu.com/entertainment/movies/mayan-chapter-1-movie-review-dated-treatment-drags-down-an-engaging-narrative/article71773706.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Mayan is aimed at cashing in on the revived interest for occult rituals and folkloric figures like Karuthachan, owing much to the popularity of novels such as Francis Itty Cora, Karuthachan and Korapappanu Sthuthiyayirikatte",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/f0qqia/article71773699.ece/alternates/LANDSCAPE_1200/mayan.jpg",
-   "date": "2026-12-03T17:11:32+00:00"
   },
   {
    "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
@@ -860,16 +970,6 @@
    "date": "2026-12-03T10:15:18+00:00"
   },
   {
-   "title": "‘You Can See Everything’: The blue-eyed romance of Nathan Fielder and Elizabeth Holmes",
-   "url": "https://www.thehindu.com/entertainment/movies/you-can-see-everything-nathan-fielder-elizabeth-holmes-lance-oppenheim-a24-theranos-documentary/article71772446.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Nathan Fielder’s attempt to chronicle Elizabeth Holmes becomes an unlikely love story, one that reveals as much about the filmmaker’s gaze as it does about his subject",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/ta9wuq/article71772482.ece/alternates/LANDSCAPE_1200/you%20can%20see%20everything.png",
-   "date": "2026-12-03T10:14:19+00:00"
-  },
-  {
    "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
    "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -880,26 +980,6 @@
    "date": "2026-12-03T10:06:58+00:00"
   },
   {
-   "title": "‘The Take’ trailer: Robert Pattinson and Denzel Washington headline Netflix’s new heist thriller",
-   "url": "https://www.thehindu.com/entertainment/movies/the-take-trailer-robert-pattinson-and-denzel-washington-headline-netflixs-new-heist-thriller/article71768889.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Directed by Fernando Meirelles and written by Simon Kinberg, the film also stars Daisy Edgar-Jones, Danai Gurira, Sean Harris, Moisés Arias, and Justin Kirk",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/uw9n3g/article71768898.ece/alternates/LANDSCAPE_1200/Robert%20Pattinson%20in%20the%20trailer%20of%20%E2%80%98The%20Take%E2%80%99",
-   "date": "2026-12-03T09:53:02+00:00"
-  },
-  {
-   "title": "Supreme Court refuses to entertain plea alleging ‘Ramayana’ film distorts Valmiki’s epic",
-   "url": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
-   "image": "https://th-i.thgim.com/public/incoming/gufldp/article71750843.ece/alternates/LANDSCAPE_1200/Film_Ramayana_56921.jpg",
-   "date": "2026-12-03T09:42:14+00:00"
-  },
-  {
    "title": "Malaysia’s 5.2 per cent growth forecast runs on servers it may not be allowed to ship",
    "url": "https://e27.co/malaysias-5-2-per-cent-growth-forecast-runs-on-servers-it-may-not-be-allowed-to-ship-20261203/",
    "source": "e27",
@@ -908,16 +988,6 @@
    "summary": "Malaysia’s economy has rarely looked better on a spreadsheet. Oxford Economics has raised its 2027 growth forecast to 5.2 per cent from 5 per cent. It now expects the AI-driven export cycle to last longer than it first thought and Johor’s data centre sites to keep spending as they move from pouring concrete to installing servers. The catch sits half a world away. Since November 19, every shipment of advanced AI chips into Malaysia has needed a US licence. A 90-day transition period softens the blow, but it ends in mid-February 2027. The consultancy’s upbeat number rests on one assumption: that the disruption is temporary. Also Read: Johor’s data-centre future is being decided in Ohio and…",
    "image": "https://e27.co/wp-content/uploads/2026/12/Malaysia_AI.jpeg",
    "date": "2026-12-03T09:22:17+00:00"
-  },
-  {
-   "title": "‘To Die a Frenchman’: How Pankaj Rishi Kumar’s documentary explores Puducherry’s postcolonial legacy",
-   "url": "https://www.thehindu.com/entertainment/movies/to-die-a-frenchman-how-pankaj-rishi-kumars-documentary-explores-puducherrys-postcolonial-legacy/article71772002.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Director Pankaj Rishi Kumar’s new film, ‘To Die A Frenchman’, which had its world premiere at the International Film Festival Rotterdam (IFFR), explores the fractured identities and loyalties of Puducherry’s inhabitants and the insidiousness of red-tapism",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/99xd5i/article71772152.ece/alternates/LANDSCAPE_1200/Pankaj%20Kumar%20and%20a%20still%20from%20%E2%80%98To%20Die%20a%20Frenchman%E2%80%99",
-   "date": "2026-12-03T09:15:15+00:00"
   },
   {
    "title": "Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100-million-device milestone",
@@ -960,16 +1030,6 @@
    "date": "2026-12-03T07:15:08+00:00"
   },
   {
-   "title": "Malayalam film ‘Band of Brothers’ by IT professional Bijoy PI is a family drama set against gun trade",
-   "url": "https://www.thehindu.com/entertainment/movies/bijoy-pi-film-band-of-brothers-gun-trade-kerala/article71770253.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Bijoy PI, who works with an MNC in Technopark, has taken inspiration from certain real-life incidents to arrive at the fictional narrative in Band of Brothers, which releases in theatres on December 11",
-   "image": "https://th-i.thgim.com/public/incoming/rfpb85/article71771879.ece/alternates/LANDSCAPE_1200/03tvm%20band4.jpg",
-   "date": "2026-12-03T06:50:50+00:00"
-  },
-  {
    "title": "F1 quiz: How well do you remember the 2026 season?",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c5rmg7dxklmjo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -980,16 +1040,6 @@
    "date": "2026-12-03T06:42:14+00:00"
   },
   {
-   "title": "‘The One Piece’ trailer: Netflix sets February 2027 premiere for anime remake of Eiichiro Oda’s manga",
-   "url": "https://www.thehindu.com/entertainment/movies/the-one-piece-trailer-netflix-sets-february-2027-premiere-for-anime-remake-of-eiichiro-odas-manga/article71772106.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Netflix is taking audiences back to the beginning of the ‘One Piece’ adventure with a fresh anime adaptation, revisiting Monkey D. Luffy’s origins and the formation of the Straw Hat Pirates",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/5rgqox/article71772100.ece/alternates/LANDSCAPE_1200/the-one-piece-full-english-cast-netflix.jpg",
-   "date": "2026-12-03T06:07:16+00:00"
-  },
-  {
    "title": "Ranjith Sajeev, Aishwarya Raj, Amala Paul-starrer Half's teaser unveiled",
    "url": "https://www.dtnext.in/entertainment/cinema/ranjith-sajeev-aishwarya-raj-amala-paul-starrer-halfs-teaser-unveiled",
    "source": "DT Next Cinema",
@@ -998,16 +1048,6 @@
    "summary": "CHENNAI: The makers of director Samjad's eagerly awaited big scale vampire action thriller in Malayalam, 'Half', featuring actors Ranjith Sajeev and Aishwarya Raj in the lead, have now released an intense teaser to the film, much to the delight of fans and film buffs. The teaser features striking visuals, raw action sequences and a gripping background score. The teaser, which was launched on the official YouTube channel of Fragrant Nature Film Creations, is far from being conventional in nature. It seems to be a visual invitation to a distinctly different cinematic experience. Rich visuals, intense action and hints of a larger conflict to come set the film's distinctive style of filmmaking…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-03%2Fro3hxjpe%2F1-8.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-03T06:00:18+00:00"
-  },
-  {
-   "title": "Girish Kasaravalli interview: On 50 years in cinema and what makes his films timeless",
-   "url": "https://www.thehindu.com/entertainment/movies/girish-kasaravalli-birthday-kasaravalli-ghatashraddha-kasaravalli-film-festival-kannada-cinema-kannada-film-industry-dweepa/article71770465.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Acclaimed Kannada filmmaker Girish Kasaravalli, who turns 75, looks back on five decades of cinema, the enduring relevance of his films and the challenges faced by the Kannada film industry",
-   "image": "https://th-i.thgim.com/public/newsletter/61od16/article71770689.ece/alternates/LANDSCAPE_1200/Girish%20Kasaravalli.jpeg",
-   "date": "2026-12-03T05:57:16+00:00"
   },
   {
    "title": "11 million reached, under 1 million trained: Inside AI Ready ASEAN’s numbers",
@@ -1160,26 +1200,6 @@
    "date": "2026-12-02T13:02:01+00:00"
   },
   {
-   "title": "Michael Caine, Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
-   "url": "https://www.dtnext.in/entertainment/cinema/michael-caine-oscar-winning-actor-whose-career-spanned-nearly-8-decades-has-died-at-93",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "LONDON : Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in “Alfie,” “Educating Rita” and dozens of other films, has died at 93. Caine died at his London home, his family said in a statement. “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished, at home, surrounded by his family -- his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much,” the statement said. Caine sustained a long career by sometimes appearing in three or four movies a year, so many that comedian Dennis Miller once joked that he was sure he saw him in someone's…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-02%2Fa036kp1y%2F1-7.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-02T11:41:11+00:00"
-  },
-  {
-   "title": "‘Mayile’ from ‘Moonwalk’ showcases Prabhudeva and AR Rahman’s musical collaboration",
-   "url": "https://www.dtnext.in/entertainment/cinema/mayile-from-moonwalk-showcases-prabhudeva-and-ar-rahmans-musical-collaboration",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: The video song of ‘Mayile’, featuring Prabhudeva and AR Rahman, from the upcoming film ‘Moonwalk’ has been released in Tamil, Telugu and Hindi. Composed by AR Rahman, the song brings together the actor-dancer’s choreography and the music composer’s performance, making it one of the key musical highlights of the film. Prabhudeva reportedly rehearsed for nearly a month to perfect the choreography, while choreographer Sekhar Master spent 10 days in Chennai working with him and the dancers. Directed by Manoj Nirmala Sreedharan, the song is set in a futuristic world featuring buildings shaped like musical instruments. The team shot the sequence twice, first to plan and lock the frames,…",
-   "image": "https://media.assettype.com/dt-next%2F2026-09-02%2F9qm9tib6%2F1-9.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-02T10:28:29+00:00"
-  },
-  {
    "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
    "url": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1230,14 +1250,14 @@
    "date": "2026-11-30T14:56:30+00:00"
   },
   {
-   "title": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
-   "url": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
+   "title": "A Spielberg war epic starring Tom Hanks",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0026yb4?at_mid=ZLZCosdypm&at_campaign=Saving_Private_Ryan&at_medium=display_ad&at_campaign_type=owned&at_audience_id=SS&at_product=iplayer&at_brand=m0026yb4&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Saving_Private_Ryan&at_bbc_team=BBC",
+   "source": "BBC Sport F1",
    "category": "f1",
-   "sub": "race",
-   "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57 laps at Lusail International Circuit on Sunday with the same pain that is understood to have bothered him since Friday. So it is a waiting game for Stroll with such a quick ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg",
-   "date": "2026-11-30T10:36:11+00:00"
+   "sub": "pad",
+   "summary": "A troop of Americans are sent to find and return a single soldier after D-Day.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e9e/live/53740ce0-544f-11f1-8b8c-6d33e1d5abb6.jpg",
+   "date": "2026-11-30T00:41:09+00:00"
   },
   {
    "title": "The Chequered Flag Podcast",
@@ -1310,27 +1330,47 @@
    "date": "2026-11-26T17:30:01+00:00"
   },
   {
-   "title": "Russell finds Verstappen's criticism 'quite amusing'",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c5lykr98yd88o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "LIVE COVERAGE: Second practice for the Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-abu-dhabi-2026.1L8ctJI3T6pt8aQeASSkZL",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Live coverage of Friday's second practice session for the 2026 Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308228437.webp",
+   "date": ""
+  },
+  {
+   "title": "Gasly honours Prost as he reaches his 200th Grand Prix start",
+   "url": "https://www.formula1.com/en/latest/article/its-been-a-wild-journey-gasly-honours-prost-as-he-reaches-his-200th-grand-prix-start.5lj6Vspjh9A6wtqxFmC10I",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Pierre Gasly has dedicated his Abu Dhabi Grand Prix helmet to four-time World Champion Alain Prost as he prepares to celebrate his 200th Grand Prix start.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar____Qualifying/2307231970.webp",
+   "date": ""
+  },
+  {
+   "title": "Verstappen tops FP1 in Abu Dhabi from Leclerc and Hamilton",
+   "url": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl",
+   "source": "Formula 1",
    "category": "f1",
    "sub": "max",
-   "summary": "George Russell says Max Verstappen can \"say what he wants\" and that he found the Red Bull driver's criticisms of him after the Las Vegas Grand Prix \"quite amusing\".",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8256/live/ae2c5130-e9ad-11f1-859a-37130cd3a1d7.jpg",
-   "date": "2026-11-26T16:10:58+00:00"
+   "summary": "Max Verstappen finished fastest in Free Practice 1 ahead of the Abu Dhabi Grand Prix, the Dutchman beating Ferrari drivers Charles Leclerc and Lewis Hamilton.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308212482.webp",
+   "date": ""
   },
   {
-   "title": "Bearman to continue with Haas in 2027",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cqx2wxyk7343o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "Play Higher or Lower for your chance to win 2027 GP tickets",
+   "url": "https://www.formula1.com/en/latest/article/play-our-new-higher-or-lower-game-for-your-chance-to-win-2027-grand-prix-tickets-week10.12bw6zIktsIz5b25U7ELLS",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "pad",
-   "summary": "Britain's Oliver Bearman will continue to race for the Haas team in Formula 1 in 2027.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1ea6/live/eec7eb70-e979-11f1-acd8-af22a7ebb474.jpg",
-   "date": "2026-11-26T09:30:22+00:00"
+   "sub": "race",
+   "summary": "Guess each driver's average qualifying position for your chance to win tickets to a race of your choice in 2027.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/Unlocked2026/AWS%20Higher%20or%20Lower/022_26_F1Unlocked_AWS_Higher_or_Lower_Assets_AW_Landing_page_2_1920x1080-.webp",
+   "date": ""
   },
   {
-   "title": "LIVE COVERAGE: First practice in Abu Dhabi",
+   "title": "AS IT HAPPENED: First practice in Abu Dhabi",
    "url": "https://www.formula1.com/en/latest/article/live-coverage-first-practice-in-abu-dhabi-2026.5vSbqBrqEfFGFkqVPEEjh6",
    "source": "Formula 1",
    "category": "f1",
@@ -1387,46 +1427,6 @@
    "sub": "pad",
    "summary": "Ahead of the 2026 season finale in Abu Dhabi, George Russell is keen to wrap the campaign up after a challenging year for the Mercedes driver.",
    "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308039607.webp",
-   "date": ""
-  },
-  {
-   "title": "Hadjar confident of being ‘back in the mix’ in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/hadjar-confident-of-being-back-in-the-mix-in-abu-dhabi-as-he-assesses-red-bulls-qatar-struggles.5Wtxw4PlHmHCLNvFKWZFJ4",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "After picking up damage last time out in Qatar, Isack Hadjar is hopeful for what he and Red Bull can achieve at this weekend's Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/HadjarAbuDhabiThursday.webp",
-   "date": ""
-  },
-  {
-   "title": "'Everything is very clear' on Ferrari team orders – Leclerc",
-   "url": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Charles Leclerc has stated that \"everything is very clear\" regarding Ferrari's team orders between himself and team mate Lewis Hamilton ahead of the Abu Dhabi Grand Prix this weekend.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308074962.webp",
-   "date": ""
-  },
-  {
-   "title": "Abu Dhabi a 'different story compared to Qatar' – Antonelli",
-   "url": "https://www.formula1.com/en/latest/article/different-story-compared-to-qatar-antonelli-downplays-mercedes-pace-advantage-in-abu-dhabi.1kRF1x8Dzsabq1qP3mxUMp",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "World Champion Kimi Antonelli believes that this weekend's Abu Dhabi Grand Prix will be \"a very different story compared to what we had in Qatar\" after Mercedes dominated a week ago.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308054015.webp",
-   "date": ""
-  },
-  {
-   "title": "Norris explains why 2026 feels like his ‘best year in F1’",
-   "url": "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lando Norris will embark on his last race with the number 1 on his car for the time being in Abu Dhabi, but the McLaren driver feels positive about the level he has personally performed at in 2026.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308045678.webp",
    "date": ""
   }
  ]
