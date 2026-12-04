@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:54:53.886870+00:00",
+ "updated": "2026-12-04T21:44:50.258144+00:00",
  "categories": [
   {
    "id": "f1",
@@ -180,12 +180,52 @@
  ],
  "items": [
   {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+   "date": "2026-12-04T21:02:42+00:00"
+  },
+  {
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024",
+   "date": "2026-12-04T20:51:06+00:00"
+  },
+  {
+   "title": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
+   "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Meltagun is one of the most iconic weapons in Warhammer 40k, blasting a molten beam that's usually used to melt through vehicle armour, though if you read Black Library books you've definitely borne witness to a few poor souls getting charcoaled, too. It's also one of the most requested weapons for Darktide—I mean, Helldivers 2 got a Meltagun first and that game's not even set in the same universe. But with the arrival of the new Sisters Novitiate class, a free update is also finally adding the Meltagun as a special weapon that both the Sister and Veteran can use. \"We were really scared of making this because there's a lot of responsibility to making a good Meltagun,\" says design…",
+   "image": "https://cdn.mos.cms.futurecdn.net/yAir7voj7MvYfVSoJ4MEHS-1920-80.png",
+   "date": "2026-12-04T19:00:00+00:00"
+  },
+  {
+   "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
+   "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Darktide's new Sisters Novitiate class arrives next week on December 7, and as with the Skitarii, Fatshark gave us a preview rundown of the new Reject, showing off their abilities, origins, and weapons. It's looking pretty good so far. There are some fun new ideas, such as choosing a doctrine that decides your starting abilities, and Fatshark has clearly learned the right lessons from the Skitarii's more experimental skill tree. One of the things that stood out to me the most, though, was a mention that the Sister Novitiate class can also buff tardy allies by smacking them with one of its new abilities, the Neural Whip: \"There's a really fun upgrade for the whip where you can also hit your…",
+   "image": "https://cdn.mos.cms.futurecdn.net/MXWuJDxXcjiCqDkfTSTybV-1920-80.png",
+   "date": "2026-12-04T19:00:00+00:00"
+  },
+  {
    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
    "date": "2026-12-04T18:52:15+00:00"
   },
@@ -740,16 +780,6 @@
    "date": "2026-12-04T04:14:43+00:00"
   },
   {
-   "title": "How to get the Ascot Paragon in GTA 6",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Another GTA 6 car request from Randy sends you to the northern edge of Belville in search of the Ascot Paragon. If you've already completed Lucia's side mission with Andy, then you're familiar with Chateau Cellerica. If not, just be aware they've got money, and it shows. The chateau grounds are massive, well staffed, and protected by stone walls and fences. You'll find the Ascot Paragon parked in an unattached garage next to the main Cellerica mansion —just look for the giant house in the north-central grounds. It only spawns here after a conversation with Randy marks it on your map, and he'll reward you with $16,555 upon its safe delivery, with a $5,000 bonus if the Paragon is in pristine…",
-   "image": "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-2000-80.jpg",
-   "date": "2026-12-04T04:09:36+00:00"
-  },
-  {
    "title": "No key was broken. So why did post-quantum warnings send Bitcoin down 10.71%?",
    "url": "https://e27.co/no-key-was-broken-so-why-did-post-quantum-warnings-send-bitcoin-down-10-71-20261204/",
    "source": "e27",
@@ -778,16 +808,6 @@
    "summary": "From grassroots Web3 communities to AI learning groups and developer networks, women are building more than visibility. The next challenge is turning community participation into skills, products and lasting career opportunities. For much of computing history, programming was not the male-dominated profession many people imagine today. Women were among the pioneers who performed calculations and programmed early computers, before the profession’s status, hiring practices and workplace culture shifted. Now, AI-assisted development is changing who can participate in building technology. Could this be the moment when more women reclaim a place in the industry, not by returning to the past, but…",
    "image": "https://e27.co/wp-content/uploads/2026/10/7fcb9f75-5654-41f6-ad51-bd299bbe9f20.png",
    "date": "2026-12-04T02:00:25+00:00"
-  },
-  {
-   "title": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'",
-   "url": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "At an eventful US Senate hearing today, Nvidia CEO Jensen Huang—back at the head of the company after a brief resignation—was grilled by US lawmakers over suspicions that Nvidia violated export control laws and that Huang's affair with Alice Huang (no relation) may have been orchestrated by Chinese intelligence. The most memorable exchange was initiated by Republican Senator John Kennedy, who deployed a barrage of his trademark folksy slams to insinuate that Huang has not been forthcoming about his awareness of the risk involved in the affair. Read the full exchange below. For a full recap of what went down, head to our archived liveblog in which we covered the hearing front-to-back .…",
-   "image": "https://cdn.mos.cms.futurecdn.net/jA5mTs85wTdzH2E3GLmgWh-2560-80.jpg",
-   "date": "2026-12-04T01:50:30+00:00"
   },
   {
    "title": "Why small business software should start with what the owner knows",
@@ -855,7 +875,7 @@
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+   "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
    "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
    "date": "2026-12-03T23:49:46+00:00"
   },
@@ -908,26 +928,6 @@
    "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/elon-musk-tesla-shareholder-meeting-2026.jpg?resize=1200,628",
    "date": "2026-12-03T21:58:21+00:00"
-  },
-  {
-   "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-   "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-   "date": "2026-12-03T21:43:28+00:00"
-  },
-  {
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588",
-   "date": "2026-12-03T19:59:55+00:00"
   },
   {
    "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
@@ -1330,6 +1330,16 @@
    "date": "2026-11-26T17:30:01+00:00"
   },
   {
+   "title": "Best Qualifying bets for the Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-on-the-market-for-the-abu-dhabi-grand-prix.cwOABksl9vn7x1tyBCFPP",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Our expert betting writers share their top picks for Qualifying at the Yas Marina Circuit.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308251892.webp",
+   "date": ""
+  },
+  {
    "title": "Permane explains Racing Bulls’ ‘toughest Friday of the year’",
    "url": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd",
    "source": "Formula 1",
@@ -1417,16 +1427,6 @@
    "sub": "pad",
    "summary": "Having gained experience of managing two competitive drivers within a team, Mercedes Team Principal Toto Wolff has shared his reflections on how to deal with such a situation.",
    "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308225785.webp",
-   "date": ""
-  },
-  {
-   "title": "F2: Slater takes dominant pole in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/f2-slater-takes-dominant-pole-dunne-third-and-tsolov-seventh-in-title-battle.1IaGBRRFmiw1uYua7CA81I",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Freddie Slater secured his first pole position in Formula 2 in dominant fashion on Friday around Yas Marina Circuit.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Formula%202/GettyImages-2308238091.webp",
    "date": ""
   }
  ]
