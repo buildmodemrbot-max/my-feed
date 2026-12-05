@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:45:06.316483+00:00",
+ "updated": "2026-12-05T12:49:57.552270+00:00",
  "categories": [
   {
    "id": "f1",
@@ -140,7 +140,7 @@
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 66
+   "count": 65
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -179,6 +179,106 @@
   }
  ],
  "items": [
+  {
+   "title": "A NASA Astronaut Will Run the St. Jude Memphis Marathon From the International Space Station",
+   "url": "https://marathonhandbook.com/anil-menon-st-jude-memphis-marathon-space-station/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Anil Menon, 50, will run 26.2 miles on the station's treadmill Saturday and would be only the third astronaut, after Sunita Williams and Tim Peake, to finish a marathon in orbit. The post A NASA Astronaut Will Run the St. Jude Memphis Marathon From the International Space Station appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Anil-Menon.jpg",
+   "date": "2026-12-05T12:40:49+00:00"
+  },
+  {
+   "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+   "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Crusader Kings 3 's Silk & Silver DLC set sail on Steam last month, letting players assume control of a medieval mercantile operation. But purchasers of the DLC soon began reporting something off about the writing for the expansion, suspecting that significant portions of it had been generated with AI. Players noticed that many of the DLC's events have bizarre intonation or use phrase structures routinely deployed by LLM chatbots. Yesterday, these suspicions were confirmed by CK3's game director Alexander Oltner, who confessed to personally using AI tools to write events for the addon. On the Paradox forum (via Kotaku ) Oltner started a thread to \"address\" AI usage in Silk & Silver. But not…",
+   "image": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1578-80.jpg",
+   "date": "2026-12-05T12:39:45+00:00"
+  },
+  {
+   "title": "Christopher Nolan’s ‘The Odyssey’ leads Critics Choice Awards nominations",
+   "url": "https://www.thehindu.com/entertainment/movies/christopher-nolan-the-odyssey-critics-choice-awards-nominations-dune-part-three-la-bola-negra/article71780645.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "‘Dune: Part Three’ and ‘La Bola Negra’ bag 11 nominations each at the 32nd Critics Choice Awards, set to be held on Januar 03, 2027",
+   "image": "https://th-i.thgim.com/public/incoming/xdybry/article71780721.ece/alternates/LANDSCAPE_1200/Awards_Season_42239.jpeg",
+   "date": "2026-12-05T12:39:28+00:00"
+  },
+  {
+   "title": "Ranveer Singh's 'Dhurandhar', 'Dhurandhar The Revenge' to be re-release in theatres in March 2027",
+   "url": "https://www.dtnext.in/entertainment/cinema/ranveer-singhs-dhurandhar-dhurandhar-the-revenge-to-be-re-release-in-theatres-in-march-2027",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "MUMBAI: Marking the blockbuster film ‘Dhurandhar’ completing one year of release on Saturday, the makers have confirmed the re-release of the beloved franchise, 'Dhurandhar' and 'Dhurandhar The Revenge' on March 19, 2027. Sharing the exciting news with netizens, Jio Studios dropped a video featuring clips of the criticism surrounding the drama even before its release. This was followed by some positive audience reactions to the movie. We could hear the movie buffs saying that they could watch the film 50 more times. They added that a film like 'Dhurandhar' could only be fully enjoyed in a cinema hall. The text on the post read, \"Happy Dhurandhar Day to all. Dhurandhar and Dhurandhar The…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-05%2F89m621sl%2F202612054036291.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-05T12:22:23+00:00"
+  },
+  {
+   "title": "British Runner Was Five Days From Finishing His Run Across South America When a Motorbike Hit Him",
+   "url": "https://marathonhandbook.com/mike-humphreys-south-america-run-crash/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Mike Humphreys, 40, is in intensive care after operations on his abdomen, pelvis and leg, and Riohacha's traffic chief has described how the crash happened. The post British Runner Was Five Days From Finishing His Run Across South America When a Motorbike Hit Him appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Mike-Humphreys.jpg",
+   "date": "2026-12-05T12:20:20+00:00"
+  },
+  {
+   "title": "Faith Kipyegon Says She Wants to Race the Chicago or New York City Marathon",
+   "url": "https://marathonhandbook.com/faith-kipyegon-chicago-new-york-marathon/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The three-time Olympic 1,500m champion already follows Eliud Kipchoge and Geoffrey Kamworor on their long runs, but she has raced just once on the roads and hasn't set a date for her debut. The post Faith Kipyegon Says She Wants to Race the Chicago or New York City Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Kipyegon.jpg",
+   "date": "2026-12-05T11:53:41+00:00"
+  },
+  {
+   "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
+   "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Lando Norris laid down a marker ahead of Formula 1 qualifying for the Abu Dhabi Grand Prix by topping final practice by more than a tenth and a half from George Russell, while Max Verstappen struggled with understeer in fourth place. After Friday's practice sessions in which McLaren and Red Bull had led the way, teams had one more hour to work on their set-ups before parc ferme conditions ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJRE2/s6/lando-norris-mclaren.jpg",
+   "date": "2026-12-05T11:39:23+00:00"
+  },
+  {
+   "title": "‘Many Many Happy Returns’ movie review: A messy romantic comedy which redeems itself with a late flourish",
+   "url": "https://www.thehindu.com/entertainment/movies/many-many-happy-returns-movie-review-a-messy-romantic-comedy-which-redeems-itself-with-a-late-flourish/article71777992.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Ahammed Khabeer, who displayed an affliction for an extra dose of feel-goodness in ‘June’ (2019) and ‘Madhuram’ (2021), dips into the messiness of modern relationships in ‘Many Many Happy Returns’",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/mu9bqw/article71777989.ece/alternates/LANDSCAPE_1200/many%20many%20happy%20returns.jpg",
+   "date": "2026-12-05T11:31:06+00:00"
+  },
+  {
+   "title": "Adidas Ditches The Blue And Yellow For the 2027 Boston Marathon Jacket",
+   "url": "https://marathonhandbook.com/adidas-2027-boston-marathon-jacket/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The $120 celebration jacket pairs Solar Blue with red and is already on sale, six weeks before the rest of Adidas' 2027 Boston collection arrives. The post Adidas Ditches The Blue And Yellow For the 2027 Boston Marathon Jacket appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Boston-2027-Jacket.jpg",
+   "date": "2026-12-05T11:29:27+00:00"
+  },
+  {
+   "title": "‘I won’t be a mouthpiece for the system’: Anurag Kashyap",
+   "url": "https://www.thehindu.com/entertainment/movies/anurag-kashyap-mani-ratnam-girish-kasaravalli-inji-vellam-censorship-social-media-hate/article71772915.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "At the Kasaravalli at 50 event, a film festival celebrating Kannada filmmaker Girish Kasaravalli’s glorious 50 years in cinema, Anurag Kashyap and Mani Ratnam spoke of the challenges faced by Indian filmmakers in today’s times",
+   "image": "https://th-i.thgim.com/public/incoming/zb0504/article71773257.ece/alternates/LANDSCAPE_1200/Kashyap.JPEG",
+   "date": "2026-12-05T10:41:33+00:00"
+  },
   {
    "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
    "url": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -418,16 +518,6 @@
    "summary": "Yesterday, December 4, was all about the PC Gaming Show: Most Wanted, which to be blunt was pretty darn fantastic—and if you weren't able to catch it live, we've got a full rundown of everything that was announced so you can get caught up. But yesterday was also the day of the Devolver Direct 2026 showcase, which as we've come to expect was, well, bizarre . Amidst all the shenanigans and bloodshed, one Devolver Direct game in particular caught my eye: North Shore , a \"skating exploration game\" set on the frozen waterways of 19 th century Canada. You play as a child, lost and alone, exploring connected rivers and lakes while mastering \"authentic\" skating techniques: Developer Ravine Studios…",
    "image": "https://cdn.mos.cms.futurecdn.net/G5YGr9GNXFufSAngkHiC3i-1920-80.jpg",
    "date": "2026-12-04T18:34:37+00:00"
-  },
-  {
-   "title": "‘Many Many Happy Returns’ movie review: A messy romantic comedy which redeems itself with a late flourish",
-   "url": "https://www.thehindu.com/entertainment/movies/many-many-happy-returns-movie-review-a-messy-romantic-comedy-which-redeems-itself-with-a-late-flourish/article71777992.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Ahammed Khabeer, who has displayed an affliction for that extra dose of feel-goodness and saccharine in his past works, including June (2019) and Madhuram (2021), dips into the messiness of modern relationships in Many Many Happy Returns",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/mu9bqw/article71777989.ece/alternates/LANDSCAPE_1200/many%20many%20happy%20returns.jpg",
-   "date": "2026-12-04T18:29:31+00:00"
   },
   {
    "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
@@ -730,16 +820,6 @@
    "date": "2026-12-04T11:05:38+00:00"
   },
   {
-   "title": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC",
-   "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "I cannot believe that Resident Evil Requiem came out 10 whole months ago. It seems like only yesterday that I was fighting mortar zombies and gazing into Leon's aged, tired eyes. Time sure does fly. Yet after all these months, we've heard practically nothing about Requiem's DLC. We first found out that \"extra story content\" for Requiem was in the works all the way back in March. Director Koshi Nakanishi revealed to us that the DLC will \"delve deeper into the world of Requiem\"—pretty standard stuff. He also explained that it would take the team some time to get sorted, \"so we ask for your patience\". And patience we have had because since then there hasn't been any more news on the subject,…",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZF2EqvDR8JEm2GFnstf6Yd-1920-80.jpg",
-   "date": "2026-12-04T11:05:20+00:00"
-  },
-  {
    "title": "Independent feature ‘Kochu Lokavum Kunju Manushyarum’ pans in on the many shades of grief",
    "url": "https://www.thehindu.com/entertainment/movies/independent-feature-kochu-lokavum-kunju-manushyarum-pans-in-on-the-many-shades-of-grief/article71768968.ece",
    "source": "The Hindu Cinema",
@@ -790,56 +870,6 @@
    "date": "2026-12-04T09:59:57+00:00"
   },
   {
-   "title": "Are Runners’ Brains Wired Differently? What The Scans Reveal",
-   "url": "https://marathonhandbook.com/are-runners-brains-wired-differently-what-the-scans-reveal/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Running involves a lot of coordination: interpreting the terrain, sensing effort, and keeping thousands of steps organized. It’s reasonable to wonder whether years of endurance training are associated with differences in the brain systems doing that work. In a new brain-imaging study, researchers compared 62 male amateur endurance runners with 42 men who didn’t regularly ... Read more The post Are Runners’ Brains Wired Differently? What The Scans Reveal appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/RLRH-74.jpg",
-   "date": "2026-12-04T09:55:00+00:00"
-  },
-  {
-   "title": "How Much Fitness Is Left Late in an Ultra?",
-   "url": "https://marathonhandbook.com/how-much-fitness-is-left-late-in-an-ultra/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Your laboratory test might say you’re fit. The last third of an ultra asks how much of that fitness you can still use after hours of climbing, descending, eating, and managing fatigue. A new review of ultramarathon performance develops the idea of “ecological durability”: preserving physiological function under the interacting demands of an actual race. ... Read more The post How Much Fitness Is Left Late in an Ultra? appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/RLRH-77.jpg",
-   "date": "2026-12-04T09:55:00+00:00"
-  },
-  {
-   "title": "Are Super Shoes Changing Where Bone Injuries Occur?",
-   "url": "https://marathonhandbook.com/are-super-shoes-changing-where-bone-injuries-occur/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "As super shoes become a bigger part of training, an obvious question follows: could they also change where runners get injured? A new study describes an unusual pattern of bone stress injuries that deserves a closer look. Researchers reviewed three years of injury and training records from 98 male runners, ages 18–22, on one nationally ... Read more The post Are Super Shoes Changing Where Bone Injuries Occur? appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Screenshot-2026-12-03-at-6.00.55-PM.jpg",
-   "date": "2026-12-04T09:55:00+00:00"
-  },
-  {
-   "title": "Heat Acclimation Explained: How Many Sessions Do You Need?",
-   "url": "https://marathonhandbook.com/heat-acclimation-explained-how-many-sessions-do-you-need/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "When a race will be hot, the practical question is how to build heat exposure into your training: how many sessions, how long, and how hard? A large systematic review assembled 232 papers on exercise-based heat acclimation, with 211 contributing to its main analysis. The average protocol involved eight exposures lasting about 90 minutes each. ... Read more The post Heat Acclimation Explained: How Many Sessions Do You Need? appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/RLRH-78.jpg",
-   "date": "2026-12-04T09:55:00+00:00"
-  },
-  {
-   "title": "‘O Saathi Re’ series review: A haunting portrait of suffocated desire, a bruising tale of letting go",
-   "url": "https://www.thehindu.com/entertainment/movies/o-saathi-re-series-review-aditi-rao-hydari-arjun-rampal-imtiaz-ali-avinash-tiwary-netflix/article71776406.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Anchored by Aditi Rao Hydari’s enigmatic gaze, in ‘O Saathi Re’, Imtiaz Ali dismantles the mythic romance of Bollywood to make disquieting observations about modern relationships, class, and human ego",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/xo8y0m/article71776431.ece/alternates/LANDSCAPE_1200/Avinash%20Tiwary%20and%20Aditi%20Rao%20Hydari%20in%20%E2%80%98O%20Saathi%20Re%E2%80%99",
-   "date": "2026-12-04T09:45:18+00:00"
-  },
-  {
    "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
    "url": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -848,16 +878,6 @@
    "summary": "With its pomp and oval-style overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in the club at 6am to usher people towards the exit. With everyone tired and weary from a packed season, a few barbs ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
    "date": "2026-12-04T09:40:16+00:00"
-  },
-  {
-   "title": "‘Eetha’ movie review: Shraddha Kapoor falters in overlong, tight-lipped biopic of Tamasha legend",
-   "url": "https://www.thehindu.com/entertainment/movies/eetha-shraddha-kapoor-vithabhai-narayangaonkar-laxmna-utekar-randeep-hooda/article71776268.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The Laxman Utekar directorial has a palatable Bollywood-meets-folk aesthetic that settles for a generic linearity, progressing with the agility of a Wikipedia page, while stopping in between for some song and dance",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/njvru2/article71776307.ece/alternates/LANDSCAPE_1200/Shraddha%20Kapoor%20in%20%E2%80%98Eetha%E2%80%99",
-   "date": "2026-12-04T09:06:48+00:00"
   },
   {
    "title": "Ajith Kumar's docufilm 'Gladiators' to hit screens for Pongal next year",
@@ -1090,16 +1110,6 @@
    "date": "2026-12-03T11:29:48+00:00"
   },
   {
-   "title": "Yogi Babu’s wife arrested for accident that killed woman pedestrian",
-   "url": "https://www.dtnext.in/entertainment/cinema/yogi-babus-wife-arrested-after-woman-dies-in-chennai-road-accident-released-on-bail",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Four days after a 38-year-old woman pedestrian died in Maduravoyal after being hit by a car owned by popular actor Yogi Babu, the Greater Chennai Police arrested his wife, who was allegedly driving the car at the time of the accident. She was subsequently let off on bail. On November 28, the day of the accident, Yogi Babu's driver Naveen Kumar (29) of Ranipet, who was sitting on the rear seat, told the police that he was behind the wheel. However, when they checked the CCTV footage from the accident spot, the police allegedly found that Yogi Babu's wife, Manju Bhargavi, was driving the car. She got out of the driver's seat after the car hit the pedestrian, said the police, adding…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2F6lgtqumh%2Fdailythanthi2026-12-03px354c7dyogione33.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-03T11:00:52+00:00"
-  },
-  {
    "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
    "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1240,16 +1250,6 @@
    "date": "2026-12-02T17:00:03+00:00"
   },
   {
-   "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
-   "url": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027. The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Autosport asked him about a visit to Daytona ahead of that grand prix. Verstappen indicated that he was exploring the possibility of adding the ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg",
-   "date": "2026-12-02T15:05:09+00:00"
-  },
-  {
    "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1330,6 +1330,26 @@
    "date": "2026-11-26T17:30:01+00:00"
   },
   {
+   "title": "Norris beats Russell and Piastri in Abu Dhabi FP3",
+   "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Lando Norris finished fastest in Free Practice 3 ahead of the Abu Dhabi Grand Prix, the McLaren driver beating George Russell and team mate Oscar Piastri.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308244503.webp",
+   "date": ""
+  },
+  {
+   "title": "AS IT HAPPENED: Final practice for the Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-abu-dhabi-2026.1wT9Co4SID1mimcUqSS662",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Live coverage of Saturday's third practice session for the 2026 Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308210901.webp",
+   "date": ""
+  },
+  {
    "title": "Why Vasseur won't change Ferrari's approach",
    "url": "https://www.formula1.com/en/latest/article/vasseur-insists-ferrari-wont-change-approach-despite-missing-out-on-2026-title.3YZOX5KvS4zIHzBnopmZl4",
    "source": "Formula 1",
@@ -1407,26 +1427,6 @@
    "sub": "race",
    "summary": "Oscar Piastri was encouraged by McLaren’s pace in Abu Dhabi as Lando Norris topped FP2, with the team hopeful of challenging for pole position.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308072017.webp",
-   "date": ""
-  },
-  {
-   "title": "How Mercedes knew Abu Dhabi would be ‘a bit of a challenge’",
-   "url": "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Mercedes were significantly off the pace set by McLaren and Red Bull during practice in Abu Dhabi, leading George Russell to admit that they had anticipated the lack of performance.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308080352.webp",
-   "date": ""
-  },
-  {
-   "title": "Norris beats Verstappen to top spot in Abu Dhabi FP2",
-   "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "McLaren's Lando Norris returned to the top of the times in the second hour of practice at the Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308239258.webp",
    "date": ""
   }
  ]
