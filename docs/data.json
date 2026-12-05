@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:59:46.782530+00:00",
+ "updated": "2026-12-05T03:52:29.223963+00:00",
  "categories": [
   {
    "id": "f1",
@@ -180,6 +180,16 @@
  ],
  "items": [
   {
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+   "date": "2026-12-05T01:29:08+00:00"
+  },
+  {
    "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
    "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
    "source": "PC Gamer",
@@ -225,7 +235,7 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Twitch announced yesterday that its new CEO is Stephen Gillett , currently chair of the board at Discord and chief executive of Verily Health, and also a long-time gamer—important for a streaming platform that centers gaming so prominently. But as more of Gillett's background comes to light, including his active support for right-wing politicians and political movements, some Twitch users are beginning to question his selection. Shortly after the announcement, Zach Bussey, who covers content creators, streamers, and platforms, revealed that Gillett had \"recently\" chatted in seven Twitch channels, most notably zackrawrr, a channel belonging to notorious streamer Asmongold. The channel was…",
+   "summary": "Twitch announced yesterday that its new CEO is Stephen Gillett , currently chair of the board at Discord and chief executive of Verily Health, and also a long-time gamer—important for a streaming platform that centers gaming so prominently. But as more of Gillett's background comes to light, including his active support for right-wing politicians and political movements, some Twitch users are questioning his selection. Shortly after the announcement, Zach Bussey, who covers content creators, streamers, and platforms, revealed that Gillett had \"recently\" chatted in seven Twitch channels, most notably zackrawrr, a channel belonging to notorious streamer Asmongold. The channel was suspended…",
    "image": "https://cdn.mos.cms.futurecdn.net/DYqApreeSKHmwkcjR5QU47-1920-80.jpg",
    "date": "2026-12-04T23:38:18+00:00"
   },
@@ -928,16 +938,6 @@
    "summary": "Lewis Hamilton on his rivalry with Charles Leclerc and what comes next at Ferrari.",
    "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0n5q1dv.jpg",
    "date": "2026-12-03T22:51:00+00:00"
-  },
-  {
-   "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-   "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297774940.jpg?resize=1200,832",
-   "date": "2026-12-03T22:46:02+00:00"
   },
   {
    "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
