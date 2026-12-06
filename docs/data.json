@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:50:31.241440+00:00",
+ "updated": "2026-12-06T06:55:51.615955+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 30
+   "count": 33
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,66 @@
   }
  ],
  "items": [
+  {
+   "title": "Isack Hadjar confused by Red Bull Abu Dhabi pole pace",
+   "url": "https://www.planetf1.com/news/isack-hadjar-abu-dhabi-gp-qualifying",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Pace, but where did it come from?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05181326%2FIMAGE-WITH-COLOUR-NEON-21.jpg",
+   "date": "2026-12-06T06:53:47+00:00"
+  },
+  {
+   "title": "Lewis Hamilton Ferrari ‘plan’ triggers Charles Leclerc response",
+   "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-charles-leclerc-response",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Charles Leclerc: \"I'm not here sitting and not saying absolutely anything to the team.\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F24144037%2Fcharles-leclerc-ferrari-las-vegas-gp-2026-planetf1-1.jpg",
+   "date": "2026-12-06T06:51:43+00:00"
+  },
+  {
+   "title": "Winners and losers from the 2026 Abu Dhabi Grand Prix Qualifying",
+   "url": "https://www.planetf1.com/features/winners-and-losers-2026-abu-dhabi-grand-prix-qualifying",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Isack Hadjar was the unequivocal Winner of the Abu Dhabi Grand Prix qualifying session, but who else made the list of Winners and Losers?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06061358%2Fhadjar-verstappen-winners-and-losers-1.jpg",
+   "date": "2026-12-06T06:17:19+00:00"
+  },
+  {
+   "title": "Karuthamma actress Rajashree dies in Chennai",
+   "url": "https://www.dtnext.in/entertainment/cinema/karuthamma-actress-rajashree-dies-in-chennai",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Actress Rajashree, best known for her role in Bharathiraja's film Karuthamma, died at a private hospital in Chennai on Sunday due to health complications. She was 54, said a Daily Thanthi report. Rajashree made her acting debut as the female lead in the 1994 film Karuthamma, directed by Bharathiraja. She won the Tamil Nadu State Film Award for Best Actress for her performance in her debut film. She went on to act in several films, including Neelakuyil, Murai Mappillai, Amman Kovil Vaasalile, Sethu, Nandha and Run. In director Bala's Nandha, she played the mother of actor Suriya, earning recognition for her performance. With fewer film opportunities later, she shifted her focus to…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-06%2Fi3kkyioa%2Fdailythanthi2026-12-05gl1usdwu7a.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-06T05:50:40+00:00"
+  },
+  {
+   "title": "Why Ferrari’s Abu Dhabi qualifying was better than the result suggests",
+   "url": "https://www.planetf1.com/features/ferrari-abu-dhabi-qualifying-data",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "What the data says.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05195638%2FIMAGE-WITH-COLOUR-NEON-23.jpg",
+   "date": "2026-12-06T05:11:39+00:00"
+  },
+  {
+   "title": "Why GianPiero Lambiase’s Red Bull exit has forced a change of plan at Williams",
+   "url": "https://www.planetf1.com/news/gianpiero-lambiase-tom-hart-alex-albon-race-engineer",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The reverberations have been felt across the pit lane.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F10%2F15110337%2Fgianpiero-lambiase-red-bull-f1-2026-dutch-grand-prix.jpg",
+   "date": "2026-12-06T04:09:28+00:00"
+  },
   {
    "title": "Joshua Cheptegei Wins His First Marathon in a Hot, Humid Shanghai",
    "url": "https://marathonhandbook.com/shanghai-marathon-2026-results-cheptegei/",
@@ -470,16 +530,6 @@
    "date": "2026-12-05T16:22:31+00:00"
   },
   {
-   "title": "FIA reaches decision after Bearman, Verstappen incident sparks Abu Dhabi GP investigation",
-   "url": "https://www.planetf1.com/news/fia-haas-max-verstappen-abu-dhabi-grand-prix-2026-verdict",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "The stewards have reached a decision.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05161411%2Fmax-verstappen-red-bull-oliver-bearman-haas-f1-2026.jpg",
-   "date": "2026-12-05T16:20:41+00:00"
-  },
-  {
    "title": "F1: Chequered Flag",
    "url": "https://www.bbc.co.uk/sounds/play/p0prpf13?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -520,16 +570,6 @@
    "date": "2026-12-05T16:00:00+00:00"
   },
   {
-   "title": "Abu Dhabi GP: Isack Hadjar reveals added motivation after taking maiden pole",
-   "url": "https://www.planetf1.com/news/abu-dhabi-gp-isack-hadjar-red-bull-pole",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Isack Hadjar had extra motivation during Abu Dhabi qualifying.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05154231%2FIMAGE-WITH-COLOUR-NEON-19.jpg",
-   "date": "2026-12-05T15:48:16+00:00"
-  },
-  {
    "title": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
    "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
    "source": "PC Gamer",
@@ -538,26 +578,6 @@
    "summary": "Power Rangers: Battle for the Grid , nWay Inc's fighting game based on Saban's superhero TV show, is being pulled from Steam, while online services will end later this month. NWay shared the announcement on the game's website . \"After more than 7 years of battles, we're sharing some difficult news. Power Rangers: Battle from the Grid will be removed from digital storefronts, and online services will be shut down.\" No reason was given for the shutdown, though licensing issues are the most likely cause. According to the announcement, the game was to be removed from Steam (as well as the Microsoft Store, Nintendo eShop, and PlayStation store) yesterday, while online services will end on New…",
    "image": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1280-80.jpg",
    "date": "2026-12-05T15:36:54+00:00"
-  },
-  {
-   "title": "FIA launches Oliver Bearman investigation after Max Verstappen Abu Dhabi GP incident",
-   "url": "https://www.planetf1.com/news/fia-max-verstappen-abu-dhabi-grand-prix-2026-investigation",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "The stewards are on the case.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05152019%2Fmax-verstappen-red-bull-fia-f1-2026-abu-dhabi-grand-prix.jpg",
-   "date": "2026-12-05T15:31:22+00:00"
-  },
-  {
-   "title": "F1 Abu Dhabi grid: The full 2026 starting order at Yas Marina",
-   "url": "https://www.planetf1.com/news/f1-starting-grid-2026-abu-dhabi-grand-prix",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "A full rundown of the starting grid for the F1 2026 Abu Dhabi Grand Prix at the Yas Marina Circuit.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05152455%2Fisack-hadjar-abu-dhabi-qualifying-celebration-planetf1.jpg",
-   "date": "2026-12-05T15:26:48+00:00"
   },
   {
    "title": "8 more iPhone Duo apps that put its foldable screen to good use",
@@ -578,16 +598,6 @@
    "summary": "Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at the Abu Dhabi Grand Prix season finale. Hadjar led every segment of qualifying to hold off a late effort by Antonelli by one tenth in the final Q3 shootout, becoming Max Verstappen's first Red Bull team-mate to take pole since Sergio Perez at the 2023 Miami ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0qgKJrBY/s6/isack-hadjar-red-bull-racing-2.jpg",
    "date": "2026-12-05T15:15:00+00:00"
-  },
-  {
-   "title": "Isack Hadjar stuns F1 rivals with sensational first career pole in Abu Dhabi",
-   "url": "https://www.planetf1.com/news/abu-dhabi-grand-prix-2026-qualifying-report",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "A maiden pole position for Isack Hadjar!",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05150128%2Fisack-hadjar-smiling-1.jpg",
-   "date": "2026-12-05T15:14:39+00:00"
   },
   {
    "title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
@@ -1288,16 +1298,6 @@
    "summary": "Lewis Hamilton has revealed he “presented a plan” to Ferrari after the Italian Grand Prix on how he and Formula 1 team-mate Charles Leclerc can battle each other fairly. The Ferrari duo have made headlines since the August summer break for their repeated on-track clashes amid a lack of team orders, as both drivers are given equal treatment. Zandvoort, Monza, Mexico and Las Vegas are all ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis--2.jpg",
    "date": "2026-12-03T12:16:06+00:00"
-  },
-  {
-   "title": "Makkal Kaavalan gets CBFC clearance in last minute; film to release on December 4 as scheduled",
-   "url": "https://www.dtnext.in/entertainment/cinema/makkal-kaavalan-release-in-doubt-as-censor-board-seeks-changes-to-key-scene",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Manikandan-starrer Makkal Kaavalan has received clearance in the last minute from the Central Board of Film Certification (CBFC) and is set to hit theatres as scheduled on December 4. Speaking to DT Next, actor Manikandan confirmed that the film had received censor clearance and said it would be released as planned. The clearance comes amid concerns over the film's release after the censor board raised objections to a key scene. A day ago, director Pa Ranjith, who produced the film under the Neelam Studios banner, said the objections concerned a scene that forms the emotional core of the film. He explained that in one of the film's pivotal scenes, several characters ask…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-03%2Fe4edy20q%2FKaavalan.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-03T12:07:47+00:00"
   },
   {
    "title": "Malaysia’s 5.2 per cent growth forecast runs on servers it may not be allowed to ship",
