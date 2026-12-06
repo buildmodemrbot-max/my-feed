@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:39:08.205446+00:00",
+ "updated": "2026-12-06T00:48:02.993252+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,26 @@
   }
  ],
  "items": [
+  {
+   "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+   "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The full transcript of Jensen Huang's private testimony during a closed-door interview on December 1 has now been released for everyone to pore over . If you watched clips of his subsequent public hearing like the one where Senator Kennedy slammed him for coming off naive , responding to the question \"Did you have your security services vet [Alice Huang]?\" with \"I don't know if anybody vetted her, sir,\" it turns out that was just the tip of the iceberg when it comes to things Jensen Huang has said he doesn't know. Among the 260 things Jensen Huang said he does not know or does not recall during the private interview with members of the Select Committees on China and Foreign Affairs are:…",
+   "image": "https://cdn.mos.cms.futurecdn.net/sqLSZ3egnaCfSorGaSNRQH-1298-80.jpg",
+   "date": "2026-12-06T00:14:51+00:00"
+  },
+  {
+   "title": "‘Incredibly tough’ – Oscar Piastri makes key McLaren admission at Abu Dhabi Grand Prix",
+   "url": "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-grand-prix-2026-qualifying-reaction",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "McLaren sits behind Red Bull on countback in the Constructors' standings, with Oscar Piastri set to start fifth in Abu Dhabi.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05172519%2Foscar-piastri-balaclava-mclaren-garage-planetf1.jpg",
+   "date": "2026-12-06T00:02:02+00:00"
+  },
   {
    "title": "Liam Lawson sets clear target for Abu Dhabi Grand Prix",
    "url": "https://www.planetf1.com/news/liam-lawson-abu-dhabi-grand-prix-2026-qualifying-reaction",
@@ -550,16 +570,6 @@
    "date": "2026-12-05T15:14:39+00:00"
   },
   {
-   "title": "F1 2026: Complete head-to-head qualifying records between teammates",
-   "url": "https://www.planetf1.com/news/f1-2026-head-to-head-qualifying-statistics-teammates",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Here is how every team's F1 2026 qualifying head-to-head broke down, at the conclusion of the year.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F10%2F10155826%2Ff1-singapore-qualifying-max-verstappen-planetf1.jpg",
-   "date": "2026-12-05T15:12:49+00:00"
-  },
-  {
    "title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
    "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
    "source": "PC Gamer",
@@ -907,16 +917,6 @@
    "sub": "",
    "summary": "The Meltagun is one of the most iconic weapons in Warhammer 40k, blasting a molten beam that's usually used to melt through vehicle armour, though if you read Black Library books you've definitely borne witness to a few poor souls getting charcoaled, too. It's also one of the most requested weapons for Darktide—I mean, Helldivers 2 got a Meltagun first and that game's not even set in the same universe. But with the arrival of the new Sisters Novitiate class, a free update is also finally adding the Meltagun as a special weapon that both the Sister and Veteran can use. \"We were really scared of making this because there's a lot of responsibility to making a good Meltagun,\" says design…",
    "image": "https://cdn.mos.cms.futurecdn.net/yAir7voj7MvYfVSoJ4MEHS-1920-80.png",
-   "date": "2026-12-04T19:00:00+00:00"
-  },
-  {
-   "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
-   "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Darktide's new Sisters Novitiate class arrives next week on December 7, and as with the Skitarii, Fatshark gave us a preview rundown of the new Reject, showing off their abilities, origins, and weapons. It's looking pretty good so far. There are some fun new ideas, such as choosing a doctrine that decides your starting abilities, and Fatshark has clearly learned the right lessons from the Skitarii's more experimental skill tree. One of the things that stood out to me the most, though, was a mention that the Sister Novitiate class can also buff tardy allies by smacking them with one of its new abilities, the Neural Whip: \"There's a really fun upgrade for the whip where you can also hit your…",
-   "image": "https://cdn.mos.cms.futurecdn.net/MXWuJDxXcjiCqDkfTSTybV-1920-80.png",
    "date": "2026-12-04T19:00:00+00:00"
   },
   {
@@ -1480,6 +1480,16 @@
    "date": "2026-11-28T22:13:20+00:00"
   },
   {
+   "title": "Our final Abu Dhabi Grand Prix betting predictions",
+   "url": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Our expert betting writers bring you their final predictions and latest odds before the Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308395857.webp",
+   "date": ""
+  },
+  {
    "title": "Our Abu Dhabi GP Bet Builder after Hadjar takes pole",
    "url": "https://www.formula1.com/en/latest/article/our-abu-dhabi-grand-prix-bet-builder-selections-after-isack-hadjar-secures-his-first-ever-f1-pole.4CIne9lM4RDIwjfoz8AzSV",
    "source": "Formula 1",
@@ -1567,16 +1577,6 @@
    "sub": "max",
    "summary": "Max Verstappen admits that Red Bull team mate Isack Hadjar \"was on fire in Qualifying\", as the Frenchman claimed his maiden pole position ahead of the Abu Dhabi Grand Prix.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308205241.webp",
-   "date": ""
-  },
-  {
-   "title": "‘There’s no way we could have predicted this’ – Russell",
-   "url": "https://www.formula1.com/en/latest/article/theres-no-way-we-could-have-predicted-this-russell-hails-mercedes-for-abu-dhabi-turnaround-after-p3-in-qualifying.2PxwBIyLvRQ1NhaH9rAsdh",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "George Russell was thrilled to secure P3 on the grid for the Abu Dhabi Grand Prix, marking a step forward for Mercedes from their form earlier in the weekend.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/RussellAbuDhabiSaturday.webp",
    "date": ""
   }
  ]
