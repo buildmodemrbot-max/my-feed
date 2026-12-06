@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:38:52.082553+00:00",
+ "updated": "2026-12-06T21:39:25.479959+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,12 +135,12 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 65
+   "count": 50
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -180,13 +180,133 @@
  ],
  "items": [
   {
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "This was probably inevitable.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+   "date": "2026-12-06T21:03:40+00:00"
+  },
+  {
+   "title": "First Lando Norris reaction after FIA confirms $95m penalty decision",
+   "url": "https://www.planetf1.com/news/lando-norris-responds-fia-abu-dhabi-gp-penalty",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lando Norris has responded to receiving a vital penalty in the F1 2026 Constructors' Championship fight.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06200932%2Flando-norris-abu-dhabi-gp-grid-planetf1.jpg",
+   "date": "2026-12-06T20:38:52+00:00"
+  },
+  {
+   "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+   "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-06T20:36:44+00:00"
+  },
+  {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+   "date": "2026-12-06T20:29:22+00:00"
+  },
+  {
+   "title": "Red Bull responds to costly Lando Norris penalty at Abu Dhabi GP",
+   "url": "https://www.planetf1.com/news/red-bull-lando-norris-fia-penalty-2026-abu-dhabi-grand-prix",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Red Bull has responded after taking third place in the Constructors' standings by one point, after a penalty for Lando Norris.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06185308%2Flando-norris-max-verstappen-f1-2026-driver-photo-planetf1.jpg",
+   "date": "2026-12-06T20:04:39+00:00"
+  },
+  {
+   "title": "Lando Norris penalty: McLaren options revealed after $95m penalty",
+   "url": "https://www.planetf1.com/news/lando-norris-abu-dhabi-penalty-mclaren-options",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Here are the options available to McLaren.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06183711%2FIMAGE-WITH-COLOUR-NEON-27.jpg",
+   "date": "2026-12-06T20:02:04+00:00"
+  },
+  {
+   "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The latest Alinea Insight newsletter on December 1 (spotted via VGC ) dug into some of the stats surrounding the current flood of games on Steam⁠—and the absence of one very important game in particular. Alinea's data largely supports my personal experience of Steam remaining perfectly usable, and games still break out like they always have based on word of mouth or third party coverage⁠—see the excellent Queen's Domain , which launched at the end of October. But there's been a yearslong growing tension between player loyalty to Steam and dissatisfaction among developers. As a player, I'm still Steam for life, but the platform's 30% cut of sales and uneven content moderation⁠—laissez faire,…",
+   "image": "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg",
+   "date": "2026-12-06T19:39:10+00:00"
+  },
+  {
+   "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ec5e/live/11c718e0-f1a3-11f1-b840-d5fc1d3f36fd.jpg",
+   "date": "2026-12-06T19:27:42+00:00"
+  },
+  {
+   "title": "F1: Chequered Flag",
+   "url": "https://www.bbc.co.uk/sounds/play/p0prtt8b?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Verstappen wins the season finale as a Norris penalty costs McLaren in the standings.",
+   "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0n5q1dv.jpg",
+   "date": "2026-12-06T19:23:00+00:00"
+  },
+  {
+   "title": "FIA explains Lando Norris punishment after George Russell Abu Dhabi GP incident",
+   "url": "https://www.planetf1.com/news/fia-explains-lando-norris-penalty-george-russell-abu-dhabi-grand-prix",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "A Lando Norris penalty with huge implications for McLaren and Red Bull.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06184534%2Flando-norris-mclaren-abu-dhabi-2026-planetf1-2.jpg",
+   "date": "2026-12-06T18:59:43+00:00"
+  },
+  {
+   "title": "McLaren considers next step after costly Lando Norris Abu Dhabi GP penalty",
+   "url": "https://www.planetf1.com/news/mclaren-lando-norris-abu-dhabi-gp-penalty-options",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "McLaren has a big decision to make...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06184919%2Fmclaren-lando-norris-penalty-abu-dhabi-gp.jpg",
+   "date": "2026-12-06T18:54:31+00:00"
+  },
+  {
+   "title": "Emotional Verstappen passes Piastri for thrilling win",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e7f0/live/0f5a0190-f184-11f1-b8ec-f71800d56289.jpg",
+   "date": "2026-12-06T18:45:30+00:00"
+  },
+  {
    "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
    "summary": "As reported by Eurogamer , experienced PlayStation-focused modder Speclizer has managed to load into the map from GTA 6's game-within-a-game, Street Trash 3, with full control of Jason and Lucia. This has allowed Speclizer to analyze the in-universe Liberty City pastiche, Freedom City, in greater detail than is usually possible with Street Trash 3's isometric camera. Speclizer has uploaded two videos of the map from GTA 6's normal camera perspective. One shows survival gameplay against zombies in the map at nighttime, essentially converting Street Trash 3's gameplay to GTA 6's normal third person shooting. The other video shows Jason exploring the map during the day with no zombies loaded,…",
-   "image": "https://cdn.mos.cms.futurecdn.net/dwxifSrgRWzUwvmTbTdSRV-2530-80.jpg",
+   "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
    "date": "2026-12-06T18:27:58+00:00"
   },
   {
@@ -218,16 +338,6 @@
    "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull. The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-06T17:51:59+00:00"
-  },
-  {
-   "title": "Emotional Verstappen passes Piastri for thrilling win",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e7f0/live/0f5a0190-f184-11f1-b8ec-f71800d56289.jpg",
-   "date": "2026-12-06T17:51:10+00:00"
   },
   {
    "title": "FIA confirms Lando Norris punishment after George Russell Abu Dhabi GP incident",
@@ -480,26 +590,6 @@
    "date": "2026-12-06T12:53:29+00:00"
   },
   {
-   "title": "F1 schedule: When is the next race and where is it being held?",
-   "url": "https://www.planetf1.com/news/f1-schedule-next-race-calendar",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "A closer look at the next race on the F1 schedule.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F08%2F03143808%2FDutch-grand-prix.jpg",
-   "date": "2026-12-06T12:29:33+00:00"
-  },
-  {
-   "title": "Abu Dhabi GP LIVE: As it happened, Verstappen wins F1 finale",
-   "url": "https://www.planetf1.com/news/f1-abu-dhabi-gp-live-2026-grand-prix-updates",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "The final showdown...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05110925%2Fyas-marina-circuit-abu-dhabi-2026-planetf1-1.jpg",
-   "date": "2026-12-06T12:23:45+00:00"
-  },
-  {
    "title": "Real-life tiger escape echoes the premise of Prabhu Solomon’s Mambo",
    "url": "https://www.dtnext.in/entertainment/cinema/vandalur-tiger-escape-draws-attention-to-prabhu-solomons-mambo",
    "source": "DT Next Cinema",
@@ -518,16 +608,6 @@
    "summary": "I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an…",
    "image": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-2560-80.jpg",
    "date": "2026-12-06T11:39:09+00:00"
-  },
-  {
-   "title": "F1 circuit contracts: What is the current contract status of every track?",
-   "url": "https://www.planetf1.com/news/f1-circuit-contract-expiry-dates",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Securing a long-term future in F1 is more important than ever, so here is a look at how long each circuit has on its current contract...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F03%2F24142151%2Ff1-suzuka-grid-view-japanese-grand-prix-planetf1.jpg",
-   "date": "2026-12-06T11:30:48+00:00"
   },
   {
    "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
@@ -560,16 +640,6 @@
    "date": "2026-12-06T10:13:45+00:00"
   },
   {
-   "title": "‘You did not buy that car’ – George Russell makes ‘impulse’ Mercedes purchase",
-   "url": "https://www.planetf1.com/news/george-russell-buys-mercedes-purespeed-wife",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "George Russell made an \"impulse purchase\" of an ultra-rare Mercedes, and then had to tell his wife-to-be what he had done.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F04120038%2Fgeorge-russell-mercedes-abu-dhabi-2026-planetf1.jpg",
-   "date": "2026-12-06T10:01:12+00:00"
-  },
-  {
    "title": "Agnes Ngetich Wins the Valencia Marathon on Her Debut",
    "url": "https://marathonhandbook.com/valencia-marathon-womens-results-ngetich/",
    "source": "Marathon Handbook",
@@ -588,16 +658,6 @@
    "summary": "The Ethiopian ran 2:03:11 after the pacemakers dropped out at 30K, and U.S.-born Yaseen Abdalla was second for Sudan in 2:03:30, the fastest marathon ever run by a U.S. citizen. The post Tesfaye Deriba Wins the 2026 Valencia Marathon appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganador_1-1300x867.jpg",
    "date": "2026-12-06T09:49:12+00:00"
-  },
-  {
-   "title": "McLaren shuts down ‘fake news’ as GianPiero Lambiase questions dominate Abu Dhabi ‘chat’",
-   "url": "https://www.planetf1.com/news/zak-brown-gianpiero-lambiase-mclaren-red-bull-rumours",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "\"I heard all sorts of funny stories overnight, which I guess you'd categorise as fake news...\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F04%2F09155527%2Fgianpiero-lambiase-red-bull-mclaren-logo-melbourne-2026-planetf1.jpg",
-   "date": "2026-12-06T09:01:57+00:00"
   },
   {
    "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
@@ -790,16 +850,6 @@
    "date": "2026-12-05T17:59:23+00:00"
   },
   {
-   "title": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
-   "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Wholesome Games presented another of its \"snack\" size showcases today featuring 28 cozy games with upcoming launches, updates, and demos. The curated showcase is a good way to cut through the increasing noise in the cozy gaming corner (I think we're in the cozy gold rush era ) to find out what's actually worth keeping an eye on. You can check out Wholesome Games' own list of every game in the Wholesome Snack for a rundown but I'd rather do a little dissection on what it says about cozy gaming trends. Cozy gamers still love a simulation—job sim, life sim, farm sim, shop sim, etc.—that's no surprise. What stuck out to me was seeing three different games that seemed to draw some inspiration…",
-   "image": "https://cdn.mos.cms.futurecdn.net/rBmEVvxqf6vrroNAQ6daXc-1920-80.jpg",
-   "date": "2026-12-05T17:35:00+00:00"
-  },
-  {
    "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
    "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
    "source": "TechCrunch",
@@ -838,16 +888,6 @@
    "summary": "Lewis Hamilton said he was delighted to see Isack Hadjar claim his maiden Formula 1 pole with Red Bull – but not without landing a dig at its former driver advisor Helmut Marko, saying there have been \"positive changes\" since \"they got rid of the old guy\". Marko left the team last winter after a long spell of advising late Red Bull CEO Dietrich Mateschitz and taking charge of the team's ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
    "date": "2026-12-05T16:22:31+00:00"
-  },
-  {
-   "title": "F1: Chequered Flag",
-   "url": "https://www.bbc.co.uk/sounds/play/p0prpf13?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Isack Hadjar claims his maiden F1 pole as Verstappen and McLaren struggle in Abu Dhabi",
-   "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0n5q1dv.jpg",
-   "date": "2026-12-05T16:17:00+00:00"
   },
   {
    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
@@ -1020,16 +1060,6 @@
    "date": "2026-12-05T08:20:17+00:00"
   },
   {
-   "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
-   "url": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Formula 1 tyre manufacturer Pirelli has announced it full range of tyre compounds for 2027 as it aims to improve the show by increasing the number of pitstops. Following an elaborate testing and development program, Pirelli has decided to bring back a sixth dry-weather compound, expanding its range from the C1 to C6. That allows it to better mix and match compounds for individual circuits ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg",
-   "date": "2026-12-05T08:13:28+00:00"
-  },
-  {
    "title": "Arulnithi, Mamta Mohandas-starrer 'My Dear Sister' to hit screens worldwide on February 19 next year",
    "url": "https://www.dtnext.in/entertainment/cinema/arulnithi-mamta-mohandas-starrer-my-dear-sister-to-hit-screens-worldwide-on-february-19-next-year",
    "source": "DT Next Cinema",
@@ -1108,26 +1138,6 @@
    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
    "date": "2026-12-04T22:07:35+00:00"
-  },
-  {
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
-   "date": "2026-12-04T21:02:42+00:00"
-  },
-  {
-   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024",
-   "date": "2026-12-04T20:51:06+00:00"
   },
   {
    "title": "IFFI 2026 | ‘Fatherland’ movie review: Paweł Pawlikowski’s painterly portrait of artistic impotence",
@@ -1470,14 +1480,64 @@
    "date": "2026-11-29T20:36:52+00:00"
   },
   {
-   "title": "Antonelli wins in Qatar despite offering victory to Russell",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
+   "url": "https://www.formula1.com/en/latest/article/a-win-is-a-win-mekies-evaluates-verstappens-abu-dhabi-triumph-as-red-bull-seize-p3-in-teams-standings.5U2Y6EEm5xP1U5PdqAVNPK",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Laurent Mekies reacts after Max Verstappen's brilliant win in Abu Dhabi, which – combined with Isack Hadjar's P8 – was enough to secure Red Bull P3 in the Teams' Championship.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308554610.webp",
+   "date": ""
+  },
+  {
+   "title": "McLaren 'disagrees with the decision' – Stella on penalty",
+   "url": "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Andrea Stella states that \"the team disagrees with the decision\" made by the stewards, after a post-race time penalty for Lando Norris in the Abu Dhabi Grand Prix cost McLaren third in the Constructors' Championship.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/Stella%20Abu%20Dhabi.webp",
+   "date": ""
+  },
+  {
+   "title": "What Abu Dhabi tells us about 2027 team odds",
+   "url": "https://www.formula1.com/en/latest/article/what-the-abu-dhabi-grand-prix-tells-us-about-the-2027-constructors-championship-odds.3AdSB2XCgHzVnTFWlhID1Z",
+   "source": "Formula 1",
    "category": "f1",
    "sub": "pad",
-   "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
-   "date": "2026-11-29T18:40:36+00:00"
+   "summary": "Now the 2026 season is finished, bettors are already asking questions about what they can expect from the team battle next season.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308542224.webp",
+   "date": ""
+  },
+  {
+   "title": "What the teams said – Race day in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-abu-dhabi-2026.5eoImw0Keg2swcK80RduQ8",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "The drivers and teams report back on all the action from the final race of the season at the Yas Marina Circuit, the Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308526943.webp",
+   "date": ""
+  },
+  {
+   "title": "All the key moments from the 2026 Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/abu-dhabi-lowdown-all-the-key-moments-as-verstappen-seals-sublime-victory-and-mclaren-lose-teams-p3.7CvenqkACoQ1P8XXZoxWhE",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "The Abu Dhabi Grand Prix marked an exhilarating end to the 2026 season, as Max Verstappen secured a late win and McLaren lost P3 in the Teams’ Championship.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/AbuDhabiLowdown.webp",
+   "date": ""
+  },
+  {
+   "title": "5 betting lessons after Verstappen wins in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-max-verstappen-wins-the-2026-season-finale-in-abu-dhabi.6t0ZO5q3GlgtRx4cUnoy7f",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "The 2026 season is over, but what can bettors learn from the season finale at the Yas Marina Circuit.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308546667.webp",
+   "date": ""
   },
   {
    "title": "Norris handed post-race penalty at Abu Dhabi Grand Prix",
@@ -1517,66 +1577,6 @@
    "sub": "race",
    "summary": "World Champion Kimi Antonelli has described the Abu Dhabi Grand Prix as \"a bittersweet end\" to the season, as the Mercedes driver just missed out on claiming another victory.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308540925.webp",
-   "date": ""
-  },
-  {
-   "title": "Piastri shares mixed emotions after losing Abu Dhabi win",
-   "url": "https://www.formula1.com/en/latest/article/i-wish-it-ended-two-laps-earlier-piastri-shares-mixed-emotions-after-losing-abu-dhabi-win.1Zg0ubselQX71dgHzxpc4w",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Oscar Piastri has reflected on his Abu Dhabi Grand Prix performance after he lost out on victory thanks to a late overtake by Red Bull’s Max Verstappen.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308540720.webp",
-   "date": ""
-  },
-  {
-   "title": "Verstappen on why Abu Dhabi win brought ‘a lot of emotions’",
-   "url": "https://www.formula1.com/en/latest/article/im-incredibly-proud-of-that-verstappen-explains-why-abu-dhabi-win-brought-a-lot-of-emotions.2fxSkTkTU6U3PqD3TFNntx",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen rounded out the 2026 season with victory at the Abu Dhabi Grand Prix, a result that meant a lot to the Red Bull driver.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308537992.webp",
-   "date": ""
-  },
-  {
-   "title": "Max Verstappen is your Abu Dhabi GP Driver of the Day",
-   "url": "https://www.formula1.com/en/latest/article/driver-of-the-day-unstoppable-verstappen-gets-your-abu-dhabi-vote.3hOixRnleIGEeeZM07bLOz",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen picks up the Driver of the Day vote for the 2026 Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/manual/Misc/Driver%20Of%20The%20Day/2026/Clean%20versions/Verstappen-DOTD-clean.webp",
-   "date": ""
-  },
-  {
-   "title": "Verstappen storms to sensational victory in Abu Dhabi thriller",
-   "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "A chaotic Abu Dhabi Grand Prix saw Max Verstappen seize his fifth victory of the 2026 season on the penultimate lap.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308536984.webp",
-   "date": ""
-  },
-  {
-   "title": "Dunne crowned F2 champion as Ugochukwu claims maiden win",
-   "url": "https://www.formula1.com/en/latest/article/f2-dunne-crowned-2026-champion-as-ugochukwu-claims-maiden-f2-win.2iTJdVJ39NKfwgdOLUx32k",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Alexander Dunne secured the Formula 2 crown at the 2026 season finale in Abu Dhabi, which was won by Formula 3 graduate Ugo Ugochukwu.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Formula%202/GettyImages-2308511368.webp",
-   "date": ""
-  },
-  {
-   "title": "OFFICIAL GRID: Who starts where behind Hadjar in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-behind-hadjar-in-abu-dhabi.45jz29dYHIpffPGreDPuPk",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "The full official starting order for the 2026 Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308509223.webp",
    "date": ""
   }
  ]
