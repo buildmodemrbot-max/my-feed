@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:48:25.361101+00:00",
+ "updated": "2026-12-06T15:38:22.016442+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 30
+   "count": 32
   },
   {
    "source": "BBC Sport F1",
@@ -180,22 +180,182 @@
  ],
  "items": [
   {
-   "title": "Abu Dhabi GP LIVE: The final showdown",
-   "url": "https://www.planetf1.com/news/f1-abu-dhabi-gp-live-2026-grand-prix-updates",
+   "title": "Emotional Verstappen passes Piastri for thrilling win",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e7f0/live/0f5a0190-f184-11f1-b8ec-f71800d56289.jpg",
+   "date": "2026-12-06T15:35:45+00:00"
+  },
+  {
+   "title": "Abu Dhabi GP: Max Verstappen reveals victory promise after emotional win",
+   "url": "https://www.planetf1.com/news/abu-dhabi-gp-max-verstappen-emotional-win",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Verstappen explained his post-race emotion",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06151745%2FIMAGE-WITH-COLOUR-NEON-24.jpg",
+   "date": "2026-12-06T15:23:17+00:00"
+  },
+  {
+   "title": "FIA launches Lando Norris investigation after George Russell Abu Dhabi GP incident",
+   "url": "https://www.planetf1.com/news/fia-investigation-lando-norris-george-russell-f1-2026-abu-dhabi-grand-prix",
    "source": "PlanetF1",
    "category": "f1",
    "sub": "pad",
+   "summary": "Lando Norris is under investigation by the FIA stewards. The implications could be worth $95 million.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06151934%2Flando-norris-mclaren-abu-dhabi-2026-planetf1-1.jpg",
+   "date": "2026-12-06T15:22:50+00:00"
+  },
+  {
+   "title": "Radhikaa Sarathkumar, Ilaiyaraaja team up for school-based drama",
+   "url": "https://www.dtnext.in/entertainment/cinema/radhikaa-sarathkumar-ilaiyaraaja-team-up-for-school-based-drama",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Actor Radhikaa Sarathkumar will headline a yet-to-be-titled Tamil film featuring music by maestro Ilaiyaraaja. The project marks the production debut of Udhayakumar Subramaniam, who is backing the film under his banner, Dazzliing Films Pvt Ltd. Lawrence Joseph will direct the film, with Arthur A Wilson handling the cinematography. Set against the backdrop of a school and the lives surrounding it, the film explores school life from a contemporary perspective. The makers say the story will reflect the changing experiences, emotions and circumstances associated with school life across different generations, while offering a fresh take that resonates with present-day audiences. The…",
+   "image": "https://media.assettype.com/dt-next%2F2026-09-03%2Fnwz75xek%2F202609033928289.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-06T15:12:26+00:00"
+  },
+  {
+   "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
+   "url": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix. Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-06T15:07:39+00:00"
+  },
+  {
+   "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+   "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Thief: The Dark Project Remastered is probably the best overhaul Nightdive Studios has produced. But the excellent redux of Looking Glass' classic stealth game didn't arrive from nowhere. Alongside the general experience Nightdive has built up over the last fourteen years, Thief's remaster was more specifically aided by Nightdive's work on last year's redux of System Shock 2 . In a chat over email with PC Gamer's Ted Litchfield, Thief's Remastered's co-producers Daniel Grayshon and Grover Wimberly IV explained how working on Looking Glass' sci-fi horror game helped prepare them for the Thief project. \"A high priority for us was to keep as much of the System Shock 2: 25 th Anniversary…",
+   "image": "https://cdn.mos.cms.futurecdn.net/GyqhHc3rSUKcQ5ZKZkVHiJ-2560-80.jpg",
+   "date": "2026-12-06T15:04:07+00:00"
+  },
+  {
+   "title": "Final F1 2026 championship standings after the Abu Dhabi Grand Prix",
+   "url": "https://www.planetf1.com/news/f1-championship-standings-2026-abu-dhabi-grand-prix",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "A complete look at the final F1 2026 Drivers' and Constructors' Championship standings, after the Abu Dhabi Grand Prix at Yas Marina.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06150043%2Fmax-verstappen-abu-dhabi-gp-2026-dusk-planetf1.jpg",
+   "date": "2026-12-06T15:02:57+00:00"
+  },
+  {
+   "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
+   "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "As a kid, I could never understand the appeal of mindfulness. Sitting in one place meditating or colouring something in for hours on end—I think I'll pass. But as I've gotten older, I've begun to appreciate the power of a colouring book. Perhaps it's an ache for simpler times, but finding meditative ways to relax sounds pretty good to me now. In comes Woodo , which is essentially the mindfulness colouring book of puzzle games. It follows some simple stories like that of a little fox who moves to the countryside to take a break from all the buzz of the city and the relentless grip of the internet. As the story progresses you fill in the gaps by piecing together each diorama. Daedalic…",
+   "image": "https://cdn.mos.cms.futurecdn.net/ecXkvunAJfmm43CS2cangi-1920-80.jpg",
+   "date": "2026-12-06T15:00:00+00:00"
+  },
+  {
+   "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
+   "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen has defeated Oscar Piastri with a penultimate-lap pass to claim his fifth win of Formula 2026 in Abu Dhabi, as McLaren beat Red Bull to third in the constructors' championship - subject to a post-race investigation. Verstappen swept past Piastri on the 57th tour of the 58-lap race, taking not only his fifth win of the season but also ending his partnership with departing race ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s6/lando-norris-mclaren-max-verst-2.jpg",
+   "date": "2026-12-06T14:46:02+00:00"
+  },
+  {
+   "title": "F1 results: Abu Dhabi Grand Prix 2026 – Race (Yas Marina)",
+   "url": "https://www.planetf1.com/news/f1-results-abu-dhabi-grand-prix-2026",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "A full rundown of the F1 2026 Abu Dhabi Grand Prix results.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06134605%2Flap-one-abu-dhabi-grand-prix-2026-planetf1.jpg",
+   "date": "2026-12-06T14:42:46+00:00"
+  },
+  {
+   "title": "Max Verstappen denies Oscar Piastri in Abu Dhabi with ‘falling apart’ Red Bull",
+   "url": "https://www.planetf1.com/news/abu-dhabi-grand-prix-2026-race-report",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Red Bull wins in Abu Dhabi, but McLaren clinches P3 in the Constructors' Championship.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F22081831%2Fmax-verstappen-champagne-spray-las-vegas-podium-planetf1.jpg",
+   "date": "2026-12-06T14:40:50+00:00"
+  },
+  {
+   "title": "2026 Valencia Marathon Full Results",
+   "url": "https://marathonhandbook.com/valencia-marathon-2026-full-results/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Tesfaye Deriba won in 2:03:11 and Agnes Ngetich won on her marathon debut in 2:15:31, while Yaseen Abdalla ran the fastest marathon ever by a U.S. citizen in second. The post 2026 Valencia Marathon Full Results appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganadora_04-1300x867.jpg",
+   "date": "2026-12-06T13:56:03+00:00"
+  },
+  {
+   "title": "Juan Roig Keeps the Valencia Marathon’s €1 Million World Record Bonus",
+   "url": "https://marathonhandbook.com/juan-roig-valencia-million-bonus-stays/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Two months after saying he would pull it if no record fell this year, the Mercadona president says the money stays in the bank, and that winner Agnes Ngetich has told him she will come back for it. The post Juan Roig Keeps the Valencia Marathon’s €1 Million World Record Bonus appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganador_3-1300x867.jpg",
+   "date": "2026-12-06T13:54:09+00:00"
+  },
+  {
+   "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
+   "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Back in January, Berserk Games announced a massive update for its digital boardgame platform Tabletop Simulator, one that overhauls the game with a massive array of new features. Dubbed Tabletop Simulator 2.0, the update completely replaces the interface with more modern, customisable menus, adds a new object editor, introduces support for 16 players, improves support for VR, refreshes the physics engine, and does significantly more. Last week, that update was finally released into public beta. But the response from the community has not been as wildly enthusiastic as you might expect. The Steam discussions for the 2.0 update's announcement post are riddled with accusations that the update…",
+   "image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+   "date": "2026-12-06T13:03:57+00:00"
+  },
+  {
+   "title": "Era Saravanan returns with another socially driven story in ‘Nandhan 2’",
+   "url": "https://www.dtnext.in/entertainment/cinema/era-saravanan-returns-with-another-socially-driven-story-in-nandhan-2",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Director Era Saravanan, who addressed a deeply rooted social issue through his film Nandhan, is now working on its sequel, titled Nandhan 2. Produced by Era Entertainment, the film is written and directed by Era Saravanan and features Adithya Madhavan and Yogi Babu in the lead roles. The makers have now unveiled the film’s first-look poster, which has caught attention for its unusual presentation. Unlike conventional film posters, the first look presents a striking rural setting. It features a young man sitting barefoot on the ground near an old building, dressed in soiled clothes. Microphones and cameras belonging to various news organisations are scattered around him. With trees,…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-06%2Fsiyy3o3w%2FIMG3693.PNG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-06T12:53:29+00:00"
+  },
+  {
+   "title": "F1 schedule: When is the next race and where is it being held?",
+   "url": "https://www.planetf1.com/news/f1-schedule-next-race-calendar",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "A closer look at the next race on the F1 schedule.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F08%2F03143808%2FDutch-grand-prix.jpg",
+   "date": "2026-12-06T12:29:33+00:00"
+  },
+  {
+   "title": "Abu Dhabi GP LIVE: As it happened, Verstappen wins F1 finale",
+   "url": "https://www.planetf1.com/news/f1-abu-dhabi-gp-live-2026-grand-prix-updates",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
    "summary": "The final showdown...",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05110925%2Fyas-marina-circuit-abu-dhabi-2026-planetf1-1.jpg",
    "date": "2026-12-06T12:23:45+00:00"
   },
   {
-   "title": "Vandalur tiger escape draws attention to Prabhu Solomon’s ‘Mambo’",
+   "title": "Real-life tiger escape echoes the premise of Prabhu Solomon’s Mambo",
    "url": "https://www.dtnext.in/entertainment/cinema/vandalur-tiger-escape-draws-attention-to-prabhu-solomons-mambo",
    "source": "DT Next Cinema",
    "category": "tamil",
    "sub": "ott",
-   "summary": "CHENNAI: The recent tiger escape incident at Vandalur has drawn attention to director Prabhu Solomon’s upcoming Tamil film ‘Mambo’, with the makers pointing out an unexpected similarity between the real-life incident and the film’s storyline. A 12-year-old male tiger, which was rescued from Gudalur in the Nilgiris district after allegedly being responsible for the deaths of two people, escaped from the Rescue and Rehabilitation Centre at Arignar Anna Zoological Park in Vandalur on December 5. Forest officials launched an extensive search operation, and the animal was spotted within the centre’s premises on Sunday. Efforts are underway to capture it safely. Produced by Kaja Mydeen under the…",
+   "summary": "CHENNAI: The recent tiger escape incident at Vandalur has drawn attention to director Prabhu Solomon’s upcoming Tamil film Mambo, with the makers highlighting an unexpected similarity between the real-life incident and the film’s storyline. A 12-year-old male tiger, which was rescued from Gudalur in the Nilgiris district after allegedly being responsible for the deaths of two people, escaped from the Rescue and Rehabilitation Centre at Arignar Anna Zoological Park in Vandalur on December 5. Forest officials launched an extensive search operation, and they spotted the animal within the zoo premises on Sunday. Efforts are underway to capture it safely. Produced by Kaja Mydeen under the banner…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-06%2Fqfcp1g8h%2F5c04d403-734d-47ff-91e3-c602b9dae4da.JPG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-06T12:23:36+00:00"
   },
@@ -266,7 +426,7 @@
    "category": "run",
    "sub": "",
    "summary": "The 10K world record holder ran 2:15:31 after she and Fotyen Tesfay passed halfway on world record pace, and Magdalena Shauri set a Tanzanian record in second as Tesfay faded to fifth. The post Agnes Ngetich Wins the Valencia Marathon on Her Debut appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Agnes-Ngetich.jpg",
+   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganadora_2-1300x867.jpg",
    "date": "2026-12-06T09:50:35+00:00"
   },
   {
@@ -276,7 +436,7 @@
    "category": "run",
    "sub": "",
    "summary": "The Ethiopian ran 2:03:11 after the pacemakers dropped out at 30K, and U.S.-born Yaseen Abdalla was second for Sudan in 2:03:30, the fastest marathon ever run by a U.S. citizen. The post Tesfaye Deriba Wins the 2026 Valencia Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Tesfaye-Deriba.jpg",
+   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganador_1-1300x867.jpg",
    "date": "2026-12-06T09:49:12+00:00"
   },
   {
@@ -340,12 +500,12 @@
    "date": "2026-12-06T07:59:50+00:00"
   },
   {
-   "title": "Fahadh Faasil-starrer Asareeri's first look out",
+   "title": "Asareeri’ first look sets the stage for a New Year thriller",
    "url": "https://www.dtnext.in/entertainment/cinema/fahadh-faasil-starrer-asareeris-first-look-out",
    "source": "DT Next Cinema",
    "category": "tamil",
    "sub": "ott",
-   "summary": "CHENNAI : The makers of director Premkumar's eagerly awaited upcoming Tamil thriller, 'Asareeri', featuring Malayalam star Fahadh Faasil in the lead, on Saturday released the first look of the film, much to the delight of fans and film buffs. Taking to its social media timelines to share the film's first look poster, Vels Film International, the production house producing the film, wrote, \"Some stories are written in ink, but his story is written in blood… Presenting the first look of #Asareeri. #AsareeriFromJan1. Presented by @IshariKGanesh. Produced by @VelsFilmIntl in Association with @Monsoon_Movies. Written &amp; Directed by @dirpremkumar96. Starring: #FahadhFaasil. Music by…",
+   "summary": "CHENNAI : Director Prem Kumar, who made a mark in Tamil cinema with the critically acclaimed 96 and later impressed audiences with Meiyazhagan, is set to collaborate with Malayalam actor Fahadh Faasil for an upcoming thriller titled Asareeri. The makers have unveiled the film’s first-look poster, creating curiosity among movie buffs. Produced by Dr Ishari K Ganesh under the banner of Vels Film International, the film features Fahadh Faasil in the lead role. Known for his unconventional character choices and versatile performances, the actor joins hands with Prem Kumar for a thriller that promises to be different from the director’s previous outings. Shivada plays the female lead, while…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-06%2F5f77zz8g%2F1-14.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-06T07:15:01+00:00"
   },
@@ -410,16 +570,6 @@
    "date": "2026-12-06T05:11:39+00:00"
   },
   {
-   "title": "Why GianPiero Lambiase’s Red Bull exit has forced a change of plan at Williams",
-   "url": "https://www.planetf1.com/news/gianpiero-lambiase-tom-hart-alex-albon-race-engineer",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The reverberations have been felt across the pit lane.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F10%2F15110337%2Fgianpiero-lambiase-red-bull-f1-2026-dutch-grand-prix.jpg",
-   "date": "2026-12-06T04:09:28+00:00"
-  },
-  {
    "title": "Joshua Cheptegei Wins His First Marathon in a Hot, Humid Shanghai",
    "url": "https://marathonhandbook.com/shanghai-marathon-2026-results-cheptegei/",
    "source": "Marathon Handbook",
@@ -448,26 +598,6 @@
    "summary": "The full transcript of Jensen Huang's private testimony during a closed-door interview on December 1 has now been released for everyone to pore over . If you watched clips of his subsequent public hearing like the one where Senator Kennedy slammed him for coming off naive , responding to the question \"Did you have your security services vet [Alice Huang]?\" with \"I don't know if anybody vetted her, sir,\" it turns out that was just the tip of the iceberg when it comes to things Jensen Huang has said he doesn't know. Among the 260 things Jensen Huang said he does not know or does not recall during the private interview with members of the Select Committees on China and Foreign Affairs are:…",
    "image": "https://cdn.mos.cms.futurecdn.net/sqLSZ3egnaCfSorGaSNRQH-1298-80.jpg",
    "date": "2026-12-06T00:14:51+00:00"
-  },
-  {
-   "title": "‘Incredibly tough’ – Oscar Piastri makes key McLaren admission at Abu Dhabi Grand Prix",
-   "url": "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-grand-prix-2026-qualifying-reaction",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "McLaren sits behind Red Bull on countback in the Constructors' standings, with Oscar Piastri set to start fifth in Abu Dhabi.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05172519%2Foscar-piastri-balaclava-mclaren-garage-planetf1.jpg",
-   "date": "2026-12-06T00:02:02+00:00"
-  },
-  {
-   "title": "Liam Lawson sets clear target for Abu Dhabi Grand Prix",
-   "url": "https://www.planetf1.com/news/liam-lawson-abu-dhabi-grand-prix-2026-qualifying-reaction",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "An achievable target?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05192817%2FIMAGE-WITH-COLOUR-NEON-22.jpg",
-   "date": "2026-12-05T21:02:15+00:00"
   },
   {
    "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
@@ -500,26 +630,6 @@
    "date": "2026-12-05T20:22:40+00:00"
   },
   {
-   "title": "Lewis Hamilton branded ‘hypocrite’ by Musk as Helmut Marko the target of brutal dig – roundup",
-   "url": "https://www.planetf1.com/news/fia-lewis-hamilton-hypocrite",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Saturday's fast-paced F1 news wrap is go, go, go!",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05190954%2Flewis-hamilton-ferrari-f1-2026-abu-dhabi-grand-prix.jpg",
-   "date": "2026-12-05T19:49:19+00:00"
-  },
-  {
-   "title": "Charles Leclerc locked in as Ferrari SF-26 issue emerges at Abu Dhabi GP",
-   "url": "https://www.planetf1.com/news/charles-leclerc-ferrari-abu-dhabi-grand-prix-2026-qualifying-reaction",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Charles Leclerc could only qualify a disappointing eighth in Abu Dhabi.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05175508%2FCharles-Leclerc-F1-Abu-Dhabi-GP-1.jpg",
-   "date": "2026-12-05T19:27:43+00:00"
-  },
-  {
    "title": "‘Panic Carefully’: Julia Roberts leads FBI hunt for masked cyberterrorist",
    "url": "https://www.thehindu.com/entertainment/movies/julia-roberts-panic-carefully-trailer-panic-carefully-release-date-sam-esmail-thriller-cyberterrorist-new-york/article71781182.ece",
    "source": "The Hindu Cinema",
@@ -538,16 +648,6 @@
    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
    "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
    "date": "2026-12-05T18:51:03+00:00"
-  },
-  {
-   "title": "Helmut Marko the target of brutal Hamilton dig after Red Bull ‘got rid of the old guy’",
-   "url": "https://www.planetf1.com/news/helmut-marko-lewis-hamilton-red-bull-old-guy",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "\"How many drivers have you seen go into Red Bull and just mentally get destroyed and spat back out?\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05173215%2Fhelmut-marko-red-bull-f1-2026-chinese-grand-prix-2025.jpg",
-   "date": "2026-12-05T18:34:07+00:00"
   },
   {
    "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
@@ -730,12 +830,12 @@
    "date": "2026-12-05T13:53:04+00:00"
   },
   {
-   "title": "2026 Valencia Marathon Live Updates and Results",
+   "title": "2026 Valencia Marathon Results and Highlights: Ngetich Wins on Debut, Deriba Takes Men’s Race",
    "url": "https://marathonhandbook.com/live/2026-valencia-marathon/",
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "Follow the 2026 Valencia Marathon live on Sunday, Dec. 6, as Fotyen Tesfay and Agnes Ngetich, who is making her marathon debut, chase Ruth Chepngetich’s women’s world record of 2:09:56 and a €1 million bonus. The elite race starts at 8:15 a.m. local time (2:15 a.m. ET), with Kenenisa Bekele heading the men’s field after ... Read more The post 2026 Valencia Marathon Live Updates and Results appeared first on Marathon Handbook .",
+   "summary": "Agnes Ngetich won the 2026 Valencia Marathon on her debut at the distance, running 2:15:31 in the rain on Sunday, Dec. 6, and Tesfaye Deriba won the men’s race in a personal best of 2:03:11. Ngetich and Fotyen Tesfay passed halfway under Ruth Chepngetich’s world record pace of 2:09:56 before the race slowed, and Ngetich ... Read more The post 2026 Valencia Marathon Results and Highlights: Ngetich Wins on Debut, Deriba Takes Men’s Race appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Fotyen-Tesfay-4.jpg",
    "date": "2026-12-05T13:40:21+00:00"
   },
@@ -778,16 +878,6 @@
    "summary": "Anil Menon, 50, will run 26.2 miles on the station's treadmill Saturday and would be only the third astronaut, after Sunita Williams and Tim Peake, to finish a marathon in orbit. The post A NASA Astronaut Will Run the St. Jude Memphis Marathon From the International Space Station appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Anil-Menon.jpg",
    "date": "2026-12-05T12:40:49+00:00"
-  },
-  {
-   "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
-   "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Crusader Kings 3 's Silk & Silver DLC set sail on Steam last month, letting players assume control of a medieval mercantile operation. But purchasers of the DLC soon began reporting something off about the writing for the expansion, suspecting that significant portions of it had been generated with AI. Players noticed that many of the DLC's events have bizarre intonation or use phrase structures routinely deployed by LLM chatbots. Yesterday, these suspicions were confirmed by CK3's game director Alexander Oltner, who confessed to personally using AI tools to write events for the addon. On the Paradox forum (via Kotaku ) Oltner started a thread to \"address\" AI usage in Silk & Silver. But not…",
-   "image": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1578-80.jpg",
-   "date": "2026-12-05T12:39:45+00:00"
   },
   {
    "title": "Ranveer Singh's 'Dhurandhar', 'Dhurandhar The Revenge' to be re-released in theatres in March 2027",
@@ -838,16 +928,6 @@
    "summary": "Ahammed Khabeer, who displayed an affliction for an extra dose of feel-goodness in ‘June’ (2019) and ‘Madhuram’ (2021), dips into the messiness of modern relationships in ‘Many Many Happy Returns’",
    "image": "https://th-i.thgim.com/public/news/national/kerala/mu9bqw/article71777989.ece/alternates/LANDSCAPE_1200/many%20many%20happy%20returns.jpg",
    "date": "2026-12-05T11:31:06+00:00"
-  },
-  {
-   "title": "Adidas Ditches The Blue And Yellow For the 2027 Boston Marathon Jacket",
-   "url": "https://marathonhandbook.com/adidas-2027-boston-marathon-jacket/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The $120 celebration jacket pairs Solar Blue with red and is already on sale, six weeks before the rest of Adidas' 2027 Boston collection arrives. The post Adidas Ditches The Blue And Yellow For the 2027 Boston Marathon Jacket appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Boston-2027-Jacket.jpg",
-   "date": "2026-12-05T11:29:27+00:00"
   },
   {
    "title": "‘I won’t be a mouthpiece for the system’: Anurag Kashyap",
@@ -940,16 +1020,6 @@
    "date": "2026-12-05T01:29:08+00:00"
   },
   {
-   "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-   "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The Game Awards host and producer Geoff Keighley has announced that a new technology will be revealed at next week's Game Awards ceremony, which airs Thursday, December 10. The technology will \"literally change your future,\" according to Keighley. The accompanying graphic features a logo for something called \"Soul\" atop a celestial egg. The only other clue in the image is a little \"c\" logo at the top, which looks suspiciously like the Coinbase logo, but could also just be a stylized \"c\" with no connection to the cryptocurrency exchange. Alright, place your bets. Is this a crypto thing? An AI thing? Something else entirely? The Game Awards is one of the games industry's premier hype-building…",
-   "image": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1600-80.jpg",
-   "date": "2026-12-05T00:41:02+00:00"
-  },
-  {
    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
    "source": "TechCrunch",
@@ -958,26 +1028,6 @@
    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
    "date": "2026-12-05T00:14:47+00:00"
-  },
-  {
-   "title": "The Berlin Marathon Has Sent Out Its 2027 Lottery Results",
-   "url": "https://marathonhandbook.com/berlin-marathon-2027-lottery-results/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Organizers say demand runs at three to four times the number of places, and runners who were drawn will be charged the €215 ($235) entry fee starting Friday. The post The Berlin Marathon Has Sent Out Its 2027 Lottery Results appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Berlin-Marathon-1.jpg",
-   "date": "2026-12-04T23:41:06+00:00"
-  },
-  {
-   "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-   "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Twitch announced yesterday that its new CEO is Stephen Gillett , currently chair of the board at Discord and chief executive of Verily Health, and also a long-time gamer—important for a streaming platform that centers gaming so prominently. But as more of Gillett's background comes to light, including his active support for right-wing politicians and political movements, some Twitch users are questioning his selection. Shortly after the announcement, Zach Bussey, who covers content creators, streamers, and platforms, revealed that Gillett had \"recently\" chatted in seven Twitch channels, most notably zackrawrr, a channel belonging to notorious streamer Asmongold. The channel was suspended…",
-   "image": "https://cdn.mos.cms.futurecdn.net/DYqApreeSKHmwkcjR5QU47-1920-80.jpg",
-   "date": "2026-12-04T23:38:18+00:00"
   },
   {
    "title": "Yo is back to remind us of a time when the internet was fun",
@@ -1130,16 +1180,6 @@
    "date": "2026-12-04T14:10:57+00:00"
   },
   {
-   "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
-   "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Lando Norris was almost a tenth and a half faster than Max Verstappen during Formula 1's second practice session for the Abu Dhabi Grand Prix, with the two teams fighting for third in the constructors’ championship – McLaren and Red Bull – leading the way. After an opening session that had been anything but representative – something that also largely applies to the third practice ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg",
-   "date": "2026-12-04T14:06:20+00:00"
-  },
-  {
    "title": "Train movie review: Mysskin’s film begins on an intriguing note but loses steam midway",
    "url": "https://www.dtnext.in/entertainment/cinema/train-movie-review-mysskins-film-begins-on-an-intriguing-note-but-loses-steam-midway-2",
    "source": "DT Next Cinema",
@@ -1190,16 +1230,6 @@
    "date": "2026-12-04T12:29:32+00:00"
   },
   {
-   "title": "'FWICE was not created to fight Pakistan': Hansal Mehta on FWICE's demand of banning Pakistani content",
-   "url": "https://www.dtnext.in/news/national/fwice-was-not-created-to-fight-pakistan-hansal-mehta-on-fwices-demand-of-banning-pakistani-content",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "NEW DELHI: Filmmaker Hansal Mehta has criticised the Federation of Western Cine Employees (FWICE) for focusing on banning Pakistan-origin content across Netflix and YouTube instead of addressing core issues like the poor working conditions faced by film and television crew members in India. In an Instagram post on Thursday, Mehta said FWICE, which has written letters to the government demanding a ban on Pakistani content, was straying from its core mandate as a labour union, accompanied by an eight-slide post underscoring the challenges faced by Indian crew members on sets. \"FWICE. Federation of Western India Cine Employees. Read the last word again. Employees,\" he began his post. \"Not the…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-04%2Fvzhxx4z6%2FCMS-Template-4.10.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-04T11:59:55+00:00"
-  },
-  {
    "title": "‘Srimathi’ movie review: Nivetha Thomas sparkles in an effective adaptation",
    "url": "https://www.thehindu.com/entertainment/movies/srimathi-movie-review-nivetha-thomas-sparkles-in-an-effective-adaptation/article71776027.ece",
    "source": "The Hindu Cinema",
@@ -1208,26 +1238,6 @@
    "summary": "Retaining the urgency of its Malayalam original, ‘The Great Indian Kitchen’, director Vishvak Khanderao’s Telugu adaptation, now streaming on Zee5, benefits from the cultural specificity the film brings to a new audience",
    "image": "https://th-i.thgim.com/public/incoming/dzlcll/article71776078.ece/alternates/LANDSCAPE_1200/srimathi.jpg",
    "date": "2026-12-04T11:05:38+00:00"
-  },
-  {
-   "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
-   "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen once again voiced his dissatisfaction over the team radio, but was still two and a half tenths faster than Charles Leclerc in Formula 1’s Abu Dhabi Grand Prix opening practice. A week after tackling the succession of high-speed corners at the Lusail International Circuit, the drivers faced a different challenge in Abu Dhabi on a more balanced circuit. The opening practice ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-12-04T10:38:24+00:00"
-  },
-  {
-   "title": "Ajith Kumar's docufilm 'Gladiators' to hit screens for Pongal next year",
-   "url": "https://www.dtnext.in/entertainment/cinema/ajith-kumars-docufilm-gladiators-to-hit-screens-for-pongal-next-year",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "CHENNAI: Director Vijay's eagerly awaited docufilm 'Gladiators', which will showcase actor Ajith Kumar's efforts on the racetracks, is to hit screens for Pongal next year, its makers announced on Friday. On Friday, the makers of the docu-film released a poster that confirmed the development. It may be recalled that the makers had announced the title of the docu-film in August this year. The docu-film, which has been produced by Ajith Kumar's wife Shalini Ajith Kumar under the banner of Golden Trophy Film Production LLP, has the tag line, \"In pursuit of Challenges.\" National Award winning music director G V Prakash has scored the music for this docu-series, which has been edited by one of…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-04%2Fz4q7imtq%2FCMS-Template-4.5.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-04T09:03:34+00:00"
   },
   {
    "title": "No key was broken. So why did post-quantum warnings send Bitcoin down 10.71%?",
@@ -1470,14 +1480,24 @@
    "date": "2026-11-28T22:13:20+00:00"
   },
   {
-   "title": "Russell beats champion Antonelli to Qatar pole",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "Max Verstappen is your Abu Dhabi GP Driver of the Day",
+   "url": "https://www.formula1.com/en/latest/article/driver-of-the-day-unstoppable-verstappen-gets-your-abu-dhabi-vote.3hOixRnleIGEeeZM07bLOz",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "race",
-   "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e154/live/a0c68de0-eb64-11f1-810a-596661ce907b.jpg",
-   "date": "2026-11-28T19:17:57+00:00"
+   "sub": "max",
+   "summary": "Max Verstappen picks up the Driver of the Day vote for the 2026 Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/manual/Misc/Driver%20Of%20The%20Day/2026/Clean%20versions/Verstappen-DOTD-clean.webp",
+   "date": ""
+  },
+  {
+   "title": "Verstappen storms to sensational victory in Abu Dhabi thriller",
+   "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "A chaotic Abu Dhabi Grand Prix saw Max Verstappen seize his fifth victory of the 2026 season on the penultimate lap.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308536984.webp",
+   "date": ""
   },
   {
    "title": "Dunne crowned F2 champion as Ugochukwu claims maiden win",
@@ -1500,11 +1520,11 @@
    "date": ""
   },
   {
-   "title": "LIVE COVERAGE: All the action from the 2026 Abu Dhabi GP",
+   "title": "LIVE COVERAGE: Verstappen wins epic Abu Dhabi Grand Prix",
    "url": "https://www.formula1.com/en/latest/article/live-coverage-formula-1-etihad-airways-abu-dhabi-grand-prix-2026.bJqhgV2xLNhHokMy9mgxx",
    "source": "Formula 1",
    "category": "f1",
-   "sub": "race",
+   "sub": "max",
    "summary": "Live coverage of Sunday's Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308510929.webp",
    "date": ""
@@ -1557,26 +1577,6 @@
    "sub": "pad",
    "summary": "McLaren have provided an update on Gianpiero Lambiase’s impending arrival from Red Bull, revealing that there is “a plan amongst us” for his transition, while dismissing “fake news” swirling around in the media.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2294847174-1.webp",
-   "date": ""
-  },
-  {
-   "title": "Our final Abu Dhabi Grand Prix betting predictions",
-   "url": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Our expert betting writers bring you their final predictions and latest odds before the Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308395857.webp",
-   "date": ""
-  },
-  {
-   "title": "Our Abu Dhabi GP Bet Builder after Hadjar takes pole",
-   "url": "https://www.formula1.com/en/latest/article/our-abu-dhabi-grand-prix-bet-builder-selections-after-isack-hadjar-secures-his-first-ever-f1-pole.4CIne9lM4RDIwjfoz8AzSV",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "We have picked a four-leg Bet Builder for Sunday's race at the Yas Marina Circuit, including podium and points-finish selections.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308402861.webp",
    "date": ""
   }
  ]
