@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:38:22.016442+00:00",
+ "updated": "2026-12-06T18:38:52.082553+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 32
+   "count": 29
   },
   {
    "source": "BBC Sport F1",
@@ -180,6 +180,46 @@
  ],
  "items": [
   {
+   "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "As reported by Eurogamer , experienced PlayStation-focused modder Speclizer has managed to load into the map from GTA 6's game-within-a-game, Street Trash 3, with full control of Jason and Lucia. This has allowed Speclizer to analyze the in-universe Liberty City pastiche, Freedom City, in greater detail than is usually possible with Street Trash 3's isometric camera. Speclizer has uploaded two videos of the map from GTA 6's normal camera perspective. One shows survival gameplay against zombies in the map at nighttime, essentially converting Street Trash 3's gameplay to GTA 6's normal third person shooting. The other video shows Jason exploring the map during the day with no zombies loaded,…",
+   "image": "https://cdn.mos.cms.futurecdn.net/dwxifSrgRWzUwvmTbTdSRV-2530-80.jpg",
+   "date": "2026-12-06T18:27:58+00:00"
+  },
+  {
+   "title": "Oscar Piastri makes McLaren claim after controversial Abu Dhabi strategy",
+   "url": "https://www.planetf1.com/news/oscar-piastri-mclaren-abu-dhabi-pit-strategy",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "It was a bold strategy call from McLaren.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06172016%2Foscar-piastri-mclaren-2026-abu-dhabi-gp.jpg",
+   "date": "2026-12-06T18:27:24+00:00"
+  },
+  {
+   "title": "What's your go-to cosy gaming soundtrack for the winter months?",
+   "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Critical Hit (Image credit: Future) Welcome to Critical Hit , where I (or someone else on the PC Gamer team) celebrate and lament all things videogame music, audio design, and the ways our favourite games make our ears tingle. For those of us dwelling in the northern hemisphere, it's starting to get proper cold, isn't it? Winter is approaching, my bank account cries out as I succumb to societal gift-giving pressure, and everyone suddenly wants to start a new Minecraft server that'll barely last a month. As the temperature drops, the urge to go full cosy hermit mode is strong. For me, my taste in music shifts as the days get shorter and the nights get colder. I love reaching for music that…",
+   "image": "https://cdn.mos.cms.futurecdn.net/s9pC6Vx9rq8MRjAhKBs6sF-1920-80.jpg",
+   "date": "2026-12-06T18:00:00+00:00"
+  },
+  {
+   "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
+   "url": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull. The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-06T17:51:59+00:00"
+  },
+  {
    "title": "Emotional Verstappen passes Piastri for thrilling win",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -187,7 +227,127 @@
    "sub": "max",
    "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e7f0/live/0f5a0190-f184-11f1-b8ec-f71800d56289.jpg",
-   "date": "2026-12-06T15:35:45+00:00"
+   "date": "2026-12-06T17:51:10+00:00"
+  },
+  {
+   "title": "FIA confirms Lando Norris punishment after George Russell Abu Dhabi GP incident",
+   "url": "https://www.planetf1.com/news/lando-norris-punishment-fia-investigation-2026-abu-dhabi-grand-prix",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lando Norris' punishment carries huge implications for McLaren.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F13150615%2FLando-Norris-McLaren-F1-2026.jpg",
+   "date": "2026-12-06T17:50:07+00:00"
+  },
+  {
+   "title": "UPDATED – Final F1 2026 championship standings after $95m Norris penalty",
+   "url": "https://www.planetf1.com/news/f1-championship-standings-2026-abu-dhabi-grand-prix",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "A complete look at the final F1 2026 Drivers' and Constructors' Championship standings, after the Abu Dhabi Grand Prix at Yas Marina.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06150043%2Fmax-verstappen-abu-dhabi-gp-2026-dusk-planetf1.jpg",
+   "date": "2026-12-06T17:38:57+00:00"
+  },
+  {
+   "title": "Lewis Hamilton responds to Ferrari team orders ‘experiment’ at Abu Dhabi GP",
+   "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-team-orders-2026-abu-dhabi-grand-prix",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lewis Hamilton had his say on the Ferrari \"experiment\" involving he and Charles Leclerc.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06170936%2Flewis-hamilton-ferrari-abu-dhabi-2026-planetf1-2.jpg",
+   "date": "2026-12-06T17:17:36+00:00"
+  },
+  {
+   "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800",
+   "date": "2026-12-06T17:05:00+00:00"
+  },
+  {
+   "title": "‘Horrendous’ – Max Verstappen reveals Abu Dhabi retirement thoughts",
+   "url": "https://www.planetf1.com/news/max-verstappen-abu-dhabi-gp-2026-retirement",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "A narrow escape",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06165026%2FIMAGE-WITH-COLOUR-NEON-25.jpg",
+   "date": "2026-12-06T17:04:05+00:00"
+  },
+  {
+   "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
+   "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like \"How tidy is your desktop?\" and \"What game will you never uninstall?\" It's surprisingly rare for the first PC game a person encounters to be the one that defines the rest of their life, but for Andrew Hulshult, that was very much the case. While visiting his uncle's house in Ohio, his cousins invited him to check out a little game called Doom . \"They booted up Doom and I couldn't process what was happening on the screen,\" he says. Doom would prove to have a lasting…",
+   "image": "https://cdn.mos.cms.futurecdn.net/hRZehp8K6m4h2nmsX6ZyME-1920-80.png",
+   "date": "2026-12-06T17:00:00+00:00"
+  },
+  {
+   "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/16df/live/302110f0-eff7-11f1-94e8-f5fc2bd6120d.jpg",
+   "date": "2026-12-06T16:58:02+00:00"
+  },
+  {
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+   "date": "2026-12-06T16:32:36+00:00"
+  },
+  {
+   "title": "FIA launches investigation after Abu Dhabi Grand Prix incident",
+   "url": "https://www.planetf1.com/news/fia-investigation-rafael-camara-2026-abu-dhabi-grand-prix",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "The FIA stewards are looking into a potential pre-race infringement.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F03095120%2Ffia-logo-smartphone.jpg",
+   "date": "2026-12-06T16:09:49+00:00"
+  },
+  {
+   "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
+   "url": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen has won the Formula 1 Abu Dhabi Grand Prix for the sixth time, although this year’s victory ranks particularly highly for him. The Dutchman fought his way back to the front in the closing stages and managed to pass Oscar Piastri on the penultimate lap to take the win. The emotions came pouring out afterwards in a way that is rarely seen from Verstappen. He was already ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-06T16:09:32+00:00"
+  },
+  {
+   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+   "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
+   "date": "2026-12-06T16:00:00+00:00"
+  },
+  {
+   "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+   "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. I can't see shit. Hovering in my Tadpole above a crashed colony ship in a vast tar pool, some little blighter pops out of its muddy surface and spits tar all over my screen. Turns out, tar is heavy. My submersible slowly sinks towards the surface, where a gang of said serpents wait hungrily. The tar clears at the last minute and I pull up, but just in time to…",
+   "image": "https://cdn.mos.cms.futurecdn.net/3VRxMpgKg3h2hq9jCBv9SA-2560-80.jpg",
+   "date": "2026-12-06T16:00:00+00:00"
   },
   {
    "title": "Abu Dhabi GP: Max Verstappen reveals victory promise after emotional win",
@@ -238,16 +398,6 @@
    "summary": "Thief: The Dark Project Remastered is probably the best overhaul Nightdive Studios has produced. But the excellent redux of Looking Glass' classic stealth game didn't arrive from nowhere. Alongside the general experience Nightdive has built up over the last fourteen years, Thief's remaster was more specifically aided by Nightdive's work on last year's redux of System Shock 2 . In a chat over email with PC Gamer's Ted Litchfield, Thief's Remastered's co-producers Daniel Grayshon and Grover Wimberly IV explained how working on Looking Glass' sci-fi horror game helped prepare them for the Thief project. \"A high priority for us was to keep as much of the System Shock 2: 25 th Anniversary…",
    "image": "https://cdn.mos.cms.futurecdn.net/GyqhHc3rSUKcQ5ZKZkVHiJ-2560-80.jpg",
    "date": "2026-12-06T15:04:07+00:00"
-  },
-  {
-   "title": "Final F1 2026 championship standings after the Abu Dhabi Grand Prix",
-   "url": "https://www.planetf1.com/news/f1-championship-standings-2026-abu-dhabi-grand-prix",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "A complete look at the final F1 2026 Drivers' and Constructors' Championship standings, after the Abu Dhabi Grand Prix at Yas Marina.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06150043%2Fmax-verstappen-abu-dhabi-gp-2026-dusk-planetf1.jpg",
-   "date": "2026-12-06T15:02:57+00:00"
   },
   {
    "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
@@ -365,7 +515,7 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "IGN I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an…",
+   "summary": "I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an…",
    "image": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-2560-80.jpg",
    "date": "2026-12-06T11:39:09+00:00"
   },
@@ -490,16 +640,6 @@
    "date": "2026-12-06T08:10:18+00:00"
   },
   {
-   "title": "Max Verstappen refuses to commit to ‘riding shotgun’ for Isack Hadjar in Abu Dhabi",
-   "url": "https://www.planetf1.com/news/max-verstappen-response-helping-isack-hadjar-win-abu-dhabi-gp",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "\"As long as we finish in front of the McLarens, that's the main target.\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06075236%2Fmax-verstappen-congratulates-isack-hadjar-1.jpg",
-   "date": "2026-12-06T07:59:50+00:00"
-  },
-  {
    "title": "Asareeri’ first look sets the stage for a New Year thriller",
    "url": "https://www.dtnext.in/entertainment/cinema/fahadh-faasil-starrer-asareeris-first-look-out",
    "source": "DT Next Cinema",
@@ -520,36 +660,6 @@
    "date": "2026-12-06T07:06:58+00:00"
   },
   {
-   "title": "Isack Hadjar confused by Red Bull Abu Dhabi pole pace",
-   "url": "https://www.planetf1.com/news/isack-hadjar-abu-dhabi-gp-qualifying",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Pace, but where did it come from?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05181326%2FIMAGE-WITH-COLOUR-NEON-21.jpg",
-   "date": "2026-12-06T06:53:47+00:00"
-  },
-  {
-   "title": "Lewis Hamilton Ferrari ‘plan’ triggers Charles Leclerc response",
-   "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-charles-leclerc-response",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Charles Leclerc: \"I'm not here sitting and not saying absolutely anything to the team.\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F24144037%2Fcharles-leclerc-ferrari-las-vegas-gp-2026-planetf1-1.jpg",
-   "date": "2026-12-06T06:51:43+00:00"
-  },
-  {
-   "title": "Winners and losers from the 2026 Abu Dhabi Grand Prix Qualifying",
-   "url": "https://www.planetf1.com/features/winners-and-losers-2026-abu-dhabi-grand-prix-qualifying",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Isack Hadjar was the unequivocal Winner of the Abu Dhabi Grand Prix qualifying session, but who else made the list of Winners and Losers?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06061358%2Fhadjar-verstappen-winners-and-losers-1.jpg",
-   "date": "2026-12-06T06:17:19+00:00"
-  },
-  {
    "title": "Karuthamma actress Rajashree dies in Chennai",
    "url": "https://www.dtnext.in/entertainment/cinema/karuthamma-actress-rajashree-dies-in-chennai",
    "source": "DT Next Cinema",
@@ -558,16 +668,6 @@
    "summary": "CHENNAI: Actress Rajashree, best known for her role in Bharathiraja's film Karuthamma, died at a private hospital in Chennai on Sunday due to health complications. She was 54, said a Daily Thanthi report. Rajashree made her acting debut as the female lead in the 1994 film Karuthamma, directed by Bharathiraja. She won the Tamil Nadu State Film Award for Best Actress for her performance in her debut film. She went on to act in several films, including Neelakuyil, Murai Mappillai, Amman Kovil Vaasalile, Sethu, Nandha and Run. In director Bala's Nandha, she played the mother of actor Suriya, earning recognition for her performance. With fewer film opportunities later, she shifted her focus to…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-06%2Fi3kkyioa%2Fdailythanthi2026-12-05gl1usdwu7a.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-06T05:50:40+00:00"
-  },
-  {
-   "title": "Why Ferrari’s Abu Dhabi qualifying was better than the result suggests",
-   "url": "https://www.planetf1.com/features/ferrari-abu-dhabi-qualifying-data",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "What the data says.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05195638%2FIMAGE-WITH-COLOUR-NEON-23.jpg",
-   "date": "2026-12-06T05:11:39+00:00"
   },
   {
    "title": "Joshua Cheptegei Wins His First Marathon in a Hot, Humid Shanghai",
@@ -710,16 +810,6 @@
    "date": "2026-12-05T17:00:00+00:00"
   },
   {
-   "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Ted, and Rick have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . If anyone could have been called Grand Theft Auto's showrunner, that person was Dan Houser. As lead writer throughout the vast majority of Rockstar's history, his craft evolved with the series—from the crude cockneyisms of GTA: London in 1997, to the dark majesty of GTA 4's doomed immigrant story. While his trademark tone…",
-   "image": "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg",
-   "date": "2026-12-05T17:00:00+00:00"
-  },
-  {
    "title": "Don’t think of a blue elephant: Censor Board faces backlash for 'erasing Ambedkar' in Makkal Kavalan",
    "url": "https://www.dtnext.in/news/tamilnadu/dont-think-of-a-blue-elephant-censor-board-faces-backlash-for-erasing-ambedkar-in-makkal-kavalan",
    "source": "DT Next Cinema",
@@ -780,26 +870,6 @@
    "date": "2026-12-05T16:13:09+00:00"
   },
   {
-   "title": "The great RPG debate: Should we give crafting in RPGs the boot?",
-   "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Dungeon Master (Image credit: Future) Welcome to Dungeon Master , PC Gamer's regular RPG column, where Online Editor Fraser Brown delves into PC gaming's most beloved and enduring genre. Grab a seat in our badly-lit tavern and please ignore the goblin puke. Crafting—in one form or another—has become an RPG mainstay, encouraging you to take a break from your thrilling adventures to gather up a bunch of materials and cash before transforming them into something hopefully useful. I mostly hate it. I say \"mostly\" because there are some exceptions, usually when magic is involved. I will gladly spend time making custom alchemical elixirs and new spells because those tasks feel like they fit into…",
-   "image": "https://cdn.mos.cms.futurecdn.net/w5nsTFZBfZEpoNe7zsVR4N-1920-80.jpg",
-   "date": "2026-12-05T16:00:00+00:00"
-  },
-  {
-   "title": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
-   "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Power Rangers: Battle for the Grid , nWay Inc's fighting game based on Saban's superhero TV show, is being pulled from Steam, while online services will end later this month. NWay shared the announcement on the game's website . \"After more than 7 years of battles, we're sharing some difficult news. Power Rangers: Battle from the Grid will be removed from digital storefronts, and online services will be shut down.\" No reason was given for the shutdown, though licensing issues are the most likely cause. According to the announcement, the game was to be removed from Steam (as well as the Microsoft Store, Nintendo eShop, and PlayStation store) yesterday, while online services will end on New…",
-   "image": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1280-80.jpg",
-   "date": "2026-12-05T15:36:54+00:00"
-  },
-  {
    "title": "8 more iPhone Duo apps that put its foldable screen to good use",
    "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
    "source": "TechCrunch",
@@ -820,23 +890,13 @@
    "date": "2026-12-05T15:15:00+00:00"
   },
   {
-   "title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
-   "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Original Story: Thief: The Dark Project Remastered snuck onto Steam earlier this week, and it's an excellent overhaul of what remains the best stealth game ever made. One of the highlights of the remaster is its new expansion The Tarnished Mirror, which adds four massive missions designed by the creators of Thief's most ambitious mod, The Black Parade . Famed for its huge, elaborately designed levels, The Black Parade is as close as we've come to a sequel to Thief since 2014's controversial reboot. And it turns out the remaster's developer Nightdive Studios was very much aware of The Black Parade's reputation. In fact, the remaster specialists originally planned to include The Black Parade…",
-   "image": "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg",
-   "date": "2026-12-05T13:53:04+00:00"
-  },
-  {
    "title": "2026 Valencia Marathon Results and Highlights: Ngetich Wins on Debut, Deriba Takes Men’s Race",
    "url": "https://marathonhandbook.com/live/2026-valencia-marathon/",
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
    "summary": "Agnes Ngetich won the 2026 Valencia Marathon on her debut at the distance, running 2:15:31 in the rain on Sunday, Dec. 6, and Tesfaye Deriba won the men’s race in a personal best of 2:03:11. Ngetich and Fotyen Tesfay passed halfway under Ruth Chepngetich’s world record pace of 2:09:56 before the race slowed, and Ngetich ... Read more The post 2026 Valencia Marathon Results and Highlights: Ngetich Wins on Debut, Deriba Takes Men’s Race appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Fotyen-Tesfay-4.jpg",
+   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganadora_2-1300x867.jpg",
    "date": "2026-12-05T13:40:21+00:00"
   },
   {
@@ -1070,16 +1130,6 @@
    "date": "2026-12-04T20:51:06+00:00"
   },
   {
-   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-   "date": "2026-12-04T18:52:15+00:00"
-  },
-  {
    "title": "IFFI 2026 | ‘Fatherland’ movie review: Paweł Pawlikowski’s painterly portrait of artistic impotence",
    "url": "https://www.thehindu.com/entertainment/movies/iffi-2026-fatherland-movie-review-pawel-pawlikowskis-painterly-portrait-of-artistic-impotence/article71777771.ece",
    "source": "The Hindu Cinema",
@@ -1098,26 +1148,6 @@
    "summary": "Even when its resolution threatens to derail the proceedings, Mysskin’s ‘Train’ remains a singular experience, turning an express locomotive into a microcosm of society, a passage between heaven and hell, and the perfect vessel for his peculiar brand of filmmaking",
    "image": "https://th-i.thgim.com/public/entertainment/movies/o87ggm/article71778565.ece/alternates/LANDSCAPE_1200/Train%20movie%20review.jpg",
    "date": "2026-12-04T17:15:03+00:00"
-  },
-  {
-   "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
-   "url": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "In an otherwise uneventful Formula 1 second practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon. The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri only narrowly managed to avoid him after Turn 2. Piastri wanted to pass the extremely slow-moving Aston Martin on ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg",
-   "date": "2026-12-04T16:46:36+00:00"
-  },
-  {
-   "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
-   "url": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi. Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize money, while the loser will benefit from more wind tunnel and CFD time. Both teams have made a strong start to the ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "date": "2026-12-04T16:16:24+00:00"
   },
   {
    "title": "Norris heads Verstappen in Abu Dhabi practice",
@@ -1148,26 +1178,6 @@
    "summary": "With a fearless voice that should make casteism tremble, debutant Santhosh Kumar’s razor-sharp ‘Makkal Kaavalan’ pays a heroic tribute to BR Ambedkar this Mahaparinirvan Diwas",
    "image": "https://th-i.thgim.com/public/entertainment/movies/y8006f/article71777642.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
    "date": "2026-12-04T14:39:12+00:00"
-  },
-  {
-   "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-   "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800",
-   "date": "2026-12-04T14:29:53+00:00"
-  },
-  {
-   "title": "Data centers and startups face big changes with new permitting bill",
-   "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
-   "date": "2026-12-04T14:14:01+00:00"
   },
   {
    "title": "Andrew Benson Q&A: Send us your questions",
@@ -1470,14 +1480,64 @@
    "date": "2026-11-29T18:40:36+00:00"
   },
   {
-   "title": "Russell looks to change 'rubbish' race performances",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "Norris handed post-race penalty at Abu Dhabi Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP",
+   "source": "Formula 1",
    "category": "f1",
    "sub": "race",
-   "summary": "George Russell admits his race performances have been \"pretty rubbish\" and he \"needs to try and convert\" his Qatar Grand Prix pole position into victory.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fc06/live/f2ab6370-eb77-11f1-a458-2fccb488f36e.jpg",
-   "date": "2026-11-28T22:13:20+00:00"
+   "summary": "The outcome of the Abu Dhabi Grand Prix has changed after McLaren's Lando Norris was hit with a post-race penalty.",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308399467.webp",
+   "date": ""
+  },
+  {
+   "title": "P7 in standings 'best possible way to sign off' – Bearman",
+   "url": "https://www.formula1.com/en/latest/article/best-possible-way-to-sign-off-bearman-proud-of-haas-after-finishing-p7-in-teams-standings.30e1iIol41luGgXZoEtmEQ",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Ollie Bearman states he is \"so proud of everybody\" at Haas, after the American team claimed P7 in the Constructors' Championship at the Abu Dhabi Grand Prix season finale.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Qatar/GettyImages-2307250870.webp",
+   "date": ""
+  },
+  {
+   "title": "Leclerc explains position swap with Hamilton in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/leclerc-explains-late-position-swap-with-hamilton-as-ferrari-gave-it-everything-in-abu-dhabi-grand-prix.74n3v5ZGFC9ADNIt9bg3Ns",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Charles Leclerc has shared why he was willing to let Lewis Hamilton pass him for P6 during the Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308508959.webp",
+   "date": ""
+  },
+  {
+   "title": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
+   "url": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "World Champion Kimi Antonelli has described the Abu Dhabi Grand Prix as \"a bittersweet end\" to the season, as the Mercedes driver just missed out on claiming another victory.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308540925.webp",
+   "date": ""
+  },
+  {
+   "title": "Piastri shares mixed emotions after losing Abu Dhabi win",
+   "url": "https://www.formula1.com/en/latest/article/i-wish-it-ended-two-laps-earlier-piastri-shares-mixed-emotions-after-losing-abu-dhabi-win.1Zg0ubselQX71dgHzxpc4w",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Oscar Piastri has reflected on his Abu Dhabi Grand Prix performance after he lost out on victory thanks to a late overtake by Red Bull’s Max Verstappen.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308540720.webp",
+   "date": ""
+  },
+  {
+   "title": "Verstappen on why Abu Dhabi win brought ‘a lot of emotions’",
+   "url": "https://www.formula1.com/en/latest/article/im-incredibly-proud-of-that-verstappen-explains-why-abu-dhabi-win-brought-a-lot-of-emotions.2fxSkTkTU6U3PqD3TFNntx",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen rounded out the 2026 season with victory at the Abu Dhabi Grand Prix, a result that meant a lot to the Red Bull driver.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308537992.webp",
+   "date": ""
   },
   {
    "title": "Max Verstappen is your Abu Dhabi GP Driver of the Day",
@@ -1517,66 +1577,6 @@
    "sub": "race",
    "summary": "The full official starting order for the 2026 Abu Dhabi Grand Prix.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308509223.webp",
-   "date": ""
-  },
-  {
-   "title": "LIVE COVERAGE: Verstappen wins epic Abu Dhabi Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/live-coverage-formula-1-etihad-airways-abu-dhabi-grand-prix-2026.bJqhgV2xLNhHokMy9mgxx",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Live coverage of Sunday's Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308510929.webp",
-   "date": ""
-  },
-  {
-   "title": "Norris and Hamilton on the art of the F1 donut",
-   "url": "https://www.formula1.com/en/latest/article/the-art-of-the-f1-donut-lando-norris-and-lewis-hamilton-on-abu-dhabis-famous-celebrations.4XEmpzsPJhSaAs71q0Imcr",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Lando Norris and Lewis Hamilton discuss the art of performing donuts in an F1 car for the iconic celebrations at the Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/DISPLAY%20DONUTS%202026.webp",
-   "date": ""
-  },
-  {
-   "title": "How Racing Bulls bounced back to secure double Q3",
-   "url": "https://www.formula1.com/en/latest/article/how-racing-bulls-bounced-back-from-a-challenging-friday-to-reach-q3-in-abu-dhabi.UJbX5NTrAlbGCzYhvQoMH",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Arvid Lindblad and Liam Lawson reflect on Racing Bulls’ recovery from a difficult Friday to secure a double Q3 appearance at the Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/copy_of_2308389098.webp",
-   "date": ""
-  },
-  {
-   "title": "Bearman assesses Haas’ chances in P7 battle with Audi",
-   "url": "https://www.formula1.com/en/latest/article/bearman-in-a-nice-sandwich-as-haas-takes-on-audi-in-p5-fight.6dw4NC9ZNZFntxaFEtkYuZ",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Ollie Bearman assesses Haas’ chances of retaining P7 in the Teams’ Championship after qualifying between the two Audi drivers in Abu Dhabi.",
-   "image": "https://media.formula1.com/image/upload/ar_16:9,c_crop,g_north_west,h_4047,w_7191,x_64,y_98/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308402863.webp",
-   "date": ""
-  },
-  {
-   "title": "Formula 1 to race in Abu Dhabi through 2040",
-   "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-abu-dhabi-through-2040.4G9wt2dpguhRnQFW63Tn47",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Formula 1 has announced it will continue to race in Abu Dhabi through to 2040 inclusive.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/2021%20Abu%20Dhabi%20night%20helicopter.webp",
-   "date": ""
-  },
-  {
-   "title": "McLaren share latest on how Lambiase will fit into team",
-   "url": "https://www.formula1.com/en/latest/article/mclaren-share-latest-on-how-lambiase-will-fit-into-team-structure-as-they-dismiss-fake-news.2ENxXYpByrRQWNg8UTDSqr",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "McLaren have provided an update on Gianpiero Lambiase’s impending arrival from Red Bull, revealing that there is “a plan amongst us” for his transition, while dismissing “fake news” swirling around in the media.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2294847174-1.webp",
    "date": ""
   }
  ]
