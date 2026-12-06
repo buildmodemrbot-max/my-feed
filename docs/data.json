@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:45:16.091629+00:00",
+ "updated": "2026-12-06T12:48:25.361101+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,17 +135,17 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 66
+   "count": 65
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Marathon Handbook",
@@ -180,13 +180,113 @@
  ],
  "items": [
   {
+   "title": "Abu Dhabi GP LIVE: The final showdown",
+   "url": "https://www.planetf1.com/news/f1-abu-dhabi-gp-live-2026-grand-prix-updates",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The final showdown...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05110925%2Fyas-marina-circuit-abu-dhabi-2026-planetf1-1.jpg",
+   "date": "2026-12-06T12:23:45+00:00"
+  },
+  {
+   "title": "Vandalur tiger escape draws attention to Prabhu Solomon’s ‘Mambo’",
+   "url": "https://www.dtnext.in/entertainment/cinema/vandalur-tiger-escape-draws-attention-to-prabhu-solomons-mambo",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "CHENNAI: The recent tiger escape incident at Vandalur has drawn attention to director Prabhu Solomon’s upcoming Tamil film ‘Mambo’, with the makers pointing out an unexpected similarity between the real-life incident and the film’s storyline. A 12-year-old male tiger, which was rescued from Gudalur in the Nilgiris district after allegedly being responsible for the deaths of two people, escaped from the Rescue and Rehabilitation Centre at Arignar Anna Zoological Park in Vandalur on December 5. Forest officials launched an extensive search operation, and the animal was spotted within the centre’s premises on Sunday. Efforts are underway to capture it safely. Produced by Kaja Mydeen under the…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-06%2Fqfcp1g8h%2F5c04d403-734d-47ff-91e3-c602b9dae4da.JPG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-06T12:23:36+00:00"
+  },
+  {
+   "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "IGN I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an…",
+   "image": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-2560-80.jpg",
+   "date": "2026-12-06T11:39:09+00:00"
+  },
+  {
+   "title": "F1 circuit contracts: What is the current contract status of every track?",
+   "url": "https://www.planetf1.com/news/f1-circuit-contract-expiry-dates",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Securing a long-term future in F1 is more important than ever, so here is a look at how long each circuit has on its current contract...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F03%2F24142151%2Ff1-suzuka-grid-view-japanese-grand-prix-planetf1.jpg",
+   "date": "2026-12-06T11:30:48+00:00"
+  },
+  {
+   "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
+   "url": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "The Abu Dhabi Grand Prix marks the end of an era – one of the most successful driver-race engineer partnerships in Formula 1 over the past few decades. Max Verstappen has already said that he will miss Lambiase, but added that the friendship means even more to him than all their success on track, and that this friendship will remain. When Lambiase’s move was announced, it was ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+   "date": "2026-12-06T10:53:20+00:00"
+  },
+  {
+   "title": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
+   "url": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Formula 1 chiefs and promoters of the Abu Dhabi Grand Prix have agreed a 10-year contract extension that will see the Yas Marina Circuit host the series' season finale until 2040. Abu Dhabi first joined the calendar in 2009 as the series' second race in the Middle East, hosting the season finale every year since 2014 with a twilight race around Yas Island. With its last contract dating back ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dL5rQ0/s6/charles-leclerc-ferrari-2.jpg",
+   "date": "2026-12-06T10:17:37+00:00"
+  },
+  {
+   "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
+   "url": "https://www.autosport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "In Abu Dhabi this weekend the only Formula 1 championship battles left are for the minor placings, and the winner of the drivers' and constructors' trophies is well into planning its next campaign. But this makes Mercedes' form all the more intriguing, as it sacrificed performance running for testing earlier in the weekend and both its drivers were beaten to pole by Red Bull's Isack Hadjar ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJkq0/s6/george-russell-mercedes-andrea-2.jpg",
+   "date": "2026-12-06T10:13:45+00:00"
+  },
+  {
+   "title": "‘You did not buy that car’ – George Russell makes ‘impulse’ Mercedes purchase",
+   "url": "https://www.planetf1.com/news/george-russell-buys-mercedes-purespeed-wife",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "George Russell made an \"impulse purchase\" of an ultra-rare Mercedes, and then had to tell his wife-to-be what he had done.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F04120038%2Fgeorge-russell-mercedes-abu-dhabi-2026-planetf1.jpg",
+   "date": "2026-12-06T10:01:12+00:00"
+  },
+  {
+   "title": "Agnes Ngetich Wins the Valencia Marathon on Her Debut",
+   "url": "https://marathonhandbook.com/valencia-marathon-womens-results-ngetich/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The 10K world record holder ran 2:15:31 after she and Fotyen Tesfay passed halfway on world record pace, and Magdalena Shauri set a Tanzanian record in second as Tesfay faded to fifth. The post Agnes Ngetich Wins the Valencia Marathon on Her Debut appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Agnes-Ngetich.jpg",
+   "date": "2026-12-06T09:50:35+00:00"
+  },
+  {
+   "title": "Tesfaye Deriba Wins the 2026 Valencia Marathon",
+   "url": "https://marathonhandbook.com/valencia-marathon-mens-results-deriba/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The Ethiopian ran 2:03:11 after the pacemakers dropped out at 30K, and U.S.-born Yaseen Abdalla was second for Sudan in 2:03:30, the fastest marathon ever run by a U.S. citizen. The post Tesfaye Deriba Wins the 2026 Valencia Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Tesfaye-Deriba.jpg",
+   "date": "2026-12-06T09:49:12+00:00"
+  },
+  {
    "title": "McLaren shuts down ‘fake news’ as GianPiero Lambiase questions dominate Abu Dhabi ‘chat’",
    "url": "https://www.planetf1.com/news/zak-brown-gianpiero-lambiase-mclaren-red-bull-rumours",
    "source": "PlanetF1",
    "category": "f1",
    "sub": "pad",
    "summary": "\"I heard all sorts of funny stories overnight, which I guess you'd categorise as fake news...\"",
-   "image": "https://d3cm515ijfiu6w.cloudfront.net/wp-content/uploads/2026/04/09155527/gianpiero-lambiase-red-bull-mclaren-logo-melbourne-2026-planetf1-120x120.jpg",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F04%2F09155527%2Fgianpiero-lambiase-red-bull-mclaren-logo-melbourne-2026-planetf1.jpg",
    "date": "2026-12-06T09:01:57+00:00"
   },
   {
@@ -490,16 +590,6 @@
    "date": "2026-12-05T17:59:23+00:00"
   },
   {
-   "title": "Isack Hadjar telemetry data under microscope as key Red Bull decision emerges",
-   "url": "https://www.planetf1.com/f1-data/isack-hadjar-max-verstappen-red-bull-data-f1-2026-abu-dhabi-grand-prix",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Everyone expected Max Verstappen and Lando Norris to fight for Abu Dhabi pole, but Isack Hadjar delivered.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05174957%2Fisack-hadjar-red-bull-abu-dhabi-2026-planetf1.jpg",
-   "date": "2026-12-05T17:52:35+00:00"
-  },
-  {
    "title": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
    "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
    "source": "PC Gamer",
@@ -508,26 +598,6 @@
    "summary": "Wholesome Games presented another of its \"snack\" size showcases today featuring 28 cozy games with upcoming launches, updates, and demos. The curated showcase is a good way to cut through the increasing noise in the cozy gaming corner (I think we're in the cozy gold rush era ) to find out what's actually worth keeping an eye on. You can check out Wholesome Games' own list of every game in the Wholesome Snack for a rundown but I'd rather do a little dissection on what it says about cozy gaming trends. Cozy gamers still love a simulation—job sim, life sim, farm sim, shop sim, etc.—that's no surprise. What stuck out to me was seeing three different games that seemed to draw some inspiration…",
    "image": "https://cdn.mos.cms.futurecdn.net/rBmEVvxqf6vrroNAQ6daXc-1920-80.jpg",
    "date": "2026-12-05T17:35:00+00:00"
-  },
-  {
-   "title": "Mercedes theory presented by Kimi Antonelli as Qatar advantage lost",
-   "url": "https://www.planetf1.com/news/mercedes-qatar-pace-tarmac-kimi-antonelli",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Mercedes dominated in Qatar, but the challengers returned in Abu Dhabi...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05171305%2Fkimi-antonelli-mercedes-abu-dhabi-2026-planetf1.jpg",
-   "date": "2026-12-05T17:29:55+00:00"
-  },
-  {
-   "title": "Lando Norris makes McLaren confession after tough Abu Dhabi qualifying",
-   "url": "https://www.planetf1.com/news/lando-norris-abu-dhabi-gp-2026-qualifying-mclaren",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Lando Norris was frustrated after qualfying in Abu Dhabi.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05163809%2FIMAGE-WITH-COLOUR-NEON-20.jpg",
-   "date": "2026-12-05T17:09:30+00:00"
   },
   {
    "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
@@ -568,16 +638,6 @@
    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
    "date": "2026-12-05T16:45:11+00:00"
-  },
-  {
-   "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/70e9/live/11532ad0-f0c6-11f1-9105-71ad8febac3b.jpg",
-   "date": "2026-12-05T16:26:08+00:00"
   },
   {
    "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
@@ -910,16 +970,6 @@
    "date": "2026-12-04T23:41:06+00:00"
   },
   {
-   "title": "The Ultimate Guide to the Shanghai Marathon (2026)",
-   "url": "https://marathonhandbook.com/ultimate-guide-to-shanghai-marathon/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Start time, cutoffs, Sunday's record-warm forecast, how to watch from the U.S., the course and the elite fields for the Dec. 6 race, Shanghai's final test before it can join the World Marathon Majors. The post The Ultimate Guide to the Shanghai Marathon (2026) appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Cheptegei.jpg",
-   "date": "2026-12-04T23:38:33+00:00"
-  },
-  {
    "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
    "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
    "source": "PC Gamer",
@@ -930,16 +980,6 @@
    "date": "2026-12-04T23:38:18+00:00"
   },
   {
-   "title": "The Ultimate Guide to the Valencia Marathon (2026)",
-   "url": "https://marathonhandbook.com/ultimate-guide-to-valencia-marathon/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Start times, Sunday's rain forecast, how to watch from the U.S., the course and the elite fields for the Dec. 6 race, where Fotyen Tesfay and Agnes Ngetich chase the women's world record. The post The Ultimate Guide to the Valencia Marathon (2026) appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Fotyen-Tesfay-4.jpg",
-   "date": "2026-12-04T23:28:42+00:00"
-  },
-  {
    "title": "Yo is back to remind us of a time when the internet was fun",
    "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
    "source": "TechCrunch",
@@ -948,16 +988,6 @@
    "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
    "date": "2026-12-04T22:22:13+00:00"
-  },
-  {
-   "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-   "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "PlayerUnknown Productions, the studio founded in 2021 by PUBG creator Brendan Greene, is no more—and, as it turns out, hasn't been for nearly four months. A filing with the Dutch government, dug up by Kotaku , revealed that the studio had declared bankruptcy on August 18, and that prior to that declaration, \"business operations had already effectively ceased.\" Greene's post-PUBG plan was ambitious. In 2024, PlayerUnknown Productions released Preface: Undiscovered World , a tech demo of the engine being used to build Artemis , which was meant to be a digital world the size of an actual planet. Preface lets users \"witness an Earth-scale world generated in real-time by our machine learning…",
-   "image": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1464-80.jpg",
-   "date": "2026-12-04T22:13:26+00:00"
   },
   {
    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -1190,16 +1220,6 @@
    "date": "2026-12-04T10:38:24+00:00"
   },
   {
-   "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
-   "url": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "With its pomp and oval-style overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in the club at 6am to usher people towards the exit. With everyone tired and weary from a packed season, a few barbs ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-12-04T09:40:16+00:00"
-  },
-  {
    "title": "Ajith Kumar's docufilm 'Gladiators' to hit screens for Pongal next year",
    "url": "https://www.dtnext.in/entertainment/cinema/ajith-kumars-docufilm-gladiators-to-hit-screens-for-pongal-next-year",
    "source": "DT Next Cinema",
@@ -1208,16 +1228,6 @@
    "summary": "CHENNAI: Director Vijay's eagerly awaited docufilm 'Gladiators', which will showcase actor Ajith Kumar's efforts on the racetracks, is to hit screens for Pongal next year, its makers announced on Friday. On Friday, the makers of the docu-film released a poster that confirmed the development. It may be recalled that the makers had announced the title of the docu-film in August this year. The docu-film, which has been produced by Ajith Kumar's wife Shalini Ajith Kumar under the banner of Golden Trophy Film Production LLP, has the tag line, \"In pursuit of Challenges.\" National Award winning music director G V Prakash has scored the music for this docu-series, which has been edited by one of…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-04%2Fz4q7imtq%2FCMS-Template-4.5.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-04T09:03:34+00:00"
-  },
-  {
-   "title": "Shamna Kasim tells her husband: I truly wish every girl gets a man like you!",
-   "url": "https://www.dtnext.in/entertainment/cinema/shamna-kasim-tells-her-husband-i-truly-wish-every-girl-gets-a-man-like-you",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Well known actress Shamna Kasim, who is known to audiences in Tamil Nadu as actress Poorna, on Friday expressed her appreciation for her husband for being enormously supportive, saying, she truly wished every girl got a man like him. Taking to her Instagram page to pen a post of appreciation and gratitude, the actress wrote, \"If I can achieve this while being a mother of two, it’s only because I have a husband who supports me immensely.\" The actress, whose dance performance in Rajinikanth's Jailer 2 came in for widespread praise, went on to tell her husband, \"Even on days when the kids weren’t well, you stood by me, took care of everything, and kept telling me, 'You go, focus on…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-04%2Fv4yvea8p%2FCMS-Template-4.1.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-04T05:04:32+00:00"
   },
   {
    "title": "No key was broken. So why did post-quantum warnings send Bitcoin down 10.71%?",
@@ -1270,16 +1280,6 @@
    "date": "2026-12-04T01:00:14+00:00"
   },
   {
-   "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
-   "url": "https://www.autosport.com/f1/news/why-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880218/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Following what the FIA called 'refinements' for the Miami Grand Prix, racing has become slightly more natural, but Formula 1 drivers are still eagerly awaiting the further changes for 2027. F1 is moving towards a 60/40 split between the internal combustion engine and electrical power in two steps, with the first step being taken next year. This will be achieved by increasing the fuel flow by 5% ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7B3yA2/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-03T16:34:27+00:00"
-  },
-  {
    "title": "I can do better when racing Leclerc, says Hamilton",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1288,16 +1288,6 @@
    "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
    "date": "2026-12-03T15:48:27+00:00"
-  },
-  {
-   "title": "Herta will not be Cadillac reserve driver in F1 2027",
-   "url": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role. The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part of his plan to obtain an FIA superlicence to compete in F1. Although he has earned the superlicence, helped by ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
-   "date": "2026-12-03T13:03:37+00:00"
   },
   {
    "title": "Malaysia’s 5.2 per cent growth forecast runs on servers it may not be allowed to ship",
@@ -1430,16 +1420,6 @@
    "date": "2026-12-01T07:35:39+00:00"
   },
   {
-   "title": "2026 Abu Dhabi F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. If you’d like to participate, just fill out the survey by clicking here or the button…",
-   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
-   "date": "2026-11-30T18:31:51+00:00"
-  },
-  {
    "title": "The Chequered Flag Podcast",
    "url": "https://www.bbc.co.uk/iplayer/episode/m0032wf2?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1490,144 +1470,84 @@
    "date": "2026-11-28T22:13:20+00:00"
   },
   {
-   "title": "2026 Qatar F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Russell beats champion Antonelli to Qatar pole",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
-   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
-   "date": "2026-11-24T12:04:51+00:00"
+   "sub": "race",
+   "summary": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e154/live/a0c68de0-eb64-11f1-810a-596661ce907b.jpg",
+   "date": "2026-11-28T19:17:57+00:00"
   },
   {
-   "title": "2026 Las Vegas F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Dunne crowned F2 champion as Ugochukwu claims maiden win",
+   "url": "https://www.formula1.com/en/latest/article/f2-dunne-crowned-2026-champion-as-ugochukwu-claims-maiden-f2-win.2iTJdVJ39NKfwgdOLUx32k",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
-   "date": "2026-11-15T13:23:19+00:00"
+   "sub": "pad",
+   "summary": "Alexander Dunne secured the Formula 2 crown at the 2026 season finale in Abu Dhabi, which was won by Formula 3 graduate Ugo Ugochukwu.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Formula%202/GettyImages-2308511368.webp",
+   "date": ""
   },
   {
-   "title": "2026 Interlagos F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "OFFICIAL GRID: Who starts where behind Hadjar in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-behind-hadjar-in-abu-dhabi.45jz29dYHIpffPGreDPuPk",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
-   "date": "2026-11-04T19:26:53+00:00"
+   "sub": "race",
+   "summary": "The full official starting order for the 2026 Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308509223.webp",
+   "date": ""
   },
   {
-   "title": "2026 Mexico F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "LIVE COVERAGE: All the action from the 2026 Abu Dhabi GP",
+   "url": "https://www.formula1.com/en/latest/article/live-coverage-formula-1-etihad-airways-abu-dhabi-grand-prix-2026.bJqhgV2xLNhHokMy9mgxx",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
-   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
-   "date": "2026-10-27T11:51:15+00:00"
+   "sub": "race",
+   "summary": "Live coverage of Sunday's Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308510929.webp",
+   "date": ""
   },
   {
-   "title": "2026 Austin F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Norris and Hamilton on the art of the F1 donut",
+   "url": "https://www.formula1.com/en/latest/article/the-art-of-the-f1-donut-lando-norris-and-lewis-hamilton-on-abu-dhabis-famous-celebrations.4XEmpzsPJhSaAs71q0Imcr",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
-   "date": "2026-10-19T11:50:12+00:00"
+   "sub": "race",
+   "summary": "Lando Norris and Lewis Hamilton discuss the art of performing donuts in an F1 car for the iconic celebrations at the Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/DISPLAY%20DONUTS%202026.webp",
+   "date": ""
   },
   {
-   "title": "2026 Singapore F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "How Racing Bulls bounced back to secure double Q3",
+   "url": "https://www.formula1.com/en/latest/article/how-racing-bulls-bounced-back-from-a-challenging-friday-to-reach-q3-in-abu-dhabi.UJbX5NTrAlbGCzYhvQoMH",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
-   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
-   "date": "2026-10-06T10:03:40+00:00"
+   "sub": "race",
+   "summary": "Arvid Lindblad and Liam Lawson reflect on Racing Bulls’ recovery from a difficult Friday to secure a double Q3 appearance at the Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/copy_of_2308389098.webp",
+   "date": ""
   },
   {
-   "title": "2026 Malaysia F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Bearman assesses Haas’ chances in P7 battle with Audi",
+   "url": "https://www.formula1.com/en/latest/article/bearman-in-a-nice-sandwich-as-haas-takes-on-audi-in-p5-fight.6dw4NC9ZNZFntxaFEtkYuZ",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
-   "date": "2026-09-28T08:51:29+00:00"
+   "sub": "race",
+   "summary": "Ollie Bearman assesses Haas’ chances of retaining P7 in the Teams’ Championship after qualifying between the two Audi drivers in Abu Dhabi.",
+   "image": "https://media.formula1.com/image/upload/ar_16:9,c_crop,g_north_west,h_4047,w_7191,x_64,y_98/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308402863.webp",
+   "date": ""
   },
   {
-   "title": "2026 Baku F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Formula 1 to race in Abu Dhabi through 2040",
+   "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-abu-dhabi-through-2040.4G9wt2dpguhRnQFW63Tn47",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
-   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
-   "date": "2026-09-21T10:16:18+00:00"
-  },
-  {
-   "title": "2026 Madring F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
-   "date": "2026-09-09T09:21:15+00:00"
-  },
-  {
-   "title": "2026 Zandvoort F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
-   "date": "2026-08-17T11:04:53+00:00"
-  },
-  {
-   "title": "2026 Hungary F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
-   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
-   "date": "2026-07-21T12:25:23+00:00"
-  },
-  {
-   "title": "2026 Spa F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
-   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
-   "date": "2026-07-13T07:56:32+00:00"
-  },
-  {
-   "title": "2026 Austria F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
-   "date": "2026-06-22T08:59:57+00:00"
-  },
-  {
-   "title": "2026 Barcelona Driver Power Rankings",
-   "url": "https://f1guydan.substack.com/p/2026-barcelona-driver-power-rankings",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis & Subscribe To Alerts At : theScore Support : Donate! 👋 Goodbye Barcelona SPOILER ALERT - YOU SHOULD ALREADY KNOW THERE IS ONLY 1 OPTION FOR THE TOP SPOT Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Driver Power Rankings 30 years after Michael Schumacher got his first win for Ferrari in Barcelona, Hamilton followed in his footsteps at the very same circuit. Like that magical 1996 moment in Barcelona, this felt like the start of something truly special. In a race that tested tyre management, peak pace, and consistency, Hamilton was in a class of…",
-   "image": "https://substackcdn.com/image/fetch/$s_!GFbY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c8969d-a5a3-472a-8d38-957aae65ccaf_4096x2591.jpeg",
-   "date": "2026-06-16T10:19:05+00:00"
+   "sub": "pad",
+   "summary": "Formula 1 has announced it will continue to race in Abu Dhabi through to 2040 inclusive.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/2021%20Abu%20Dhabi%20night%20helicopter.webp",
+   "date": ""
   },
   {
    "title": "McLaren share latest on how Lambiase will fit into team",
@@ -1657,76 +1577,6 @@
    "sub": "pad",
    "summary": "We have picked a four-leg Bet Builder for Sunday's race at the Yas Marina Circuit, including podium and points-finish selections.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308402861.webp",
-   "date": ""
-  },
-  {
-   "title": "What are the tyre strategy options for the Abu Dhabi Grand Prix?",
-   "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Yas Marina Circuit.",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308226082.webp",
-   "date": ""
-  },
-  {
-   "title": "What the teams said – Qualifying in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "The drivers and teams report back on all the action from the final practice session and last Qualifying of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308394220.webp",
-   "date": ""
-  },
-  {
-   "title": "F1 rivals applaud Hadjar’s maiden pole position in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Isack Hadjar’s charge to his maiden pole position ahead of the Abu Dhabi Grand Prix was received with enthusiasm across the Formula 1 paddock, not least by his fellow drivers.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308400394.webp",
-   "date": ""
-  },
-  {
-   "title": "Bortoleto reacts to ‘frustrating’ Abu Dhabi Qualifying issue",
-   "url": "https://www.formula1.com/en/latest/article/its-very-frustrating-bortoleto-reacts-to-qualifying-issue-amid-audis-battle-with-haas-in-abu-dhabi.2LmPjIsk3kWuWYEd4x3IjN",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "There was disappointment for Gabriel Bortoleto during Qualifying at the Abu Dhabi Grand Prix, with the Audi driver experiencing an issue on his car in Q2.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/BortoletoAbuDhabi.webp",
-   "date": ""
-  },
-  {
-   "title": "What To Watch For in the Abu Dhabi Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Yas Marina Circuit.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308398102.webp",
-   "date": ""
-  },
-  {
-   "title": "Ferrari drivers offer contrasting Abu Dhabi Qualifying views",
-   "url": "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Lewis Hamilton and Charles Leclerc had vastly different experiences of Qualifying in Abu Dhabi as they took P6 and P8 respectively.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308406082.webp",
-   "date": ""
-  },
-  {
-   "title": "McLaren 'just not quick enough' in Abu Dhabi – Norris",
-   "url": "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Lando Norris believes that McLaren were \"just not quick enough\" in Qualifying ahead of the Abu Dhabi Grand Prix, as he and team mate Oscar Piastri are set to start from outside the front two rows.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308036246.webp",
    "date": ""
   }
  ]
