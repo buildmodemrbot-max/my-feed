@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:18:17.474914+00:00",
+ "updated": "2026-12-07T10:06:45.044537+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,126 @@
   }
  ],
  "items": [
+  {
+   "title": "Kimi Antonelli concedes where he ‘lost the race’ in Abu Dhabi finale",
+   "url": "https://www.planetf1.com/news/kimi-antonelli-abu-dhabi-gp-lost",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Where it all went wrong...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06201658%2FIMAGE-WITH-COLOUR-NEON-28.jpg",
+   "date": "2026-12-07T10:03:34+00:00"
+  },
+  {
+   "title": "What next in intense battle for supremacy at Ferrari?",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/25d0/live/54dd2830-f19f-11f1-b840-d5fc1d3f36fd.jpg",
+   "date": "2026-12-07T10:00:24+00:00"
+  },
+  {
+   "title": "Red Bull and McLaren \"have a plan\" for Lambiase switch",
+   "url": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract. The British engineer, who was also Red Bull's head of racing, is free to move to McLaren in ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+   "date": "2026-12-07T09:26:12+00:00"
+  },
+  {
+   "title": "Sergio Perez rushes to George Russell’s aid after alarming Abu Dhabi incident",
+   "url": "https://www.planetf1.com/news/george-russell-sergio-perez-abu-dhabi-dizzy",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "A worrying moment in parc ferme saw Sergio Perez leap into action after George Russell suddenly appeared unsteady.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07065708%2Fgeorge-russell-removes-his-gloves-sergio-perez-behind-him-1.jpg",
+   "date": "2026-12-07T09:24:31+00:00"
+  },
+  {
+   "title": "Abu Dhabi GP 2026 Driver Ratings: Mastery and rejuvenation",
+   "url": "https://www.planetf1.com/features/abu-dhabi-gp-2026-driver-ratings-mastery-rejuvenation",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "A perfect 10 in a fairytale goodbye to GP from Max Verstappen, but how did the rest of the field fare in Abu Dhabi?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07054612%2Fabu-dhabi-gp-driver-ratings.jpg",
+   "date": "2026-12-07T09:00:33+00:00"
+  },
+  {
+   "title": "‘14th’ movie review: Ava DuVernay delivers a simple, timely message on citizenship rights",
+   "url": "https://www.thehindu.com/entertainment/movies/14th-movie-review-ava-duvernay-documentary-netflix-donald-trump-usa-politics/article71783512.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Even though it is often burdened by an excess of opinion, ‘14th’ becomes a seminal vehicle for political optimism, carrying an infectious sense of belief",
+   "image": "https://th-i.thgim.com/public/newsletter/first-day-first-show/ull190/article71786111.ece/alternates/LANDSCAPE_1200/A%20still%20from%20the%20documentary%20%E2%80%9814th%E2%80%99",
+   "date": "2026-12-07T08:49:01+00:00"
+  },
+  {
+   "title": "I never said never: Chris Evans on returning as Steve Rogers in ‘Avengers: Doomsday’",
+   "url": "https://www.dtnext.in/entertainment/cinema/i-never-said-never-chris-evans-on-returning-as-steve-rogers-in-avengers-doomsday",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "SEOUL: Hollywood star Chris Evans on Monday said he had never completely ruled out returning as Steve Rogers in the Marvel Cinematic Universe (MCU) and what finally persuaded him to reprise the role in \"Avengers: Doomsday\" was the return of Robert Downey Jr and a pitch from director Joe Russo. Evans portrayed Steve Rogers, also known as Captain America, for nearly a decade, before bidding farewell to the character in \"Avengers: Endgame” in 2019. He now makes a comeback with “Avengers: Doomsday”, the much-awaited next saga in the “Avengers” franchise. This time, his character is simply called Steve Rogers as he had passed the Captain America shield and mantle to Anthony Mackie’s Sam Wilson…",
+   "image": "https://media.assettype.com/dt-next%2Fimport%2Fimported%2Fimport%2FArticles%2F2021%2FJan%2F202101152339250625_Chris-Evans-remains-evasive-about-his-return-as-Captain_SECVPF.gif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-07T08:47:01+00:00"
+  },
+  {
+   "title": "Papaya raises US$3M to teach its restaurant POS to catch the till thief",
+   "url": "https://e27.co/papaya-raises-us3m-to-teach-its-restaurant-pos-to-catch-the-till-thief-20261207/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Papaya CEO Kush Sodhia A cashier who keeps discounting cash bills is the kind of problem a restaurant owner usually finds out about months too late, if at all. Bangkok-based Papaya says its software caught one. It now has US$3 million in fresh capital to sell that pitch to more Thai restaurants. The pre-Series A round was led by Taiwania Hive. Raisewell Ventures, Tekton Ventures, returning investor BEENEXT and angel investors also took part, according to a company announcement distributed in Thailand on December 4. Papaya did not disclose its valuation, its revenue or how much each investor put in. Also Read: Can Thailand close the gap between US$1B in waiting capital and US$120M in actual…",
+   "image": "https://e27.co/wp-content/uploads/2024/07/Papaya_funding_news.png",
+   "date": "2026-12-07T08:19:30+00:00"
+  },
+  {
+   "title": "‘Makkal Kaavalan’ row: Controversy erupts over censoring Ambedkar’s name in Manikandan’s film",
+   "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-controversy-ambedkar-manikandan-censor-board-cbfc-pa-ranjith/article71786133.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Netizens have called the censorship as ironical, given that the film speaks about the trials and tribulations that a man named after an anti-caste revolutionary like Ambedkar goes through in a casteist society",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/zh9jwt/article71786191.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
+   "date": "2026-12-07T08:08:42+00:00"
+  },
+  {
+   "title": "U.S.-Born Yaseen Abdalla Runs Faster Than the American Marathon Record",
+   "url": "https://marathonhandbook.com/yaseen-abdalla-valencia-marathon-american-record/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The 25-year-old ran 2:03:30 for second in Valencia on Sunday, 1:13 under Conner Mantz's mark. As with his 59:12 half-marathon in October, it counts as a Sudanese record because he races for Sudan. The post U.S.-Born Yaseen Abdalla Runs Faster Than the American Marathon Record appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Yaseen-Abdalla-4.jpg",
+   "date": "2026-12-07T08:05:54+00:00"
+  },
+  {
+   "title": "Full F1 2027 entry fees revealed",
+   "url": "https://www.planetf1.com/news/full-f1-2027-entry-fees-revealed",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Exactly how much every team needs to pay to be on the F1 2027 grid has been revealed.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07012931%2Ff1-2027-entry-fee-cost.jpg",
+   "date": "2026-12-07T07:43:11+00:00"
+  },
+  {
+   "title": "Bitcoin reclaims US$46,000 while volume drops 52.15%: A rally built on what?",
+   "url": "https://e27.co/bitcoin-reclaims-us46000-while-volume-drops-52-15-a-rally-built-on-what-20261207/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Bitcoin has delivered a violent relief rally that demands scrutiny rather than celebration. The asset climbed 7.25 per cent to US$46,359.13 in 24 hours, broadly matching a 6.25 per cent rise across the total crypto market. That move added roughly US$100 billion in value, lifting aggregate market capitalisation from about US$1.61 trillion to US$1.71 trillion, a gain of 5.95 per cent. Bitcoin remains down 22.63 per cent over seven days. These figures tell conflicting stories at once. A sharp bounce inside a still damaged trend usually reflects position unwinding and fear relief, not a fresh wave of durable demand. Investors should treat this as a tradable rebound with a short shelf life…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/e27-1.png",
+   "date": "2026-12-07T07:34:11+00:00"
+  },
   {
    "title": "Lando Norris FIA verdict at odds with Russell stance on Abu Dhabi GP incident",
    "url": "https://www.planetf1.com/news/lando-norris-fia-verdict-odds-george-russell-sabu-dhabi-gp",
@@ -226,7 +346,7 @@
    "category": "sg",
    "sub": "",
    "summary": "Vietnamese consumer AI startup AI Hay has closed a new funding round led by Gentree Fund, taking its total capital raised to more than US$26 million. It did not disclose the size of the round. The startup’s July 2025 Series A had brought its cumulative funding to just over US$18 million, which suggests the new cheque is about US$8 million. The new backers are OSK-SBI Venture Partners, EverYi, GenAI Fund and Andreas Ehn, Spotify’s former chief technology officer. Existing investors Argor Capital, Square Peg, AppWorks and Phoenix Holdings also put in more money. Also Read: Tevo secures US$10M from PvX to scale its consumer AI apps without selling equity The pitch to investors rests on two…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/Vietnam_AI-1.jpeg",
+   "image": "https://e27.co/wp-content/uploads/2026/12/AI_Hay_news.jpeg",
    "date": "2026-12-07T05:46:15+00:00"
   },
   {
@@ -430,6 +550,16 @@
    "date": "2026-12-06T20:02:04+00:00"
   },
   {
+   "title": "The Chequered Flag Podcast",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0032wf3?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "A remarkable performance in Abu Dhabi helped shape a fascinating strategic race",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0prtzmx.png",
+   "date": "2026-12-06T20:00:00+00:00"
+  },
+  {
    "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
    "source": "PC Gamer",
@@ -540,26 +670,6 @@
    "date": "2026-12-06T17:50:07+00:00"
   },
   {
-   "title": "UPDATED – Final F1 2026 championship standings after $95m Norris penalty",
-   "url": "https://www.planetf1.com/news/f1-championship-standings-2026-abu-dhabi-grand-prix",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "A complete look at the final F1 2026 Drivers' and Constructors' Championship standings, after the Abu Dhabi Grand Prix at Yas Marina.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06150043%2Fmax-verstappen-abu-dhabi-gp-2026-dusk-planetf1.jpg",
-   "date": "2026-12-06T17:38:57+00:00"
-  },
-  {
-   "title": "Lewis Hamilton responds to Ferrari team orders ‘experiment’ at Abu Dhabi GP",
-   "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-team-orders-2026-abu-dhabi-grand-prix",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lewis Hamilton had his say on the Ferrari \"experiment\" involving he and Charles Leclerc.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06170936%2Flewis-hamilton-ferrari-abu-dhabi-2026-planetf1-2.jpg",
-   "date": "2026-12-06T17:17:36+00:00"
-  },
-  {
    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
    "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
    "source": "TechCrunch",
@@ -568,16 +678,6 @@
    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800",
    "date": "2026-12-06T17:05:00+00:00"
-  },
-  {
-   "title": "‘Horrendous’ – Max Verstappen reveals Abu Dhabi retirement thoughts",
-   "url": "https://www.planetf1.com/news/max-verstappen-abu-dhabi-gp-2026-retirement",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "A narrow escape",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06165026%2FIMAGE-WITH-COLOUR-NEON-25.jpg",
-   "date": "2026-12-06T17:04:05+00:00"
   },
   {
    "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
@@ -608,16 +708,6 @@
    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
    "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
    "date": "2026-12-06T16:32:36+00:00"
-  },
-  {
-   "title": "FIA launches investigation after Abu Dhabi Grand Prix incident",
-   "url": "https://www.planetf1.com/news/fia-investigation-rafael-camara-2026-abu-dhabi-grand-prix",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "The FIA stewards are looking into a potential pre-race infringement.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F03095120%2Ffia-logo-smartphone.jpg",
-   "date": "2026-12-06T16:09:49+00:00"
   },
   {
    "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
@@ -768,6 +858,16 @@
    "summary": "The Abu Dhabi Grand Prix marks the end of an era – one of the most successful driver-race engineer partnerships in Formula 1 over the past few decades. Max Verstappen has already said that he will miss Lambiase, but added that the friendship means even more to him than all their success on track, and that this friendship will remain. When Lambiase’s move was announced, it was ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
    "date": "2026-12-06T10:53:20+00:00"
+  },
+  {
+   "title": "‘O.M’ movie review: Dhanush, Sai Pallavi score in an otherwise bloated, convenient action thriller",
+   "url": "https://www.thehindu.com/entertainment/movies/om-operation-mole-movie-review-dhanush-mammootty-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723539.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The initial portions of ‘O.M’ have purpose, but director Rajkumar Periasamy’s convenient writing and hurried editing choices dampen the proceedings",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/b475dd/article71723694.ece/alternates/LANDSCAPE_1200/om%20movie%20review.JPG",
+   "date": "2026-12-06T10:24:37+00:00"
   },
   {
    "title": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
@@ -1100,16 +1200,6 @@
    "date": "2026-12-05T12:55:23+00:00"
   },
   {
-   "title": "A NASA Astronaut Will Run the St. Jude Memphis Marathon From the International Space Station",
-   "url": "https://marathonhandbook.com/anil-menon-st-jude-memphis-marathon-space-station/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Anil Menon, 50, will run 26.2 miles on the station's treadmill Saturday and would be only the third astronaut, after Sunita Williams and Tim Peake, to finish a marathon in orbit. The post A NASA Astronaut Will Run the St. Jude Memphis Marathon From the International Space Station appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Anil-Menon.jpg",
-   "date": "2026-12-05T12:40:49+00:00"
-  },
-  {
    "title": "Ranveer Singh's 'Dhurandhar', 'Dhurandhar The Revenge' to be re-released in theatres in March 2027",
    "url": "https://www.dtnext.in/entertainment/cinema/ranveer-singhs-dhurandhar-dhurandhar-the-revenge-to-be-re-release-in-theatres-in-march-2027",
    "source": "DT Next Cinema",
@@ -1150,16 +1240,6 @@
    "date": "2026-12-05T10:41:33+00:00"
   },
   {
-   "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
-   "url": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out that far too much has already been said and written about the subject, although there was once again no escaping a barrage of questions on the matter during Friday's press conference in Abu Dhabi. Vasseur admitted ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgPO4OY/s6/frederic-vasseur-ferrari-lewis-2.jpg",
-   "date": "2026-12-05T09:11:00+00:00"
-  },
-  {
    "title": "RJ Balaji, Soubin Shahir team up for Tamil film ‘916’; shooting begins in Thoothukudi",
    "url": "https://www.dtnext.in/entertainment/cinema/rj-balaji-soubin-shahir-team-up-for-tamil-film-916-shooting-begins-in-thoothukudi",
    "source": "DT Next Cinema",
@@ -1178,16 +1258,6 @@
    "summary": "CHENNAI: Director Prabhu Jayaram's upcoming family entertainer, ‘My Dear Sister’, starring Arulnithi and Mamta Mohandas in the lead, will hit screens worldwide on February 19 next year, its makers have now announced. Passion Studios, one of the production houses producing the film, took to its social media timelines to make the announcement. It wrote, \"A little sibling chaos, a whole lot of love and a princess who rules it all! #MyDearSister arrives in cinemas on February 19, in Tamil, Telugu and Malayalam!\" The film has been produced by Passion Studios in association with Goldmines. Sources close to the unit say that the film will revolve around the brother-sister bond, and that both…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-05%2Frt9p25rl%2FCMS-Template-5.6.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-05T06:24:55+00:00"
-  },
-  {
-   "title": "Lijomol Jose to play a pivotal role in Revathi’s 150th film ‘Life’",
-   "url": "https://www.dtnext.in/entertainment/cinema/lijomol-jose-to-play-a-pivotal-role-in-revathis-150th-film-life",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Malayalam actress Lijomol Jose, who is best known for her performances in critically acclaimed Tamil superhits like 'Jai Bhim' and 'Baththa', is to play a pivotal role in actress Revathi's 150th film 'Life'. The film, which is being directed by K.S. Adhiyaman, is touted to be an emotional drama that will feature Revathi, Vidharth and Lijomol Jose in the lead. Sources say that apart from the lead actors, the film, an emotionally engaging drama that will explore the many dimensions of human relationships, will also feature actress Arthana Binu in a significant role. The sources point out that Lijomol Jose's character will be a pivotal one and will add considerable emotional depth to…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-05%2Fy294rw5i%2FCMS-Template-5.5.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-05T06:24:31+00:00"
   },
   {
    "title": "Bertie Gregory interview: ‘Nature writes the script’",
@@ -1290,36 +1360,6 @@
    "date": "2026-12-04T14:10:57+00:00"
   },
   {
-   "title": "‘Maatrubhumi’ movie review: A leaner Salman Khan makes a fervent plea for peace",
-   "url": "https://www.thehindu.com/entertainment/movies/maatrubhumi-movie-review-a-leaner-salman-khan-makes-a-fervent-plea-for-peace/article71777118.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Director Apoorva Lakhia’s sobering look at the human cost of border conflict is weighed down by a thin plot, banner-like messaging, and the leading star’s stiff dialogue delivery.",
-   "image": "https://th-i.thgim.com/public/newsletter/first-day-first-show/t2tpf8/article71777161.ece/alternates/LANDSCAPE_1200/Salman%20Khan%20in%20%E2%80%98Maatrubhumi%E2%80%99",
-   "date": "2026-12-04T13:08:55+00:00"
-  },
-  {
-   "title": "‘Mayan: Chapter 1’ movie review: Dated treatment drags down an engaging narrative",
-   "url": "https://www.thehindu.com/entertainment/movies/mayan-chapter-1-movie-review-dated-treatment-drags-down-an-engaging-narrative/article71773706.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "‘Mayan: Chapter 1’, starring Jayasurya, is aimed at cashing in on the revived interest in occult rituals and folkloric figures like Karuthachan, owing much to the popularity of novels such as ‘Francis Itty Cora’, ‘Karuthachan’ and ‘Korapappanu Sthuthiyayirikatte’",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/m8fvus/article71773699.ece/alternates/LANDSCAPE_1200/mayan.jpeg",
-   "date": "2026-12-04T12:42:44+00:00"
-  },
-  {
-   "title": "‘Srimathi’ movie review: Nivetha Thomas sparkles in an effective adaptation",
-   "url": "https://www.thehindu.com/entertainment/movies/srimathi-movie-review-nivetha-thomas-sparkles-in-an-effective-adaptation/article71776027.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Retaining the urgency of its Malayalam original, ‘The Great Indian Kitchen’, director Vishvak Khanderao’s Telugu adaptation, now streaming on Zee5, benefits from the cultural specificity the film brings to a new audience",
-   "image": "https://th-i.thgim.com/public/incoming/dzlcll/article71776078.ece/alternates/LANDSCAPE_1200/srimathi.jpg",
-   "date": "2026-12-04T11:05:38+00:00"
-  },
-  {
    "title": "No key was broken. So why did post-quantum warnings send Bitcoin down 10.71%?",
    "url": "https://e27.co/no-key-was-broken-so-why-did-post-quantum-warnings-send-bitcoin-down-10-71-20261204/",
    "source": "e27",
@@ -1410,26 +1450,6 @@
    "date": "2026-12-03T06:42:14+00:00"
   },
   {
-   "title": "11 million reached, under 1 million trained: Inside AI Ready ASEAN’s numbers",
-   "url": "https://e27.co/11-million-reached-under-1-million-trained-inside-ai-ready-aseans-numbers-20261203/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Two years ago, the ASEAN Foundation set out to make 5.5 million people across Southeast Asia “AI-ready”. It now says it has reached more than 11 million. On paper, that is double the target. Look a little closer and the story changes. More than nine in ten of those beneficiaries were reached through what the programme now calls “foundational AI literacy” activities. Until recently, that label had a plainer name: awareness-raising campaigns. Fewer than one million people went through in-depth training. Also Read: Why AI literacy may become the new financial literacy The programme’s next phase is meant to close that gap between reach and depth. Unveiled at the fourth Regional Convening of AI…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/AI_ready.jpeg",
-   "date": "2026-12-03T05:52:55+00:00"
-  },
-  {
-   "title": "One in six Southeast Asian shoppers now finds products via AI. The rest are waiting for a sale",
-   "url": "https://e27.co/one-in-six-southeast-asian-shoppers-now-finds-products-via-ai-the-rest-are-waiting-for-a-sale-20261203/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "The chatbot has made it into the Southeast Asian shopping basket, but it is not yet at the front of the queue. Some 16 per cent of consumers in the region discovered a new product through an AI assistant in the past three months, according to Milieu Insight’s Consumer Outlook Report 2027. The Singapore-based research firm surveyed 3,000 people aged 16 and above, 500 each in Singapore, Malaysia, Indonesia, Thailand, Vietnam and the Philippines, between 16 and 22 October. Also Read: The invisible shopper rewriting Asia’s e-commerce playbook One in six is a respectable number for a habit that barely existed two years ago. It also tempers some of the louder claims going around. In October, a…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/AI_survey.jpeg",
-   "date": "2026-12-03T04:56:15+00:00"
-  },
-  {
    "title": "Verstappen to make debut at Daytona 24-hour race",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1460,24 +1480,24 @@
    "date": "2026-11-29T23:00:00+00:00"
   },
   {
-   "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "Vasseur reflects on Ferrari's 2026 campaign after Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/you-need-to-have-a-review-on-the-season-vasseur-reflects-on-ferraris-2026-campaign-after-abu-dhabi-gp.4pnaYOwaTvSkXBFbBzG2vn",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "race",
-   "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2de4/live/6bb3e2a0-ec3c-11f1-be29-e31c0c0834eb.jpg",
-   "date": "2026-11-29T21:39:57+00:00"
+   "sub": "pad",
+   "summary": "Ferrari boss Fred Vasseur claims that \"it would be a huge mistake as a team to be focused on what's happened in Abu Dhabi\", after a difficult end to the 2026 season with drivers Lewis Hamilton and Charles Leclerc.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308225787.webp",
+   "date": ""
   },
   {
-   "title": "What more could Russell have done? Driver ratings",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "Did McLaren throw away a shot at victory in Abu Dhabi?",
+   "url": "https://www.formula1.com/en/latest/article/did-mclaren-throw-away-a-shot-at-victory-in-abu-dhabi.6ib7FaqaHJUvQpmab96U0C",
+   "source": "Formula 1",
    "category": "f1",
    "sub": "race",
-   "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the Qatar Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3fda/live/4ec0d910-ec31-11f1-8af5-9744093ca9e9.jpg",
-   "date": "2026-11-29T20:36:52+00:00"
+   "summary": "Michael Lamonato dissects how McLaren went from a confident 1-2 lead to an agonising loss at the Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308534879.webp",
+   "date": ""
   },
   {
    "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
@@ -1557,26 +1577,6 @@
    "sub": "race",
    "summary": "Ollie Bearman states he is \"so proud of everybody\" at Haas, after the American team claimed P7 in the Constructors' Championship at the Abu Dhabi Grand Prix season finale.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Qatar/GettyImages-2307250870.webp",
-   "date": ""
-  },
-  {
-   "title": "Leclerc explains position swap with Hamilton in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/leclerc-explains-late-position-swap-with-hamilton-as-ferrari-gave-it-everything-in-abu-dhabi-grand-prix.74n3v5ZGFC9ADNIt9bg3Ns",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Charles Leclerc has shared why he was willing to let Lewis Hamilton pass him for P6 during the Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308508959.webp",
-   "date": ""
-  },
-  {
-   "title": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
-   "url": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "World Champion Kimi Antonelli has described the Abu Dhabi Grand Prix as \"a bittersweet end\" to the season, as the Mercedes driver just missed out on claiming another victory.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308540925.webp",
    "date": ""
   }
  ]
