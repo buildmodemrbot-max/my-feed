@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:57:39.460739+00:00",
+ "updated": "2026-12-07T21:50:06.971481+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 23
+   "count": 21
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,86 @@
   }
  ],
  "items": [
+  {
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+   "date": "2026-12-07T21:23:35+00:00"
+  },
+  {
+   "title": "Report: Fotyen Tesfay Couldn’t Feel Her Hands During the Valencia Marathon",
+   "url": "https://marathonhandbook.com/fotyen-tesfay-valencia-marathon-hypothermia/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Fotyen Tesfay's core temperature fell to 32.9°C (91.2°F) after the rain-soaked Valencia Marathon, according to her nutrition sponsor. She finished fifth. The post Report: Fotyen Tesfay Couldn’t Feel Her Hands During the Valencia Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Fotyen-Tesfay-4.jpg",
+   "date": "2026-12-07T20:59:25+00:00"
+  },
+  {
+   "title": "McLaren boss breaks silence on $95m Norris penalty; key figure leaves Aston Martin – round-up",
+   "url": "https://www.planetf1.com/news/lando-norris-penalty-zak-brown-mclaren-reaction",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Your post-race Monday F1 news round-up is go, go, go!",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07160459%2Fmclaren-zak-brown-abu-dhabi-paddock-planetf1.jpg",
+   "date": "2026-12-07T20:35:32+00:00"
+  },
+  {
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
+   "date": "2026-12-07T20:00:00+00:00"
+  },
+  {
+   "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+   "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675",
+   "date": "2026-12-07T19:56:22+00:00"
+  },
+  {
+   "title": "Liam Lawson makes ‘stupid’ admission after Abu Dhabi GP penalty",
+   "url": "https://www.planetf1.com/news/liam-lawson-stupid-abu-dhabi-gp-penalty",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Liam Lawson was penalised during the 2026 Abu Dhabi Grand Prix.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06171754%2Fliam-lawson-head-scratch-abu-dhabi-planetf1.jpg",
+   "date": "2026-12-07T19:05:02+00:00"
+  },
+  {
+   "title": "Iron Man AI disclosure appears on Steam listing, is removed just a couple hours later",
+   "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Update: This is a weird one: About an hour after our story went live, the AI disclosure on the Iron Man Steam page was removed entirely. Now, instead of vague handwaving to the effect that developers may have used generative AI at various points throughout the game, there's no mention of it at all. Fortunately, I still had the original Iron Man Steam store page on Steam open, so I was able to capture before-and-after images. Here it is with the AI disclosure in place: (Image credit: Steam) And here's the store page as it stands now: (Image credit: Steam) There's no indication at this point why the AI disclosure was removed, on either Steam or social media. I've reached out to EA to ask and…",
+   "image": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX-2560-80.jpg",
+   "date": "2026-12-07T19:04:57+00:00"
+  },
+  {
+   "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
+   "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "When you're appraising a game that's old and crusty (or finely aged, depending on your point of view) it can be hard to pick out what's there solely because of technological limitations and what's there because of yesteryear's old-but-gold design principles. With the newest Thief campaign, The Tarnished Mirror, its co-directors wanted to strike a balance that felt authentic: recognizably Thief, but with some new tricks up its sleeve made possible by the new remaster. As one co-director, DirkBogan, told PC Gamer associate editor Ted Litchfield: \"We did consider doing an ‘old-school’ style expansion, with simpler geometry and flatter layouts. I can see the merits of being ‘authentic’ to match…",
+   "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1280-80.jpg",
+   "date": "2026-12-07T19:01:15+00:00"
+  },
   {
    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
    "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
@@ -245,7 +325,7 @@
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+   "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
    "image": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798",
    "date": "2026-12-07T17:00:03+00:00"
   },
@@ -255,7 +335,7 @@
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+   "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
    "image": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800",
    "date": "2026-12-07T17:00:00+00:00"
   },
@@ -320,7 +400,7 @@
    "date": "2026-12-07T16:03:51+00:00"
   },
   {
-   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
    "source": "TechCrunch",
    "category": "biz",
@@ -650,16 +730,6 @@
    "date": "2026-12-07T09:24:31+00:00"
   },
   {
-   "title": "Abu Dhabi GP 2026 Driver Ratings: Mastery and rejuvenation",
-   "url": "https://www.planetf1.com/features/abu-dhabi-gp-2026-driver-ratings-mastery-rejuvenation",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "A perfect 10 in a fairytale goodbye to GP from Max Verstappen, but how did the rest of the field fare in Abu Dhabi?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07054612%2Fabu-dhabi-gp-driver-ratings.jpg",
-   "date": "2026-12-07T09:00:33+00:00"
-  },
-  {
    "title": "‘14th’ movie review: Ava DuVernay delivers a simple, timely message on citizenship rights",
    "url": "https://www.thehindu.com/entertainment/movies/14th-movie-review-ava-duvernay-documentary-netflix-donald-trump-usa-politics/article71783512.ece",
    "source": "The Hindu Cinema",
@@ -708,16 +778,6 @@
    "summary": "The 25-year-old ran 2:03:30 for second in Valencia on Sunday, 1:13 under Conner Mantz's mark. As with his 59:12 half-marathon in October, it counts as a Sudanese record because he races for Sudan. The post U.S.-Born Yaseen Abdalla Runs Faster Than the American Marathon Record appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Yaseen-Abdalla-4.jpg",
    "date": "2026-12-07T08:05:54+00:00"
-  },
-  {
-   "title": "Full F1 2027 entry fees revealed",
-   "url": "https://www.planetf1.com/news/full-f1-2027-entry-fees-revealed",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Exactly how much every team needs to pay to be on the F1 2027 grid has been revealed.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07012931%2Ff1-2027-entry-fee-cost.jpg",
-   "date": "2026-12-07T07:43:11+00:00"
   },
   {
    "title": "Bitcoin reclaims US$46,000 while volume drops 52.15%: A rally built on what?",
@@ -870,26 +930,6 @@
    "date": "2026-12-06T21:50:50+00:00"
   },
   {
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-   "date": "2026-12-06T21:42:49+00:00"
-  },
-  {
-   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "This was probably inevitable.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
-   "date": "2026-12-06T21:03:40+00:00"
-  },
-  {
    "title": "McLaren considering right of review request after Norris penalty",
    "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -898,16 +938,6 @@
    "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-06T20:36:44+00:00"
-  },
-  {
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
-   "date": "2026-12-06T20:29:22+00:00"
   },
   {
    "title": "The Chequered Flag Podcast",
@@ -1020,16 +1050,6 @@
    "date": "2026-12-06T16:09:32+00:00"
   },
   {
-   "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
-   "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. I can't see shit. Hovering in my Tadpole above a crashed colony ship in a vast tar pool, some little blighter pops out of its muddy surface and spits tar all over my screen. Turns out, tar is heavy. My submersible slowly sinks towards the surface, where a gang of said serpents wait hungrily. The tar clears at the last minute and I pull up, but just in time to…",
-   "image": "https://cdn.mos.cms.futurecdn.net/3VRxMpgKg3h2hq9jCBv9SA-2560-80.jpg",
-   "date": "2026-12-06T16:00:00+00:00"
-  },
-  {
    "title": "Radhikaa Sarathkumar, Ilaiyaraaja team up for school-based drama",
    "url": "https://www.dtnext.in/entertainment/cinema/radhikaa-sarathkumar-ilaiyaraaja-team-up-for-school-based-drama",
    "source": "DT Next Cinema",
@@ -1048,16 +1068,6 @@
    "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix. Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-06T15:07:39+00:00"
-  },
-  {
-   "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
-   "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Thief: The Dark Project Remastered is probably the best overhaul Nightdive Studios has produced. But the excellent redux of Looking Glass' classic stealth game didn't arrive from nowhere. Alongside the general experience Nightdive has built up over the last fourteen years, Thief's remaster was more specifically aided by Nightdive's work on last year's redux of System Shock 2 . In a chat over email with PC Gamer's Ted Litchfield, Thief's Remastered's co-producers Daniel Grayshon and Grover Wimberly IV explained how working on Looking Glass' sci-fi horror game helped prepare them for the Thief project. \"A high priority for us was to keep as much of the System Shock 2: 25 th Anniversary…",
-   "image": "https://cdn.mos.cms.futurecdn.net/GyqhHc3rSUKcQ5ZKZkVHiJ-2560-80.jpg",
-   "date": "2026-12-06T15:04:07+00:00"
   },
   {
    "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
@@ -1148,16 +1158,6 @@
    "summary": "In Abu Dhabi this weekend the only Formula 1 championship battles left are for the minor placings, and the winner of the drivers' and constructors' trophies is well into planning its next campaign. But this makes Mercedes' form all the more intriguing, as it sacrificed performance running for testing earlier in the weekend and both its drivers were beaten to pole by Red Bull's Isack Hadjar ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0rVPJkq0/s6/george-russell-mercedes-andrea-2.jpg",
    "date": "2026-12-06T10:13:45+00:00"
-  },
-  {
-   "title": "Agnes Ngetich Wins the Valencia Marathon on Her Debut",
-   "url": "https://marathonhandbook.com/valencia-marathon-womens-results-ngetich/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The 10K world record holder ran 2:15:31 after she and Fotyen Tesfay passed halfway on world record pace, and Magdalena Shauri set a Tanzanian record in second as Tesfay faded to fifth. The post Agnes Ngetich Wins the Valencia Marathon on Her Debut appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganadora_2-1300x867.jpg",
-   "date": "2026-12-06T09:50:35+00:00"
   },
   {
    "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
