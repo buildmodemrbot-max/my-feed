@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:56:19.333550+00:00",
+ "updated": "2026-12-07T18:57:39.460739+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 27
+   "count": 23
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,146 @@
   }
  ],
  "items": [
+  {
+   "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+   "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801",
+   "date": "2026-12-07T18:39:09+00:00"
+  },
+  {
+   "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941",
+   "date": "2026-12-07T18:37:57+00:00"
+  },
+  {
+   "title": "Max Verstappen Abu Dhabi GP issues prompt revealing Red Bull explanation",
+   "url": "https://www.planetf1.com/news/max-verstappen-abu-dhabi-gp-issues-red-bull-explanation",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen endured a rollercoaster race en route to winning in Abu Dhabi.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07123357%2FMax-Verstappen-F1-Abu-Dhabi-GP.jpg",
+   "date": "2026-12-07T18:02:51+00:00"
+  },
+  {
+   "title": "Max Verstappen ends ‘incredible bond’ as Red Bull addresses Lambiase transition",
+   "url": "https://www.planetf1.com/news/max-verstappen-red-bull-gianpiero-lambiase-incredible-bond",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen will have a new Red Bull engineer next season, as GianPiero Lambiase departs for McLaren.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07115408%2Fgp-lambiase-max-verstappen-singapore-podium-planetf1.jpg",
+   "date": "2026-12-07T18:02:17+00:00"
+  },
+  {
+   "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
+   "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Anyone who has ever spent time in the Windows world will recognise the pain of File Explorer just responding with a digital shrug as you try and delete a file or folder. 'Eh, it's open in another program,' it'll say, waving you away noncommittally. Then refuse to engage with you any further as you repeatedly hammer the 'Del' key determined to rid yourself of a piece of digital detritus you're positive you no longer need. But apparently no longer. A future Windows OS update will include a wee improvement that will \"whenever possible\" fix the previously hand-waving dialogue and actually highlight which program is causing the blockage. This will allow you to kill the right app or process and…",
+   "image": "https://cdn.mos.cms.futurecdn.net/Re9eSiM6o8LrTf8ANCQQ47-1920-80.jpg",
+   "date": "2026-12-07T17:31:37+00:00"
+  },
+  {
+   "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
+   "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Previous Intel generations haven't had the best track record for stability, but for the past year or so, things have seemed relatively stable. However, Intel has recently listed a Hyper-Threading bug for a bunch of previous CPU generations that currently has no fix. In the particular document I have my virtual hands on ( link here—PDF download warning ), the 'errata' is attributed to 'RPL081', ie, Raptor Lake (RPL) CPUs. This covers Intel 13th Gen Raptor Lake CPUs as well as 14th Gen refreshed versions, as detailed in the document heading—plus some Xeon server processors. PC Games Hardware, however, which reported on this originally , points out that the same applies to Alder Lake (12th…",
+   "image": "https://cdn.mos.cms.futurecdn.net/koFPCFMAMYLcReZ7iyTkgA-1920-80.jpg",
+   "date": "2026-12-07T17:16:56+00:00"
+  },
+  {
+   "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+   "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798",
+   "date": "2026-12-07T17:00:03+00:00"
+  },
+  {
+   "title": "Reddit tightens teens’ access to chat, mature content, and more",
+   "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800",
+   "date": "2026-12-07T17:00:00+00:00"
+  },
+  {
+   "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
+   "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Need to Know What is it? A soulslike FPS set in Viktor Antonov’s vision of the Wild West. Release date December 8, 2026 Expect to pay $50/£40 Developer Eschatology Entertainment Publisher 4Divinity Reviewed on Ryzen 7 9800X3D, Radeon RX 9070XT, 16GB RAM Steam Deck TBA Link Official site What a terrible idea. Punishing Soulslike combat mechanics in a first-person shooter, where the threat of being one-shotted by an unseen enemy is constant. A critical hit system that has you shooting enemies’ body parts in prescribed sequences, while holding up a book that informs you what those sequences are. Gunplay that forces you to manually cock the hammer before every shot, where reloading itself is a…",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZPxPSasy5cx6q5LNLuXFYa-1920-80.jpg",
+   "date": "2026-12-07T16:49:29+00:00"
+  },
+  {
+   "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+   "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?resize=1200,675",
+   "date": "2026-12-07T16:46:51+00:00"
+  },
+  {
+   "title": "Eleven Americans Run Olympic Trials Qualifiers at the Valencia Marathon",
+   "url": "https://marathonhandbook.com/valencia-marathon-olympic-trials-qualifiers/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Ethan Shuley and Hillary Bor led seven U.S. men under 2:16:00 and four women broke 2:37:00, with Zach Panning and Travis Mahoney the only first-time qualifiers. The post Eleven Americans Run Olympic Trials Qualifiers at the Valencia Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-OTQ.jpg",
+   "date": "2026-12-07T16:39:26+00:00"
+  },
+  {
+   "title": "Maurten Shares the Fueling Plan Agnes Ngetich Used to Win the Valencia Marathon",
+   "url": "https://marathonhandbook.com/agnes-ngetich-valencia-marathon-fueling-plan/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The 10K world record holder won her debut in 2:15:31 on a plan of about 205 grams of carbohydrate that was reworked the day before the race, and she missed one of her bottles at 23K. The post Maurten Shares the Fueling Plan Agnes Ngetich Used to Win the Valencia Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganadora_2-1300x867.jpg",
+   "date": "2026-12-07T16:27:00+00:00"
+  },
+  {
+   "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+   "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Somebody call John Rambo, because the Vietnam War has been patched. Significantly patched, too: this is no piddling point-increment, but a whole 2.0 update for Hell Let Loose: Vietnam . No, John, it still doesn't mean you get to win this time. Expression Games promises \"a barrage of performance, graphical, weapon and feature updates\" as a result of the 2.0 update, and says many of the tweaks come as a direct result of listening to requests made by the community. A couple in particular—the only changes that get their own distinct shoutout—really have the feel of 'a drum the subreddit has been banging for a bit': medics can now revive people while dragging the wounded, and everyone can now…",
+   "image": "https://cdn.mos.cms.futurecdn.net/omHM7Ht69puvQyB7gQSY27-1920-80.jpg",
+   "date": "2026-12-07T16:08:29+00:00"
+  },
+  {
+   "title": "‘Very embarrassing’ – Isack Hadjar lifts lid on ‘terrible’ Abu Dhabi Grand Prix",
+   "url": "https://www.planetf1.com/news/isack-hadjar-abu-dhabi-grand-prix-2026-reaction",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Isack Hadjar dropped to eighth place after securing his maiden Formula 1 pole in Abu Dhabi.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07151304%2Fisack-hadjar-abu-dhabi-red-bull-overalls-planetf1.jpg",
+   "date": "2026-12-07T16:03:51+00:00"
+  },
   {
    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
@@ -290,13 +430,13 @@
    "date": "2026-12-07T14:05:00+00:00"
   },
   {
-   "title": "Cohere updates its open-source transcription model, launches a nano version",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800",
+   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800",
    "date": "2026-12-07T14:00:00+00:00"
   },
   {
@@ -320,7 +460,7 @@
    "date": "2026-12-07T13:01:12+00:00"
   },
   {
-   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
    "source": "TechCrunch",
    "category": "biz",
@@ -590,16 +730,6 @@
    "date": "2026-12-07T07:34:11+00:00"
   },
   {
-   "title": "Lando Norris FIA verdict at odds with Russell stance on Abu Dhabi GP incident",
-   "url": "https://www.planetf1.com/news/lando-norris-fia-verdict-odds-george-russell-sabu-dhabi-gp",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lando Norris lost fourth place after the stewards intervened.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07055127%2Fgeorge-russell-speaking-with-lando-norris-press-conference-1.jpg",
-   "date": "2026-12-07T06:58:09+00:00"
-  },
-  {
    "title": "Vishnu Vishal, Mamitha Baiju's Irandu Vaanam to hit screens on December 25",
    "url": "https://www.dtnext.in/entertainment/cinema/vishnu-vishal-mamitha-baijus-irandu-vaanam-to-now-hit-screens-on-december-25",
    "source": "DT Next Cinema",
@@ -620,16 +750,6 @@
    "date": "2026-12-07T06:26:10+00:00"
   },
   {
-   "title": "Kimi Antonelli handed huge bill as F1 2027 FIA Super Licence costs revealed",
-   "url": "https://www.planetf1.com/news/kimi-antonelli-handed-huge-bill-as-f1-2027-fia-super-licence-costs-revealed",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The 2026 world championship came with a hefty bill for Kimi Antonelli.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06150636%2Fkimi-antonelli-superlicence-points.jpg",
-   "date": "2026-12-07T06:11:15+00:00"
-  },
-  {
    "title": "From answers to actions: AI Hay raises fresh funds to build agentic AI for Vietnamese users",
    "url": "https://e27.co/from-answers-to-actions-ai-hay-raises-fresh-funds-to-build-agentic-ai-for-vietnamese-users-20261207/",
    "source": "e27",
@@ -648,16 +768,6 @@
    "summary": "HYDERABAD: The makers of actor and director Kiran Abbavaram's upcoming film, 'Reality', have now revealed actor Sarath Kumar's character as Dasaradhi Raghuram and released his look in the film. Taking to his X timeline to share Sarath Kumar's first look poster, actor and director Kiran Abbavaram wrote, \"Happy working with you sir @realsarathkumar #REALITY.\" The first look poster made it evident that Sarath Kumar plays a character called Dasaradhi Raghuram. The actor is seen greeting crowds surrounding him, even as he prepares to get into his car. The first look poster gives the impression that Sarath Kumar plays a politician in the film. For the unaware, promising hero Kiran Abbavaram is…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-07%2F0nb5qbgc%2Fsarath-kumar.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-07T05:36:53+00:00"
-  },
-  {
-   "title": "Abu Dhabi GP conclusions: $95m FIA decision under scrutiny, Verstappen soulmate, end of an error",
-   "url": "https://www.planetf1.com/features/abu-dhabi-grand-prix-2026-conclusions",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen won the Abu Dhabi Grand Prix with Oscar Piastri second and Kimi Antonelli third.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06221011%2Fmax-verstappen-red-bull-f1-2026-abu-dhabi-grand-prix-opinion.jpg",
-   "date": "2026-12-07T05:31:51+00:00"
   },
   {
    "title": "OECD tells Vietnam: open services to foreign capital if you want AI to stick",
@@ -880,16 +990,6 @@
    "date": "2026-12-06T17:51:59+00:00"
   },
   {
-   "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800",
-   "date": "2026-12-06T17:05:00+00:00"
-  },
-  {
    "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
    "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
    "source": "PC Gamer",
@@ -910,16 +1010,6 @@
    "date": "2026-12-06T16:58:02+00:00"
   },
   {
-   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
-   "date": "2026-12-06T16:32:36+00:00"
-  },
-  {
    "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
    "url": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -928,16 +1018,6 @@
    "summary": "Max Verstappen has won the Formula 1 Abu Dhabi Grand Prix for the sixth time, although this year’s victory ranks particularly highly for him. The Dutchman fought his way back to the front in the closing stages and managed to pass Oscar Piastri on the penultimate lap to take the win. The emotions came pouring out afterwards in a way that is rarely seen from Verstappen. He was already ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
    "date": "2026-12-06T16:09:32+00:00"
-  },
-  {
-   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-   "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-   "image": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
-   "date": "2026-12-06T16:00:00+00:00"
   },
   {
    "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
@@ -980,16 +1060,6 @@
    "date": "2026-12-06T15:04:07+00:00"
   },
   {
-   "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
-   "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "As a kid, I could never understand the appeal of mindfulness. Sitting in one place meditating or colouring something in for hours on end—I think I'll pass. But as I've gotten older, I've begun to appreciate the power of a colouring book. Perhaps it's an ache for simpler times, but finding meditative ways to relax sounds pretty good to me now. In comes Woodo , which is essentially the mindfulness colouring book of puzzle games. It follows some simple stories like that of a little fox who moves to the countryside to take a break from all the buzz of the city and the relentless grip of the internet. As the story progresses you fill in the gaps by piecing together each diorama. Daedalic…",
-   "image": "https://cdn.mos.cms.futurecdn.net/ecXkvunAJfmm43CS2cangi-1920-80.jpg",
-   "date": "2026-12-06T15:00:00+00:00"
-  },
-  {
    "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
    "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1020,16 +1090,6 @@
    "date": "2026-12-06T13:54:09+00:00"
   },
   {
-   "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
-   "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Back in January, Berserk Games announced a massive update for its digital boardgame platform Tabletop Simulator, one that overhauls the game with a massive array of new features. Dubbed Tabletop Simulator 2.0, the update completely replaces the interface with more modern, customisable menus, adds a new object editor, introduces support for 16 players, improves support for VR, refreshes the physics engine, and does significantly more. Last week, that update was finally released into public beta. But the response from the community has not been as wildly enthusiastic as you might expect. The Steam discussions for the 2.0 update's announcement post are riddled with accusations that the update…",
-   "image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
-   "date": "2026-12-06T13:03:57+00:00"
-  },
-  {
    "title": "Era Saravanan returns with another socially driven story in ‘Nandhan 2’",
    "url": "https://www.dtnext.in/entertainment/cinema/era-saravanan-returns-with-another-socially-driven-story-in-nandhan-2",
    "source": "DT Next Cinema",
@@ -1048,16 +1108,6 @@
    "summary": "CHENNAI: The recent tiger escape incident at Vandalur has drawn attention to director Prabhu Solomon’s upcoming Tamil film Mambo, with the makers highlighting an unexpected similarity between the real-life incident and the film’s storyline. A 12-year-old male tiger, which was rescued from Gudalur in the Nilgiris district after allegedly being responsible for the deaths of two people, escaped from the Rescue and Rehabilitation Centre at Arignar Anna Zoological Park in Vandalur on December 5. Forest officials launched an extensive search operation, and they spotted the animal within the zoo premises on Sunday. Efforts are underway to capture it safely. Produced by Kaja Mydeen under the banner…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-06%2Fqfcp1g8h%2F5c04d403-734d-47ff-91e3-c602b9dae4da.JPG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-06T12:23:36+00:00"
-  },
-  {
-   "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an…",
-   "image": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-2560-80.jpg",
-   "date": "2026-12-06T11:39:09+00:00"
   },
   {
    "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
@@ -1108,16 +1158,6 @@
    "summary": "The 10K world record holder ran 2:15:31 after she and Fotyen Tesfay passed halfway on world record pace, and Magdalena Shauri set a Tanzanian record in second as Tesfay faded to fifth. The post Agnes Ngetich Wins the Valencia Marathon on Her Debut appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganadora_2-1300x867.jpg",
    "date": "2026-12-06T09:50:35+00:00"
-  },
-  {
-   "title": "Tesfaye Deriba Wins the 2026 Valencia Marathon",
-   "url": "https://marathonhandbook.com/valencia-marathon-mens-results-deriba/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The Ethiopian ran 2:03:11 after the pacemakers dropped out at 30K, and U.S.-born Yaseen Abdalla was second for Sudan in 2:03:30, the fastest marathon ever run by a U.S. citizen. The post Tesfaye Deriba Wins the 2026 Valencia Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganador_1-1300x867.jpg",
-   "date": "2026-12-06T09:49:12+00:00"
   },
   {
    "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
@@ -1190,36 +1230,6 @@
    "date": "2026-12-06T05:50:40+00:00"
   },
   {
-   "title": "Joshua Cheptegei Wins His First Marathon in a Hot, Humid Shanghai",
-   "url": "https://marathonhandbook.com/shanghai-marathon-2026-results-cheptegei/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The double world record holder finally wins a marathon as Shanghai makes its last bid to become a World Marathon Major. The post Joshua Cheptegei Wins His First Marathon in a Hot, Humid Shanghai appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Cheptegei.jpg",
-   "date": "2026-12-06T03:21:18+00:00"
-  },
-  {
-   "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
-   "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Stardew Valley creator Eric 'ConcernedApe' Barone recently tweeted out a screenshot of Pierre's General Store with hardly any stock on the shelves and garbage all over the floor. A group of players are present, one of them turning green with disgust. Things don't look good for Pierre. https://t.co/GcIAsp6Owj December 1, 2026 Players have suggested this was not an arch comment about Black Friday, but actually a hint about the upcoming 1.7 update. Specifically, that it'll add to the alternate route through the game if you side with JojaMart, Pierre's big-box corporate competitor on the other side of Pelican Town. Most players side with the Community Center, rehabilitating the run-down…",
-   "image": "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg",
-   "date": "2026-12-06T02:39:00+00:00"
-  },
-  {
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-   "date": "2026-12-05T20:22:40+00:00"
-  },
-  {
    "title": "‘Panic Carefully’: Julia Roberts leads FBI hunt for masked cyberterrorist",
    "url": "https://www.thehindu.com/entertainment/movies/julia-roberts-panic-carefully-trailer-panic-carefully-release-date-sam-esmail-thriller-cyberterrorist-new-york/article71781182.ece",
    "source": "The Hindu Cinema",
@@ -1228,16 +1238,6 @@
    "summary": "Julia Roberts stars in ‘Panic Carefully’, a slick Sam Esmail thriller about an FBI agent chasing a masked cyberterrorist who’s shaking up Wall Street and global finance",
    "image": "https://th-i.thgim.com/public/entertainment/movies/6samwe/article71781990.ece/alternates/LANDSCAPE_1200/Julia%20Roberts.jpeg",
    "date": "2026-12-05T18:57:51+00:00"
-  },
-  {
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-   "date": "2026-12-05T18:51:03+00:00"
   },
   {
    "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
@@ -1480,6 +1480,36 @@
    "date": "2026-12-01T07:35:39+00:00"
   },
   {
+   "title": "Gasly keen to make ‘big jump forward’ with Alpine",
+   "url": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Pierre Gasly finished 2026 how he started, by coming home in the points for Alpine. The Frenchman was celebrating his 200th Grand Prix start in Abu Dhabi and marked what he called a “special” weekend with a P9 finish.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/Gasly%20header%20Abu%20Dhabi.webp",
+   "date": ""
+  },
+  {
+   "title": "4 Winners and 5 Losers from Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-abu-dhabi-2026.3hgjJ5oyrTmvvMz4qJqZRK",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Mike Seymour selects his winners and losers from the final race of the season, the Abu Dhabi Grand Prix at the Yas Marina Circuit.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308541132.webp",
+   "date": ""
+  },
+  {
+   "title": "'Too many issues at the end' – Audi drivers review season",
+   "url": "https://www.formula1.com/en/latest/article/too-many-issues-at-the-end-bortoleto-and-hulkenberg-review-first-season-with-audi.2tlgWuse3iiBxNGM0y2gw8",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Gabriel Bortoleto believes that there were \"too many issues at the end\" of Audi's first season in Formula 1, as the German manufacturer missed out on P7 in the Constructors' Championship.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/BortoletoAbuDhabi.webp",
+   "date": ""
+  },
+  {
    "title": "Lindblad assesses ‘sad ending’ to rookie season in Abu Dhabi",
    "url": "https://www.formula1.com/en/latest/article/just-a-shame-lindblad-assesses-sad-ending-to-rookie-season-after-abu-dhabi-dnf.67XVMEP1VhxtLKsn3Vmwcq",
    "source": "Formula 1",
@@ -1547,36 +1577,6 @@
    "sub": "race",
    "summary": "Michael Lamonato dissects how McLaren went from a confident 1-2 lead to an agonising loss at the Abu Dhabi Grand Prix.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308534879.webp",
-   "date": ""
-  },
-  {
-   "title": "The 2026 Qualifying and race head-to-heads",
-   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-qualifying-and-race-head-to-heads-between-team-mates-so-far-in-2026.D8AYcVEPGOs8OjIiVisZw",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "This is how each team mate pairing has stacked up against each other during the 2026 F1 season.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Mercedes/Head%20to%20head%202026.webp",
-   "date": ""
-  },
-  {
-   "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
-   "url": "https://www.formula1.com/en/latest/article/a-win-is-a-win-mekies-evaluates-verstappens-abu-dhabi-triumph-as-red-bull-seize-p3-in-teams-standings.5U2Y6EEm5xP1U5PdqAVNPK",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Laurent Mekies reacts after Max Verstappen's brilliant win in Abu Dhabi, which – combined with Isack Hadjar's P8 – was enough to secure Red Bull P3 in the Teams' Championship.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308554610.webp",
-   "date": ""
-  },
-  {
-   "title": "McLaren 'disagrees with the decision' – Stella on penalty",
-   "url": "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Andrea Stella states that \"the team disagrees with the decision\" made by the stewards, after a post-race time penalty for Lando Norris in the Abu Dhabi Grand Prix cost McLaren third in the Constructors' Championship.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/Stella%20Abu%20Dhabi.webp",
    "date": ""
   }
  ]
