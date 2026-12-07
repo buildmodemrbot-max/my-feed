@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:06:45.044537+00:00",
+ "updated": "2026-12-07T12:58:37.836195+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,12 +135,12 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 50
+   "count": 51
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -180,6 +180,146 @@
  ],
  "items": [
   {
+   "title": "Maono PD200W review",
+   "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Maono PD200W makes some big claims. For one, the box says \"No.1 Best-Selling Internet Microphone Worldwide\" and the site claims the PD200W is the number one Amazon best seller. And considering it always hovers at the top of the Amazon search box for microphones, I can certainly understand why this might be the case. The second thing Maono has to live up to with the PD200W is that, unlike the PD100W, it's not at a budget price, so it has to have the quality to match its price tag. For $110, you're nearly getting to Shure gaming mic prices, and that's a lot to live up to in the quality department. And as much as this has taken me by surprise, Maono absolutely earns the cash here, not only…",
+   "image": "https://cdn.mos.cms.futurecdn.net/LZQgXhaaXUqL2TifN3C5DT-2560-80.jpg",
+   "date": "2026-12-07T12:45:58+00:00"
+  },
+  {
+   "title": "Courtney Dauwalter Falls Short of the Olympic Trials Standard at CIM Again",
+   "url": "https://marathonhandbook.com/courtney-dauwalter-cim-misses-olympic-trials-standard/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The 41-year-old ran 2:38:59 in Sacramento on Sunday, 1:59 outside the 2:37:00 she needs, after passing halfway 20 seconds under the pace. The post Courtney Dauwalter Falls Short of the Olympic Trials Standard at CIM Again appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Courtney-Dauwalter-3.jpg",
+   "date": "2026-12-07T12:41:52+00:00"
+  },
+  {
+   "title": "FIA reaches Rafael Camara decision after Abu Dhabi Grand Prix investigation",
+   "url": "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-investigation-decision",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "The stewards have reached a decision.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07122528%2Frafael-camara-haas-vf-26-f1-2026-abu-dhabi-grand-prix.jpg",
+   "date": "2026-12-07T12:36:19+00:00"
+  },
+  {
+   "title": "Lando Norris penalty: New evidence as Abu Dhabi incident explained",
+   "url": "https://www.planetf1.com/news/lando-norris-penalty-new-evidence-abu-dhabi-explained",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "\"I'm going to dissect the last three laps because this is where it all unfolds...\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07111508%2FIMAGE-WITH-COLOUR-NEON-30.jpg",
+   "date": "2026-12-07T12:25:29+00:00"
+  },
+  {
+   "title": "WoW: Forever has removed, bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Sometimes I feel a little guilty airing some developer's dirty laundry—I am soothed by the fact that, well, I didn't find this one. This is all Dave the Dev on YouTube's doing. But World of Warcraft: Forever does presently have a bug that seems like a quick 'that'll do' band-aid fix that's been left to ferment. As Dave the Dev explains (thanks, WoWHead ), it turns out that Forever currently has several talents—that is, abilities unlocked through the game's talent tree—which are unlockable through API commands, which are what usually make things like addons or specific macros available: \"Some of the spells that were supposedly removed are actually still here and they're still hooked…",
+   "image": "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png",
+   "date": "2026-12-07T12:00:06+00:00"
+  },
+  {
+   "title": "Ex-team principal Krack to leave Aston Martin",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Aston Martin's chief trackside officer Mike Krack is leaving the team after nearly five years in leadership positions.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e681/live/145462f0-f231-11f1-a094-5fdc692f3e33.jpg",
+   "date": "2026-12-07T11:54:05+00:00"
+  },
+  {
+   "title": "The 146 Runners Who Qualified for the Olympic Marathon Trials at CIM",
+   "url": "https://marathonhandbook.com/cim-2026-olympic-trials-qualifiers/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "A record 82 men broke 2:16:00 and 64 women broke 2:37:00 in Sacramento on Sunday, 40 more qualifiers than the race produced a year ago. The post The 146 Runners Who Qualified for the Olympic Marathon Trials at CIM appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/California-International-Marathon-3.jpg",
+   "date": "2026-12-07T11:50:36+00:00"
+  },
+  {
+   "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+   "url": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "It had been on the cards for some time, but has now been officially confirmed following the final race of the 2026 Formula 1 season: Mike Krack is leaving Aston Martin. The Luxembourger was brought in as team principal at the start of 2022, succeeding Otmar Szafnauer. In that capacity, he oversaw the progress of Lawrence Stroll’s team in 2023 – including eight podium finishes for Fernando ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VyK4XGY/s6/mike-krack-aston-martin-chief--2.jpg",
+   "date": "2026-12-07T11:31:18+00:00"
+  },
+  {
+   "title": "Mike Krack leaves Aston Martin after five seasons as major team changes loom",
+   "url": "https://www.planetf1.com/news/mike-krack-aston-martin-exit-formula-1-sabbatical",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Mike Krack is leaving Aston Martin after five years, with the former team principal expected to take a break from Formula 1...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07092408%2Faston-martin-mike-krack-2026-testing.jpg",
+   "date": "2026-12-07T11:30:37+00:00"
+  },
+  {
+   "title": "‘Vought Rising’ trailer: Jensen Ackles’ Soldier Boy returns with a deadly mission in ‘The Boys’ spin-off",
+   "url": "https://www.thehindu.com/entertainment/movies/vought-rising-trailer-jensen-ackles-soldier-boy-returns-with-a-deadly-mission-in-the-boys-spin-off/article71786740.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Set in the 1950s, the upcoming Prime Video show tells the origin story of the enigmatic Vought International and the mystery surrounding the murder of Clara Vought",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/e6096e/article71786777.ece/alternates/LANDSCAPE_1200/Jensen%20Ackles%20in%20Vought%20Rising",
+   "date": "2026-12-07T11:21:19+00:00"
+  },
+  {
+   "title": "Ferrari need 'reset' following 'anonymous' end to season",
+   "url": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Chequered Flag's Rosanna Tennant, Harry Benjamin and Alice Powell feel following an \"anonymous\" second half of the F1 season that Ferrari need a \"reset\" if they are to achieve greater things in 2027.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8a2f/live/72d0fe80-f22f-11f1-a094-5fdc692f3e33.jpg",
+   "date": "2026-12-07T11:13:41+00:00"
+  },
+  {
+   "title": "Max Verstappen telemetry data settles Abu Dhabi GP strategy debate",
+   "url": "https://www.planetf1.com/f1-data/max-verstappen-data-f1-2026-abu-dhabi-grand-prix",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen won the Abu Dhabi Grand Prix with Red Bull, in a race packed with strategic battles.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06195127%2Fmax-verstappen-red-bull-abu-dhabi-2026-planetf1-1.jpg",
+   "date": "2026-12-07T10:59:28+00:00"
+  },
+  {
+   "title": "Sarika thanks friend for priceless b’day gift that brings back precious memories",
+   "url": "https://www.dtnext.in/entertainment/cinema/sarika-thanks-friend-for-priceless-bday-gift-that-brings-back-precious-memories",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "MUMBAI: Actor Sarika expressed her gratitude to her dear friend Shyam for making her birthday special with a thoughtful gift of cherished photographs. Sharing the memories on Instagram, Sarika said the pictures meant a great deal to her, adding that Shyam has a beautiful way of bringing back precious moments every once in a while and keeping their memories safe. She wrote in the caption: “1st it was Aksharaa now it was my turn to get bday gift from our dear friend Shyam @madrasitekwani Thank you so much !! these photos mean so much to us.\" \"Every once in a while, Shyam drops our memories - like droplets in our lives. Also it feels good to know that our memories are safe with you. Thank you…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-07%2Ftq7uv5to%2Fsarika.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-07T10:37:29+00:00"
+  },
+  {
+   "title": "‘Call Me Bae’ season 2 trailer: Ananya Panday returns to glam with newer battles to fight",
+   "url": "https://www.thehindu.com/entertainment/movies/call-me-bae-season-2-trailer-ananya-panday-shruti-haasan-prime-video-vihaan-samat/article71786590.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Shruti Haasan joins the show which also stars Vir Das, Gurfateh Pirzada, Varun Sood, Vihaan Samat, Muskkaan Jaferi, Niharika Lyra Dutt, Lisa Mishra, and Mini Mathur",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/a5y798/article71786603.ece/alternates/LANDSCAPE_1200/Ananya%20Panday%20in%20%E2%80%98Call%20Me%20Bae%E2%80%99%20season%202%20trailer",
+   "date": "2026-12-07T10:24:19+00:00"
+  },
+  {
    "title": "Kimi Antonelli concedes where he ‘lost the race’ in Abu Dhabi finale",
    "url": "https://www.planetf1.com/news/kimi-antonelli-abu-dhabi-gp-lost",
    "source": "PlanetF1",
@@ -190,13 +330,13 @@
    "date": "2026-12-07T10:03:34+00:00"
   },
   {
-   "title": "What next in intense battle for supremacy at Ferrari?",
+   "title": "Hamilton, Leclerc and the question that hangs over Ferrari",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
    "category": "f1",
    "sub": "pad",
    "summary": "No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/25d0/live/54dd2830-f19f-11f1-b840-d5fc1d3f36fd.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/611e/live/8faa0680-f231-11f1-9cef-c73695e27e64.jpg",
    "date": "2026-12-07T10:00:24+00:00"
   },
   {
@@ -510,7 +650,7 @@
    "date": "2026-12-06T20:38:52+00:00"
   },
   {
-   "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+   "title": "McLaren considering right of review request after Norris penalty",
    "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
    "category": "f1",
@@ -590,26 +730,6 @@
    "date": "2026-12-06T19:23:00+00:00"
   },
   {
-   "title": "FIA explains Lando Norris punishment after George Russell Abu Dhabi GP incident",
-   "url": "https://www.planetf1.com/news/fia-explains-lando-norris-penalty-george-russell-abu-dhabi-grand-prix",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "A Lando Norris penalty with huge implications for McLaren and Red Bull.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06184534%2Flando-norris-mclaren-abu-dhabi-2026-planetf1-2.jpg",
-   "date": "2026-12-06T18:59:43+00:00"
-  },
-  {
-   "title": "McLaren considers next step after costly Lando Norris Abu Dhabi GP penalty",
-   "url": "https://www.planetf1.com/news/mclaren-lando-norris-abu-dhabi-gp-penalty-options",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "McLaren has a big decision to make...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06184919%2Fmclaren-lando-norris-penalty-abu-dhabi-gp.jpg",
-   "date": "2026-12-06T18:54:31+00:00"
-  },
-  {
    "title": "Emotional Verstappen passes Piastri for thrilling win",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -630,16 +750,6 @@
    "date": "2026-12-06T18:27:58+00:00"
   },
   {
-   "title": "Oscar Piastri makes McLaren claim after controversial Abu Dhabi strategy",
-   "url": "https://www.planetf1.com/news/oscar-piastri-mclaren-abu-dhabi-pit-strategy",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "It was a bold strategy call from McLaren.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06172016%2Foscar-piastri-mclaren-2026-abu-dhabi-gp.jpg",
-   "date": "2026-12-06T18:27:24+00:00"
-  },
-  {
    "title": "What's your go-to cosy gaming soundtrack for the winter months?",
    "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
    "source": "PC Gamer",
@@ -658,16 +768,6 @@
    "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull. The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-06T17:51:59+00:00"
-  },
-  {
-   "title": "FIA confirms Lando Norris punishment after George Russell Abu Dhabi GP incident",
-   "url": "https://www.planetf1.com/news/lando-norris-punishment-fia-investigation-2026-abu-dhabi-grand-prix",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lando Norris' punishment carries huge implications for McLaren.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F13150615%2FLando-Norris-McLaren-F1-2026.jpg",
-   "date": "2026-12-06T17:50:07+00:00"
   },
   {
    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
@@ -1010,26 +1110,6 @@
    "date": "2026-12-06T00:14:51+00:00"
   },
   {
-   "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
-   "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Fuzzy memories are pretty hard to beat, so any time a dearly beloved classic gets dredged up from the depths for a remaster or expansion, the question inevitably arises: is this really an improvement, or did you just put something I already like back in my cone of vision? So it went with re-release magnate Nightdive's new Thief: The Dark Project remaster, though the studio has earned something of a reputation for handling its cherished goods with care. Mercifully, Thief has turned out to be no exception . A particular highlight has been the new campaign that came with it, The Tarnished Mirror—and in a recent interview with PC Gamer associate editor Ted Litchfield, Tarnished Mirror…",
-   "image": "https://cdn.mos.cms.futurecdn.net/eZhzZ6cdkNbbu4wEmkrJrP-1920-80.png",
-   "date": "2026-12-05T21:02:14+00:00"
-  },
-  {
-   "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
-   "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Before the launch of the excellent Thief remaster , I sent some interview questions to Nightdive and its collaborators in Feuillade Industries (The Black Parade, The Tarnished Mirror). I had wondered if there was any temptation to rework Thief's least-liked levels, the final three missions of the campaign, or to smooth over common sticking points elsewhere, like the amount of backtracking demanded by trolling ghost questgiver Brother Murus . 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/25r6uBnKjH5EF2v5CMgju4-1920-80.jpg",
-   "date": "2026-12-05T20:46:28+00:00"
-  },
-  {
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
    "source": "TechCrunch",
@@ -1130,16 +1210,6 @@
    "date": "2026-12-05T16:15:00+00:00"
   },
   {
-   "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Red Bull's Isack Hadjar takes a maiden Formula 1 pole position for the season-closing Abu Dhabi Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7344/live/6950fef0-f0c7-11f1-9105-71ad8febac3b.jpg",
-   "date": "2026-12-05T16:13:09+00:00"
-  },
-  {
    "title": "8 more iPhone Duo apps that put its foldable screen to good use",
    "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
    "source": "TechCrunch",
@@ -1158,16 +1228,6 @@
    "summary": "Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at the Abu Dhabi Grand Prix season finale. Hadjar led every segment of qualifying to hold off a late effort by Antonelli by one tenth in the final Q3 shootout, becoming Max Verstappen's first Red Bull team-mate to take pole since Sergio Perez at the 2023 Miami ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0qgKJrBY/s6/isack-hadjar-red-bull-racing-2.jpg",
    "date": "2026-12-05T15:15:00+00:00"
-  },
-  {
-   "title": "2026 Valencia Marathon Results and Highlights: Ngetich Wins on Debut, Deriba Takes Men’s Race",
-   "url": "https://marathonhandbook.com/live/2026-valencia-marathon/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Agnes Ngetich won the 2026 Valencia Marathon on her debut at the distance, running 2:15:31 in the rain on Sunday, Dec. 6, and Tesfaye Deriba won the men’s race in a personal best of 2:03:11. Ngetich and Fotyen Tesfay passed halfway under Ruth Chepngetich’s world record pace of 2:09:56 before the race slowed, and Ngetich ... Read more The post 2026 Valencia Marathon Results and Highlights: Ngetich Wins on Debut, Deriba Takes Men’s Race appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganadora_2-1300x867.jpg",
-   "date": "2026-12-05T13:40:21+00:00"
   },
   {
    "title": "‘Spider-Man: Beyond the Spider-Verse’ teaser: Prowler Miles takes over New York in first glimpse",
@@ -1190,16 +1250,6 @@
    "date": "2026-12-05T13:01:10+00:00"
   },
   {
-   "title": "Rain Is Now Forecast for Sunday’s Valencia Marathon",
-   "url": "https://marathonhandbook.com/valencia-marathon-weather-forecast-rain/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Spain's weather agency gives the city a 100 percent chance of rain on Sunday, with thunderstorms forecast through race morning and temperatures of 8 C to 14 C, in a race organizers have built around a women's world record attempt. The post Rain Is Now Forecast for Sunday’s Valencia Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-Marathon-3-1.jpg",
-   "date": "2026-12-05T12:55:23+00:00"
-  },
-  {
    "title": "Ranveer Singh's 'Dhurandhar', 'Dhurandhar The Revenge' to be re-released in theatres in March 2027",
    "url": "https://www.dtnext.in/entertainment/cinema/ranveer-singhs-dhurandhar-dhurandhar-the-revenge-to-be-re-release-in-theatres-in-march-2027",
    "source": "DT Next Cinema",
@@ -1208,16 +1258,6 @@
    "summary": "MUMBAI: Marking the blockbuster film ‘Dhurandhar’ completing one year of release on Saturday, the makers have confirmed the re-release of the beloved franchise, 'Dhurandhar' and 'Dhurandhar The Revenge' on March 19, 2027. Sharing the exciting news with netizens, Jio Studios dropped a video featuring clips of the criticism surrounding the drama even before its release. This was followed by some positive audience reactions to the movie. We could hear the movie buffs saying that they could watch the film 50 more times. They added that a film like 'Dhurandhar' could only be fully enjoyed in a cinema hall. The text on the post read, \"Happy Dhurandhar Day to all. Dhurandhar and Dhurandhar The…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-05%2F89m621sl%2F202612054036291.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-05T12:22:23+00:00"
-  },
-  {
-   "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
-   "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Lando Norris laid down a marker ahead of Formula 1 qualifying for the Abu Dhabi Grand Prix by topping final practice by more than a tenth and a half from George Russell, while Max Verstappen struggled with understeer in fourth place. After Friday's practice sessions in which McLaren and Red Bull had led the way, teams had one more hour to work on their set-ups before parc ferme conditions ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJRE2/s6/lando-norris-mclaren.jpg",
-   "date": "2026-12-05T11:39:23+00:00"
   },
   {
    "title": "‘Many Many Happy Returns’ movie review: A messy romantic comedy which redeems itself with a late flourish",
@@ -1248,16 +1288,6 @@
    "summary": "CHENNAI: Actor-filmmaker RJ Balaji and Malayalam actor Soubin Shahir have joined hands for the Tamil film ‘916’, an out-and-out family entertainer directed by Karuvelraj. The film was officially launched with a pooja ceremony in Thoothukudi on Saturday (December 5), with the first shooting schedule set to take place in the city over 20 days. The film marks RJ Balaji's return to a full-fledged acting role following his work as a filmmaker with ‘Karuppu’. Soubin Shahir, who gained attention for his performance in ‘Coolie’, will be seen in another Tamil film with this project. Meanwhile, actor Pragati Srivastava makes her Tamil cinema debut as the female lead. The film also features Banu,…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-05%2Fs43uwcyx%2F1-12.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-05T08:20:17+00:00"
-  },
-  {
-   "title": "Arulnithi, Mamta Mohandas-starrer 'My Dear Sister' to hit screens worldwide on February 19 next year",
-   "url": "https://www.dtnext.in/entertainment/cinema/arulnithi-mamta-mohandas-starrer-my-dear-sister-to-hit-screens-worldwide-on-february-19-next-year",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Director Prabhu Jayaram's upcoming family entertainer, ‘My Dear Sister’, starring Arulnithi and Mamta Mohandas in the lead, will hit screens worldwide on February 19 next year, its makers have now announced. Passion Studios, one of the production houses producing the film, took to its social media timelines to make the announcement. It wrote, \"A little sibling chaos, a whole lot of love and a princess who rules it all! #MyDearSister arrives in cinemas on February 19, in Tamil, Telugu and Malayalam!\" The film has been produced by Passion Studios in association with Goldmines. Sources close to the unit say that the film will revolve around the brother-sister bond, and that both…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-05%2Frt9p25rl%2FCMS-Template-5.6.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-05T06:24:55+00:00"
   },
   {
    "title": "Bertie Gregory interview: ‘Nature writes the script’",
@@ -1328,26 +1358,6 @@
    "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
    "date": "2026-12-04T15:19:52+00:00"
-  },
-  {
-   "title": "‘Above the Below’ movie review: Idris Elba is at the helm of a trim, taut survival thriller",
-   "url": "https://www.thehindu.com/entertainment/movies/above-the-below-movie-review-idris-elba-taut-survival-thriller-martin-owen/article71777104.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Idris Elba, Caitlin FitzGerald and Hero Fiennes Tiffin play astronauts surviving a catastrophic re-entry to Earth and give it their all in this claustrophobic little shocker",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/2sytye/article71777531.ece/alternates/LANDSCAPE_1200/Above%20the%20Below.jpeg",
-   "date": "2026-12-04T15:10:19+00:00"
-  },
-  {
-   "title": "‘Makkal Kaavalan’ movie review: A brilliant Manikandan in a heroic act of defiance",
-   "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-movie-review-manikandan-pa-ranjith-neelam-productions-santhosh-kumar-nivas-prasanna/article71777554.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "With a fearless voice that should make casteism tremble, debutant Santhosh Kumar’s razor-sharp ‘Makkal Kaavalan’ pays a heroic tribute to BR Ambedkar this Mahaparinirvan Diwas",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/y8006f/article71777642.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
-   "date": "2026-12-04T14:39:12+00:00"
   },
   {
    "title": "Andrew Benson Q&A: Send us your questions",
@@ -1470,14 +1480,34 @@
    "date": "2026-12-01T07:35:39+00:00"
   },
   {
-   "title": "The Chequered Flag Podcast",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0032wf2?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "Why Krack has stepped away after five years at Aston Martin",
+   "url": "https://www.formula1.com/en/latest/article/analysis-why-krack-has-chosen-to-step-away-after-five-years-at-aston-martin.6Jt6u9YjNxelAIpxi0aUIp",
+   "source": "Formula 1",
    "category": "f1",
    "sub": "pad",
-   "summary": "Harry Benjamin, Abbi Pulling and Andrew Benson analyse how the Qatar GP unfolded",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqk52m.png",
-   "date": "2026-11-29T23:00:00+00:00"
+   "summary": "Lawrence Barretto examines Mike Krack's departure from his role as Chief Trackside Officer at Aston Martin.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar___Practice/2307154724.webp",
+   "date": ""
+  },
+  {
+   "title": "Krack confirms departure from Aston Martin ahead of 2027",
+   "url": "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Mike Krack has left his role as Chief Trackside Officer at Aston Martin, having previously acted as Team Principal.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Aston%20Martin/GettyImages-2301669402.webp",
+   "date": ""
+  },
+  {
+   "title": "'One that got away' – Mercedes reflect on Abu Dhabi GP",
+   "url": "https://www.formula1.com/en/latest/article/one-that-got-away-mercedes-reflect-on-missing-out-on-victory-in-abu-dhabi-grand-prix.MFcIS1ua9SmysbrD63h5W",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "Mercedes have reflected on missing out on victory in the Abu Dhabi Grand Prix, with Kimi Antonelli only able to finish third at the season finale.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308538387.webp",
+   "date": ""
   },
   {
    "title": "Vasseur reflects on Ferrari's 2026 campaign after Abu Dhabi",
@@ -1497,6 +1527,16 @@
    "sub": "race",
    "summary": "Michael Lamonato dissects how McLaren went from a confident 1-2 lead to an agonising loss at the Abu Dhabi Grand Prix.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308534879.webp",
+   "date": ""
+  },
+  {
+   "title": "The 2026 Qualifying and race head-to-heads",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-qualifying-and-race-head-to-heads-between-team-mates-so-far-in-2026.D8AYcVEPGOs8OjIiVisZw",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "This is how each team mate pairing has stacked up against each other during the 2026 F1 season.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Mercedes/Head%20to%20head%202026.webp",
    "date": ""
   },
   {
@@ -1537,46 +1577,6 @@
    "sub": "race",
    "summary": "The drivers and teams report back on all the action from the final race of the season at the Yas Marina Circuit, the Abu Dhabi Grand Prix.",
    "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308526943.webp",
-   "date": ""
-  },
-  {
-   "title": "All the key moments from the 2026 Abu Dhabi Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/abu-dhabi-lowdown-all-the-key-moments-as-verstappen-seals-sublime-victory-and-mclaren-lose-teams-p3.7CvenqkACoQ1P8XXZoxWhE",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "The Abu Dhabi Grand Prix marked an exhilarating end to the 2026 season, as Max Verstappen secured a late win and McLaren lost P3 in the Teams’ Championship.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/AbuDhabiLowdown.webp",
-   "date": ""
-  },
-  {
-   "title": "5 betting lessons after Verstappen wins in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-max-verstappen-wins-the-2026-season-finale-in-abu-dhabi.6t0ZO5q3GlgtRx4cUnoy7f",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "The 2026 season is over, but what can bettors learn from the season finale at the Yas Marina Circuit.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308546667.webp",
-   "date": ""
-  },
-  {
-   "title": "Norris handed post-race penalty at Abu Dhabi Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "The outcome of the Abu Dhabi Grand Prix has changed after McLaren's Lando Norris was hit with a post-race penalty.",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308399467.webp",
-   "date": ""
-  },
-  {
-   "title": "P7 in standings 'best possible way to sign off' – Bearman",
-   "url": "https://www.formula1.com/en/latest/article/best-possible-way-to-sign-off-bearman-proud-of-haas-after-finishing-p7-in-teams-standings.30e1iIol41luGgXZoEtmEQ",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Ollie Bearman states he is \"so proud of everybody\" at Haas, after the American team claimed P7 in the Constructors' Championship at the Abu Dhabi Grand Prix season finale.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Qatar/GettyImages-2307250870.webp",
    "date": ""
   }
  ]
