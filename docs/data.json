@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:48:00.597574+00:00",
+ "updated": "2026-12-07T03:58:42.929720+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 31
+   "count": 27
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,46 @@
   }
  ],
  "items": [
+  {
+   "title": "Learning AI and making money from AI are two different games",
+   "url": "https://e27.co/learning-ai-and-making-money-from-ai-are-two-different-games-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "In 2026, I spent more time than ever learning AI tools, testing models, and rebuilding production workflows. Video models became more capable, image generation more controllable, and tasks that once required several specialists could increasingly be handled by a smaller team. Each improvement felt like a step toward a bigger opportunity. But one uncomfortable lesson gradually became clear: becoming better at using AI does not automatically mean becoming better at making money with AI. Production was getting easier. Finding customers wasn’t. Better production does not guarantee more business I work in AI-assisted commercial video production, helping turn creative ideas into visual content…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/4d51276c-7257-4717-b492-84982165400a.png",
+   "date": "2026-12-07T03:00:16+00:00"
+  },
+  {
+   "title": "When your first big client starts running your startup",
+   "url": "https://e27.co/when-your-first-big-client-starts-running-your-startup-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "For a young startup, signing a multinational corporation can feel like the moment everything changes. After months of pitching, product demonstrations and difficult negotiations, a major company finally agrees to become a customer. The contract brings revenue, credibility and a reference that may help convince future buyers. Investors become more interested, employees feel reassured and the founders can finally point to evidence that their technology solves a problem worth paying for. Yet this commercial breakthrough can introduce a risk that is rarely discussed during the celebrations. When one customer represents a substantial share of a startup’s revenue, that customer can gradually…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/6a98f1a2-d679-49ff-b4d8-06e9c719e3f2.png",
+   "date": "2026-12-07T02:00:29+00:00"
+  },
+  {
+   "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+   "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Arkham Horror: The Card Game is a well-loved and highly recommended beast—it even made our list of the best co-op board games —but it can be a hard game to get to the table. There's a lot of setup, and even though it's not the kind of collectible board game with booster packs, each player does have to construct a deck representing their doomed Lovecraftian investigator from the available cards in the base set and whatever expansions you own. Which is why I've only played it once or twice, and why the board game internet is full of posts where players commiserate with each other about having trouble getting their friends into it. Here to potentially save the day is the newly announced…",
+   "image": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
+   "date": "2026-12-07T01:41:42+00:00"
+  },
+  {
+   "title": "When a customer brings ChatGPT’s answer to your support desk",
+   "url": "https://e27.co/when-a-customer-brings-chatgpts-answer-to-your-support-desk-20261129/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Support tickets used to open with “I tried this and it didn’t work.” In 2026 more and more of them open with a pasted block of text. It’s neatly formatted, the steps are numbered, and the settings path sounds right. Then comes the question: “ChatGPT says I can do this. Where’s the option?” Often the option doesn’t exist. Sometimes it existed two versions ago, and sometimes it belongs to a competitor. Every support team I know has a version of this story now. It’s worth taking seriously, because it changes who is actually describing your product to your customers. Someone else’s model is your first line of support Customers used to land on your docs, your community forum or a stranger’s blog…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/2a199469-fa63-42ca-91c3-689abc072f92.png",
+   "date": "2026-12-07T01:00:59+00:00"
+  },
   {
    "title": "Oscar Piastri telemetry data settles Abu Dhabi GP McLaren strategy debate",
    "url": "https://www.planetf1.com/f1-data/oscar-piastri-mclaren-data-f1-2026-abu-dhabi-grand-prix",
@@ -860,16 +900,6 @@
    "date": "2026-12-05T18:09:12+00:00"
   },
   {
-   "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Terminally Online (Image credit: Future) This is Terminally Online : PC Gamer's very own MMO column. Every other week, I'll be sharing my thoughts on the genre, interviewing fellow MMO-heads like me, taking a deep-dive into mechanics we've all taken for granted, and, occasionally, bringing in guest writers to talk about their MMO of choice. Now I've had time to sit at the top of my—genuinely blissful—journey from 1-60 in WoW: Forever (and I am, besides, about 24 levels deep into an alt), it's starting to become evident to me that WoW: Forever's profession 'rework', while well-intended and great in a lot of areas, also has a few glaring things that need to be sorted, pronto. For the…",
-   "image": "https://cdn.mos.cms.futurecdn.net/XAxxN7NsBmLVdsWmZxZ3iG-1920-80.png",
-   "date": "2026-12-05T18:00:00+00:00"
-  },
-  {
    "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
    "url": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1398,36 +1428,6 @@
    "summary": "Ritesh Toshniwal Most venture capitalists pitching deeptech lead with the science. Ritesh Toshniwal leads with the buyer. “A PhD investor might spend an hour on the science. I’ll spend that hour on the buyer,” says the founder and Managing Partner of Tribuana Capital, a newly launched Singapore-based fund for accredited investors with deeptech written into its mandate. “Both matter, but in my experience more deeptech companies stall on go-to-market than on the technology.” Also Read: Why Singapore’s deeptech founders need more than good science — and how National GRIP is filling that gap It is a contrarian stance in a sector that romanticises the lab, and it invites awkward questions about…",
    "image": "https://e27.co/wp-content/uploads/2026/12/Tribuana_interview.jpeg",
    "date": "2026-12-03T03:02:10+00:00"
-  },
-  {
-   "title": "Growth multiplies the margin you measure, not the margin you have",
-   "url": "https://e27.co/growth-multiplies-the-margin-you-measure-not-the-margin-you-have-20261201/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Last month, a made-to-order fashion house in Colombo sat down to work out why it was short of cash in a season when sales were climbing. Demand was not the problem. Timing was. Fabric was booked in one period and paid for in another, so the net cash figure the team steered by was simply wrong. Once true production cost was counted, some product lines were losing money on every order. Around the same time, an engineering manufacturer in India found the same fault from the other side. Its gross profit tracking left out fixed costs, so a delayed work order still looked profitable while it quietly absorbed overhead. Meanwhile, vendors were holding finished components until they were paid, and…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/e27-65-1.png",
-   "date": "2026-12-03T03:00:51+00:00"
-  },
-  {
-   "title": "Building consumer AI in a category built on belief",
-   "url": "https://e27.co/building-consumer-ai-in-a-category-built-on-belief-20261201/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "People judge a fortune-telling reading partly by who delivers it: a practitioner’s manner, a well-used almanac or a temple’s reputation. Generative AI lets a new app imitate that authority immediately. A model can write a warm, fluent paragraph about a birth chart in seconds, and it sounds like expertise whether or not anything underneath holds up. That makes categories built on belief a strange place to build with AI. Over-claiming is the cheapest growth tactic available, and the fastest way to lose the users who care most. I think the products that last will do three unglamorous things: refuse to over-claim, show their method, and get local language right, market by market. Decide what…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/958f7fcf-7602-4bed-aea1-dd9cb115732d.png",
-   "date": "2026-12-03T03:00:00+00:00"
-  },
-  {
-   "title": "Southeast Asia’s short-term rental rules just moved the paperwork onto hosts",
-   "url": "https://e27.co/southeast-asias-short-term-rental-rules-just-moved-the-paperwork-onto-hosts-20261201/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "On 1 August 2026, two things happened a few thousand kilometres apart. In Indonesia, listings without a valid business licence started coming down from the big booking sites, after the Ministry of Tourism asked OTAs to check each property’s NIB and KBLI code, as Kontan reported. On the same day, Penang began requiring a council licence for short-term rentals and barred stratified residential property on the island. Neither change made much noise outside the hosting community. Together they show where the region is heading: the rules are local, they are getting stricter, and the person expected to follow them is the host, not the platform. We spent the past months compiling the rules for…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/57573691-5660-437d-8487-bfe8ad02ca68.png",
-   "date": "2026-12-03T02:00:35+00:00"
   },
   {
    "title": "Verstappen to make debut at Daytona 24-hour race",
