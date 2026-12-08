@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:54:40.348482+00:00",
+ "updated": "2026-12-08T03:54:56.102403+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,76 @@
   }
  ],
  "items": [
+  {
+   "title": "Lock the fridge before you fear the quantum computer: a16z’s Neuberger on AI-era security",
+   "url": "https://e27.co/lock-the-fridge-before-you-fear-the-quantum-computer-a16zs-neuberger-on-ai-era-security-20261208/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "(L-R) Neuberger, Christine Tsai (500 Global CEO), and WIRED UK’s founding editor-in-chief David Rowan The sell-off came before the summit did. On 2 December, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed US government guidance urging organisations to move to post-quantum encryption “as soon as possible”. Within days, Bitcoin had slid 10.71 per cent to US$52,928.94, even though nobody had cracked anything. So when Anne Neuberger, General Partner and Head of Global Affairs at Andreessen Horowitz (a16z), took the stage at the GITEX Summit in Dubai on 7 December, the first question was predictable. David Rowan, founding editor-in-chief of WIRED UK and the…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/e27-1-1.png",
+   "date": "2026-12-08T03:42:15+00:00"
+  },
+  {
+   "title": "Makkal Kaavalan movie row: Why ‘Ambedkar’ muted, SC/ST panel asks CBFC",
+   "url": "https://www.dtnext.in/news/tamilnadu/makkal-kaavalan-movie-row-why-ambedkar-muted-scst-panel-asks-cbfc",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: The Tamil Nadu State Commission for Scheduled Castes and Scheduled Tribes (SC/ST) has sought an explanation from the Central Board of Film Certification (CBFC) over the muting of the name ‘Ambedkar’ throughout the Tamil film Makkal Kaavalan, which was released on December 4. The CBFC sparked a major controversy by requiring that the protagonist’s name, ‘Ambedkar’, be muted and blurred, and that a scene showing Dr BR Ambedkar’s signature be cut, before granting a U/A 16+ certificate. In a special notice dated December 7, the commission referred to reports published in the media and on social media on December 5 and 6 regarding the issue. The film, directed by debutant Santhosh Kumar…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-07%2Fl7t9znsl%2Fmovie.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-08T03:38:05+00:00"
+  },
+  {
+   "title": "More Than 6,000 Runners Broke Three Hours at the Valencia Marathon",
+   "url": "https://marathonhandbook.com/valencia-marathon-sub-3-finishers-record/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The provisional count of 6,096 sub-3 finishers is a race record and higher than any World Marathon Major managed this year, on Valencia's wettest December day since 1975. The post More Than 6,000 Runners Broke Three Hours at the Valencia Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-2025.jpg",
+   "date": "2026-12-08T03:23:06+00:00"
+  },
+  {
+   "title": "Why the next wave of AI video starts with building the set?",
+   "url": "https://e27.co/why-the-next-wave-of-ai-video-starts-with-building-the-set-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Most AI video is still done up frame by frame. Grounding it in a 3D world could finally make it reliable enough for brands, tourism and Southeast Asia’s creative studios. Recently, one of our long-term collaborators showed me his phone, and a tiny Singapore came to life on it. Familiar sights, everyday Singaporean details, little characters going about their day. It was a prototype he had been building, called Littlest Singapore: a living miniature of the island that runs in a browser and appears on any surface in augmented reality. All done with AI technology. It was charming. And my honest first question was: what is this actually for? That question sent me down a rabbit hole I think…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/27628b7e-4823-4892-8442-e34b608028c0.png",
+   "date": "2026-12-08T03:00:22+00:00"
+  },
+  {
+   "title": "Responsible AI in the newsroom looks different from the operator’s seat",
+   "url": "https://e27.co/responsible-ai-in-the-newsroom-looks-different-from-the-operators-seat-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Most writing about responsible AI in the newsroom comes from one of two places: editors drafting guidelines, or vendors selling a detection tool. Both are useful. Neither tells you much about what happens when an AI-drafted news site has to decide, story by story, what is allowed to go live. That is the seat I sit in. LazyFounder covers startups, funding and AI for founders and operators, and an AI model drafts the stories from the facts in their sources. So the hard questions aren’t philosophical for us. They come down to which checks run, in what order, and what happens when one fails. Here is how that pipeline works, where it holds up, and where it doesn’t. Start with the inputs, not the…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/6fd6f65d-f7f4-4578-859b-474c0758372e.png",
+   "date": "2026-12-08T02:00:26+00:00"
+  },
+  {
+   "title": "Carlos Sainz baffled by Max Verstappen’s Abu Dhabi decision",
+   "url": "https://www.planetf1.com/news/carlos-sainz-max-verstappen-f1-abu-dhabi-test",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "\"But I don't want to tell them, let them do whatever they want.\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07105155%2Fcarlos-sainz-climbs-into-his-williams-fw48-1.jpg",
+   "date": "2026-12-08T01:02:48+00:00"
+  },
+  {
+   "title": "How vibe coding could help smaller contractors catch up on digital transformation",
+   "url": "https://e27.co/how-vibe-coding-could-help-smaller-contractors-catch-up-on-digital-transformation-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "The construction industry has long struggled with digital transformation initiatives, and bridging the gap between the rapid evolution of high-tech solutions and a workforce that’s long depended on traditional practices. Now, as vibe coding broadens the capabilities of resource-scarce contractors, we could see more meaningful change help to transform the industry. When applied to construction, vibe coding has the ability to create custom software through plain-language prompts to AI rather than writing code. This helps to replace the necessity of enterprise platforms with more simple and tailored micro-tools. In terms of productivity, it can also mark a step away from bloated off-the-shelf…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/b8dd95b9-6c16-4572-9840-9ddc2c92931a.png",
+   "date": "2026-12-08T01:00:40+00:00"
+  },
   {
    "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
    "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
@@ -750,16 +820,6 @@
    "date": "2026-12-07T10:24:19+00:00"
   },
   {
-   "title": "Kimi Antonelli concedes where he ‘lost the race’ in Abu Dhabi finale",
-   "url": "https://www.planetf1.com/news/kimi-antonelli-abu-dhabi-gp-lost",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Where it all went wrong...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06201658%2FIMAGE-WITH-COLOUR-NEON-28.jpg",
-   "date": "2026-12-07T10:03:34+00:00"
-  },
-  {
    "title": "Hamilton, Leclerc and the question that hangs over Ferrari",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1090,16 +1150,6 @@
    "date": "2026-12-06T13:56:03+00:00"
   },
   {
-   "title": "Juan Roig Keeps the Valencia Marathon’s €1 Million World Record Bonus",
-   "url": "https://marathonhandbook.com/juan-roig-valencia-million-bonus-stays/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Two months after saying he would pull it if no record fell this year, the Mercadona president says the money stays in the bank, and that winner Agnes Ngetich has told him she will come back for it. The post Juan Roig Keeps the Valencia Marathon’s €1 Million World Record Bonus appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganador_3-1300x867.jpg",
-   "date": "2026-12-06T13:54:09+00:00"
-  },
-  {
    "title": "Era Saravanan returns with another socially driven story in ‘Nandhan 2’",
    "url": "https://www.dtnext.in/entertainment/cinema/era-saravanan-returns-with-another-socially-driven-story-in-nandhan-2",
    "source": "DT Next Cinema",
@@ -1300,16 +1350,6 @@
    "date": "2026-12-05T13:01:10+00:00"
   },
   {
-   "title": "Ranveer Singh's 'Dhurandhar', 'Dhurandhar The Revenge' to be re-released in theatres in March 2027",
-   "url": "https://www.dtnext.in/entertainment/cinema/ranveer-singhs-dhurandhar-dhurandhar-the-revenge-to-be-re-release-in-theatres-in-march-2027",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "MUMBAI: Marking the blockbuster film ‘Dhurandhar’ completing one year of release on Saturday, the makers have confirmed the re-release of the beloved franchise, 'Dhurandhar' and 'Dhurandhar The Revenge' on March 19, 2027. Sharing the exciting news with netizens, Jio Studios dropped a video featuring clips of the criticism surrounding the drama even before its release. This was followed by some positive audience reactions to the movie. We could hear the movie buffs saying that they could watch the film 50 more times. They added that a film like 'Dhurandhar' could only be fully enjoyed in a cinema hall. The text on the post read, \"Happy Dhurandhar Day to all. Dhurandhar and Dhurandhar The…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-05%2F89m621sl%2F202612054036291.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-05T12:22:23+00:00"
-  },
-  {
    "title": "‘Many Many Happy Returns’ movie review: A messy romantic comedy which redeems itself with a late flourish",
    "url": "https://www.thehindu.com/entertainment/movies/many-many-happy-returns-movie-review-a-messy-romantic-comedy-which-redeems-itself-with-a-late-flourish/article71777992.ece",
    "source": "The Hindu Cinema",
@@ -1400,26 +1440,6 @@
    "date": "2026-12-04T02:00:25+00:00"
   },
   {
-   "title": "Why small business software should start with what the owner knows",
-   "url": "https://e27.co/why-small-business-software-should-start-with-what-the-owner-knows-20261201/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Ask a business owner what happened to the money on Tuesday and you might get a precise answer. “We bought a van. I paid from the business account. The supplier invoice is in my email.” Put a blank journal entry in front of that same person and they have a different problem. They know the answer. Now they have to work out what question the software is asking. I’ve spent more than a decade in purchasing and business operations. If I’m trying to resolve a supplier query, I want to know what we ordered, what arrived and what we paid. I can ask a colleague those questions in that order. I think founders building software for small firms should give the person at the keyboard the same…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/d95eb92a-d3f2-4434-980f-64f0a173b941.png",
-   "date": "2026-12-04T01:30:15+00:00"
-  },
-  {
-   "title": "What The Devil Wears Prada’s cerulean speech teaches us about ASEAN finance",
-   "url": "https://e27.co/what-the-devil-wears-pradas-cerulean-speech-teaches-us-about-asean-finance-20261123/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "There is a moment in The Devil Wears Prada (the 2006 film, now 20 years old this year, with a long-anticipated sequel in production) where Miranda Priestly, the imperious editor-in-chief of Runway magazine, dismantles her assistant Andy’s belief that fashion is irrelevant to her life. Andy has just dismissed two nearly identical belts as “stuff.” Miranda’s response, delivered with the cool precision the film made iconic, traces the colour of Andy’s modest blue sweater back through years of designer collections, editorial decisions, manufacturer adoption, and finally a discount retailer’s clearance bin. The monologue is famous for what it reveals about fashion. It is more interesting for…",
-   "image": "https://e27.co/wp-content/uploads/2026/05/05f56f3c-d07b-421c-a862-6e3b3c385675.png",
-   "date": "2026-12-04T01:00:14+00:00"
-  },
-  {
    "title": "I can do better when racing Leclerc, says Hamilton",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1428,26 +1448,6 @@
    "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
    "date": "2026-12-03T15:48:27+00:00"
-  },
-  {
-   "title": "Malaysia’s 5.2 per cent growth forecast runs on servers it may not be allowed to ship",
-   "url": "https://e27.co/malaysias-5-2-per-cent-growth-forecast-runs-on-servers-it-may-not-be-allowed-to-ship-20261203/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Malaysia’s economy has rarely looked better on a spreadsheet. Oxford Economics has raised its 2027 growth forecast to 5.2 per cent from 5 per cent. It now expects the AI-driven export cycle to last longer than it first thought and Johor’s data centre sites to keep spending as they move from pouring concrete to installing servers. The catch sits half a world away. Since November 19, every shipment of advanced AI chips into Malaysia has needed a US licence. A 90-day transition period softens the blow, but it ends in mid-February 2027. The consultancy’s upbeat number rests on one assumption: that the disruption is temporary. Also Read: Johor’s data-centre future is being decided in Ohio and…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/Malaysia_AI.jpeg",
-   "date": "2026-12-03T09:22:17+00:00"
-  },
-  {
-   "title": "Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100-million-device milestone",
-   "url": "https://e27.co/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone-20261203/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Richard Yu, Huawei’s Executive Director of the Board, Chairman of the Investment Review Board, and Chairman of the Board of Directors of the Consumer BG, delivering a speech On December 2, 2026, Huawei hosted the Collective Achievement Award Ceremony for HarmonyOS Ecosystem Development in Dongguan, China, to honour 61,987 Huawei employees and 9,356 outsourced R&D personnel who contributed to the development of HarmonyOS, while expressing gratitude to all ecosystem partners, developers, and users for their long-standing support. As of that date, the number of devices running on HarmonyOS 5, 6, and 7 had exceeded 103 million, a milestone marking the ecosystem’s arrival at critical mass and…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/hua.png",
-   "date": "2026-12-03T08:39:59+00:00"
   },
   {
    "title": "F1 quiz: How well do you remember the 2026 season?",
