@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:59:52.921903+00:00",
+ "updated": "2026-12-08T13:03:36.251627+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 23
+   "count": 20
   },
   {
    "source": "BBC Sport F1",
@@ -180,6 +180,196 @@
  ],
  "items": [
   {
+   "title": "The Commodore Callback is the coolest and most functional flip phone",
+   "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Under new ownership, Commodore is back to tackle the burden of constant connection with the Commodore Callback 8020 flip phone.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/starlight_charm.jpg?resize=1200,488",
+   "date": "2026-12-08T13:00:00+00:00"
+  },
+  {
+   "title": "Linus Torvalds' one-line Linux Wi-Fi driver fix means 'wireless no longer needs a manual restart when the firmware goes tits up'",
+   "url": "https://www.pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It starts with a one-line fix for one laptop and one bit of wireless adapter hardware, but Linus Torvalds' solitary change to the Ath10k wireless driver could be of a real benefit to a swathe of Linux laptop users suffering from dodgy network connections. Phoronix first reported on the update Torvalds added to make his own laptop's Wi-Fi connection more reliable. The fix was made for the QCA6174 Qualcomm wireless networking hardware, and has now been merged into the Linux 7.4 kernel so that others can benefit, too. Essentially, Torvalds has just flipped one line from .hw_restart_disconnect = false to .hw_restart_disconnect = true for his particular hardware. \"I've been running this on my…",
+   "image": "https://cdn.mos.cms.futurecdn.net/r7kH7a3UqjhfFT7a798xhm-2560-80.jpg",
+   "date": "2026-12-08T12:45:36+00:00"
+  },
+  {
+   "title": "‘Trinity’ series review: The ‘Bodyguard’ team delivers a tedious military thriller",
+   "url": "https://www.thehindu.com/entertainment/movies/trinity-series-review-the-bodyguard-team-delivers-a-tedious-military-thriller/article71791007.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Richard Madden and Gugu Mbatha-Raw put considerable effort into generating interest in this end-of-days submarine mini-series, but to no avail",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/6d3c6e/article71791520.ece/alternates/LANDSCAPE_1200/AAAAQcdsMq_bGzFcC_IvxzVGw4RF79tXvuzIXsBnZQOmpc8E1nKpdoKBerPLlGyusPA1jc3bSo8WqscNGAEyWWDl5xy7nQXNOvi5QvfNOCbn9oR8_gDEYC_0nzsIVSPxmpI7p93t3VAIngjbmXTG3PUQh9JmuTs.jpg",
+   "date": "2026-12-08T12:44:15+00:00"
+  },
+  {
+   "title": "A PSU brand has reportedly been fined by the Chinese government for faking power efficiency certificates",
+   "url": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Chinese power supply brand Yestarry has reportedly been fined by the Chinese government for faking its efficiency badges. As reported by Uniko's Hardware , and according to both videos on Chinese social media platform Bilibili and one industry insider, the brand was putting the industry-standard 80 Plus certifications on its hardware without checking or acquiring the certification. As pointed out by Hardware Busters , 42 power supplies were analysed, all of which had the claimed 80 Plus certification on their website, yet none of the products had that certification in real life. The fine for such an infraction is reportedly just 6,000 yuan ($900 at the time of writing). Yestarry has since…",
+   "image": "https://cdn.mos.cms.futurecdn.net/i3bonQ5rxzT5qB9kbg4WbJ-1920-80.jpeg",
+   "date": "2026-12-08T12:34:05+00:00"
+  },
+  {
+   "title": "The New York Times acquires Letterboxd for $330 million in major expansion beyond news",
+   "url": "https://www.thehindu.com/entertainment/movies/the-new-york-times-acquires-letterboxd-for-330-million-in-major-expansion-beyond-news/article71790737.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The New York Times Company has agreed to acquire the popular film discovery and social networking platform Letterboxd for $330 million, bringing its community of more than 35 million film fans into the publisher’s growing portfolio of lifestyle and subscription products",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/32ih8r/article71790733.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-08%20143742.png",
+   "date": "2026-12-08T12:33:32+00:00"
+  },
+  {
+   "title": "EUFF 2026 | Artur Zaborski: ‘We are looking for universal stories, not trends’",
+   "url": "https://www.thehindu.com/entertainment/movies/european-union-film-festival-delhi-euff-2026-artur-zaborski/article71791164.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The European Union Film Festival 2026 Festival Director and curator discusses bringing young Indian filmmakers into the European cinema circuit and Delhi’s diverse cinephile community",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/56ke1r/article71791113.ece/alternates/LANDSCAPE_1200/Copy%20of%20G2%20Cover.jpg",
+   "date": "2026-12-08T12:28:29+00:00"
+  },
+  {
+   "title": "F1 prospect, 16, signals change in McLaren focus",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "McLaren are focusing on younger driving talent and view 16-year-old Dries van Langendonck as their next likely candidate for a Formula 1 seat.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7476/live/c25656a0-f2fa-11f1-b2f5-7586a7efd2e4.jpg",
+   "date": "2026-12-08T12:23:10+00:00"
+  },
+  {
+   "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
+   "url": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The end of the Formula 1 season is the time to take stock. Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the track. Throughout the campaign, there was much talk about the power unit's deficit to the competition, but Vasseur expanded on the issue in Abu Dhabi, questioning the evaluations ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAJXq0/s6/lewis-hamilton-ferrari-2.jpg",
+   "date": "2026-12-08T12:11:55+00:00"
+  },
+  {
+   "title": "McLaren announces ‘new era’ for driver development amid triple junior departure",
+   "url": "https://www.planetf1.com/news/mclaren-driver-development-triple-departure",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "There's the exit.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08111421%2FIMAGE-WITH-COLOUR-NEON-36.jpg",
+   "date": "2026-12-08T11:49:00+00:00"
+  },
+  {
+   "title": "‘Road House 2’ teaser: Jake Gyllenhaal breaks bones in rugged return to brutal actioner",
+   "url": "https://www.thehindu.com/entertainment/movies/road-house-2-teaser-jake-gyllenhaal-breaks-bones-in-rugged-return-to-brutal-actioner/article71791176.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The film features an ensemble that includes professional fighters Rico Verhoeven and Dave Bautista as well as UFC wrestlers Michael Chandler, Michael “Venom” Page, Tyron Woodley and Stephen Thompson",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/zeayze/article71791193.ece/alternates/LANDSCAPE_1200/cvr%20-%202026-12-08T170128.061.jpg",
+   "date": "2026-12-08T11:43:02+00:00"
+  },
+  {
+   "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "World of Warcraft: Midnight's retail version has had a big problem over the past week, in that keybinds, macros, and UI settings—some of which players have been enjoying for years—were randomly getting wiped clean and reset. The bug had something to do with retail's new Talebound roguelike mode, a limited-time event similar to Plunderstorm. The good news is that Blizzard's pretty sure it's fixed the problem: \"Thank you so much for your patience while we looked for a way to recover these settings,\" writes community manager Linxy on the game's forums. \"We know how much time goes into getting your settings just right, and we know what a pain it is to lose them.\" The bad news—insofar that if…",
+   "image": "https://cdn.mos.cms.futurecdn.net/NMkcWYnUiW6Fr8h3UReQXR-1920-80.png",
+   "date": "2026-12-08T11:41:53+00:00"
+  },
+  {
+   "title": "Runners From Eight Countries Set National Records at the Valencia Marathon",
+   "url": "https://marathonhandbook.com/valencia-marathon-national-records/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Susana Godinho Santos broke Rosa Mota's Portuguese record from 1985, Andrea Kolbeinsdóttir took 4:07 off Iceland's, and Fabienne Schlumpf ran a Swiss record three seconds inside the LA28 Olympic standard. The post Runners From Eight Countries Set National Records at the Valencia Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-NR.jpg",
+   "date": "2026-12-08T11:41:52+00:00"
+  },
+  {
+   "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
+   "url": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding young drivers in recent years. But with Lando Norris and Oscar Piastri forming a stable, long-term driver line-up in Formula 1, the team found that it was often training youngsters ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg",
+   "date": "2026-12-08T11:26:51+00:00"
+  },
+  {
+   "title": "Sobhita Dhulipala says 'I wanted to bring my fighting spirit out' with 'Vettuvam'",
+   "url": "https://www.dtnext.in/entertainment/cinema/sobhita-dhulipala-says-i-wanted-to-bring-my-fighting-spirit-out-with-vettuvam",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "MUMBAI: Actress Sobhita Dhulipala will be seen in a striking new avatar as Rathi in Pa. Ranjith’s forthcoming drama 'Vettuvam'. She has tried her hand at the demanding, action-oriented role that brings together strength, agility and combat skills. Reflecting on her character, Sobhita said she wanted to bring her fighting spirit out with 'Vettuvam'. The 'Made in Heaven' actress pointed out that the project presented her with the opportunity to try out a new physicality as an actor. Sharing her experience, Sobhita said, “Vettuvam gave me the opportunity explore a completely different physicality as an actor. Rathi is a character who commands her space, and I wanted her strength to come…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-08%2Fmnu7duy9%2FSobhita.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-08T11:21:00+00:00"
+  },
+  {
+   "title": "Mercedes to launch investigation into race-defining Abu Dhabi GP call",
+   "url": "https://www.planetf1.com/news/mercedes-abu-dhabi-gp-investigation",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Did Mercedes get the strategy wrong in Abu Dhabi?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07100524%2FMercedes-F1-Abu-Dhabi-GP-1.jpg",
+   "date": "2026-12-08T11:19:41+00:00"
+  },
+  {
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800",
+   "date": "2026-12-08T11:00:00+00:00"
+  },
+  {
+   "title": "Move other lithium-ion. Thermal batteries are heating up.",
+   "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/earthen-thermal-battery.jpg?resize=1200,800",
+   "date": "2026-12-08T11:00:00+00:00"
+  },
+  {
+   "title": "Damon Hill delivers verdict on Max Verstappen’s season-ending Abu Dhabi GP win",
+   "url": "https://www.planetf1.com/news/damon-hill-emotional-max-verstappen-2026-abu-dhabi-gp",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Damon Hill didn't hold back...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08064405%2Fmax-verstappen-emotional-camera-abu-dhabi-1.jpg",
+   "date": "2026-12-08T10:42:48+00:00"
+  },
+  {
+   "title": "‘Makkal Kaavalan’ row: Controversy erupts over censoring Ambedkar’s name in Manikandan’s film",
+   "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-controversy-ambedkar-manikandan-censor-board-cbfc-pa-ranjith/article71786133.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Netizens have called the censorship as ironical, given that the film speaks about the trials and tribulations that a man named after an anti-caste revolutionary like Ambedkar goes through in a casteist society",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/zh9jwt/article71786191.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
+   "date": "2026-12-08T10:05:18+00:00"
+  },
+  {
    "title": "Fernando Alonso makes Minardi quip in ‘borderline unsafe’ Aston Martin assessment",
    "url": "https://www.planetf1.com/news/fernando-alonso-borderline-unsafe-aston-martin-speed",
    "source": "PlanetF1",
@@ -190,13 +380,13 @@
    "date": "2026-12-08T09:44:01+00:00"
   },
   {
-   "title": "CBFC defends seeking change to Tamil film character's 'Ambedkar' name, denies censorship",
+   "title": "CBFC denies censorship, defends decision to mute ‘Ambedkar’ in Makkal Kaavalan",
    "url": "https://www.dtnext.in/entertainment/cinema/cbfc-defends-seeking-change-to-tamil-film-characters-ambedkar-name-denies-censorship",
    "source": "DT Next Cinema",
    "category": "tamil",
    "sub": "ott",
    "summary": "NEW DELHI: The Central Board of Film Certification (CBFC) on Tuesday defended its decision to have the makers of the Tamil movie \"Makkal Kaavalan\" mute the protagonist's name, 'Ambedkar,' saying it was done keeping Dr Babasaheb Ambedkar's \"revered stature as a national icon\" in mind. In a statement, the CBFC said muting the protagonist's name, which has sparked a political row in Tamil Nadu, did not amount to censorship, describing it as an \"appropriate modification\" instead. It added that the filmmaker approached the board seeking a revision of its decision after the movie's release and that request is being examined. \"Regarding the film \"Makkal Kaavalan\", it is clarified that there has…",
-   "image": "https://media.assettype.com/dt-next%2Fimport%2Fimported%2Fimport%2FImages%2FArticle%2F201606201333422717_Directors-technicians-protest-in-front-of-Censor-Board_SECVPF.gif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-07%2Fl7t9znsl%2Fmovie.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-08T09:38:54+00:00"
   },
   {
@@ -208,16 +398,6 @@
    "summary": "Global equities pulled back under an AI-led technology sell-off and expectations of a Federal Reserve rate hike. Bitcoin stabilised near US$46,900 to US$47,800 after recent volatility. That split matters. Wall Street reduced exposure to the areas that led the last rally, while digital assets enjoyed a relief bounce without a clear independent driver. In my view, equity stress still sets the tone for the broader risk landscape, and the crypto rebound looks more mechanical than conviction-driven. As I mentioned yesterday , the combined signal is caution rather than panic because defensive sectors attracted money while volatility rose. Technology carried the heaviest burden. Nvidia (NVDA) fell…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-2.png",
    "date": "2026-12-08T09:34:31+00:00"
-  },
-  {
-   "title": "The New York Times acquires Letterboxd for $330 Million in major expansion beyond news",
-   "url": "https://www.thehindu.com/entertainment/movies/the-new-york-times-acquires-letterboxd-for-330-million-in-major-expansion-beyond-news/article71790737.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The New York Times Company has agreed to acquire the popular film discovery and social networking platform Letterboxd for $330 million, bringing its community of more than 35 million film fans into the publisher’s growing portfolio of lifestyle and subscription products",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/32ih8r/article71790733.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-08%20143742.png",
-   "date": "2026-12-08T09:18:18+00:00"
   },
   {
    "title": "F1 results: Abu Dhabi post-season test (Morning session, Yas Marina)",
@@ -710,16 +890,6 @@
    "date": "2026-12-07T18:02:51+00:00"
   },
   {
-   "title": "Max Verstappen ends ‘incredible bond’ as Red Bull addresses Lambiase transition",
-   "url": "https://www.planetf1.com/news/max-verstappen-red-bull-gianpiero-lambiase-incredible-bond",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen will have a new Red Bull engineer next season, as GianPiero Lambiase departs for McLaren.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07115408%2Fgp-lambiase-max-verstappen-singapore-podium-planetf1.jpg",
-   "date": "2026-12-07T18:02:17+00:00"
-  },
-  {
    "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
    "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
    "source": "PC Gamer",
@@ -810,16 +980,6 @@
    "date": "2026-12-07T16:08:29+00:00"
   },
   {
-   "title": "‘Very embarrassing’ – Isack Hadjar lifts lid on ‘terrible’ Abu Dhabi Grand Prix",
-   "url": "https://www.planetf1.com/news/isack-hadjar-abu-dhabi-grand-prix-2026-reaction",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Isack Hadjar dropped to eighth place after securing his maiden Formula 1 pole in Abu Dhabi.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07151304%2Fisack-hadjar-abu-dhabi-red-bull-overalls-planetf1.jpg",
-   "date": "2026-12-07T16:03:51+00:00"
-  },
-  {
    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
    "source": "TechCrunch",
@@ -850,26 +1010,6 @@
    "date": "2026-12-07T15:00:47+00:00"
   },
   {
-   "title": "Zak Brown makes feelings clear as FIA confirms $95million Lando Norris penalty",
-   "url": "https://www.planetf1.com/news/zak-brown-fia-lando-norris-abu-dhabi-grand-prix-2026-penalty",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lando Norris was penalised after Sunday's race in Abu Dhabi.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07144953%2Flando-norris-mclaren-zak-brown-f1-2026-dutch-grand-prix.jpg",
-   "date": "2026-12-07T14:56:56+00:00"
-  },
-  {
-   "title": "‘Violent Night 2’ movie review: Less mean, still messy",
-   "url": "https://www.thehindu.com/entertainment/movies/violent-night-2-movie-review-santa-returns-less-mean-still-messy-david-harbour-jared-harris-and-kristen-bell/article71786448.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "David Harbour, Jared Harris and Kristen Bell bring some festive cheer to a sequel loaded with gore but brightened by a few decent jokes",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/5oci11/article71787505.ece/alternates/LANDSCAPE_1200/Violent%20Night%202.jpeg",
-   "date": "2026-12-07T14:46:43+00:00"
-  },
-  {
    "title": "The New York Times is acquiring Letterboxd for $330M",
    "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
    "source": "TechCrunch",
@@ -878,26 +1018,6 @@
    "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
    "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572_7937f4.jpg?resize=1200,800",
    "date": "2026-12-07T14:35:25+00:00"
-  },
-  {
-   "title": "DoorDash data breach leaks over 273M users’ addresses",
-   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912",
-   "date": "2026-12-07T14:33:53+00:00"
-  },
-  {
-   "title": "LG’s battery business resumes partial production after cyberattack",
-   "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/07/JVFacilityOverhead2_29.jpg?resize=1200,668",
-   "date": "2026-12-07T14:18:44+00:00"
   },
   {
    "title": "Hello Kadhal movie review: A refreshing take on love, relationships",
@@ -910,26 +1030,6 @@
    "date": "2026-12-07T14:09:29+00:00"
   },
   {
-   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801",
-   "date": "2026-12-07T14:09:15+00:00"
-  },
-  {
-   "title": "Maono PD200W review",
-   "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The Maono PD200W makes some big claims. For one, the box says \"No.1 Best-Selling Internet Microphone Worldwide\" and the site claims the PD200W is the number one Amazon best seller. And considering it always hovers at the top of the Amazon search box for microphones, I can certainly understand why this might be the case. The second thing Maono has to live up to with the PD200W is that, unlike the PD100W, it's not at a budget price, so it has to have the quality to match its price tag. For $110, you're nearly getting to Shure gaming mic prices, and that's a lot to live up to in the quality department. And as much as this has taken me by surprise, Maono absolutely earns the cash here, not only…",
-   "image": "https://cdn.mos.cms.futurecdn.net/LZQgXhaaXUqL2TifN3C5DT-2560-80.jpg",
-   "date": "2026-12-07T12:45:58+00:00"
-  },
-  {
    "title": "Courtney Dauwalter Falls Short of the Olympic Trials Standard at CIM Again",
    "url": "https://marathonhandbook.com/courtney-dauwalter-cim-misses-olympic-trials-standard/",
    "source": "Marathon Handbook",
@@ -938,16 +1038,6 @@
    "summary": "The 41-year-old ran 2:38:59 in Sacramento on Sunday, 1:59 outside the 2:37:00 she needs, after passing halfway 20 seconds under the pace. The post Courtney Dauwalter Falls Short of the Olympic Trials Standard at CIM Again appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Courtney-Dauwalter-3.jpg",
    "date": "2026-12-07T12:41:52+00:00"
-  },
-  {
-   "title": "WoW: Forever has bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Sometimes I feel a little guilty airing some developer's dirty laundry—I am soothed by the fact that, well, I didn't find this one. This is all Dave the Dev on YouTube's doing. But World of Warcraft: Forever does presently have a bug that seems like a quick 'that'll do' band-aid fix that's been left to ferment. As Dave the Dev explains (thanks, WoWHead ), it turns out that Forever currently has several talents—that is, abilities unlocked through the game's talent tree—which are unlockable through API commands, which are what usually make things like addons or specific macros available: \"Some of the spells that were supposedly removed are actually still here and they're still hooked…",
-   "image": "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png",
-   "date": "2026-12-07T12:00:06+00:00"
   },
   {
    "title": "Ex-team principal Krack to leave Aston Martin",
@@ -980,16 +1070,6 @@
    "date": "2026-12-07T11:31:18+00:00"
   },
   {
-   "title": "‘Vought Rising’ trailer: Jensen Ackles’ Soldier Boy returns with a deadly mission in ‘The Boys’ spin-off",
-   "url": "https://www.thehindu.com/entertainment/movies/vought-rising-trailer-jensen-ackles-soldier-boy-returns-with-a-deadly-mission-in-the-boys-spin-off/article71786740.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Set in the 1950s, the upcoming Prime Video show tells the origin story of the enigmatic Vought International and the mystery surrounding the murder of Clara Vought",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/e6096e/article71786777.ece/alternates/LANDSCAPE_1200/Jensen%20Ackles%20in%20Vought%20Rising",
-   "date": "2026-12-07T11:21:19+00:00"
-  },
-  {
    "title": "Ferrari need 'reset' following 'anonymous' end to season",
    "url": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1010,16 +1090,6 @@
    "date": "2026-12-07T10:37:29+00:00"
   },
   {
-   "title": "‘Call Me Bae’ season 2 trailer: Ananya Panday returns to glam with newer battles to fight",
-   "url": "https://www.thehindu.com/entertainment/movies/call-me-bae-season-2-trailer-ananya-panday-shruti-haasan-prime-video-vihaan-samat/article71786590.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Shruti Haasan joins the show which also stars Vir Das, Gurfateh Pirzada, Varun Sood, Vihaan Samat, Muskkaan Jaferi, Niharika Lyra Dutt, Lisa Mishra, and Mini Mathur",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/a5y798/article71786603.ece/alternates/LANDSCAPE_1200/Ananya%20Panday%20in%20%E2%80%98Call%20Me%20Bae%E2%80%99%20season%202%20trailer",
-   "date": "2026-12-07T10:24:19+00:00"
-  },
-  {
    "title": "Hamilton, Leclerc and the question that hangs over Ferrari",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1036,18 +1106,8 @@
    "category": "f1",
    "sub": "max",
    "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract. The British engineer, who was also Red Bull's head of racing, is free to move to McLaren in ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lLD372/s6/gianpiero-lambiase-head-of-rac-4.jpg",
    "date": "2026-12-07T09:26:12+00:00"
-  },
-  {
-   "title": "‘14th’ movie review: Ava DuVernay delivers a simple, timely message on citizenship rights",
-   "url": "https://www.thehindu.com/entertainment/movies/14th-movie-review-ava-duvernay-documentary-netflix-donald-trump-usa-politics/article71783512.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Even though it is often burdened by an excess of opinion, ‘14th’ becomes a seminal vehicle for political optimism, carrying an infectious sense of belief",
-   "image": "https://th-i.thgim.com/public/newsletter/first-day-first-show/ull190/article71786111.ece/alternates/LANDSCAPE_1200/A%20still%20from%20the%20documentary%20%E2%80%9814th%E2%80%99",
-   "date": "2026-12-07T08:49:01+00:00"
   },
   {
    "title": "I never said never: Chris Evans on returning as Steve Rogers in ‘Avengers: Doomsday’",
@@ -1180,16 +1240,6 @@
    "date": "2026-12-07T02:00:29+00:00"
   },
   {
-   "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
-   "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Arkham Horror: The Card Game is a well-loved and highly recommended beast—it even made our list of the best co-op board games —but it can be a hard game to get to the table. There's a lot of setup, and even though it's not the kind of collectible board game with booster packs, each player does have to construct a deck representing their doomed Lovecraftian investigator from the available cards in the base set and whatever expansions you own. Which is why I've only played it once or twice, and why the board game internet is full of posts where players commiserate with each other about having trouble getting their friends into it. Here to potentially save the day is the newly announced…",
-   "image": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
-   "date": "2026-12-07T01:41:42+00:00"
-  },
-  {
    "title": "Kassie Parker Breaks the CIM Course Record in Her Marathon Debut as Acer Iverson Wins the Men’s Title",
    "url": "https://marathonhandbook.com/cim-2026-parker-iverson-recap/",
    "source": "Marathon Handbook",
@@ -1320,16 +1370,6 @@
    "date": "2026-12-06T14:46:02+00:00"
   },
   {
-   "title": "2026 Valencia Marathon Full Results",
-   "url": "https://marathonhandbook.com/valencia-marathon-2026-full-results/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Tesfaye Deriba won in 2:03:11 and Agnes Ngetich won on her marathon debut in 2:15:31, while Yaseen Abdalla ran the fastest marathon ever by a U.S. citizen in second. The post 2026 Valencia Marathon Full Results appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganadora_04-1300x867.jpg",
-   "date": "2026-12-06T13:56:03+00:00"
-  },
-  {
    "title": "Era Saravanan returns with another socially driven story in ‘Nandhan 2’",
    "url": "https://www.dtnext.in/entertainment/cinema/era-saravanan-returns-with-another-socially-driven-story-in-nandhan-2",
    "source": "DT Next Cinema",
@@ -1338,16 +1378,6 @@
    "summary": "CHENNAI: Director Era Saravanan, who addressed a deeply rooted social issue through his film Nandhan, is now working on its sequel, titled Nandhan 2. Produced by Era Entertainment, the film is written and directed by Era Saravanan and features Adithya Madhavan and Yogi Babu in the lead roles. The makers have now unveiled the film’s first-look poster, which has caught attention for its unusual presentation. Unlike conventional film posters, the first look presents a striking rural setting. It features a young man sitting barefoot on the ground near an old building, dressed in soiled clothes. Microphones and cameras belonging to various news organisations are scattered around him. With trees,…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-06%2Fsiyy3o3w%2FIMG3693.PNG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-06T12:53:29+00:00"
-  },
-  {
-   "title": "Real-life tiger escape echoes the premise of Prabhu Solomon’s Mambo",
-   "url": "https://www.dtnext.in/entertainment/cinema/vandalur-tiger-escape-draws-attention-to-prabhu-solomons-mambo",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "CHENNAI: The recent tiger escape incident at Vandalur has drawn attention to director Prabhu Solomon’s upcoming Tamil film Mambo, with the makers highlighting an unexpected similarity between the real-life incident and the film’s storyline. A 12-year-old male tiger, which was rescued from Gudalur in the Nilgiris district after allegedly being responsible for the deaths of two people, escaped from the Rescue and Rehabilitation Centre at Arignar Anna Zoological Park in Vandalur on December 5. Forest officials launched an extensive search operation, and they spotted the animal within the zoo premises on Sunday. Efforts are underway to capture it safely. Produced by Kaja Mydeen under the banner…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-06%2Fqfcp1g8h%2F5c04d403-734d-47ff-91e3-c602b9dae4da.JPG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-06T12:23:36+00:00"
   },
   {
    "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
@@ -1410,26 +1440,6 @@
    "date": "2026-12-05T18:09:12+00:00"
   },
   {
-   "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
-   "url": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' championship. Lando Norris had gone fastest in Friday's second practice session and did likewise in FP3, but McLaren didn't find the expected progression through qualifying and ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg",
-   "date": "2026-12-05T17:59:23+00:00"
-  },
-  {
-   "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
-   "url": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lewis Hamilton said he was delighted to see Isack Hadjar claim his maiden Formula 1 pole with Red Bull – but not without landing a dig at its former driver advisor Helmut Marko, saying there have been \"positive changes\" since \"they got rid of the old guy\". Marko left the team last winter after a long spell of advising late Red Bull CEO Dietrich Mateschitz and taking charge of the team's ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
-   "date": "2026-12-05T16:22:31+00:00"
-  },
-  {
    "title": "Norris heads Verstappen in Abu Dhabi practice",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1470,14 +1480,34 @@
    "date": "2026-12-03T06:42:14+00:00"
   },
   {
-   "title": "Verstappen to make debut at Daytona 24-hour race",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "McLaren sign Ella Hakkinen for 2027 F1 ACADEMY season",
+   "url": "https://www.formula1.com/en/latest/article/mclaren-sign-ella-hakkinen-for-2027-f1-academy-season.5DBykucmhtpcI73dFNKKgv",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ella Hakkinen, daughter of two-time World Champion Mika Hakkinen, is set to join the 2027 F1 ACADEMY grid with McLaren.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/F1%20Academy/EH%201.webp",
+   "date": ""
+  },
+  {
+   "title": "Check out the best images from the Abu Dhabi post-season test",
+   "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-images-as-drivers-hit-the-track-for-abu-dhabi-post-season-test.01fY724VcrrZyLLXmQGfxA",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The Abu Dhabi post-season test completes the 2026 campaign, with a mix of full-time drivers and fresh faces taking to the Yas Marina Circuit.",
+   "image": "https://www.formula1.com/etc/designs/fom-website/social/f1-default-share.jpg",
+   "date": ""
+  },
+  {
+   "title": "Win 'encapsulated everything we've been through' – Lambiase",
+   "url": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
+   "source": "Formula 1",
    "category": "f1",
    "sub": "max",
-   "summary": "Four-time Formula 1 world champion Max Verstappen will try to win one of American motorsport's biggest events during the F1 off-season.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3493/live/1a395250-ee73-11f1-b90e-97940d1d4fba.jpg",
-   "date": "2026-12-02T17:31:31+00:00"
+   "summary": "Max Verstappen's race engineer Gianpiero Lambiase has reflected on his final race alongside the Dutchman, stating that the Abu Dhabi Grand Prix \"encapsulated everything that we've been through in the last 11 years together\".",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308521591.webp",
+   "date": ""
   },
   {
    "title": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
@@ -1547,36 +1577,6 @@
    "sub": "race",
    "summary": "Arvid Lindblad suffered his fourth retirement in five races after colliding with Alpine’s Pierre Gasly during the Abu Dhabi Grand Prix.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308398713.webp",
-   "date": ""
-  },
-  {
-   "title": "Komatsu praises Haas for beating Audi to teams’ P7",
-   "url": "https://www.formula1.com/en/latest/article/no-better-way-to-finish-the-season-komatsu-praises-haas-for-beating-audi-to-teams-p7-in-abu-dhabi.7AGZnvRKqCd4jC5P3gAYX1",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Ollie Bearman finished P10 at the Abu Dhabi Grand Prix, ensuring that Haas secured P7 in the Teams' Championship over Audi.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308541608.webp",
-   "date": ""
-  },
-  {
-   "title": "Why Krack has stepped away after five years at Aston Martin",
-   "url": "https://www.formula1.com/en/latest/article/analysis-why-krack-has-chosen-to-step-away-after-five-years-at-aston-martin.6Jt6u9YjNxelAIpxi0aUIp",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lawrence Barretto examines Mike Krack's departure from his role as Chief Trackside Officer at Aston Martin.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Qatar___Practice/2307154724.webp",
-   "date": ""
-  },
-  {
-   "title": "Krack confirms departure from Aston Martin ahead of 2027",
-   "url": "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Mike Krack has left his role as Chief Trackside Officer at Aston Martin, having previously acted as Team Principal.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Aston%20Martin/GettyImages-2301669402.webp",
    "date": ""
   }
  ]
