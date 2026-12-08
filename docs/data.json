@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:55:13.717946+00:00",
+ "updated": "2026-12-08T18:51:14.632491+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,216 @@
   }
  ],
  "items": [
+  {
+   "title": "Back 4 Blood 2 leaked by SteamDB beta test listing",
+   "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The week before The Game Awards is a fraught time for game studios, and stuff like this is why. Two days ahead of everyone's favorite annual blowout of surprise game announcements, Back 4 Blood 2 has been leaked by a closed beta test listing on SteamDB . The listing, shared on social media by Wario64, doesn't say much. It first appeared in SteamDB on November 17, but the name and key art weren't added until December 7. There is also, as far as I can see, no indication of a developer. Back 4 Blood 2 Closed Beta Test listed on SteamDB steamdb.info/app/5649780/ — @wario64.bsky.social ( @wario64.bsky.social.bsky.social ) 2026-12-08T18:39:59.402Z Original Back for Blood studio Turtle Rock said…",
+   "image": "https://cdn.mos.cms.futurecdn.net/FwMPPQxsYc9HfXWamPPJZP-668-80.jpg",
+   "date": "2026-12-08T18:40:38+00:00"
+  },
+  {
+   "title": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
+   "url": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Valve has disabled Portal 2's online co-op matchmaking amidst worries about a recently-discovered remote code execution (RCE) exploit that's reportedly targeting some of the company's older Source engine games. Warnings of the exploit surfaced earlier this week on Discord (via GamesRadar ), where moderators were warning that Portal 2's \"Find a Partner\" online matchmaking was being targeted by an exploit. The situation was unconfirmed at the time, but at least one moderator strongly cautioned against using online matchmaking until a security update was released. Portal 2's co-op matchmaking has a potential exploit from r/Portal A Portal 2 update with \" security fixes and improvements \"…",
+   "image": "https://cdn.mos.cms.futurecdn.net/4YPvYtD2rZqGcEPSvbZtLh-970-80.jpg",
+   "date": "2026-12-08T18:37:04+00:00"
+  },
+  {
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+   "date": "2026-12-08T18:04:02+00:00"
+  },
+  {
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+   "date": "2026-12-08T18:00:00+00:00"
+  },
+  {
+   "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+   "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mottu-motorcycle.jpg?resize=1200,800",
+   "date": "2026-12-08T18:00:00+00:00"
+  },
+  {
+   "title": "All 11 Formula 1 Teams Are Sending Runners to the 2027 London Marathon",
+   "url": "https://marathonhandbook.com/f1-teams-london-marathon-2027/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Staff from every Formula 1 team, plus Formula One and the FIA, will run on the Saturday of the 2027 London Marathon for the Grand Prix Trust and the Brain & Spine Foundation. The post All 11 Formula 1 Teams Are Sending Runners to the 2027 London Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/F1.jpg",
+   "date": "2026-12-08T17:32:33+00:00"
+  },
+  {
+   "title": "Two Strangers Carried a Collapsed Marathoner the Last 20 Meters to His Boston Qualifier",
+   "url": "https://marathonhandbook.com/cim-runners-carry-collapsed-marathoner-boston-qualifier/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Connor Mackey finished the California International Marathon in 2:49:53 after Joseph Lewis and Casey Roche lifted him over the line, 5:07 inside his Boston standard. The post Two Strangers Carried a Collapsed Marathoner the Last 20 Meters to His Boston Qualifier appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/CIM-Collapse-1.jpg",
+   "date": "2026-12-08T17:16:15+00:00"
+  },
+  {
+   "title": "New Liam Lawson announcement as New Zealand homecoming confirmed",
+   "url": "https://www.planetf1.com/news/liam-lawson-race-of-champions-2027-new-zealand",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Liam Lawson is heading home.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08101525%2Fliam-lawson-racing-bulls-f1-2026-abu-dhabi-grand-prix.jpg",
+   "date": "2026-12-08T17:00:54+00:00"
+  },
+  {
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+   "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+   "date": "2026-12-08T17:00:38+00:00"
+  },
+  {
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
+   "date": "2026-12-08T17:00:00+00:00"
+  },
+  {
+   "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Since its initial launch in 2013, Warframe's time on the market has coincided with the ascension, dominance, and—more recently—retraction of the live service game as the aspirational model for the games industry. But at a time when even Destiny 2, the other guntoting space wizard mainstay, has fallen out of publisher favor, Warframe is releasing major updates like Warframe: Tau, an expansion adding a second star system for players to explore and setting the scene for years of upcoming storytelling. In an interview with PC Gamer, creative director Rebecca Ford says Warframe owes its durability to a number of creative and strategic factors. But first and foremost, she says Warframe's still…",
+   "image": "https://cdn.mos.cms.futurecdn.net/Kysh7KvCA9XWHHnQKaTx24-1920-80.jpg",
+   "date": "2026-12-08T17:00:00+00:00"
+  },
+  {
+   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
+   "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Ever since I saw Guild Wars 3 in action back at Gamescom, I've been simultaneously buzzing with excitement and extremely frustrated with the slow passage of time. What am I going to do with myself between now and autumn 2027, when the beta kicks off? Thankfully, Arenanet has a solution. The Hall of Monuments is back. The OG system launched back in 2007 to allow Guild Wars players to prepare for the sequel by linking their accomplishments in the original game to the follow-up. As of today, you'll be able to do the same for Guild Wars 2 and 3. Here's how it works: Guild Wars 2 now features a Hall of Monuments panel in the top menu bar which will list objectives and accomplishments that will…",
+   "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-2116-80.jpg",
+   "date": "2026-12-08T17:00:00+00:00"
+  },
+  {
+   "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818",
+   "date": "2026-12-08T16:41:00+00:00"
+  },
+  {
+   "title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
+   "url": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Ah yes, a chance to unleash my inner Grinch. I promise not to do it too often. December is a time for reflection upon the past year, and let's face it, it hasn't been great at least as far as a lot of hardware prices are concerned. So, here's to another price hike to round out the year, this time reportedly from Samsung. According to South Korea's Electronic Times , \"industry sources\" yesterday said that Samsung has raised its DRAM prices by about 20% in the fourth quarter. \"Although the increases vary by product, prices of major products rose by 15% to more than 20% compared with the previous quarter,\" said its source. \"Price increases were particularly steep for high-bandwidth memory…",
+   "image": "https://cdn.mos.cms.futurecdn.net/Fwp5FuJFvR6crHHitFXJXE-1920-80.jpg",
+   "date": "2026-12-08T16:31:14+00:00"
+  },
+  {
+   "title": "Chinese Marathon Bans Runner Who Spat Water at Aid Station Volunteers",
+   "url": "https://marathonhandbook.com/zhoushan-marathon-runner-banned-spitting-volunteers/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The Zhoushan Islands Marathon disqualified the runner and barred him for two years after video showed him spraying water at volunteers and onto cups meant for other runners. Organizers want China's national federation to punish him further. The post Chinese Marathon Bans Runner Who Spat Water at Aid Station Volunteers appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/China-Marathon-Water-Aid-Station.jpg",
+   "date": "2026-12-08T16:12:57+00:00"
+  },
+  {
+   "title": "Ethiopian Steeplechaser Frehiwot Gesese, 20, Found Dead at Her Home in Ethiopia",
+   "url": "https://marathonhandbook.com/frehiwot-gesese-found-dead/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Police have named her husband, a former police officer who was found dead on Monday, as the main suspect. Gesese won World U20 bronze in 2024 and ran a personal best on the Diamond League circuit in May. The post Ethiopian Steeplechaser Frehiwot Gesese, 20, Found Dead at Her Home in Ethiopia appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Frehiwot-Gesese.jpg",
+   "date": "2026-12-08T16:09:00+00:00"
+  },
+  {
+   "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+   "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Onimusha: Way of the Sword is the most fun I've had in an action game for a very long time. I don't think any game excels at sword fights in the same way it managed to do. But I'm not the only one who fell in love with Musashi, as Capcom recently celebrated a huge sales milestone. \"Congratulations, Onimusha: Way of the Sword has surpassed 2 million copies sold,\" Capcom says in a social media post. \"Thank you all so much for playing our game. Even now, three months after its release, so many of you are still playing, and we're thrilled.\" 🎉祝！『鬼武者 Way of the Sword』【200万本突破】🎉皆様、本作をプレイしていただき、本当にありがとうございます！✨発売から3ヶ月経った今でも、多くの方々に本作をプレイいただけており、嬉しい限りです！⚔これからも #鬼武者WS をよろしくお願いいたします！#鬼武者…",
+   "image": "https://cdn.mos.cms.futurecdn.net/qxoUYt4GHnwx8CxMxugyb4-1876-80.jpg",
+   "date": "2026-12-08T16:05:05+00:00"
+  },
+  {
+   "title": "Red Bull hail ‘very ballsy’ McLaren call in F1 battle",
+   "url": "https://www.planetf1.com/news/red-bull-mclaren-ballsy-strategy-abu-dhabi",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "\"So they took probably the only shot they had. That's why they took that bet.\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07164408%2FIMAGE-WITH-COLOUR-NEON-34.jpg",
+   "date": "2026-12-08T16:04:50+00:00"
+  },
+  {
+   "title": "The Chicago Marathon Drew a Record 350,000 Applications for 2027",
+   "url": "https://marathonhandbook.com/chicago-marathon-2027-lottery-record/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Drawing results go out by email through Tuesday, and runners who are picked have until Dec. 15 to pay. Charity runners also set a record, raising nearly $59.4 million at the October race. The post The Chicago Marathon Drew a Record 350,000 Applications for 2027 appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Chicago-Marathon-6.jpg",
+   "date": "2026-12-08T16:01:44+00:00"
+  },
+  {
+   "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+   "date": "2026-12-08T16:00:00+00:00"
+  },
+  {
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
+   "date": "2026-12-08T16:00:00+00:00"
+  },
   {
    "title": "Nvidia keeps finding out about chip diversion from journalists",
    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
@@ -487,16 +697,6 @@
    "sub": "",
    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800",
-   "date": "2026-12-08T11:00:00+00:00"
-  },
-  {
-   "title": "Move over lithium-ion. Thermal batteries are heating up.",
-   "url": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/earthen-thermal-battery.jpg?resize=1200,800",
    "date": "2026-12-08T11:00:00+00:00"
   },
   {
@@ -830,16 +1030,6 @@
    "date": "2026-12-08T02:00:26+00:00"
   },
   {
-   "title": "Carlos Sainz baffled by Max Verstappen’s Abu Dhabi decision",
-   "url": "https://www.planetf1.com/news/carlos-sainz-max-verstappen-f1-abu-dhabi-test",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "\"But I don't want to tell them, let them do whatever they want.\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07105155%2Fcarlos-sainz-climbs-into-his-williams-fw48-1.jpg",
-   "date": "2026-12-08T01:02:48+00:00"
-  },
-  {
    "title": "How vibe coding could help smaller contractors catch up on digital transformation",
    "url": "https://e27.co/how-vibe-coding-could-help-smaller-contractors-catch-up-on-digital-transformation-20261202/",
    "source": "e27",
@@ -870,76 +1060,6 @@
    "date": "2026-12-07T23:37:10+00:00"
   },
   {
-   "title": "Instinct and DoorDash team up for agent-led deliveries",
-   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-   "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
-   "date": "2026-12-07T23:21:34+00:00"
-  },
-  {
-   "title": "How to get the Pfister Growler in GTA 6",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Randy wants you to collect his entire list of cars, but here's one he won't give you the precise location of. Luckily, the Pfister Growler can always be found in an easily accessible spot, and best of all, it won't have an advanced tracker so it's easy to steal. You can find the Pfister Growler at the Marlin Motors car dealership in Southside. The dealership is located in the northern tip of Southside, just north of the PTT Youngin$ warehouse robbery opportunity. It's actually pretty close to where you'll find the Gallivanter Baller ST-D , another one of Randy's cars. There's no advanced tracker on the Pfister Growler so it's a snap to steal with the key cloner . There are usually a couple…",
-   "image": "https://cdn.mos.cms.futurecdn.net/jMvgaCisx4HdNiZTjsuRFE-2560-80.jpg",
-   "date": "2026-12-07T22:47:19+00:00"
-  },
-  {
-   "title": "BlizzCon won't be back until November 2028",
-   "url": "https://www.pcgamer.com/games/blizzcon-wont-be-back-until-november-2028/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "BlizzCon made its long-awaited return in 2026, the first big Blizzard showcase since 2023, but there's going to be another lengthy wait before we see it again. Blizzard said in its end-of-the-year post for 2026 that BlizzCon will not be happening in 2027, but will instead come back in November 2028 . \"Coming up in the first half of 2027, our game teams will share news, updates, and closer looks at what’s coming to our worlds in the return of the Blizzard Showcase, a series of developer-led spotlights,\" Blizzard wrote. \"Stay tuned for further details, including dates and times of each Blizzard Showcase update. \"Looking further ahead, we’re thrilled to announce our next celebration: BlizzCon…",
-   "image": "https://cdn.mos.cms.futurecdn.net/V4dbD2CVJCEfJHYFtbSBPn-2560-80.jpg",
-   "date": "2026-12-07T22:20:34+00:00"
-  },
-  {
-   "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
-   "url": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Gaijin Entertainment has announced that the official War Thunder forums will be switched to read-only mode on December 28, and \"removed entirely\" on February 8, 2027. \"We appreciate that this will be disappointing news for many of you,\" Gaijin wrote in the forum closure announcement . \"The forum is home to years of contributions from some incredibly knowledgeable and dedicated members of our community, and we recognize just how much time and effort has gone into making it what it is.\" That sounds like a pretty valuable tool alright, and so you might wonder why Gaijin is ditching it. \"The official War Thunder forums are being replaced by other, faster methods of communication,\" Gaijin said,…",
-   "image": "https://cdn.mos.cms.futurecdn.net/w3d8GJS8Wirn6dLZaPz3GS-2560-80.jpg",
-   "date": "2026-12-07T22:07:11+00:00"
-  },
-  {
-   "title": "Williams confirms driver lineup for post-season Abu Dhabi test",
-   "url": "https://www.planetf1.com/news/williams-confirms-driver-lineup-for-post-season-abu-dhabi-test",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Williams has confirmed its plans for Tuesday.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07123159%2FIMAGE-WITH-COLOUR-NEON-31.jpg",
-   "date": "2026-12-07T22:03:41+00:00"
-  },
-  {
-   "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
-   "date": "2026-12-07T21:52:18+00:00"
-  },
-  {
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
-   "date": "2026-12-07T21:23:35+00:00"
-  },
-  {
    "title": "Report: Fotyen Tesfay Couldn’t Feel Her Hands During the Valencia Marathon",
    "url": "https://marathonhandbook.com/fotyen-tesfay-valencia-marathon-hypothermia/",
    "source": "Marathon Handbook",
@@ -948,76 +1068,6 @@
    "summary": "Fotyen Tesfay's core temperature fell to 32.9°C (91.2°F) after the rain-soaked Valencia Marathon, according to her nutrition sponsor. She finished fifth. The post Report: Fotyen Tesfay Couldn’t Feel Her Hands During the Valencia Marathon appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Fotyen-Tesfay-4.jpg",
    "date": "2026-12-07T20:59:25+00:00"
-  },
-  {
-   "title": "Suno wants to redefine what counts as AI-generated music with new label",
-   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
-   "date": "2026-12-07T20:00:00+00:00"
-  },
-  {
-   "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-   "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675",
-   "date": "2026-12-07T19:56:22+00:00"
-  },
-  {
-   "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
-   "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "We got our first look at EA's Iron Man game last week, four years after its 2022 announcement , and despite that four year wait I can't say it really knocked my socks off. Neither does this: The Iron Man listing on Steam says generative AI was used to make the game. Well, somebody may have used it, anyway. You know, p ossibly . \"Generative AI may have been used in creating pre-rendered or live-generated content for this game,\" the disclosure states. \"All such content is the result of a human-led artistic and creative process.\" That's an interesting one, eh? While some AI disclosures on Steam are specific—indie hit Moon Sweepers , for instance, says specifically that it used generative AI…",
-   "image": "https://cdn.mos.cms.futurecdn.net/GdZTPY9ZxzKRuzdFDDjSX-2560-80.jpg",
-   "date": "2026-12-07T19:04:57+00:00"
-  },
-  {
-   "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
-   "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "When you're appraising a game that's old and crusty (or finely aged, depending on your point of view) it can be hard to pick out what's there solely because of technological limitations and what's there because of yesteryear's old-but-gold design principles. With the newest Thief campaign, The Tarnished Mirror, its co-directors wanted to strike a balance that felt authentic: recognizably Thief, but with some new tricks up its sleeve made possible by the new remaster. As one co-director, DirkBogan, told PC Gamer associate editor Ted Litchfield: \"We did consider doing an ‘old-school’ style expansion, with simpler geometry and flatter layouts. I can see the merits of being ‘authentic’ to match…",
-   "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1280-80.jpg",
-   "date": "2026-12-07T19:01:15+00:00"
-  },
-  {
-   "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-   "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801",
-   "date": "2026-12-07T18:39:09+00:00"
-  },
-  {
-   "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941",
-   "date": "2026-12-07T18:37:57+00:00"
-  },
-  {
-   "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
-   "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Anyone who has ever spent time in the Windows world will recognise the pain of File Explorer just responding with a digital shrug as you try and delete a file or folder. 'Eh, it's open in another program,' it'll say, waving you away noncommittally. Then refuse to engage with you any further as you repeatedly hammer the 'Del' key determined to rid yourself of a piece of digital detritus you're positive you no longer need. But apparently no longer. A future Windows OS update will include a wee improvement that will \"whenever possible\" fix the previously hand-waving dialogue and actually highlight which program is causing the blockage. This will allow you to kill the right app or process and…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Re9eSiM6o8LrTf8ANCQQ47-1920-80.jpg",
-   "date": "2026-12-07T17:31:37+00:00"
   },
   {
    "title": "Eleven Americans Run Olympic Trials Qualifiers at the Valencia Marathon",
@@ -1060,16 +1110,6 @@
    "date": "2026-12-07T14:09:29+00:00"
   },
   {
-   "title": "Courtney Dauwalter Falls Short of the Olympic Trials Standard at CIM Again",
-   "url": "https://marathonhandbook.com/courtney-dauwalter-cim-misses-olympic-trials-standard/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The 41-year-old ran 2:38:59 in Sacramento on Sunday, 1:59 outside the 2:37:00 she needs, after passing halfway 20 seconds under the pace. The post Courtney Dauwalter Falls Short of the Olympic Trials Standard at CIM Again appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Courtney-Dauwalter-3.jpg",
-   "date": "2026-12-07T12:41:52+00:00"
-  },
-  {
    "title": "Ex-team principal Krack to leave Aston Martin",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1078,16 +1118,6 @@
    "summary": "Aston Martin's chief trackside officer Mike Krack is leaving the team after nearly five years in leadership positions.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e681/live/145462f0-f231-11f1-a094-5fdc692f3e33.jpg",
    "date": "2026-12-07T11:54:05+00:00"
-  },
-  {
-   "title": "The 146 Runners Who Qualified for the Olympic Marathon Trials at CIM",
-   "url": "https://marathonhandbook.com/cim-2026-olympic-trials-qualifiers/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "A record 82 men broke 2:16:00 and 64 women broke 2:37:00 in Sacramento on Sunday, 40 more qualifiers than the race produced a year ago. The post The 146 Runners Who Qualified for the Olympic Marathon Trials at CIM appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/California-International-Marathon-3.jpg",
-   "date": "2026-12-07T11:50:36+00:00"
   },
   {
    "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
@@ -1158,16 +1188,6 @@
    "summary": "Papaya CEO Kush Sodhia A cashier who keeps discounting cash bills is the kind of problem a restaurant owner usually finds out about months too late, if at all. Bangkok-based Papaya says its software caught one. It now has US$3 million in fresh capital to sell that pitch to more Thai restaurants. The pre-Series A round was led by Taiwania Hive. Raisewell Ventures, Tekton Ventures, returning investor BEENEXT and angel investors also took part, according to a company announcement distributed in Thailand on December 4. Papaya did not disclose its valuation, its revenue or how much each investor put in. Also Read: Can Thailand close the gap between US$1B in waiting capital and US$120M in actual…",
    "image": "https://e27.co/wp-content/uploads/2024/07/Papaya_funding_news.png",
    "date": "2026-12-07T08:19:30+00:00"
-  },
-  {
-   "title": "U.S.-Born Yaseen Abdalla Runs Faster Than the American Marathon Record",
-   "url": "https://marathonhandbook.com/yaseen-abdalla-valencia-marathon-american-record/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The 25-year-old ran 2:03:30 for second in Valencia on Sunday, 1:13 under Conner Mantz's mark. As with his 59:12 half-marathon in October, it counts as a Sudanese record because he races for Sudan. The post U.S.-Born Yaseen Abdalla Runs Faster Than the American Marathon Record appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Yaseen-Abdalla-4.jpg",
-   "date": "2026-12-07T08:05:54+00:00"
   },
   {
    "title": "Bitcoin reclaims US$46,000 while volume drops 52.15%: A rally built on what?",
@@ -1268,26 +1288,6 @@
    "summary": "For a young startup, signing a multinational corporation can feel like the moment everything changes. After months of pitching, product demonstrations and difficult negotiations, a major company finally agrees to become a customer. The contract brings revenue, credibility and a reference that may help convince future buyers. Investors become more interested, employees feel reassured and the founders can finally point to evidence that their technology solves a problem worth paying for. Yet this commercial breakthrough can introduce a risk that is rarely discussed during the celebrations. When one customer represents a substantial share of a startup’s revenue, that customer can gradually…",
    "image": "https://e27.co/wp-content/uploads/2026/11/6a98f1a2-d679-49ff-b4d8-06e9c719e3f2.png",
    "date": "2026-12-07T02:00:29+00:00"
-  },
-  {
-   "title": "Kassie Parker Breaks the CIM Course Record in Her Marathon Debut as Acer Iverson Wins the Men’s Title",
-   "url": "https://marathonhandbook.com/cim-2026-parker-iverson-recap/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Two first-time marathoners won national titles in Sacramento, Parker by nearly two minutes and Iverson with a late move that broke a pack of seven. The post Kassie Parker Breaks the CIM Course Record in Her Marathon Debut as Acer Iverson Wins the Men’s Title appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Tesfaye-Deriba-1.jpg",
-   "date": "2026-12-06T21:51:11+00:00"
-  },
-  {
-   "title": "California International Marathon 2026 Full Results and Winners’ Splits",
-   "url": "https://marathonhandbook.com/cim-2026-results/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Official results, top 10s and splits from the 2026 California International Marathon and USATF Marathon Championships in Sacramento. The post California International Marathon 2026 Full Results and Winners’ Splits appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/California-International-Marathon-3.jpg",
-   "date": "2026-12-06T21:50:50+00:00"
   },
   {
    "title": "McLaren considering right of review request after Norris penalty",
@@ -1630,6 +1630,16 @@
    "date": "2026-06-16T10:19:05+00:00"
   },
   {
+   "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
+   "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engineer Gianpiero Lambiase in style. But who else impressed our Power Rankings judges? Check out the latest scores and overall leaderboard below…",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Power%20Rankings%202026/Power%20Rankings%20Hero%20Image%202026%20HEADER.webp",
+   "date": ""
+  },
+  {
    "title": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
    "url": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
    "source": "Formula 1",
@@ -1717,16 +1727,6 @@
    "sub": "race",
    "summary": "Mike Seymour selects his winners and losers from the final race of the season, the Abu Dhabi Grand Prix at the Yas Marina Circuit.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308541132.webp",
-   "date": ""
-  },
-  {
-   "title": "'Too many issues at the end' – Audi drivers review season",
-   "url": "https://www.formula1.com/en/latest/article/too-many-issues-at-the-end-bortoleto-and-hulkenberg-review-first-season-with-audi.2tlgWuse3iiBxNGM0y2gw8",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Gabriel Bortoleto believes that there were \"too many issues at the end\" of Audi's first season in Formula 1, as the German manufacturer missed out on P7 in the Constructors' Championship.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/BortoletoAbuDhabi.webp",
    "date": ""
   }
  ]
