@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:03:36.251627+00:00",
+ "updated": "2026-12-08T15:55:13.717946+00:00",
  "categories": [
   {
    "id": "f1",
@@ -140,12 +140,12 @@
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 51
+   "count": 50
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "source": "Marathon Handbook",
@@ -180,6 +180,156 @@
  ],
  "items": [
   {
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+   "date": "2026-12-08T15:47:40+00:00"
+  },
+  {
+   "title": "Roblox brings its AI game creation tool Build to the US",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
+   "date": "2026-12-08T15:41:08+00:00"
+  },
+  {
+   "title": "Mika Hakkinen daughter at centre of new announcement",
+   "url": "https://www.planetf1.com/news/mika-hakkinen-daughter-at-centre-of-new-announcement",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Hakkinen to race for McLaren.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08145309%2FIMAGE-WITH-COLOUR-NEON-39.jpg",
+   "date": "2026-12-08T15:09:06+00:00"
+  },
+  {
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
+   "date": "2026-12-08T15:01:22+00:00"
+  },
+  {
+   "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Warframe is on the eve of one of its most transformative updates to date: Launching tomorrow, Warframe: Tau is bringing an interstellar climax to over a decade of storytelling, introducing a second solar system with its own gameplay, lore, and cast of characters and cultures. The Tau system is where so much of Warframe's millennia-spanning trauma and conflict began—and now the Tenno are going back. But while players have been anticipating their trip to Tau for almost 13 years, they'll be greeted by something unexpected: A noir story, complete with machine-life mafiosos and a trenchcoated, internal-monologuing Warframe detective named after Law and Order's Lenny Briscoe. I recently…",
+   "image": "https://cdn.mos.cms.futurecdn.net/qbTrR7fMHdaxL7xfRUsk83-1920-80.jpg",
+   "date": "2026-12-08T15:00:00+00:00"
+  },
+  {
+   "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+   "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802",
+   "date": "2026-12-08T14:56:14+00:00"
+  },
+  {
+   "title": "F1 results: Abu Dhabi post-season test",
+   "url": "https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "A complete rundown of the F1 results from the post-season test in Abu Dhabi.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08143601%2FIMAGE-WITH-COLOUR-NEON-38.jpg",
+   "date": "2026-12-08T14:38:33+00:00"
+  },
+  {
+   "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
+   "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando Norris and Frederik Vesti. Ferrari’s regular drivers encountered technical problems, although Dino Beganovic was the most productive driver of the day in the other SF-26 ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1Ax2/s6/isack-hadjar-red-bull-racing-2.jpg",
+   "date": "2026-12-08T14:36:48+00:00"
+  },
+  {
+   "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+   "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Rob Pardo, a former CCO at Blizzard Entertainment who left the company in 2014, has just announced that his studio will be shutting down. The news came via a farewell letter on the Arkheron website : \"We made a game we love. Unfortunately, our Early Access launch fell well short of the player population and revenue we needed to sustain Arkheron and Bonfire Studios. We've reached the end of our funding and exhausted our options to keep the game and team together. Sadly, we will be closing Bonfire Studios, and the Arkheron servers will shut down on December 31.\" Bonfire Studios opened in 2016 and had been working on the game since 2018—nearly a decade. It went through a few rounds of…",
+   "image": "https://cdn.mos.cms.futurecdn.net/oLrVTyJmcbJF6e84fPKViX-1920-80.png",
+   "date": "2026-12-08T14:35:39+00:00"
+  },
+  {
+   "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
+   "url": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside Austin in 2022 but has since also seen Las Vegas make a loud entrance the following year. Austin is F1's Coachella, a huge mass-attendance festival with a theme park vibe and newly-added ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg",
+   "date": "2026-12-08T14:15:28+00:00"
+  },
+  {
+   "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
+   "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The remake of Star Wars: Knights of the Old Republic has traversed a long and confusing road. It is, at the time of writing, less of a game and more a sort of annual pagan tradition: once a year, an Embracer or Saber executive pops their head up to assure us all it's still definitely happening , and in so doing ensures a bountiful harvest for the season to come. Or something. If you lost track: the KOTOR remake was first announced at a 2021 PlayStation Showcase as a collaboration between Sony and Aspyr. A little later, Sony was reportedly so disappointed by a vertical slice demo Aspyr showed off that it delayed the game indefinitely and the project got handed over, at some point, to Saber…",
+   "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
+   "date": "2026-12-08T14:08:42+00:00"
+  },
+  {
+   "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
+   "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Hudson is Overwatch's next hero, and my favourite pick of this year's new additions . We're now just hours away from his official debut in season 6, but ahead of this, we've had a peek at what he will bring to team fights, and it's definitely going to shake things up. The first thing you'll probably notice about Hudson is his detective-noir aesthetic. He fully leans into this with abilities like his sucker punch, an umbrella that can turn into a shield, and a zipline, which grants you some of the best movement of any Overwatch character. But the \"crown jewel\" of Hudson's kit is undoubtedly his ultimate, Lights Out. Hudson fires a smoke bomb from his umbrella, which has a small arc and will…",
+   "image": "https://cdn.mos.cms.futurecdn.net/SMbbSoU33GnipdqpNPGmNH-1920-80.png",
+   "date": "2026-12-08T14:08:35+00:00"
+  },
+  {
+   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
+   "date": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "title": "F1 LIVE Milan: Everything you need to know about F1 2027 season launch",
+   "url": "https://www.planetf1.com/news/f1-live-milan-2027-how-to-buy-tickets-prices",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The F1 2027 season is officially raising its curtain with a live event in Milan.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08114941%2Ff1-logo-ferrari-drive-by-planetf1.jpg",
+   "date": "2026-12-08T13:28:19+00:00"
+  },
+  {
+   "title": "F1 75 to be replicated with Milan season launch event for 2027",
+   "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event organised by F1 owner Liberty Media, following a glittering ceremony at London’s O2 Arena in 2025. After the success of the inaugural event, F1 had already been keen to revisit ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0k7WEPA0/s6/f1-75-show-2.jpg",
+   "date": "2026-12-08T13:05:22+00:00"
+  },
+  {
    "title": "The Commodore Callback is the coolest and most functional flip phone",
    "url": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/",
    "source": "TechCrunch",
@@ -206,7 +356,7 @@
    "category": "tamil",
    "sub": "news",
    "summary": "Richard Madden and Gugu Mbatha-Raw put considerable effort into generating interest in this end-of-days submarine mini-series, but to no avail",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/6d3c6e/article71791520.ece/alternates/LANDSCAPE_1200/AAAAQcdsMq_bGzFcC_IvxzVGw4RF79tXvuzIXsBnZQOmpc8E1nKpdoKBerPLlGyusPA1jc3bSo8WqscNGAEyWWDl5xy7nQXNOvi5QvfNOCbn9oR8_gDEYC_0nzsIVSPxmpI7p93t3VAIngjbmXTG3PUQh9JmuTs.jpg",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/wb077a/article71791520.ece/alternates/LANDSCAPE_1200/AAAAQcdsMq_bGzFcC_IvxzVGw4RF79tXvuzIXsBnZQOmpc8E1nKpdoKBerPLlGyusPA1jc3bSo8WqscNGAEyWWDl5xy7nQXNOvi5QvfNOCbn9oR8_gDEYC_0nzsIVSPxmpI7p93t3VAIngjbmXTG3PUQh9JmuTs.jpg",
    "date": "2026-12-08T12:44:15+00:00"
   },
   {
@@ -340,8 +490,8 @@
    "date": "2026-12-08T11:00:00+00:00"
   },
   {
-   "title": "Move other lithium-ion. Thermal batteries are heating up.",
-   "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
+   "title": "Move over lithium-ion. Thermal batteries are heating up.",
+   "url": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/",
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
@@ -384,8 +534,8 @@
    "url": "https://www.dtnext.in/entertainment/cinema/cbfc-defends-seeking-change-to-tamil-film-characters-ambedkar-name-denies-censorship",
    "source": "DT Next Cinema",
    "category": "tamil",
-   "sub": "ott",
-   "summary": "NEW DELHI: The Central Board of Film Certification (CBFC) on Tuesday defended its decision to have the makers of the Tamil movie \"Makkal Kaavalan\" mute the protagonist's name, 'Ambedkar,' saying it was done keeping Dr Babasaheb Ambedkar's \"revered stature as a national icon\" in mind. In a statement, the CBFC said muting the protagonist's name, which has sparked a political row in Tamil Nadu, did not amount to censorship, describing it as an \"appropriate modification\" instead. It added that the filmmaker approached the board seeking a revision of its decision after the movie's release and that request is being examined. \"Regarding the film \"Makkal Kaavalan\", it is clarified that there has…",
+   "sub": "news",
+   "summary": "NEW DELHI: The decision to mute the protagonist's name, 'Ambedkar’, from ‘Makkal Kaavalan’ was taken keeping Dr Babasaheb Ambedkar's \"revered stature as a national icon\" in mind, claimed the Central Board of Film Certification (CBFC) on Tuesday. It added that the board was currently examining an application from the filmmaker seeking post-certification modifications. “There has been no ‘censorship of Dr Babasaheb Ambedkar’s name or image’ in the film… Given Dr Ambedkar’s revered stature as a national icon keeping his dignity and honour in mind, a revising committee chaired by a CBFC board member recommended appropriate modification to the character’s name,” the board said. Passing the buck…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-07%2Fl7t9znsl%2Fmovie.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-08T09:38:54+00:00"
   },
@@ -800,16 +950,6 @@
    "date": "2026-12-07T20:59:25+00:00"
   },
   {
-   "title": "McLaren boss breaks silence on $95m Norris penalty; key figure leaves Aston Martin – round-up",
-   "url": "https://www.planetf1.com/news/lando-norris-penalty-zak-brown-mclaren-reaction",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Your post-race Monday F1 news round-up is go, go, go!",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07160459%2Fmclaren-zak-brown-abu-dhabi-paddock-planetf1.jpg",
-   "date": "2026-12-07T20:35:32+00:00"
-  },
-  {
    "title": "Suno wants to redefine what counts as AI-generated music with new label",
    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
    "source": "TechCrunch",
@@ -828,16 +968,6 @@
    "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
    "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675",
    "date": "2026-12-07T19:56:22+00:00"
-  },
-  {
-   "title": "Liam Lawson makes ‘stupid’ admission after Abu Dhabi GP penalty",
-   "url": "https://www.planetf1.com/news/liam-lawson-stupid-abu-dhabi-gp-penalty",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Liam Lawson was penalised during the 2026 Abu Dhabi Grand Prix.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06171754%2Fliam-lawson-head-scratch-abu-dhabi-planetf1.jpg",
-   "date": "2026-12-07T19:05:02+00:00"
   },
   {
    "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
@@ -880,16 +1010,6 @@
    "date": "2026-12-07T18:37:57+00:00"
   },
   {
-   "title": "Max Verstappen Abu Dhabi GP issues prompt revealing Red Bull explanation",
-   "url": "https://www.planetf1.com/news/max-verstappen-abu-dhabi-gp-issues-red-bull-explanation",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen endured a rollercoaster race en route to winning in Abu Dhabi.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07123357%2FMax-Verstappen-F1-Abu-Dhabi-GP.jpg",
-   "date": "2026-12-07T18:02:51+00:00"
-  },
-  {
    "title": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
    "url": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
    "source": "PC Gamer",
@@ -898,56 +1018,6 @@
    "summary": "Anyone who has ever spent time in the Windows world will recognise the pain of File Explorer just responding with a digital shrug as you try and delete a file or folder. 'Eh, it's open in another program,' it'll say, waving you away noncommittally. Then refuse to engage with you any further as you repeatedly hammer the 'Del' key determined to rid yourself of a piece of digital detritus you're positive you no longer need. But apparently no longer. A future Windows OS update will include a wee improvement that will \"whenever possible\" fix the previously hand-waving dialogue and actually highlight which program is causing the blockage. This will allow you to kill the right app or process and…",
    "image": "https://cdn.mos.cms.futurecdn.net/Re9eSiM6o8LrTf8ANCQQ47-1920-80.jpg",
    "date": "2026-12-07T17:31:37+00:00"
-  },
-  {
-   "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
-   "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Previous Intel generations haven't had the best track record for stability, but for the past year or so, things have seemed relatively stable. However, Intel has recently listed a Hyper-Threading bug for a bunch of previous CPU generations that currently has no fix. In the particular document I have my virtual hands on ( link here—PDF download warning ), the 'errata' is attributed to 'RPL081', ie, Raptor Lake (RPL) CPUs. This covers Intel 13th Gen Raptor Lake CPUs as well as 14th Gen refreshed versions, as detailed in the document heading—plus some Xeon server processors. PC Games Hardware, however, which reported on this originally , points out that the same applies to Alder Lake (12th…",
-   "image": "https://cdn.mos.cms.futurecdn.net/koFPCFMAMYLcReZ7iyTkgA-1920-80.jpg",
-   "date": "2026-12-07T17:16:56+00:00"
-  },
-  {
-   "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-   "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798",
-   "date": "2026-12-07T17:00:03+00:00"
-  },
-  {
-   "title": "Reddit tightens teens’ access to chat, mature content, and more",
-   "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800",
-   "date": "2026-12-07T17:00:00+00:00"
-  },
-  {
-   "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
-   "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Need to Know What is it? A soulslike FPS set in Viktor Antonov’s vision of the Wild West. Release date December 8, 2026 Expect to pay $50/£40 Developer Eschatology Entertainment Publisher 4Divinity Reviewed on Ryzen 7 9800X3D, Radeon RX 9070XT, 16GB RAM Steam Deck TBA Link Official site What a terrible idea. Punishing Soulslike combat mechanics in a first-person shooter, where the threat of being one-shotted by an unseen enemy is constant. A critical hit system that has you shooting enemies’ body parts in prescribed sequences, while holding up a book that informs you what those sequences are. Gunplay that forces you to manually cock the hammer before every shot, where reloading itself is a…",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZPxPSasy5cx6q5LNLuXFYa-1920-80.jpg",
-   "date": "2026-12-07T16:49:29+00:00"
-  },
-  {
-   "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-   "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?resize=1200,675",
-   "date": "2026-12-07T16:46:51+00:00"
   },
   {
    "title": "Eleven Americans Run Olympic Trials Qualifiers at the Valencia Marathon",
@@ -970,36 +1040,6 @@
    "date": "2026-12-07T16:27:00+00:00"
   },
   {
-   "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
-   "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Somebody call John Rambo, because the Vietnam War has been patched. Significantly patched, too: this is no piddling point-increment, but a whole 2.0 update for Hell Let Loose: Vietnam . No, John, it still doesn't mean you get to win this time. Expression Games promises \"a barrage of performance, graphical, weapon and feature updates\" as a result of the 2.0 update, and says many of the tweaks come as a direct result of listening to requests made by the community. A couple in particular—the only changes that get their own distinct shoutout—really have the feel of 'a drum the subreddit has been banging for a bit': medics can now revive people while dragging the wounded, and everyone can now…",
-   "image": "https://cdn.mos.cms.futurecdn.net/omHM7Ht69puvQyB7gQSY27-1920-80.jpg",
-   "date": "2026-12-07T16:08:29+00:00"
-  },
-  {
-   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
-   "date": "2026-12-07T15:47:33+00:00"
-  },
-  {
-   "title": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
-   "url": "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "TSMC CEO C.C. Wei delivered a speech at a groundbreaking ceremony for the company's fifth Arizona chipmaking plant on December 4, an event also attended by US president Donald Trump. Far from the usual platitudes, however, Wei took the opportunity to open his speech with a roasting of some of the representatives of TSMC's equipment vendors in the crowd. JUST IN: Taiwan Semiconductor ($TSM) CEO C.C. Wei says the company has no more wafers to share with customers, because chip-equipment makers didn't ship enough tools $ASML $AMAT $LRCX\"Now, before I start my speech, I would like to clarify two things. First, I want to tell my customers I don't have any more wafer to share with you. Now, the…",
-   "image": "https://cdn.mos.cms.futurecdn.net/A9zEhYbLKA7jpXy5pCqUnd-1920-80.jpg",
-   "date": "2026-12-07T15:42:45+00:00"
-  },
-  {
    "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
    "url": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1008,16 +1048,6 @@
    "summary": "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender by 2030. The German marque made its F1 debut this year and finished in eighth place in the world constructors' standings with 29 points, with its factory power unit a clear weakness compared to its rivals. It was deemed over 4% down on benchmark ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg",
    "date": "2026-12-07T15:00:47+00:00"
-  },
-  {
-   "title": "The New York Times is acquiring Letterboxd for $330M",
-   "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572_7937f4.jpg?resize=1200,800",
-   "date": "2026-12-07T14:35:25+00:00"
   },
   {
    "title": "Hello Kadhal movie review: A refreshing take on love, relationships",
@@ -1400,36 +1430,6 @@
    "date": "2026-12-06T10:17:37+00:00"
   },
   {
-   "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
-   "url": "https://www.autosport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "In Abu Dhabi this weekend the only Formula 1 championship battles left are for the minor placings, and the winner of the drivers' and constructors' trophies is well into planning its next campaign. But this makes Mercedes' form all the more intriguing, as it sacrificed performance running for testing earlier in the weekend and both its drivers were beaten to pole by Red Bull's Isack Hadjar ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJkq0/s6/george-russell-mercedes-andrea-2.jpg",
-   "date": "2026-12-06T10:13:45+00:00"
-  },
-  {
-   "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
-   "url": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "TWG Global's rumoured stale of a stake in the Cadillac F1 Team is continuing to ruffle feathers in the paddock. One week after Mercedes team boss Toto Wolff criticised the ownership for being \"all show, no substance\", a stance which he has subsequently nuanced, his McLaren colleague Zak Brown launched a broadside volley against the team's owners at the Abu Dhabi Grand Prix. Brown has been ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QeoZXY/s6/lando-norris-mclaren-valtteri--2.jpg",
-   "date": "2026-12-06T08:58:08+00:00"
-  },
-  {
-   "title": "Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target'",
-   "url": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but passed Perez for the lead on lap 48 and went on to win. Fighting through the field in Abu Dhabi, however, is no easy task. The last 11 editions of the race at Yas Marina Circuit ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8VpY/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "date": "2026-12-06T08:19:21+00:00"
-  },
-  {
    "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1478,6 +1478,166 @@
    "summary": "The 2026 Formula 1 season is drawing to close, so why not test your knowledge of the campaign before the finale at the Abu Dhabi Grand Prix.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2255/live/7ebb8ee0-e9a6-11f1-99b6-a35a62fa4264.png",
    "date": "2026-12-03T06:42:14+00:00"
+  },
+  {
+   "title": "2026 Abu Dhabi F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. VOTING IS NOW CLOSED. Who have been the top 3 drivers this season? Who has been the most…",
+   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
+   "date": "2026-11-30T18:31:51+00:00"
+  },
+  {
+   "title": "2026 Qatar F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
+   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
+   "date": "2026-11-24T12:04:51+00:00"
+  },
+  {
+   "title": "2026 Las Vegas F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
+   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
+   "date": "2026-11-15T13:23:19+00:00"
+  },
+  {
+   "title": "2026 Interlagos F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
+   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
+   "date": "2026-11-04T19:26:53+00:00"
+  },
+  {
+   "title": "2026 Mexico F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
+   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
+   "date": "2026-10-27T11:51:15+00:00"
+  },
+  {
+   "title": "2026 Austin F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
+   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
+   "date": "2026-10-19T11:50:12+00:00"
+  },
+  {
+   "title": "2026 Singapore F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
+   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
+   "date": "2026-10-06T10:03:40+00:00"
+  },
+  {
+   "title": "2026 Malaysia F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
+   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
+   "date": "2026-09-28T08:51:29+00:00"
+  },
+  {
+   "title": "2026 Baku F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
+   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
+   "date": "2026-09-21T10:16:18+00:00"
+  },
+  {
+   "title": "2026 Madring F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
+   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
+   "date": "2026-09-09T09:21:15+00:00"
+  },
+  {
+   "title": "2026 Zandvoort F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
+   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
+   "date": "2026-08-17T11:04:53+00:00"
+  },
+  {
+   "title": "2026 Hungary F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
+   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
+   "date": "2026-07-21T12:25:23+00:00"
+  },
+  {
+   "title": "2026 Spa F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
+   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
+   "date": "2026-07-13T07:56:32+00:00"
+  },
+  {
+   "title": "2026 Austria F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
+   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
+   "date": "2026-06-22T08:59:57+00:00"
+  },
+  {
+   "title": "2026 Barcelona Driver Power Rankings",
+   "url": "https://f1guydan.substack.com/p/2026-barcelona-driver-power-rankings",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis & Subscribe To Alerts At : theScore Support : Donate! 👋 Goodbye Barcelona SPOILER ALERT - YOU SHOULD ALREADY KNOW THERE IS ONLY 1 OPTION FOR THE TOP SPOT Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Driver Power Rankings 30 years after Michael Schumacher got his first win for Ferrari in Barcelona, Hamilton followed in his footsteps at the very same circuit. Like that magical 1996 moment in Barcelona, this felt like the start of something truly special. In a race that tested tyre management, peak pace, and consistency, Hamilton was in a class of…",
+   "image": "https://substackcdn.com/image/fetch/$s_!GFbY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c8969d-a5a3-472a-8d38-957aae65ccaf_4096x2591.jpeg",
+   "date": "2026-06-16T10:19:05+00:00"
+  },
+  {
+   "title": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
+   "url": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The curtain came down on the final running of the 2026 season with Isack Hadjar setting the pace in the post-season test in Abu Dhabi.",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Post_Season_Testing_in_Abu_Dhabi/2308839435.webp",
+   "date": ""
   },
   {
    "title": "McLaren sign Ella Hakkinen for 2027 F1 ACADEMY season",
@@ -1567,16 +1727,6 @@
    "sub": "pad",
    "summary": "Gabriel Bortoleto believes that there were \"too many issues at the end\" of Audi's first season in Formula 1, as the German manufacturer missed out on P7 in the Constructors' Championship.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/BortoletoAbuDhabi.webp",
-   "date": ""
-  },
-  {
-   "title": "Lindblad assesses ‘sad ending’ to rookie season in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/just-a-shame-lindblad-assesses-sad-ending-to-rookie-season-after-abu-dhabi-dnf.67XVMEP1VhxtLKsn3Vmwcq",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Arvid Lindblad suffered his fourth retirement in five races after colliding with Alpine’s Pierre Gasly during the Abu Dhabi Grand Prix.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308398713.webp",
    "date": ""
   }
  ]
