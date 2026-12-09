@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:37:18.490428+00:00",
+ "updated": "2026-12-09T13:19:31.028980+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,12 +135,12 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 49
+   "count": 50
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -179,6 +179,156 @@
   }
  ],
  "items": [
+  {
+   "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+   "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
+   "date": "2026-12-25T15:36:04+00:00"
+  },
+  {
+   "title": "Lewis Hamilton makes bold Ferrari title claim after identifying crucial weakness",
+   "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-mercedes-red-bull-engine-title-claim",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The dream of an eighth world title remains alive...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07085114%2Flewis-hamilton-interview-hand-to-face-1.jpg",
+   "date": "2026-12-09T13:11:24+00:00"
+  },
+  {
+   "title": "Anthropic shuts AI cybersecurity barn door, horses still missing",
+   "url": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Anthropic has announced new safeguards and an updated usage policy for its Claude Opus 5.5, Fable 5.2, and Mythos 5.2 AI models, which the company says will prohibit using Claude to develop \"novel or improved methods to break widely used cryptography or to solve the mathematical problems its security relies on.\" The announcement comes at a time when many observers and industry insiders alike are warning of the threat advanced AI models pose to cybersecurity, and amid increasing reports of AI-enhanced hacking incidents around the world. Concerns are now rife that AI model development is accelerating progress towards Q-Day , and that new models are getting closer to breaking existing…",
+   "image": "https://cdn.mos.cms.futurecdn.net/cXze4y7LVSGXDpoFEpENJD-1920-80.jpg",
+   "date": "2026-12-09T13:11:03+00:00"
+  },
+  {
+   "title": "After outrage, CBFC okays post-certification changes in Makkal Kaavalan: Sources",
+   "url": "https://www.dtnext.in/entertainment/cinema/after-outrage-cbfc-okays-post-certification-changes-in-makkal-kaavalan-sources",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Seemingly seeking to end the nationwide outrage over removing DR BR Ambedkar's name from the recently released Tamil film, Makkal Kaavalan , the Central Board for Film Certification (CBFC) has cleared the post-certification modifications \"sought by the filmmaker\", said sources. Earlier, the revising committee of the board had asked the makers to remove all references to the lead character's name, Ambedkar. However, this sparked a row that raged in Tamil Nadu and spread across the country, cornering the board - and the Union government by extension. With the controversy refusing to die down, the board issued a clarification denying its insistence on removing the character's name as…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fc7ctmisd%2FKaavalan-1.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-09T12:32:41+00:00"
+  },
+  {
+   "title": "Spotify lays off 400 people as part of broad restructuring exercise",
+   "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Spotify is proposing structural changes that may impact 250 roles next year",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/spotify-logo-phone-GettyImages-2236404299.jpg?w=1024",
+   "date": "2026-12-09T12:15:01+00:00"
+  },
+  {
+   "title": "IFFK 2026 | What does this year’s festival logo mean?",
+   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-what-does-this-iffk-logo-mean-suku-yesudasan/article71794260.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Designed by architect-cartoonist Suku Yesudasan, the logo of the 31st IFFK festival in Thiruvananthapuram, pays tribute to the logo designed by G Aravindan, featuring a Tholpavakoothu puppet of Lankalakshmi, a character from the Ramayana story of Tholpavakoothu",
+   "image": "https://th-i.thgim.com/public/incoming/9r8fp1/article71795412.ece/alternates/LANDSCAPE_1200/iffk%201.jpg",
+   "date": "2026-12-09T12:09:59+00:00"
+  },
+  {
+   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
+   "date": "2026-12-09T12:00:00+00:00"
+  },
+  {
+   "title": "Colton Herta reveals next step after losing out on Cadillac F1 seat",
+   "url": "https://www.planetf1.com/news/colton-herta-indianapolis-500-team-penske",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Colton Herta has had his next step revealed, after missing out on a Cadillac seat for 2027.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F03%2F23134323%2Fcolton-herta-hitech-melbourne-2026-planetf1.jpg",
+   "date": "2026-12-09T11:45:17+00:00"
+  },
+  {
+   "title": "100 years of Prem Nath: Rediscovering a forgotten star of Hindi cinema",
+   "url": "https://www.thehindu.com/entertainment/100-years-of-prem-nath-rediscovering-a-forgotten-star-of-hindi-cinema/article71723328.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "He could hold fort against Dilip Kumar, charm audiences in ‘Barsaat’ (1949) and command the screen as a villain in ‘Johny Mera Naam’ (1970). Yet, Prem Nath’s remarkable versatility remained underappreciated. On his birth centenary, we revisit the career of a gifted actor who deserved far more.",
+   "image": "https://th-i.thgim.com/public/incoming/3ejatn/article71795168.ece/alternates/LANDSCAPE_1200/Prem%20Nath",
+   "date": "2026-12-09T11:40:58+00:00"
+  },
+  {
+   "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "One of the only real disappointments I've had with World of Warcraft: Forever is in its Azeroth Commerce Authority system—designed to go hand-in-hand with its revamped professions, this was a reputation grind that gave players access to new recipes while levelling up. I wrote about it in my column last weekend and everything. The problem was the rep grind itself—it was only achievable through writs, which would send you at low levels to far-flung locations in the world—sometimes requiring expensive items, too. And then there were the recipes themselves, which often required way too much gold in terms of crafting materials. Turns out that complaint was well-timed, as Blizzard's gone ahead…",
+   "image": "https://cdn.mos.cms.futurecdn.net/X3sGbSyKzBsWnDpLiW576C-1920-80.png",
+   "date": "2026-12-09T11:28:40+00:00"
+  },
+  {
+   "title": "Alex Dunne’s F2 title sparks fresh Alpine interest as 2027 future remains uncertain",
+   "url": "https://www.planetf1.com/news/alex-dunne-formula-2-champion-alpine-2027-role",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Alex Dunne's Formula 2 championship has given Alpine fresh reason to reconsider his future, but does the Irishman have other ambitions...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09111011%2Frodin-alex-dunne-alpine-2026-abu-dhabi-grand-prix.jpg",
+   "date": "2026-12-09T11:27:20+00:00"
+  },
+  {
+   "title": "Pa Ranjith unveils first look of ‘REI’",
+   "url": "https://www.dtnext.in/entertainment/cinema/pa-ranjith-unveils-first-look-of-rei",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Director Pa Ranjith has unveiled the first-look poster of the upcoming Tamil film ‘REI’, directed by Manokaran Arumugam. Presented by Kalimuthu, Ramadurai and Naveen Kumar under the banner of KKR Entertainment, the film will be distributed by MG Studios, headed by APV Maran and Ganesh K Babu. The film features Raanav, Jeya Sooriya, Mime Gopi, Santhosh, Vignesh Deva, Mahin Parvvath, Arun Nagarajan and Vani Karuppu, among others. The first-look poster, released with the tagline inviting audiences into the world of REI, presents an intense setting with a group of young men, hinting at an action thriller. NS Robert Sargunam, who composed music for ‘Satham’, is the music director, while…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fbc23ocok%2FPHOTO-2026-12-09-15-26-56-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-09T11:22:48+00:00"
+  },
+  {
+   "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+   "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Odd fact: Every Windows game had a PURPOSE.You thought you were just playing solitaire, while actually we were teaching you drag-drop.You thought you were just marking mines, while actually we were teaching your mom how to right-click.You thought pinball was just for fun, but it was to show Scott McNealy that Windows was realtime. You thought you were sticking your coworkers with the Queen of Spades, but Hearts was really there to show off networking in Windows for Workgroups.You thought FreeCell was just another solitaire, but it shipped with Win32s to prove 32-bit apps could run on 16-bit Windows.And so on! The games weren't just filler, they had reasons to exist! December 8, 2026 Dave…",
+   "image": "https://cdn.mos.cms.futurecdn.net/jTBLUxf7yTcezSALaCPxBa-1920-80.jpg",
+   "date": "2026-12-09T11:13:59+00:00"
+  },
+  {
+   "title": "Lando Norris explains bizarre McLaren strategy after $95m penalty",
+   "url": "https://www.planetf1.com/news/lando-norris-explains-mclaren-strategy",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Did McLaren mess up?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07134802%2FIMAGE-WITH-COLOUR-NEON-32.jpg",
+   "date": "2026-12-09T11:01:13+00:00"
+  },
+  {
+   "title": "‘America Aavi’: How Nepoleon turned his new US home into a film idea",
+   "url": "https://www.thehindu.com/entertainment/movies/america-aavi-how-nepoleon-turned-his-new-us-home-into-a-film-idea/article71790813.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Actor Nepoleon on his upcoming Tamil horror comedy titled ‘America Aavi’, shot in the US",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/dbgc6k/article71794460.ece/alternates/LANDSCAPE_1200/2.jpg%202.jpeg",
+   "date": "2026-12-09T10:52:37+00:00"
+  },
   {
    "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
    "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
@@ -250,6 +400,16 @@
    "date": "2026-12-09T09:03:12+00:00"
   },
   {
+   "title": "Actor S.J. Suryah’s car hits woman, injures her in Kasimedu",
+   "url": "https://www.thehindu.com/news/cities/chennai/actor-sj-suryah-car-hits-pedestrian-in-kasimedu-woman-injured/article71794400.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "The car driven by Mr. Suryah was proceeding from Royapuram towards Tiruvottiyur when the accident occurred",
+   "image": "https://th-i.thgim.com/public/incoming/c7yk6p/article71794472.ece/alternates/LANDSCAPE_1200/HP216306.jpg",
+   "date": "2026-12-09T08:17:36+00:00"
+  },
+  {
    "title": "Nivetha Thomas interview: We need films like ‘35’ to stop being one-offs in Telugu cinema",
    "url": "https://www.thehindu.com/entertainment/movies/nivetha-thomas-interview-we-need-films-like-35-to-stop-being-one-offs-in-telugu-cinema/article71786821.ece",
    "source": "The Hindu Cinema",
@@ -258,16 +418,6 @@
    "summary": "As ‘Srimathi’ streams on Zee5, Nivetha Thomas talks about her return after a two-year break and why Telugu cinema needs to normalise compact, story-driven films",
    "image": "https://th-i.thgim.com/public/incoming/37yt6s/article71794504.ece/alternates/LANDSCAPE_1200/nivetha%20thomas%20-%20srimathi%201%20new.jpg",
    "date": "2026-12-09T08:10:58+00:00"
-  },
-  {
-   "title": "Actor S.J. Suryah’s car hits woman, injures her in Kasimedu",
-   "url": "https://www.thehindu.com/news/cities/chennai/actor-sj-suryah-car-hits-pedestrian-in-kasimedu-woman-injured/article71794400.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "The car driven by Mr. Suryah was proceeding from Royapuram towards Tiruvottiyur when the accident occurred",
-   "image": "https://th-i.thgim.com/public/incoming/c7yk6p/article71794472.ece/alternates/LANDSCAPE_1200/HP216306.jpg",
-   "date": "2026-12-09T07:44:48+00:00"
   },
   {
    "title": "Popular F1 presenter confirms surprise exit after Abu Dhabi Grand Prix",
@@ -790,13 +940,13 @@
    "date": "2026-12-08T17:00:38+00:00"
   },
   {
-   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-   "source": "TechCrunch",
-   "category": "biz",
+   "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
+   "source": "PC Gamer",
+   "category": "pc",
    "sub": "",
-   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
+   "summary": "Since its initial launch in 2013, Warframe's time on the market has coincided with the ascension, dominance, and—more recently—retraction of the live service game as the aspirational model for the games industry. But at a time when even Destiny 2, the other guntoting space wizard mainstay, has fallen out of publisher favor, Warframe is releasing major updates like Warframe: Tau, an expansion adding a second star system for players to explore and setting the scene for years of upcoming storytelling. In an interview with PC Gamer, creative director Rebecca Ford says Warframe owes its durability to a number of creative and strategic factors. But first and foremost, she says Warframe's still…",
+   "image": "https://cdn.mos.cms.futurecdn.net/Kysh7KvCA9XWHHnQKaTx24-1920-80.jpg",
    "date": "2026-12-08T17:00:00+00:00"
   },
   {
@@ -808,26 +958,6 @@
    "summary": "Ever since I saw Guild Wars 3 in action back at Gamescom, I've been simultaneously buzzing with excitement and extremely frustrated with the slow passage of time. What am I going to do with myself between now and autumn 2027, when the beta kicks off? Thankfully, Arenanet has a solution. The Hall of Monuments is back. The OG system launched back in 2007 to allow Guild Wars players to prepare for the sequel by linking their accomplishments in the original game to the follow-up. As of today, you'll be able to do the same for Guild Wars 2 and 3. Here's how it works: Guild Wars 2 now features a Hall of Monuments panel in the top menu bar which will list objectives and accomplishments that will…",
    "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-2116-80.jpg",
    "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
-   "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
-   "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Since its initial launch in 2013, Warframe's time on the market has coincided with the ascension, dominance, and—more recently—retraction of the live service game as the aspirational model for the games industry. But at a time when even Destiny 2, the other guntoting space wizard mainstay, has fallen out of publisher favor, Warframe is releasing major updates like Warframe: Tau, an expansion adding a second star system for players to explore and setting the scene for years of upcoming storytelling. In an interview with PC Gamer, creative director Rebecca Ford says Warframe owes its durability to a number of creative and strategic factors. But first and foremost, she says Warframe's still…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Kysh7KvCA9XWHHnQKaTx24-1920-80.jpg",
-   "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
-   "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818",
-   "date": "2026-12-08T16:41:00+00:00"
   },
   {
    "title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
@@ -860,26 +990,6 @@
    "date": "2026-12-08T16:09:00+00:00"
   },
   {
-   "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
-   "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Onimusha: Way of the Sword is the most fun I've had in an action game for a very long time. I don't think any game excels at sword fights in the same way it managed to do. But I'm not the only one who fell in love with Musashi, as Capcom recently celebrated a huge sales milestone. \"Congratulations, Onimusha: Way of the Sword has surpassed 2 million copies sold,\" Capcom says in a social media post. \"Thank you all so much for playing our game. Even now, three months after its release, so many of you are still playing, and we're thrilled.\" 🎉祝！『鬼武者 Way of the Sword』【200万本突破】🎉皆様、本作をプレイしていただき、本当にありがとうございます！✨発売から3ヶ月経った今でも、多くの方々に本作をプレイいただけており、嬉しい限りです！⚔これからも #鬼武者WS をよろしくお願いいたします！#鬼武者…",
-   "image": "https://cdn.mos.cms.futurecdn.net/qxoUYt4GHnwx8CxMxugyb4-1876-80.jpg",
-   "date": "2026-12-08T16:05:05+00:00"
-  },
-  {
-   "title": "Red Bull hail ‘very ballsy’ McLaren call in F1 battle",
-   "url": "https://www.planetf1.com/news/red-bull-mclaren-ballsy-strategy-abu-dhabi",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "\"So they took probably the only shot they had. That's why they took that bet.\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07164408%2FIMAGE-WITH-COLOUR-NEON-34.jpg",
-   "date": "2026-12-08T16:04:50+00:00"
-  },
-  {
    "title": "The Chicago Marathon Drew a Record 350,000 Applications for 2027",
    "url": "https://marathonhandbook.com/chicago-marathon-2027-lottery-record/",
    "source": "Marathon Handbook",
@@ -888,36 +998,6 @@
    "summary": "Drawing results go out by email through Tuesday, and runners who are picked have until Dec. 15 to pay. Charity runners also set a record, raising nearly $59.4 million at the October race. The post The Chicago Marathon Drew a Record 350,000 Applications for 2027 appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Chicago-Marathon-6.jpg",
    "date": "2026-12-08T16:01:44+00:00"
-  },
-  {
-   "title": "Mika Hakkinen daughter at centre of new announcement",
-   "url": "https://www.planetf1.com/news/mika-hakkinen-daughter-at-centre-of-new-announcement",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Hakkinen to race for McLaren.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08145309%2FIMAGE-WITH-COLOUR-NEON-39.jpg",
-   "date": "2026-12-08T15:09:06+00:00"
-  },
-  {
-   "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
-   "url": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Warframe is on the eve of one of its most transformative updates to date: Launching tomorrow, Warframe: Tau is bringing an interstellar climax to over a decade of storytelling, introducing a second solar system with its own gameplay, lore, and cast of characters and cultures. The Tau system is where so much of Warframe's millennia-spanning trauma and conflict began—and now the Tenno are going back. But while players have been anticipating their trip to Tau for almost 13 years, they'll be greeted by something unexpected: A noir story, complete with machine-life mafiosos and a trenchcoated, internal-monologuing Warframe detective named after Law and Order's Lenny Briscoe. I recently…",
-   "image": "https://cdn.mos.cms.futurecdn.net/qbTrR7fMHdaxL7xfRUsk83-1920-80.jpg",
-   "date": "2026-12-08T15:00:00+00:00"
-  },
-  {
-   "title": "F1 results: Abu Dhabi post-season test",
-   "url": "https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "A complete rundown of the F1 results from the post-season test in Abu Dhabi.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08143601%2FIMAGE-WITH-COLOUR-NEON-38.jpg",
-   "date": "2026-12-08T14:38:33+00:00"
   },
   {
    "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
@@ -930,16 +1010,6 @@
    "date": "2026-12-08T14:36:48+00:00"
   },
   {
-   "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
-   "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Rob Pardo, a former CCO at Blizzard Entertainment who left the company in 2014, has just announced that his studio will be shutting down. The news came via a farewell letter on the Arkheron website : \"We made a game we love. Unfortunately, our Early Access launch fell well short of the player population and revenue we needed to sustain Arkheron and Bonfire Studios. We've reached the end of our funding and exhausted our options to keep the game and team together. Sadly, we will be closing Bonfire Studios, and the Arkheron servers will shut down on December 31.\" Bonfire Studios opened in 2016 and had been working on the game since 2018—nearly a decade. It went through a few rounds of…",
-   "image": "https://cdn.mos.cms.futurecdn.net/oLrVTyJmcbJF6e84fPKViX-1920-80.png",
-   "date": "2026-12-08T14:35:39+00:00"
-  },
-  {
    "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
    "url": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -948,16 +1018,6 @@
    "summary": "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside Austin in 2022 but has since also seen Las Vegas make a loud entrance the following year. Austin is F1's Coachella, a huge mass-attendance festival with a theme park vibe and newly-added ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg",
    "date": "2026-12-08T14:15:28+00:00"
-  },
-  {
-   "title": "F1 LIVE Milan: Everything you need to know about F1 2027 season launch",
-   "url": "https://www.planetf1.com/news/f1-live-milan-2027-how-to-buy-tickets-prices",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The F1 2027 season is officially raising its curtain with a live event in Milan.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08114941%2Ff1-logo-ferrari-drive-by-planetf1.jpg",
-   "date": "2026-12-08T13:28:19+00:00"
   },
   {
    "title": "F1 75 to be replicated with Milan season launch event for 2027",
@@ -1120,26 +1180,6 @@
    "date": "2026-12-08T08:52:00+00:00"
   },
   {
-   "title": "‘The Guy She Was Interested In Wasn’t a Guy at All’ trailer: Anime adaptation of Sumiko Arai’s “green yuri” manga sets January 2027 premiere",
-   "url": "https://www.thehindu.com/entertainment/movies/the-guy-she-was-interested-in-wasnt-a-guy-at-all-trailer-anime-adaptation-of-sumiko-arais-green-yuri-manga-sets-january-2027-premiere/article71790635.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The new trailer for ‘The Guy She Was Interested In Wasn’t a Guy at All’ previews a rock-filled romance between two high school girls, with Nirvana’s ‘Breed’ on the soundtrack and a January 2027 premiere confirmed",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/6hx3w1/article71790626.ece/alternates/LANDSCAPE_1200/HYM4ZP8WIAAzWcd.jpg",
-   "date": "2026-12-08T08:42:47+00:00"
-  },
-  {
-   "title": "‘Dr. Hassan’: Nawazuddin Siddiqui-Dia Mirza starrer series gets postponed to 2027",
-   "url": "https://www.thehindu.com/entertainment/movies/dr-hassan-nawazuddin-siddiqui-dia-mirza-starrer-series-gets-postponed-to-2027/article71790638.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "The JioHotstar series, adapted from the American medical-drama ‘House MD’, was earlier scheduled to be released on the streamer on December 11",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/wip702/article71790658.ece/alternates/LANDSCAPE_1200/Nawazuddin%20Siddiqui%20in%20the%20promotional%20poster%20for%20%E2%80%98Dr.%20Hassan%E2%80%99",
-   "date": "2026-12-08T08:42:16+00:00"
-  },
-  {
    "title": "Sasikumar releases first look of Pugazh-starrer 'Kalyanam Aagiyum Brammachari'",
    "url": "https://www.dtnext.in/entertainment/cinema/sasikumar-releases-first-look-of-pugazh-starrer-kalyanam-aagiyum-brammachari",
    "source": "DT Next Cinema",
@@ -1148,16 +1188,6 @@
    "summary": "Chennai: Well known Tamil actor and director Sasikumar on Tuesday released the first look of director Nazur's eagerly awaited horror comedy 'Kalyanam Aagiyum Brammachari', featuring actor Pugazh in the lead, much to the delight of fans and film buffs. Taking to his social media timelines, actor and director Sasikumar wrote, \"Happy to Launch the First Look Of #KalyanamAagiyumBrammachari. Congratulations to the entire team. Directed by Nazur. Stay tuned for the More exciting updates!\" Actor Pugazh took to his Instagram page to pen an emotional note in Tamil to his fans on the occasion. He wrote, \"Thank you to the hearts that clapped for me at every step of my journey. Thank you to my loved…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-08%2Fu6agxx51%2Fsasikumar.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-08T08:30:49+00:00"
-  },
-  {
-   "title": "‘Spider-Man: Beyond the Spider-Verse’ trailer: Miles Morales faces his Prowler counterpart in final chapter of epic animated trilogy",
-   "url": "https://www.thehindu.com/entertainment/movies/spider-man-beyond-the-spider-verse-trailer-miles-morales-faces-his-prowler-counterpart-in-final-chapter-of-epic-animated-trilogy/article71790576.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Miles Morales is back for one final multiverse adventure, with Sony Pictures unveiling the first full trailer for ‘Spider-Man: Beyond the Spider-Verse’, which sees the young superhero confronting an alternate version of himself while racing to save his father",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/snyuto/article71790574.ece/alternates/LANDSCAPE_1200/HY7oHXPW4AAbEdd.jpg",
-   "date": "2026-12-08T08:05:00+00:00"
   },
   {
    "title": "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
@@ -1320,16 +1350,6 @@
    "date": "2026-12-07T11:13:41+00:00"
   },
   {
-   "title": "Sarika thanks friend for priceless b’day gift that brings back precious memories",
-   "url": "https://www.dtnext.in/entertainment/cinema/sarika-thanks-friend-for-priceless-bday-gift-that-brings-back-precious-memories",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "MUMBAI: Actor Sarika expressed her gratitude to her dear friend Shyam for making her birthday special with a thoughtful gift of cherished photographs. Sharing the memories on Instagram, Sarika said the pictures meant a great deal to her, adding that Shyam has a beautiful way of bringing back precious moments every once in a while and keeping their memories safe. She wrote in the caption: “1st it was Aksharaa now it was my turn to get bday gift from our dear friend Shyam @madrasitekwani Thank you so much !! these photos mean so much to us.\" \"Every once in a while, Shyam drops our memories - like droplets in our lives. Also it feels good to know that our memories are safe with you. Thank you…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-07%2Ftq7uv5to%2Fsarika.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-07T10:37:29+00:00"
-  },
-  {
    "title": "Hamilton, Leclerc and the question that hangs over Ferrari",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1348,16 +1368,6 @@
    "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract. The British engineer, who was also Red Bull's head of racing, is free to move to McLaren in ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lLD372/s6/gianpiero-lambiase-head-of-rac-4.jpg",
    "date": "2026-12-07T09:26:12+00:00"
-  },
-  {
-   "title": "I never said never: Chris Evans on returning as Steve Rogers in ‘Avengers: Doomsday’",
-   "url": "https://www.dtnext.in/entertainment/cinema/i-never-said-never-chris-evans-on-returning-as-steve-rogers-in-avengers-doomsday",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "SEOUL: Hollywood star Chris Evans on Monday said he had never completely ruled out returning as Steve Rogers in the Marvel Cinematic Universe (MCU) and what finally persuaded him to reprise the role in \"Avengers: Doomsday\" was the return of Robert Downey Jr and a pitch from director Joe Russo. Evans portrayed Steve Rogers, also known as Captain America, for nearly a decade, before bidding farewell to the character in \"Avengers: Endgame” in 2019. He now makes a comeback with “Avengers: Doomsday”, the much-awaited next saga in the “Avengers” franchise. This time, his character is simply called Steve Rogers as he had passed the Captain America shield and mantle to Anthony Mackie’s Sam Wilson…",
-   "image": "https://media.assettype.com/dt-next%2Fimport%2Fimported%2Fimport%2FArticles%2F2021%2FJan%2F202101152339250625_Chris-Evans-remains-evasive-about-his-return-as-Captain_SECVPF.gif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-07T08:47:01+00:00"
   },
   {
    "title": "McLaren considering right of review request after Norris penalty",
@@ -1470,14 +1480,14 @@
    "date": "2026-12-05T18:09:12+00:00"
   },
   {
-   "title": "Norris heads Verstappen in Abu Dhabi practice",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "Official race start times for 2027 F1 season confirmed",
+   "url": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "max",
-   "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
-   "date": "2026-12-04T15:19:52+00:00"
+   "sub": "pad",
+   "summary": "Formula 1 has announced its race start times for the 2027 season.",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2293815735.webp",
+   "date": ""
   },
   {
    "title": "Perez and Bottas reflect on Cadillac ‘journey’ in first year",
@@ -1567,16 +1577,6 @@
    "sub": "pad",
    "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, will be available to purchase later this week.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/campaign/support-f1/F1%20The%20Show/F1%20Live%20Milan%20The%20Show%20KV%201%20(1).webp",
-   "date": ""
-  },
-  {
-   "title": "All the drivers taking part in the Abu Dhabi post-season test",
-   "url": "https://www.formula1.com/en/latest/article/all-the-drivers-taking-part-in-the-2026-post-season-test-in-abu-dhabi.6UMWwkeE1G8BsX8eXEfWz1",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "The Abu Dhabi Grand Prix might have been the final race of the season, but the action is not quite over in 2026 with one testing day yet to come. Who is driving in F1's post-season Abu Dhabi test?",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Mexico___Previews/2302550664.webp",
    "date": ""
   }
  ]
