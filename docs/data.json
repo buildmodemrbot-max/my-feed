@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:19:31.028980+00:00",
+ "updated": "2026-12-09T16:34:52.038524+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "source": "BBC Sport F1",
@@ -190,6 +190,156 @@
    "date": "2026-12-25T15:36:04+00:00"
   },
   {
+   "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+   "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.34.57-AM.png?resize=1200,903",
+   "date": "2026-12-09T16:33:45+00:00"
+  },
+  {
+   "title": "Flavio Briatore sets bold target for Alpine in 2027",
+   "url": "https://www.planetf1.com/news/flavio-briatore-alpine-2027-target",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "An ambition too far?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07153949%2FIMAGE-WITH-COLOUR-NEON-33.jpg",
+   "date": "2026-12-09T16:33:07+00:00"
+  },
+  {
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
+   "date": "2026-12-09T16:30:00+00:00"
+  },
+  {
+   "title": "CBFC has agreed to restore protagonist’s name in ‘Makkal Kaavalan’: Filmmakers",
+   "url": "https://www.thehindu.com/entertainment/movies/cbfc-clears-post-certification-modification-plea-for-makkal-kaavalan/article71796213.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The cop drama, starring South star Manikandan has been at the centre of an intense national debate surrounding the protagonist’s name, ‘Ambedkar’, which was muted in the film",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/zh9jwt/article71786191.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
+   "date": "2026-12-09T16:10:31+00:00"
+  },
+  {
+   "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+   "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "After the Australian Classification Board accidentally leaked it in November, Bethesda confirmed the truth—there really was a Fallout hidden-object game called A Wasteland Full of Cats in development by Devcats, an indie studio known for games like A Planet Full of Cats . Here's another surprising development: A Wasteland Full of Cats is out today. Bethesda also announced that it's donating its revenue share to Dallas Pets Alive, a nonprofit animal rescue the studio's been working with for over 10 years. This is part of a larger celebration of Fallout pets that includes the World Pets update for Fallout 76 released on December 1, which lets players summon their pet cat, dog, roadhog, or…",
+   "image": "https://cdn.mos.cms.futurecdn.net/ihCVmjEU6bvoWnNujnhjbc-1920-80.jpg",
+   "date": "2026-12-09T16:00:00+00:00"
+  },
+  {
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+   "date": "2026-12-09T15:25:26+00:00"
+  },
+  {
+   "title": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas",
+   "url": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "One of the most impressive feats of Overwatch is how it's still able to add heroes that bring something new to team fights years after release. With Hudson, the roster will be 55 heroes strong, and amid all of them, no two heroes are the same. Sure, some heroes are similar , whether that be in their strengths or roles. Soldier 76 and Emre are both known as the standard shooter heroes, D.Mon and Reinhardt are lethal close-range tanks because of their huge sword and battle axe, and then you have snipers like Ana and Widowmaker. But you couldn't switch one hero out for another and see no difference; each one has a place in the game. (Image credit: Blizzard Entertainment) Overwatch's newest…",
+   "image": "https://cdn.mos.cms.futurecdn.net/GDUxvNcJi8fCp6vYDDV4ea-1404-80.png",
+   "date": "2026-12-09T15:08:41+00:00"
+  },
+  {
+   "title": "Can You Train Your Best AND Make Running Content? | For Better or For Worse",
+   "url": "https://marathonhandbook.com/can-you-train-your-best-and-make-running-content-for-better-or-for-worse/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Watch or listen to the latest episode of For Better Or For Worse below. More From For Better Or For Worse The post Can You Train Your Best AND Make Running Content? | For Better or For Worse appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/can-you-train-your-best-and-make-running-content-for-better-or-for-worse-6EFrp3-4JLc.jpg",
+   "date": "2026-12-09T14:58:09+00:00"
+  },
+  {
+   "title": "Red Bull responds after ‘very embarrassing’ Isack Hadjar Abu Dhabi GP comment",
+   "url": "https://www.planetf1.com/news/isack-hadjar-very-embarrassing-comment-red-bull-response",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Isack Hadjar slipped from a maiden pole position, calling his late-race pace 'very embarrassing' in Abu Dhabi.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08104721%2Fisack-hadjar-red-bull-garage-abu-dhabi-planetf1.jpg",
+   "date": "2026-12-09T14:38:31+00:00"
+  },
+  {
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Google has launched its own breed of cute little AI helpers.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
+   "date": "2026-12-09T14:30:00+00:00"
+  },
+  {
+   "title": "A French Running Coach Ran the Entire Paris-Roubaix Route in Under 48 Hours",
+   "url": "https://marathonhandbook.com/paris-roubaix-route-on-foot-gaspacho/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Gaspard Degryse ran all 266.7K of the Paris-Roubaix route in 47:28:32, and three-time winner Johan Museeuw met him on the Roubaix velodrome with a cobblestone. The post A French Running Coach Ran the Entire Paris-Roubaix Route in Under 48 Hours appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Copy-of-CIM-Collapse.jpg",
+   "date": "2026-12-09T14:11:05+00:00"
+  },
+  {
+   "title": "‘Pabbar’ movie review: Sandeep Sunkad expands his canvas with an understated, atmospheric thriller",
+   "url": "https://www.thehindu.com/entertainment/movies/pabbar-movie-review-dheeren-ramkumar-sandeep-sunkad-geetha-pictures-amrutha-prem-thriller/article71795189.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "A layered narrative, atmospheric settings and understated storytelling make this Dheeren Ramkumar-starrer watchable, even if the film loses steam in the end",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/obzdm7/article71796021.ece/alternates/LANDSCAPE_1200/Pabbar.JPEG",
+   "date": "2026-12-09T14:08:17+00:00"
+  },
+  {
+   "title": "Aston Martin explains unexpected Lance Stroll test inclusion",
+   "url": "https://www.planetf1.com/news/aston-martin-lance-stroll-abu-dhabi-test-inclusion",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lance Stroll was back behind the wheel for Aston Martin in Abu Dhabi, having not been announced for testing.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09105109%2Flance-stroll-aston-martin-abu-dhabi-test-dusk-planetf1.jpg",
+   "date": "2026-12-09T14:02:59+00:00"
+  },
+  {
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
+   "date": "2026-12-09T14:00:00+00:00"
+  },
+  {
+   "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+   "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-point-automated.jpg?resize=1200,799",
+   "date": "2026-12-09T14:00:00+00:00"
+  },
+  {
    "title": "Lewis Hamilton makes bold Ferrari title claim after identifying crucial weakness",
    "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-mercedes-red-bull-engine-title-claim",
    "source": "PlanetF1",
@@ -210,12 +360,12 @@
    "date": "2026-12-09T13:11:03+00:00"
   },
   {
-   "title": "After outrage, CBFC okays post-certification changes in Makkal Kaavalan: Sources",
+   "title": "His name is S Ambethkar: CBFC caves in, reverses decision on ‘Makkal Kaavalan’",
    "url": "https://www.dtnext.in/entertainment/cinema/after-outrage-cbfc-okays-post-certification-changes-in-makkal-kaavalan-sources",
    "source": "DT Next Cinema",
    "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Seemingly seeking to end the nationwide outrage over removing DR BR Ambedkar's name from the recently released Tamil film, Makkal Kaavalan , the Central Board for Film Certification (CBFC) has cleared the post-certification modifications \"sought by the filmmaker\", said sources. Earlier, the revising committee of the board had asked the makers to remove all references to the lead character's name, Ambedkar. However, this sparked a row that raged in Tamil Nadu and spread across the country, cornering the board - and the Union government by extension. With the controversy refusing to die down, the board issued a clarification denying its insistence on removing the character's name as…",
+   "sub": "ott",
+   "summary": "CHENNAI: His name, which they removed from dialogues, the school register, his police name badge, and even his own signature, was S Ambethkar. After muting and erasing the protagonist’s name from the recent Tamil film, ‘ Makkal Kaavalan ’, the Central Board for Film Certification (CBFC) was forced to retreat following nationwide outrage – which hurt the BJP-led Union government at a time when there are several Assembly elections around the corner. Seemingly seeking to douse the fire over the erasure of Dr BR Ambedkar's name, the board reconsidered and reversed its decision. Sources said it was based on the “post-certification modifications sought by the filmmaker”. The filmmakers said when…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fc7ctmisd%2FKaavalan-1.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-09T12:32:41+00:00"
   },
@@ -800,26 +950,6 @@
    "date": "2026-12-08T20:18:25+00:00"
   },
   {
-   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-   "date": "2026-12-08T20:08:46+00:00"
-  },
-  {
-   "title": "‘Stop telling me useless s**t’ – Untelevised Oscar Piastri team radio after Abu Dhabi GP",
-   "url": "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-grand-prix-2026-team-radio",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "\"Thank you.\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F09%2F07160837%2Foscar-piastri-mclaren-f1-2026-italian-grand-prix-press-conference.jpg",
-   "date": "2026-12-08T20:03:29+00:00"
-  },
-  {
    "title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
    "url": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
    "source": "PC Gamer",
@@ -828,26 +958,6 @@
    "summary": "We know there are more Fallout games headed our way—Fallout 5 from Bethesda, Fallout something (New Vegas 2?) from Obsidian, plus remasters of Fallout 3 and Fallout: New Vegas. When are they coming? Uh, someday. While you wait, why not pry your eyes away from your Pip-Boys and gaze at a larger screen: the TV. Starting January 13, reality competition show Fallout Shelter: The Experiment will begin airing on Prime Video. Trailer up there. I'm as skeptical as anyone about a Fallout reality show because reality shows are made up of people who want to be on reality shows and I typically find those people, and their shows, more or less unwatchable. But I'm still a sucker for Fallout stuff,…",
    "image": "https://cdn.mos.cms.futurecdn.net/rmUkMwTbemh3zrUy4N354h-1794-80.jpg",
    "date": "2026-12-08T19:53:42+00:00"
-  },
-  {
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-   "date": "2026-12-08T19:45:07+00:00"
-  },
-  {
-   "title": "Mark Webber sends message after major F1 broadcast announcement",
-   "url": "https://www.planetf1.com/news/mark-webber-f1-channel-4-tributes",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The end of an era.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F08%2F02103712%2Fmark-webber-f1-2025-belgian-grand-prix.jpg",
-   "date": "2026-12-08T19:05:36+00:00"
   },
   {
    "title": "Back 4 Blood 2 leaked by SteamDB beta test listing",
@@ -870,36 +980,6 @@
    "date": "2026-12-08T18:37:04+00:00"
   },
   {
-   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
-   "date": "2026-12-08T18:04:02+00:00"
-  },
-  {
-   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
-   "date": "2026-12-08T18:00:00+00:00"
-  },
-  {
-   "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-   "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mottu-motorcycle.jpg?resize=1200,800",
-   "date": "2026-12-08T18:00:00+00:00"
-  },
-  {
    "title": "All 11 Formula 1 Teams Are Sending Runners to the 2027 London Marathon",
    "url": "https://marathonhandbook.com/f1-teams-london-marathon-2027/",
    "source": "Marathon Handbook",
@@ -920,36 +1000,6 @@
    "date": "2026-12-08T17:16:15+00:00"
   },
   {
-   "title": "New Liam Lawson announcement as New Zealand homecoming confirmed",
-   "url": "https://www.planetf1.com/news/liam-lawson-race-of-champions-2027-new-zealand",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Liam Lawson is heading home.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08101525%2Fliam-lawson-racing-bulls-f1-2026-abu-dhabi-grand-prix.jpg",
-   "date": "2026-12-08T17:00:54+00:00"
-  },
-  {
-   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-   "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
-   "date": "2026-12-08T17:00:38+00:00"
-  },
-  {
-   "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
-   "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Since its initial launch in 2013, Warframe's time on the market has coincided with the ascension, dominance, and—more recently—retraction of the live service game as the aspirational model for the games industry. But at a time when even Destiny 2, the other guntoting space wizard mainstay, has fallen out of publisher favor, Warframe is releasing major updates like Warframe: Tau, an expansion adding a second star system for players to explore and setting the scene for years of upcoming storytelling. In an interview with PC Gamer, creative director Rebecca Ford says Warframe owes its durability to a number of creative and strategic factors. But first and foremost, she says Warframe's still…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Kysh7KvCA9XWHHnQKaTx24-1920-80.jpg",
-   "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
    "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
    "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
    "source": "PC Gamer",
@@ -958,16 +1008,6 @@
    "summary": "Ever since I saw Guild Wars 3 in action back at Gamescom, I've been simultaneously buzzing with excitement and extremely frustrated with the slow passage of time. What am I going to do with myself between now and autumn 2027, when the beta kicks off? Thankfully, Arenanet has a solution. The Hall of Monuments is back. The OG system launched back in 2007 to allow Guild Wars players to prepare for the sequel by linking their accomplishments in the original game to the follow-up. As of today, you'll be able to do the same for Guild Wars 2 and 3. Here's how it works: Guild Wars 2 now features a Hall of Monuments panel in the top menu bar which will list objectives and accomplishments that will…",
    "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-2116-80.jpg",
    "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
-   "title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
-   "url": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Ah yes, a chance to unleash my inner Grinch. I promise not to do it too often. December is a time for reflection upon the past year, and let's face it, it hasn't been great at least as far as a lot of hardware prices are concerned. So, here's to another price hike to round out the year, this time reportedly from Samsung. According to South Korea's Electronic Times , \"industry sources\" yesterday said that Samsung has raised its DRAM prices by about 20% in the fourth quarter. \"Although the increases vary by product, prices of major products rose by 15% to more than 20% compared with the previous quarter,\" said its source. \"Price increases were particularly steep for high-bandwidth memory…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Fwp5FuJFvR6crHHitFXJXE-1920-80.jpg",
-   "date": "2026-12-08T16:31:14+00:00"
   },
   {
    "title": "Chinese Marathon Bans Runner Who Spat Water at Aid Station Volunteers",
@@ -1160,26 +1200,6 @@
    "date": "2026-12-08T09:08:51+00:00"
   },
   {
-   "title": "Sudha Kongara’s Parasakthi movie payment dispute: Madras HC stays order directing Dawn Pictures to furnish bank guarantee",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/sudha-kongara-parasakthi-movie-payment-dispute-madras-high-court-stays-order-directing-dawn-pictures-to-furnish-bank-guarantee/article71790416.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "A Division Bench of Justices N. Sathish Kumar and G.K. Muthukumaar stay the order passed by a single judge on October 16, 2026",
-   "image": "https://th-i.thgim.com/public/incoming/r3i6p5/article71790679.ece/alternates/LANDSCAPE_1200/Sudha%20Kongara_1.jpg",
-   "date": "2026-12-08T08:56:33+00:00"
-  },
-  {
-   "title": "‘Hirayasumi’ trailer: Netflix unveils first look at anime adaptation of Keigo Shinzo’s award-winning manga",
-   "url": "https://www.thehindu.com/entertainment/movies/hirayasumi-trailer-netflix-unveils-first-look-at-anime-adaptation-of-keigo-shinzos-award-winning-manga/article71790668.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "The new trailer for ‘Hirayasumi’ introduces a laid-back 29-year-old and his teenage cousin as they navigate work, relationships and the uncertainties of everyday life in Tokyo, ahead of the anime’s January 2027 premiere",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/w3iw0q/article71790657.ece/alternates/LANDSCAPE_1200/HY5KE0EXwAA6rqP.jpg",
-   "date": "2026-12-08T08:52:00+00:00"
-  },
-  {
    "title": "Sasikumar releases first look of Pugazh-starrer 'Kalyanam Aagiyum Brammachari'",
    "url": "https://www.dtnext.in/entertainment/cinema/sasikumar-releases-first-look-of-pugazh-starrer-kalyanam-aagiyum-brammachari",
    "source": "DT Next Cinema",
@@ -1278,26 +1298,6 @@
    "summary": "The provisional count of 6,096 sub-3 finishers is a race record and higher than any World Marathon Major managed this year, on Valencia's wettest December day since 1975. The post More Than 6,000 Runners Broke Three Hours at the Valencia Marathon appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-2025.jpg",
    "date": "2026-12-08T03:23:06+00:00"
-  },
-  {
-   "title": "Report: Fotyen Tesfay Couldn’t Feel Her Hands During the Valencia Marathon",
-   "url": "https://marathonhandbook.com/fotyen-tesfay-valencia-marathon-hypothermia/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Fotyen Tesfay's core temperature fell to 32.9°C (91.2°F) after the rain-soaked Valencia Marathon, according to her nutrition sponsor. She finished fifth. The post Report: Fotyen Tesfay Couldn’t Feel Her Hands During the Valencia Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Fotyen-Tesfay-4.jpg",
-   "date": "2026-12-07T20:59:25+00:00"
-  },
-  {
-   "title": "Eleven Americans Run Olympic Trials Qualifiers at the Valencia Marathon",
-   "url": "https://marathonhandbook.com/valencia-marathon-olympic-trials-qualifiers/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Ethan Shuley and Hillary Bor led seven U.S. men under 2:16:00 and four women broke 2:37:00, with Zach Panning and Travis Mahoney the only first-time qualifiers. The post Eleven Americans Run Olympic Trials Qualifiers at the Valencia Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-OTQ.jpg",
-   "date": "2026-12-07T16:39:26+00:00"
   },
   {
    "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
@@ -1480,6 +1480,26 @@
    "date": "2026-12-05T18:09:12+00:00"
   },
   {
+   "title": "The 5 drivers who could win the 2027 F1 title",
+   "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308510929.webp",
+   "date": ""
+  },
+  {
+   "title": "Lawson ‘didn’t like’ that contract delay was ‘dragged out’",
+   "url": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a strong 2026 season.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308509389.webp",
+   "date": ""
+  },
+  {
    "title": "Official race start times for 2027 F1 season confirmed",
    "url": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
    "source": "Formula 1",
@@ -1546,7 +1566,7 @@
    "category": "f1",
    "sub": "pad",
    "summary": "The Abu Dhabi post-season test completes the 2026 campaign, with a mix of full-time drivers and fresh faces taking to the Yas Marina Circuit.",
-   "image": "https://www.formula1.com/etc/designs/fom-website/social/f1-default-share.jpg",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Post_Season_Testing_in_Abu_Dhabi/2308841901.webp",
    "date": ""
   },
   {
@@ -1557,26 +1577,6 @@
    "sub": "max",
    "summary": "Max Verstappen's race engineer Gianpiero Lambiase has reflected on his final race alongside the Dutchman, stating that the Abu Dhabi Grand Prix \"encapsulated everything that we've been through in the last 11 years together\".",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308521591.webp",
-   "date": ""
-  },
-  {
-   "title": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
-   "url": "https://www.formula1.com/en/latest/article/f1-the-show-register-interest.7eHLOETquiwVpriVfhCEP",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/Unlocked2026/Social_Unlocked_Presale_Open_1920x1080px.webp",
-   "date": ""
-  },
-  {
-   "title": "Ticket sale date confirmed for 2027 season launch in Milan",
-   "url": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, will be available to purchase later this week.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/campaign/support-f1/F1%20The%20Show/F1%20Live%20Milan%20The%20Show%20KV%201%20(1).webp",
    "date": ""
   }
  ]
