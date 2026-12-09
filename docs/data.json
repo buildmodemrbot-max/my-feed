@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:34:52.038524+00:00",
+ "updated": "2026-12-09T18:51:48.225852+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "source": "BBC Sport F1",
@@ -187,7 +187,167 @@
    "sub": "pad",
    "summary": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
-   "date": "2026-12-25T15:36:04+00:00"
+   "date": "2026-12-25T15:36:25+00:00"
+  },
+  {
+   "title": "Nike Brings Its Marathon Sponsorships and Fuel Partners Together in World of Race",
+   "url": "https://marathonhandbook.com/nike-world-of-race/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The program adds a race-weekend concierge Nike tested at the Chicago Marathon and a new fuel partner, The Feed, to race deals that stretch from Shanghai to San Antonio. The post Nike Brings Its Marathon Sponsorships and Fuel Partners Together in World of Race appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/1-14-82.jpg",
+   "date": "2026-12-09T18:48:13+00:00"
+  },
+  {
+   "title": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
+   "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "A San Francisco Chronicle report says Charles \"Chuck\" O'Rear, the photographer who took the photo that became world famous as the default wallpaper of Windows XP, has died after a battle with cancer. You may not recognize O'Rear's name, but you're almost certainly familiar with Bliss, an image so iconic it has its own Wikipedia entry . Originally entitled Bucolic Green Hills, the photo was taken in 1996 near California's Napa-Sonoma county line: The hill in the photo had been covered with vineyards at one point, but they were cleared years earlier because of an insect infestation. It was reported in 2025 that vineyards on the hill have since been restored . The image was initially offered…",
+   "image": "https://cdn.mos.cms.futurecdn.net/VVxYMB4ju8evTtzf4aF9pP-1920-80.jpg",
+   "date": "2026-12-09T18:42:19+00:00"
+  },
+  {
+   "title": "A Cameraman Went Viral for Outrunning the Runners He Was Filming in Singapore",
+   "url": "https://marathonhandbook.com/singapore-marathon-cameraman-justin-broughton/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Justin Broughton, 33, says he ran about 150 meters with the elite pack, carrying a 3.5- to 4-kilogram camera rig, to get a backlit shot of the runners coming off a bridge. The post A Cameraman Went Viral for Outrunning the Runners He Was Filming in Singapore appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Singapore-Photographer.jpg",
+   "date": "2026-12-09T18:12:48+00:00"
+  },
+  {
+   "title": "Max Verstappen reacts as striking Red Bull Daytona livery breaks cover",
+   "url": "https://www.planetf1.com/news/max-verstappen-daytona-livery",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Remember that Red Bull can F1 livery from back in the day...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09175543%2Fmax-verstappen-red-bull-abu-dhabi-2026-planetf1-2.jpg",
+   "date": "2026-12-09T17:56:50+00:00"
+  },
+  {
+   "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
+   "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Twin Peaks has inspired plenty of videogames—Deadly Premonition, Alan Wake, and Thimbleweed Park to name a few—but it's never had an official videogame adaptation. That's about to change, as announced during the Day of the Devs showcase by Tim Schafer himself. Twin Peaks the game is being developed by Observer Interactive. The hook is that it picks up where the show's infamous 1991 cliffhanger left off. \"Our game takes place between series two and three, where Dale Cooper's trapped in the Black Lodge,\" Observer Interactive's COO/design director Matty McGrory said. \"He's trying to reconstruct what happened to him and what happened to Laura Palmer.\" While the story of Twin Peaks eventually…",
+   "image": "https://cdn.mos.cms.futurecdn.net/ELJMYS5ocYm3CREvBUvrgg-1920-80.jpg",
+   "date": "2026-12-09T17:56:40+00:00"
+  },
+  {
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+   "date": "2026-12-09T17:50:19+00:00"
+  },
+  {
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+   "date": "2026-12-09T17:47:47+00:00"
+  },
+  {
+   "title": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty",
+   "url": "https://www.planetf1.com/news/fia-mclaren-hearing-date-95-million-lando-norris-penalty",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lando Norris received a five-second penalty in Abu Dhabi.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F06151934%2Flando-norris-mclaren-abu-dhabi-2026-planetf1-1.jpg",
+   "date": "2026-12-09T17:45:15+00:00"
+  },
+  {
+   "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
+   "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas Marina but was handed a five-second penalty for cutting the track in his battle with Mercedes driver George Russell. As a result, Russell jumped above him in the final result ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-09T17:25:41+00:00"
+  },
+  {
+   "title": "You use this 3D-printed mouse with your foot, and I know it's for people with mobility issues but I really wanna try this in Counter-Strike",
+   "url": "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "I'll never not be impressed by the ingenuity of some DIY-ers. Ask me to concoct my own mouse using a pre-made circuit board and I'll stare at you blankly; ask me to make my own foot mouse using the same and I'll fade into the hedge behind me. Thankfully, I can watch others do these things from the sidelines. One resourceful rodent-modder has taken a circuit board from inside a mouse and turned it into a mouse you use with your foot. The project , which was shared on Reddit , is called FreeStep, \"an original single-foot foot-controlled mouse built with Rapoo 'Geek Core 2.0' mouse components.\" You can download the CAD or 3MF files for yourself on MakerWorld , if you wish to get foot-aiming…",
+   "image": "https://cdn.mos.cms.futurecdn.net/49paFRqKL7w5EY7PtXa87C-1445-80.jpg",
+   "date": "2026-12-09T17:14:17+00:00"
+  },
+  {
+   "title": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests",
+   "url": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "As part of BattleNet's 30th anniversary celebrations, Blizzard has collected a bunch of player stats from over the last 30 years so you can see just how much time you've spent in the launcher, and the games within it. Oh boy. \"Discover your personalized stats across Blizzard games, revisit your gaming milestones, and celebrate the mark you've made,\" an official post reads . \"Join the Battle.net 30th Anniversary Celebration and timewalk to claim a free Rewards Bundle featuring in-game items from six iconic Blizzard games.\" (Image credit: Blizzard) I actually lost my OG Battle Net account to the follies of youth (I didn't write my password down and used a throw-away email address), but my…",
+   "image": "https://cdn.mos.cms.futurecdn.net/DUvvd3HT4Dv8z3wmtrQiHg-1920-80.jpg",
+   "date": "2026-12-09T17:08:51+00:00"
+  },
+  {
+   "title": "CBFC has agreed to restore protagonist’s name in ‘Makkal Kaavalan’: Filmmakers",
+   "url": "https://www.thehindu.com/entertainment/movies/cbfc-clears-post-certification-modification-plea-for-makkal-kaavalan/article71796213.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The cop drama, starring South star Manikandan has been at the centre of an intense national debate surrounding the protagonist’s name, which was muted in the film",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/zh9jwt/article71786191.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
+   "date": "2026-12-09T17:05:57+00:00"
+  },
+  {
+   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
+   "date": "2026-12-09T17:00:00+00:00"
+  },
+  {
+   "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+   "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Freddy-Juez-and-Orlando-Espinoza.jpg?resize=900,1200",
+   "date": "2026-12-09T16:44:28+00:00"
+  },
+  {
+   "title": "Europa Universalis 5's game director says he's trying to save jobs with AI as more Paradox devs defend using Claude: 'Don't f*cking call this corporate greed'",
+   "url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Following Crusader Kings 3 game director Alexander Oltner's admission that he used Claude to generate subpar event text in the Silk & Silver DLC, Paradox's other teams have revealed just how much they use AI too. And oh boy, it's a lot. If you've played Europa Universalis 5, Stellaris, Victoria or Age of Wonders 4 recently, you've been playing games that take advantage of gen-AI all over the place. Previously on… Paradox AI drama In November, CK3's Silk & Silver DLC launched with low quality event text Paradox did not disclose any AI use, but the text had all the hallmarks of being AI generated In early December, CK3 game director Alexander Oltner admitted that he'd created the event text…",
+   "image": "https://cdn.mos.cms.futurecdn.net/PwDdZEChNsy2G6nMJcDGDi-1920-80.jpg",
+   "date": "2026-12-09T16:37:11+00:00"
+  },
+  {
+   "title": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
+   "url": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It's going to have taken nearly six years (five years and 10 months, to be specific) for the lawsuit filed by Wolfire Games to finally hit the courtroom via jury trial. Initially filed in April of 2021, Wolfire Games then accused Valve of monopolising its position in the gaming industry, while taking \"an extraordinarily high cut from nearly every sale that passes through its store.\" While it was dismissed in November of the same year, it was done so without prejudice, giving Wolfire 30 days to amend the complaint—and it did so. Over the years, the court proceedings themselves have been a source of interesting information, such as the fact that Valve was, at least in 2021, teeny-tiny . Or…",
+   "image": "https://cdn.mos.cms.futurecdn.net/KoswZZmqCzxjxs2RmESmDa-2560-80.jpg",
+   "date": "2026-12-09T16:37:02+00:00"
   },
   {
    "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
@@ -220,14 +380,14 @@
    "date": "2026-12-09T16:30:00+00:00"
   },
   {
-   "title": "CBFC has agreed to restore protagonist’s name in ‘Makkal Kaavalan’: Filmmakers",
-   "url": "https://www.thehindu.com/entertainment/movies/cbfc-clears-post-certification-modification-plea-for-makkal-kaavalan/article71796213.ece",
+   "title": "‘Let everything survive’: Shashi Tharoor on why the Ramayana belongs to everyone",
+   "url": "https://www.thehindu.com/entertainment/movies/let-everything-survive-shashi-tharoor-on-why-the-ramayana-belongs-to-everyone/article71794317.ece",
    "source": "The Hindu Cinema",
    "category": "tamil",
    "sub": "news",
-   "summary": "The cop drama, starring South star Manikandan has been at the centre of an intense national debate surrounding the protagonist’s name, ‘Ambedkar’, which was muted in the film",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/zh9jwt/article71786191.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
-   "date": "2026-12-09T16:10:31+00:00"
+   "summary": "As Discovery’s docuseries Itihasa: Ramayana Beyond Borders reaches our living rooms, Shashi Tharoor reflects on how the epic transcended borders and faiths to become Southeast Asia’s shared cultural heartbeat and why celebrating its countless retellings is vital to India’s pluralist spirit",
+   "image": "https://th-i.thgim.com/public/incoming/1kta92/article71794318.ece/alternates/LANDSCAPE_1200/Dr%20Shashi%20Tharoor%20still%202.jpg",
+   "date": "2026-12-09T16:23:28+00:00"
   },
   {
    "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
@@ -246,7 +406,7 @@
    "category": "biz",
    "sub": "",
    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/agentphone.png?resize=1200,630",
    "date": "2026-12-09T15:25:26+00:00"
   },
   {
@@ -365,7 +525,7 @@
    "source": "DT Next Cinema",
    "category": "tamil",
    "sub": "ott",
-   "summary": "CHENNAI: His name, which they removed from dialogues, the school register, his police name badge, and even his own signature, was S Ambethkar. After muting and erasing the protagonist’s name from the recent Tamil film, ‘ Makkal Kaavalan ’, the Central Board for Film Certification (CBFC) was forced to retreat following nationwide outrage – which hurt the BJP-led Union government at a time when there are several Assembly elections around the corner. Seemingly seeking to douse the fire over the erasure of Dr BR Ambedkar's name, the board reconsidered and reversed its decision. Sources said it was based on the “post-certification modifications sought by the filmmaker”. The filmmakers said when…",
+   "summary": "CHENNAI: His name, which they removed from dialogues, the school register, his police name badge, and even his own signature, was S Ambethkar. After muting and erasing the protagonist’s name from the recent Tamil film, ‘ Makkal Kaavalan ’, the Central Board for Film Certification (CBFC) was forced to retreat following nationwide outrage – which hurt the BJP-led Union government at a time when there are several Assembly elections around the corner. Seeking to douse the fire over the erasure of Dr BR Ambedkar's name, the board reconsidered and reversed its decision. Sources said it was based on the “post-certification modifications sought by the filmmaker”. The filmmakers said when they were…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fc7ctmisd%2FKaavalan-1.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-09T12:32:41+00:00"
   },
@@ -840,16 +1000,6 @@
    "date": "2026-12-08T23:02:17+00:00"
   },
   {
-   "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
-   "date": "2026-12-08T22:54:27+00:00"
-  },
-  {
    "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
    "url": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
    "source": "PC Gamer",
@@ -858,56 +1008,6 @@
    "summary": "The Southern Gothic action-adventure South of Midnight was a critical darling: We gave it an 83% review score as a \"poignant tale of hope and sorrow tailored to Deep South mythos,\" and reviewer Andrea Shearon went on to choose it as her personal pick game of the year for 2025, too. Alas, that strong critical response wasn't enough to secure Compulsion Games' position as an Xbox studio when the 2026 layoffs came around: The studio avoided closure , which is fortunate, and was set free with ownership of South of Midnight and its predecessor, We Happy Few. But it was reportedly forced to lay off an unknown number of employees, and immediately began looking for whatever work it could find—not…",
    "image": "https://cdn.mos.cms.futurecdn.net/VFNHr55mwDhSCKLKYEzEg8-1920-80.jpg",
    "date": "2026-12-08T22:33:13+00:00"
-  },
-  {
-   "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
-   "url": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "This week, Bungie is releasing Marathon's massive Symbiosis update as an attempt to reorient its extraction shooter's trajectory with PvE and team deathmatch offerings. That substantial revision is emblematic of the greater course correction ongoing at the studio as it works to climb back from its nadir of studio mismanagement, repeated layoff waves, and the all-in gamble on Marathon's extraction-centric future. One of the most dramatic casualties of Bungie's recent history was Destiny 2, which was ushered into end-of-service in May—and then drew enough grieving Guardians with its farewell update to dwarf Marathon's player activity. While Destiny has since been un-canceled , Bungie head of…",
-   "image": "https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg",
-   "date": "2026-12-08T22:19:30+00:00"
-  },
-  {
-   "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
-   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Much has changed about Path of Exile 2 since its early access debut in 2024. Grinding Gear Games toned down the worst parts of its soulslike combat, introduced rule-bending new classes , and polished up its campaign all before 1.0. PoE 2 will continue to evolve as time goes on, but its single biggest change is coming very soon: one gigantic patch to coincide with its full 1.0 release on December 11. There are over 36,000 words stuffed into the notes, detailing wide-ranging changes that will affect the entire game. Even my 900 hours in PoE 2 isn't enough to fully grasp the consequences of every change coming, but I've gone through the whole thing and plucked out the most important ones that…",
-   "image": "https://cdn.mos.cms.futurecdn.net/B5VRFa6jD3SfMuD84K8N2H-1920-80.jpg",
-   "date": "2026-12-08T21:46:07+00:00"
-  },
-  {
-   "title": "Vevo is shutting down in 2027",
-   "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2252885319.jpg?resize=1200,800",
-   "date": "2026-12-08T21:26:35+00:00"
-  },
-  {
-   "title": "Making sense of Silicon Valley’s fears of broken web encryption",
-   "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
-   "image": "https://techcrunch.com/wp-content/uploads/2020/01/GettyImages-934310080.2020-01-14-16_05_45.gif?resize=1200,674",
-   "date": "2026-12-08T21:20:00+00:00"
-  },
-  {
-   "title": "Major free-to-air F1 news confirmed; Final on-track running of 2026 concludes – round-up",
-   "url": "https://www.planetf1.com/news/channel-4-f1-highlights-announcement-tributes",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Your fast-paced Tuesday news round-up is go, go, go!",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08150119%2Fkimi-antonelli-channel-4-f1-microphone-planetf1.jpg",
-   "date": "2026-12-08T21:16:48+00:00"
   },
   {
    "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
@@ -920,26 +1020,6 @@
    "date": "2026-12-08T20:53:55+00:00"
   },
   {
-   "title": "McLaren reaches decision after FIA issues $95million Lando Norris penalty",
-   "url": "https://www.planetf1.com/news/mclaren-fia-lando-norris-penalty-appeal",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "McLaren has reached a decision.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08203613%2Flando-norris-mclaren-f1-2026-dutch-grand-prix-zandvoort.jpg",
-   "date": "2026-12-08T20:41:05+00:00"
-  },
-  {
-   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
-   "date": "2026-12-08T20:32:13+00:00"
-  },
-  {
    "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
    "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -948,36 +1028,6 @@
    "summary": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors' championship. The team had indicated on Sunday evening that it was considering challenging the decision and has now confirmed its request. A statement read: \"McLaren Racing ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-08T20:18:25+00:00"
-  },
-  {
-   "title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
-   "url": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "We know there are more Fallout games headed our way—Fallout 5 from Bethesda, Fallout something (New Vegas 2?) from Obsidian, plus remasters of Fallout 3 and Fallout: New Vegas. When are they coming? Uh, someday. While you wait, why not pry your eyes away from your Pip-Boys and gaze at a larger screen: the TV. Starting January 13, reality competition show Fallout Shelter: The Experiment will begin airing on Prime Video. Trailer up there. I'm as skeptical as anyone about a Fallout reality show because reality shows are made up of people who want to be on reality shows and I typically find those people, and their shows, more or less unwatchable. But I'm still a sucker for Fallout stuff,…",
-   "image": "https://cdn.mos.cms.futurecdn.net/rmUkMwTbemh3zrUy4N354h-1794-80.jpg",
-   "date": "2026-12-08T19:53:42+00:00"
-  },
-  {
-   "title": "Back 4 Blood 2 leaked by SteamDB beta test listing",
-   "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The week before The Game Awards is a fraught time for game studios, and stuff like this is why. Two days ahead of everyone's favorite annual blowout of surprise game announcements, Back 4 Blood 2 has been leaked by a closed beta test listing on SteamDB . The listing, shared on social media by Wario64, doesn't say much. It first appeared in SteamDB on November 17, but the name and key art weren't added until December 7. There is also, as far as I can see, no indication of a developer. Back 4 Blood 2 Closed Beta Test listed on SteamDB steamdb.info/app/5649780/ — @wario64.bsky.social ( @wario64.bsky.social.bsky.social ) 2026-12-08T18:39:59.402Z Original Back for Blood studio Turtle Rock said…",
-   "image": "https://cdn.mos.cms.futurecdn.net/FwMPPQxsYc9HfXWamPPJZP-668-80.jpg",
-   "date": "2026-12-08T18:40:38+00:00"
-  },
-  {
-   "title": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
-   "url": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Valve has disabled Portal 2's online co-op matchmaking amidst worries about a recently-discovered remote code execution (RCE) exploit that's reportedly targeting some of the company's older Source engine games. Warnings of the exploit surfaced earlier this week on Discord (via GamesRadar ), where moderators were warning that Portal 2's \"Find a Partner\" online matchmaking was being targeted by an exploit. The situation was unconfirmed at the time, but at least one moderator strongly cautioned against using online matchmaking until a security update was released. Portal 2's co-op matchmaking has a potential exploit from r/Portal A Portal 2 update with \" security fixes and improvements \"…",
-   "image": "https://cdn.mos.cms.futurecdn.net/4YPvYtD2rZqGcEPSvbZtLh-970-80.jpg",
-   "date": "2026-12-08T18:37:04+00:00"
   },
   {
    "title": "All 11 Formula 1 Teams Are Sending Runners to the 2027 London Marathon",
@@ -998,16 +1048,6 @@
    "summary": "Connor Mackey finished the California International Marathon in 2:49:53 after Joseph Lewis and Casey Roche lifted him over the line, 5:07 inside his Boston standard. The post Two Strangers Carried a Collapsed Marathoner the Last 20 Meters to His Boston Qualifier appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/CIM-Collapse-1.jpg",
    "date": "2026-12-08T17:16:15+00:00"
-  },
-  {
-   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-   "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Ever since I saw Guild Wars 3 in action back at Gamescom, I've been simultaneously buzzing with excitement and extremely frustrated with the slow passage of time. What am I going to do with myself between now and autumn 2027, when the beta kicks off? Thankfully, Arenanet has a solution. The Hall of Monuments is back. The OG system launched back in 2007 to allow Guild Wars players to prepare for the sequel by linking their accomplishments in the original game to the follow-up. As of today, you'll be able to do the same for Guild Wars 2 and 3. Here's how it works: Guild Wars 2 now features a Hall of Monuments panel in the top menu bar which will list objectives and accomplishments that will…",
-   "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-2116-80.jpg",
-   "date": "2026-12-08T17:00:00+00:00"
   },
   {
    "title": "Chinese Marathon Bans Runner Who Spat Water at Aid Station Volunteers",
@@ -1130,16 +1170,6 @@
    "date": "2026-12-08T11:43:02+00:00"
   },
   {
-   "title": "Runners From Eight Countries Set National Records at the Valencia Marathon",
-   "url": "https://marathonhandbook.com/valencia-marathon-national-records/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Susana Godinho Santos broke Rosa Mota's Portuguese record from 1985, Andrea Kolbeinsdóttir took 4:07 off Iceland's, and Fabienne Schlumpf ran a Swiss record three seconds inside the LA28 Olympic standard. The post Runners From Eight Countries Set National Records at the Valencia Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-NR.jpg",
-   "date": "2026-12-08T11:41:52+00:00"
-  },
-  {
    "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
    "url": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1188,16 +1218,6 @@
    "summary": "Global equities pulled back under an AI-led technology sell-off and expectations of a Federal Reserve rate hike. Bitcoin stabilised near US$46,900 to US$47,800 after recent volatility. That split matters. Wall Street reduced exposure to the areas that led the last rally, while digital assets enjoyed a relief bounce without a clear independent driver. In my view, equity stress still sets the tone for the broader risk landscape, and the crypto rebound looks more mechanical than conviction-driven. As I mentioned yesterday , the combined signal is caution rather than panic because defensive sectors attracted money while volatility rose. Technology carried the heaviest burden. Nvidia (NVDA) fell…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-2.png",
    "date": "2026-12-08T09:34:31+00:00"
-  },
-  {
-   "title": "‘Why, Vani?’: How a Telugu indie film sold out at IFFI Goa",
-   "url": "https://www.thehindu.com/entertainment/movies/why-vani-how-a-telugu-indie-film-sold-out-at-iffi-goa/article71790599.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Director Dhanush Dandu and actor, co-producer Namrata Tipirneni on their film’s IFFI New Horizons premiere and the need for a self-sustaining indie ecosystem in Telugu cinema",
-   "image": "https://th-i.thgim.com/public/incoming/70a834/article71790648.ece/alternates/LANDSCAPE_1200/wv-2.jpg",
-   "date": "2026-12-08T09:08:51+00:00"
   },
   {
    "title": "Sasikumar releases first look of Pugazh-starrer 'Kalyanam Aagiyum Brammachari'",
@@ -1288,16 +1308,6 @@
    "summary": "CHENNAI: The Tamil Nadu State Commission for Scheduled Castes and Scheduled Tribes (SC/ST) has sought an explanation from the Central Board of Film Certification (CBFC ) over the muting of the name ‘Ambedkar’ throughout the Tamil film Makkal Kaavalan , which was released on December 4. The CBFC sparked a major controversy by requiring that the protagonist’s name, ‘Ambedkar’, be muted and blurred, and that a scene showing Dr BR Ambedkar’s signature be cut, before granting a U/A 16+ certificate. In a special notice dated December 7, the commission referred to reports published in the media and on social media on December 5 and 6 regarding the issue. The film, directed by debutant Santhosh…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-07%2Fl7t9znsl%2Fmovie.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-08T03:38:05+00:00"
-  },
-  {
-   "title": "More Than 6,000 Runners Broke Three Hours at the Valencia Marathon",
-   "url": "https://marathonhandbook.com/valencia-marathon-sub-3-finishers-record/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The provisional count of 6,096 sub-3 finishers is a race record and higher than any World Marathon Major managed this year, on Valencia's wettest December day since 1975. The post More Than 6,000 Runners Broke Three Hours at the Valencia Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-2025.jpg",
-   "date": "2026-12-08T03:23:06+00:00"
   },
   {
    "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
@@ -1458,16 +1468,6 @@
    "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix. Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-06T15:07:39+00:00"
-  },
-  {
-   "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
-   "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen has defeated Oscar Piastri with a penultimate-lap pass to claim his fifth win of Formula 2026 in Abu Dhabi, as McLaren beat Red Bull to third in the constructors' championship - subject to a post-race investigation. Verstappen swept past Piastri on the 57th tour of the 58-lap race, taking not only his fifth win of the season but also ending his partnership with departing race ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s6/lando-norris-mclaren-max-verst-2.jpg",
-   "date": "2026-12-06T14:46:02+00:00"
   },
   {
    "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
