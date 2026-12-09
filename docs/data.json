@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:46:52.958278+00:00",
+ "updated": "2026-12-09T01:00:27.446326+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "source": "BBC Sport F1",
@@ -144,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "source": "Marathon Handbook",
@@ -175,10 +175,100 @@
   {
    "source": "KrASIA",
    "ok": false,
-   "error": "HTTP Error 404: Not Found"
+   "error": "unbound prefix: line 1, column 88024"
   }
  ],
  "items": [
+  {
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
+   "date": "2026-12-08T23:54:44+00:00"
+  },
+  {
+   "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
+   "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Nvidia, its board of directors, and CEO Jensen Huang are being sued by an Nvidia shareholder over their decision to rehire Huang less than two weeks after his November resignation over his relationship with Alice Huang, alleged to be a Chinese intelligence asset. The suit (via Bloomberg ), filed by Rob Jennis on behalf of Nvidia shareholder Jennis Trust, alleges that Huang breached his fiduciary duty to the company by concealing and then repeatedly lying about his relationship with Alice Huang, then the CEO of Singapore-based tech company Megaspeed. The board failed in its own duties by reinstating Huang as CEO before its investigations into his conduct, and possible breaches of US national…",
+   "image": "https://cdn.mos.cms.futurecdn.net/uGEZDfc6uNttbCcRJXCYQ4-2560-80.jpg",
+   "date": "2026-12-08T23:51:19+00:00"
+  },
+  {
+   "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lewis Hamilton says he will continue to speak up about wealth inequality and injustice after Elon Musk brands him a 'hypocrite'.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/909c/live/a7692c90-f35a-11f1-87c6-37b8b8efec97.jpg",
+   "date": "2026-12-08T23:31:09+00:00"
+  },
+  {
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+   "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
+   "date": "2026-12-08T23:06:51+00:00"
+  },
+  {
+   "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
+   "url": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Star Wars already has its own collectible card game called Star Wars: Unlimited, which Fantasy Flight Games has been publishing in 2024. Some players assumed that meant Star Wars wouldn't join the list of settings in Magic: The Gathering's growing line of crossover expansions called Universes Beyond, but then the existence of the Final Fantasy Trading Card Game didn't stop the JRPG series from becoming one of the better-received Magic sets . And now, Magic: The Gathering Star Wars has been announced. The announcement trailer pays homage to the original movie's practical effects with a hand-made set recreating a scene on Tatooine with help from some Magic cards. There's an accompanying…",
+   "image": "https://cdn.mos.cms.futurecdn.net/7XdohwM9iJprqeWWWyxDL8-1920-80.jpg",
+   "date": "2026-12-08T23:02:17+00:00"
+  },
+  {
+   "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
+   "date": "2026-12-08T22:54:27+00:00"
+  },
+  {
+   "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
+   "url": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Southern Gothic action-adventure South of Midnight was a critical darling: We gave it an 83% review score as a \"poignant tale of hope and sorrow tailored to Deep South mythos,\" and reviewer Andrea Shearon went on to choose it as her personal pick game of the year for 2025, too. Alas, that strong critical response wasn't enough to secure Compulsion Games' position as an Xbox studio when the 2026 layoffs came around: The studio avoided closure , which is fortunate, and was set free with ownership of South of Midnight and its predecessor, We Happy Few. But it was reportedly forced to lay off an unknown number of employees, and immediately began looking for whatever work it could find—not…",
+   "image": "https://cdn.mos.cms.futurecdn.net/VFNHr55mwDhSCKLKYEzEg8-1920-80.jpg",
+   "date": "2026-12-08T22:33:13+00:00"
+  },
+  {
+   "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
+   "url": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "This week, Bungie is releasing Marathon's massive Symbiosis update as an attempt to reorient its extraction shooter's trajectory with PvE and team deathmatch offerings. That substantial revision is emblematic of the greater course correction ongoing at the studio as it works to climb back from its nadir of studio mismanagement, repeated layoff waves, and the all-in gamble on Marathon's extraction-centric future. One of the most dramatic casualties of Bungie's recent history was Destiny 2, which was ushered into end-of-service in May—and then drew enough grieving Guardians with its farewell update to dwarf Marathon's player activity. While Destiny has since been un-canceled , Bungie head of…",
+   "image": "https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg",
+   "date": "2026-12-08T22:19:30+00:00"
+  },
+  {
+   "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
+   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Much has changed about Path of Exile 2 since its early access debut in 2024. Grinding Gear Games toned down the worst parts of its soulslike combat, introduced rule-bending new classes , and polished up its campaign all before 1.0. PoE 2 will continue to evolve as time goes on, but its single biggest change is coming very soon: one gigantic patch to coincide with its full 1.0 release on December 11. There are over 36,000 words stuffed into the notes, detailing wide-ranging changes that will affect the entire game. Even my 900 hours in PoE 2 isn't enough to fully grasp the consequences of every change coming, but I've gone through the whole thing and plucked out the most important ones that…",
+   "image": "https://cdn.mos.cms.futurecdn.net/B5VRFa6jD3SfMuD84K8N2H-1920-80.jpg",
+   "date": "2026-12-08T21:46:07+00:00"
+  },
   {
    "title": "Vevo is shutting down in 2027",
    "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
@@ -410,16 +500,6 @@
    "date": "2026-12-08T17:00:00+00:00"
   },
   {
-   "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
-   "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Since its initial launch in 2013, Warframe's time on the market has coincided with the ascension, dominance, and—more recently—retraction of the live service game as the aspirational model for the games industry. But at a time when even Destiny 2, the other guntoting space wizard mainstay, has fallen out of publisher favor, Warframe is releasing major updates like Warframe: Tau, an expansion adding a second star system for players to explore and setting the scene for years of upcoming storytelling. In an interview with PC Gamer, creative director Rebecca Ford says Warframe owes its durability to a number of creative and strategic factors. But first and foremost, she says Warframe's still…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Kysh7KvCA9XWHHnQKaTx24-1920-80.jpg",
-   "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
    "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
    "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
    "source": "PC Gamer",
@@ -427,6 +507,16 @@
    "sub": "",
    "summary": "Ever since I saw Guild Wars 3 in action back at Gamescom, I've been simultaneously buzzing with excitement and extremely frustrated with the slow passage of time. What am I going to do with myself between now and autumn 2027, when the beta kicks off? Thankfully, Arenanet has a solution. The Hall of Monuments is back. The OG system launched back in 2007 to allow Guild Wars players to prepare for the sequel by linking their accomplishments in the original game to the follow-up. As of today, you'll be able to do the same for Guild Wars 2 and 3. Here's how it works: Guild Wars 2 now features a Hall of Monuments panel in the top menu bar which will list objectives and accomplishments that will…",
    "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-2116-80.jpg",
+   "date": "2026-12-08T17:00:00+00:00"
+  },
+  {
+   "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
+   "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Since its initial launch in 2013, Warframe's time on the market has coincided with the ascension, dominance, and—more recently—retraction of the live service game as the aspirational model for the games industry. But at a time when even Destiny 2, the other guntoting space wizard mainstay, has fallen out of publisher favor, Warframe is releasing major updates like Warframe: Tau, an expansion adding a second star system for players to explore and setting the scene for years of upcoming storytelling. In an interview with PC Gamer, creative director Rebecca Ford says Warframe owes its durability to a number of creative and strategic factors. But first and foremost, she says Warframe's still…",
+   "image": "https://cdn.mos.cms.futurecdn.net/Kysh7KvCA9XWHHnQKaTx24-1920-80.jpg",
    "date": "2026-12-08T17:00:00+00:00"
   },
   {
@@ -510,36 +600,6 @@
    "date": "2026-12-08T16:00:00+00:00"
   },
   {
-   "title": "Nori launches an AI agent to help families manage their everyday lives",
-   "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
-   "date": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "title": "Nvidia keeps finding out about chip diversion from journalists",
-   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-   "date": "2026-12-08T15:47:40+00:00"
-  },
-  {
-   "title": "Roblox brings its AI game creation tool Build to the US",
-   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
-   "date": "2026-12-08T15:41:08+00:00"
-  },
-  {
    "title": "Mika Hakkinen daughter at centre of new announcement",
    "url": "https://www.planetf1.com/news/mika-hakkinen-daughter-at-centre-of-new-announcement",
    "source": "PlanetF1",
@@ -610,16 +670,6 @@
    "date": "2026-12-08T14:08:42+00:00"
   },
   {
-   "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
-   "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Hudson is Overwatch's next hero, and my favourite pick of this year's new additions . We're now just hours away from his official debut in season 6, but ahead of this, we've had a peek at what he will bring to team fights, and it's definitely going to shake things up. The first thing you'll probably notice about Hudson is his detective-noir aesthetic. He fully leans into this with abilities like his sucker punch, an umbrella that can turn into a shield, and a zipline, which grants you some of the best movement of any Overwatch character. But the \"crown jewel\" of Hudson's kit is undoubtedly his ultimate, Lights Out. Hudson fires a smoke bomb from his umbrella, which has a small arc and will…",
-   "image": "https://cdn.mos.cms.futurecdn.net/SMbbSoU33GnipdqpNPGmNH-1920-80.png",
-   "date": "2026-12-08T14:08:35+00:00"
-  },
-  {
    "title": "F1 LIVE Milan: Everything you need to know about F1 2027 season launch",
    "url": "https://www.planetf1.com/news/f1-live-milan-2027-how-to-buy-tickets-prices",
    "source": "PlanetF1",
@@ -640,16 +690,6 @@
    "date": "2026-12-08T13:05:22+00:00"
   },
   {
-   "title": "Linus Torvalds' one-line Linux Wi-Fi driver fix means 'wireless no longer needs a manual restart when the firmware goes tits up'",
-   "url": "https://www.pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "It starts with a one-line fix for one laptop and one bit of wireless adapter hardware, but Linus Torvalds' solitary change to the Ath10k wireless driver could be of a real benefit to a swathe of Linux laptop users suffering from dodgy network connections. Phoronix first reported on the update Torvalds added to make his own laptop's Wi-Fi connection more reliable. The fix was made for the QCA6174 Qualcomm wireless networking hardware, and has now been merged into the Linux 7.4 kernel so that others can benefit, too. Essentially, Torvalds has just flipped one line from .hw_restart_disconnect = false to .hw_restart_disconnect = true for his particular hardware. \"I've been running this on my…",
-   "image": "https://cdn.mos.cms.futurecdn.net/r7kH7a3UqjhfFT7a798xhm-2560-80.jpg",
-   "date": "2026-12-08T12:45:36+00:00"
-  },
-  {
    "title": "‘Trinity’ series review: The ‘Bodyguard’ team delivers a tedious military thriller",
    "url": "https://www.thehindu.com/entertainment/movies/trinity-series-review-the-bodyguard-team-delivers-a-tedious-military-thriller/article71791007.ece",
    "source": "The Hindu Cinema",
@@ -658,16 +698,6 @@
    "summary": "Richard Madden and Gugu Mbatha-Raw put considerable effort into generating interest in this end-of-days submarine mini-series, but to no avail",
    "image": "https://th-i.thgim.com/public/entertainment/movies/wb077a/article71791520.ece/alternates/LANDSCAPE_1200/AAAAQcdsMq_bGzFcC_IvxzVGw4RF79tXvuzIXsBnZQOmpc8E1nKpdoKBerPLlGyusPA1jc3bSo8WqscNGAEyWWDl5xy7nQXNOvi5QvfNOCbn9oR8_gDEYC_0nzsIVSPxmpI7p93t3VAIngjbmXTG3PUQh9JmuTs.jpg",
    "date": "2026-12-08T12:44:15+00:00"
-  },
-  {
-   "title": "A PSU brand has reportedly been fined by the Chinese government for faking power efficiency certificates",
-   "url": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Chinese power supply brand Yestarry has reportedly been fined by the Chinese government for faking its efficiency badges. As reported by Uniko's Hardware , and according to both videos on Chinese social media platform Bilibili and one industry insider, the brand was putting the industry-standard 80 Plus certifications on its hardware without checking or acquiring the certification. As pointed out by Hardware Busters , 42 power supplies were analysed, all of which had the claimed 80 Plus certification on their website, yet none of the products had that certification in real life. The fine for such an infraction is reportedly just 6,000 yuan ($900 at the time of writing). Yestarry has since…",
-   "image": "https://cdn.mos.cms.futurecdn.net/i3bonQ5rxzT5qB9kbg4WbJ-1920-80.jpeg",
-   "date": "2026-12-08T12:34:05+00:00"
   },
   {
    "title": "The New York Times acquires Letterboxd for $330 million in major expansion beyond news",
@@ -728,16 +758,6 @@
    "summary": "The film features an ensemble that includes professional fighters Rico Verhoeven and Dave Bautista as well as UFC wrestlers Michael Chandler, Michael “Venom” Page, Tyron Woodley and Stephen Thompson",
    "image": "https://th-i.thgim.com/public/entertainment/movies/zeayze/article71791193.ece/alternates/LANDSCAPE_1200/cvr%20-%202026-12-08T170128.061.jpg",
    "date": "2026-12-08T11:43:02+00:00"
-  },
-  {
-   "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "World of Warcraft: Midnight's retail version has had a big problem over the past week, in that keybinds, macros, and UI settings—some of which players have been enjoying for years—were randomly getting wiped clean and reset. The bug had something to do with retail's new Talebound roguelike mode, a limited-time event similar to Plunderstorm. The good news is that Blizzard's pretty sure it's fixed the problem: \"Thank you so much for your patience while we looked for a way to recover these settings,\" writes community manager Linxy on the game's forums. \"We know how much time goes into getting your settings just right, and we know what a pain it is to lose them.\" The bad news—insofar that if…",
-   "image": "https://cdn.mos.cms.futurecdn.net/NMkcWYnUiW6Fr8h3UReQXR-1920-80.png",
-   "date": "2026-12-08T11:41:53+00:00"
   },
   {
    "title": "Runners From Eight Countries Set National Records at the Valencia Marathon",
@@ -1068,16 +1088,6 @@
    "summary": "The construction industry has long struggled with digital transformation initiatives, and bridging the gap between the rapid evolution of high-tech solutions and a workforce that’s long depended on traditional practices. Now, as vibe coding broadens the capabilities of resource-scarce contractors, we could see more meaningful change help to transform the industry. When applied to construction, vibe coding has the ability to create custom software through plain-language prompts to AI rather than writing code. This helps to replace the necessity of enterprise platforms with more simple and tailored micro-tools. In terms of productivity, it can also mark a step away from bloated off-the-shelf…",
    "image": "https://e27.co/wp-content/uploads/2026/11/b8dd95b9-6c16-4572-9840-9ddc2c92931a.png",
    "date": "2026-12-08T01:00:40+00:00"
-  },
-  {
-   "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
-   "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The recently-released Rayman Legends Retold has a message to the games industry: \"Train all your AI as you want, but you will never reach the same level of love, soul, and passion in your game.\" Or, at least, someone on the dev team wanted us to hear that. The message is part of a longer string of text that is read out by the game's menu narrator after entering a long cheat code into the pause menu. The code, posted by Got4n on X , is: Right, Right, Left, Left, Up, Down, Up, Up, Up, Right, Right, Left, Left, Up, Down, Up, Up, Up. I hopped into Rayman Legends Retold myself and tested the code with an Xbox controller, and it works. If you're trying it yourself, make sure you have menu…",
-   "image": "https://cdn.mos.cms.futurecdn.net/CzoG3wkqr536KiAhiRAUAR-2212-80.png",
-   "date": "2026-12-08T00:39:07+00:00"
   },
   {
    "title": "Report: Fotyen Tesfay Couldn’t Feel Her Hands During the Valencia Marathon",
@@ -1470,14 +1480,154 @@
    "date": "2026-12-04T14:10:57+00:00"
   },
   {
-   "title": "I can do better when racing Leclerc, says Hamilton",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "2026 Abu Dhabi F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
    "category": "f1",
-   "sub": "pad",
-   "summary": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
-   "date": "2026-12-03T15:48:27+00:00"
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. VOTING IS NOW CLOSED. Who have been the top 3 drivers this season? Who has been the most…",
+   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
+   "date": "2026-11-30T18:31:51+00:00"
+  },
+  {
+   "title": "2026 Qatar F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
+   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
+   "date": "2026-11-24T12:04:51+00:00"
+  },
+  {
+   "title": "2026 Las Vegas F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
+   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
+   "date": "2026-11-15T13:23:19+00:00"
+  },
+  {
+   "title": "2026 Interlagos F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
+   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
+   "date": "2026-11-04T19:26:53+00:00"
+  },
+  {
+   "title": "2026 Mexico F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
+   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
+   "date": "2026-10-27T11:51:15+00:00"
+  },
+  {
+   "title": "2026 Austin F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
+   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
+   "date": "2026-10-19T11:50:12+00:00"
+  },
+  {
+   "title": "2026 Singapore F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
+   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
+   "date": "2026-10-06T10:03:40+00:00"
+  },
+  {
+   "title": "2026 Malaysia F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
+   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
+   "date": "2026-09-28T08:51:29+00:00"
+  },
+  {
+   "title": "2026 Baku F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
+   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
+   "date": "2026-09-21T10:16:18+00:00"
+  },
+  {
+   "title": "2026 Madring F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
+   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
+   "date": "2026-09-09T09:21:15+00:00"
+  },
+  {
+   "title": "2026 Zandvoort F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
+   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
+   "date": "2026-08-17T11:04:53+00:00"
+  },
+  {
+   "title": "2026 Hungary F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
+   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
+   "date": "2026-07-21T12:25:23+00:00"
+  },
+  {
+   "title": "2026 Spa F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
+   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
+   "date": "2026-07-13T07:56:32+00:00"
+  },
+  {
+   "title": "2026 Austria F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
+   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
+   "date": "2026-06-22T08:59:57+00:00"
+  },
+  {
+   "title": "2026 Barcelona Driver Power Rankings",
+   "url": "https://f1guydan.substack.com/p/2026-barcelona-driver-power-rankings",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis & Subscribe To Alerts At : theScore Support : Donate! 👋 Goodbye Barcelona SPOILER ALERT - YOU SHOULD ALREADY KNOW THERE IS ONLY 1 OPTION FOR THE TOP SPOT Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Driver Power Rankings 30 years after Michael Schumacher got his first win for Ferrari in Barcelona, Hamilton followed in his footsteps at the very same circuit. Like that magical 1996 moment in Barcelona, this felt like the start of something truly special. In a race that tested tyre management, peak pace, and consistency, Hamilton was in a class of…",
+   "image": "https://substackcdn.com/image/fetch/$s_!GFbY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c8969d-a5a3-472a-8d38-957aae65ccaf_4096x2591.jpeg",
+   "date": "2026-06-16T10:19:05+00:00"
   },
   {
    "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
