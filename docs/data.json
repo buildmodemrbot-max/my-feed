@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:00:27.446326+00:00",
+ "updated": "2026-12-09T04:17:00.539299+00:00",
  "categories": [
   {
    "id": "f1",
@@ -144,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Marathon Handbook",
@@ -175,10 +175,140 @@
   {
    "source": "KrASIA",
    "ok": false,
-   "error": "unbound prefix: line 1, column 88024"
+   "error": "HTTP Error 404: Not Found"
   }
  ],
  "items": [
+  {
+   "title": "“My product had an accent”: 23 founders on the customer lessons investors missed",
+   "url": "https://e27.co/my-product-had-an-accent-23-founders-on-the-customer-lessons-investors-missed-20261209/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Investors ask founders about market size. Customers ask about spare parts. That gap, between the questions asked in the boardroom and the ones asked on the factory floor, the hotel lobby or the WhatsApp support chat, is where many startups are quietly made or broken. A pitch deck can survive a sceptical VC. It rarely survives a customer who simply stops paying. So for the second instalment of our year-ender series, we asked founders across Southeast Asia to share one specific moment in 2026 when a customer, user, merchant or partner changed how they think about their product or business. We wanted the moments no investor update would ever include. Also Read: If 2026 were a startup: 23…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Listicle_customers_learning.jpeg",
+   "date": "2026-12-09T04:14:44+00:00"
+  },
+  {
+   "title": "How industry experts can choose the right workflow for their first AI product",
+   "url": "https://e27.co/how-industry-experts-can-choose-the-right-workflow-for-their-first-ai-product-20261117/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Building an AI product often starts with an exciting idea: automate a process, introduce an intelligent assistant, or use generative AI to improve an existing service. But the most important early decision is not which model to use or which technology stack to adopt. It is choosing the right workflow. For industry experts considering their first AI product, this decision can determine whether the result becomes a useful business tool or remains an interesting technical experiment. The challenge is that industry knowledge does not automatically translate into a good AI use case. Experts understand their field, its challenges, and its inefficiencies. However, identifying which of those…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/0a2795b8-bfe5-4ab3-bc8b-fea020c6d3c9.png",
+   "date": "2026-12-09T04:00:46+00:00"
+  },
+  {
+   "title": "Marathon Power Rankings: Ngetich, Deriba and Abdalla Enter the Top 10 After Valencia",
+   "url": "https://marathonhandbook.com/marathon-power-rankings-ngetich-deriba-and-abdalla-enter-the-top-10-after-valencia/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Abdalla, Ngetich and Deriba break into our world top 10 after Valencia, while the sport’s best men hold their places. The post Marathon Power Rankings: Ngetich, Deriba and Abdalla Enter the Top 10 After Valencia appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/power-rankings-yaseen-abdalla-dec-8-2026.jpg",
+   "date": "2026-12-09T03:54:12+00:00"
+  },
+  {
+   "title": "Sasikumar releases first look of Pugazh-starrer 'Kalyanam Aagiyum Brammachari'",
+   "url": "https://www.dtnext.in/entertainment/cinema/sasikumar-releases-first-look-of-pugazh-starrer-kalyanam-aagiyum-brammachari-2",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI : Well known Tamil actor and director Sasikumar on Tuesday released the first look of director Nazur's eagerly awaited horror comedy 'Kalyanam Aagiyum Brammachari', featuring actor Pugazh in the lead, much to the delight of fans and film buffs. Taking to his social media timelines, actor and director Sasikumar wrote, \"Happy to Launch the First Look Of #KalyanamAagiyumBrammachari. Congratulations to the entire team. Directed by Nazur. Stay tuned for the More exciting updates!\" Actor Pugazh took to his Instagram page to pen an emotional note in Tamil to his fans on the occasion. He wrote, \"Thank you to the hearts that clapped for me at every step of my journey. Thank you to my loved…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fek9v1znb%2F1-4.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-09T03:18:01+00:00"
+  },
+  {
+   "title": "Atome borrows US$170M as Malaysia’s BNPL rulebook tightens",
+   "url": "https://e27.co/atome-borrows-us170m-as-malaysias-bnpl-rulebook-tightens-20261209/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Atome has done what most Southeast Asian fintechs now do when they need to grow: it has borrowed instead of selling more equity. The buy now, pay later (BNPL) and digital credit platform has closed a RM695 million (about US$170 million) senior secured revolving credit facility for its Malaysian business. It is the company’s first syndicated loan in ringgit. A revolving facility works much like a corporate credit card: Atome can draw on the line, repay it and draw on it again. “Senior secured” means the lenders get repaid first and hold collateral. Atome did not say what assets back the facility, but lending platforms usually pledge their loan receivables. Also Read: Malaysia’s digital…",
+   "image": "https://e27.co/wp-content/uploads/2026/01/Atome_debt_2026.png",
+   "date": "2026-12-09T03:07:23+00:00"
+  },
+  {
+   "title": "Winning Singapore in 2027 doesn’t mean you’ve won Southeast Asia",
+   "url": "https://e27.co/winning-singapore-in-2027-doesnt-mean-youve-won-southeast-asia-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Singapore is one of the best places to build a startup with regional ambitions. Access to capital, sophisticated customers, international talent and a business-friendly environment make it an ideal launchpad. But success in Singapore can also create a dangerous sense of confidence about what comes next. You’ve raised funding, landed impressive customers and built a strong team. Your pitch deck already says Southeast Asia, your website talks about regional leadership, and investors are eager to see expansion into Indonesia, Vietnam or Thailand. The problem is that winning Singapore doesn’t mean you’ve won Southeast Asia. Having spent years building and running PRecious Communications across…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/e27-68-1.png",
+   "date": "2026-12-09T03:00:56+00:00"
+  },
+  {
+   "title": "A 20% haircut for Bitcoin and a 2% haircut for stablecoins. Who wins?",
+   "url": "https://e27.co/a-20-haircut-for-bitcoin-and-a-2-haircut-for-stablecoins-who-wins-20261209/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "The crypto market gave investors two distinct signals this week. One was a sharp but narrow Bitcoin bounce that looks more like a tactical squeeze than a trend change. The other was a formal SEC proposal on broker-dealer crypto custody that could reshape how mainstream firms hold digital assets, even though it remains a draft. The bounce deserves scepticism and the SEC draft deserves close scrutiny. The first is short-term price action. The second is market structure. I would see the price move as a test of nerves and the regulatory move as a test of institutional intent. Bitcoin rose 1.27 per cent to US$47,397.16 in 24 hours, modestly ahead of the broader crypto market’s 0.67 per cent…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/e27-5.png",
+   "date": "2026-12-09T02:59:54+00:00"
+  },
+  {
+   "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
+   "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Frank Miller died in hospital on Sunday of atherosclerotic cardiovascular disease, the New York Times reports. He was 69. Miller is best known for his work in comics as writer and artist of influential runs of Daredevil and Batman, as well as his own creations Sin City and 300. His Batman miniseries The Dark Knight Returns, which imagined an aging Bruce Wayne returning from retirement in a cyberpunk-ish near future, cemented the grim-and-gritty interpretation of the character for decades afterwards, culminating in Christopher Nolan's 2008 film, The Dark Knight. Miller also wrote comics based on RoboCop, as well as a screenplay for RoboCop 2 that ultimately went unused. The videogame RoboCop…",
+   "image": "https://cdn.mos.cms.futurecdn.net/G7MsBeTFv5BfuivrZGPBv6-1920-80.jpg",
+   "date": "2026-12-09T02:23:59+00:00"
+  },
+  {
+   "title": "Arya's Vettuvam promises a dystopian action spectacle; teaser out",
+   "url": "https://www.dtnext.in/entertainment/cinema/aryas-vettuvam-promises-a-dystopian-action-spectacle-teaser-out",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Pa Ranjith's upcoming film Vettuvam has been drawing attention for its intriguing premise and ambitious dystopian setting. Now, the release of its teaser has added to the curiosity surrounding the film, offering a glimpse into a world marked by power struggles, discrimination and impending destruction. The film is slated to hit theatres during Pongal 2027. Pa Ranjith is producing Vettuvam under his Neelam Productions banner, in association with S Sai Devanand and S Sai Venkateswaran of Learn and Teach Production. The teaser begins with a foreboding voiceover describing a world on the brink of destruction, where discrimination and the abuse of power have taken hold. It then offers…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fa02fmsc0%2F1-6.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-09T02:19:11+00:00"
+  },
+  {
+   "title": "Will the AI companies Amazonise the software and services industries?",
+   "url": "https://e27.co/will-the-ai-companies-amazonise-the-software-and-services-industries-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "AI companies are turning their subscriptions into competitors for software and services that people currently buy separately. OpenAI has added health and personal finance services to its ChatGPT assistant, while Meta promises more business services. Their ambition is to make the assistant the place customers go to get things done. A specialist business, selling a particular service separately, could find itself competing against something already included in its customer’s subscription. This is how AI could “Amazonise” services: bring more purchases into one customer relationship. Some functions would be supplied directly; others would come from outside businesses. An AI company could gain…",
+   "image": "https://e27.co/wp-content/uploads/2026/10/e27-67.png",
+   "date": "2026-12-09T02:00:52+00:00"
+  },
+  {
+   "title": "Frank Miller, comic book icon behind 'Dark Knight Returns', 'Sin City', passes away",
+   "url": "https://www.dtnext.in/entertainment/cinema/frank-miller-comic-book-icon-behind-dark-knight-returns-sin-city-passes-away",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "LOS ANGELES : Frank Miller, the acclaimed comic book writer and artist best known for creating '300' and 'Sin City' and his celebrated work on 'Batman' and 'Daredevil', has passed away. He was 69. Frank breathed his last on December 6. The news was first shared on his official Instagram. He was remembered in a statement by his older brother, Steve Miller, and Silenn Thomas, the CEO of Frank Miller Ink, as per Variety. \"It is with great sadness we share that legendary creator, Frank Miller, died on Sunday, December 6 in New York. He was 69 years old. In lieu of flowers, Mr. Miller's family kindly requests that donations be made in his honor to the Hero Initiative and Central Park…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fijuqdmxp%2F1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-09T01:32:56+00:00"
+  },
+  {
+   "title": "Audi rue ‘missed opportunities’ in key championship battle",
+   "url": "https://www.planetf1.com/news/nico-hulkenberg-audi-missed-opportunities-haas",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "What went wrong for Audi?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08100404%2FIMAGE-WITH-COLOUR-NEON-35.jpg",
+   "date": "2026-12-09T01:04:50+00:00"
+  },
+  {
+   "title": "AI made my PSLE score irrelevant. That should scare you",
+   "url": "https://e27.co/ai-made-my-psle-score-irrelevant-that-should-scare-you-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "I scored 147 for PSLE. I was streamed into Normal Technical. On paper, I was never supposed to build software. Today I build AI systems that read markets and power immersive museums. You probably think this is an inspiring story. It is actually a warning. The credential is dead. Nothing has replaced it For a century, we trusted people through paper. Degrees. Licences. Job titles. They were imperfect, but they answered one question: why should I believe you? AI has broken that system, and I am the proof. No computer science degree. No bootcamp. Just a paramedic on night shifts, reading, prompting and building until things worked. If a paramedic can do this, credentials no longer tell you who…",
+   "image": "https://e27.co/wp-content/uploads/2026/09/download.png",
+   "date": "2026-12-09T01:00:28+00:00"
+  },
   {
    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
@@ -195,7 +325,7 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "Nvidia, its board of directors, and CEO Jensen Huang are being sued by an Nvidia shareholder over their decision to rehire Huang less than two weeks after his November resignation over his relationship with Alice Huang, alleged to be a Chinese intelligence asset. The suit (via Bloomberg ), filed by Rob Jennis on behalf of Nvidia shareholder Jennis Trust, alleges that Huang breached his fiduciary duty to the company by concealing and then repeatedly lying about his relationship with Alice Huang, then the CEO of Singapore-based tech company Megaspeed. The board failed in its own duties by reinstating Huang as CEO before its investigations into his conduct, and possible breaches of US national…",
+   "summary": "Nvidia, its board of directors, and CEO Jensen Huang are being sued by an Nvidia shareholder over their decision to rehire Huang less than two weeks after his November resignation over his relationship with Alice Huang, alleged to be a Chinese intelligence asset. The suit (via Bloomberg ), filed by Rob Jennis on behalf of Nvidia shareholder Jennis Trust, alleges that Huang breached his fiduciary duty to the company by concealing and then repeatedly lying about his relationship with Alice Huang, then the CEO of Singapore-based tech company Megaspeed. The board is said to have failed in its duties by reinstating Huang as CEO before its investigations into his conduct, and possible breaches of…",
    "image": "https://cdn.mos.cms.futurecdn.net/uGEZDfc6uNttbCcRJXCYQ4-2560-80.jpg",
    "date": "2026-12-08T23:51:19+00:00"
   },
@@ -660,16 +790,6 @@
    "date": "2026-12-08T14:15:28+00:00"
   },
   {
-   "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-   "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The remake of Star Wars: Knights of the Old Republic has traversed a long and confusing road. It is, at the time of writing, less of a game and more a sort of annual pagan tradition: once a year, an Embracer or Saber executive pops their head up to assure us all it's still definitely happening , and in so doing ensures a bountiful harvest for the season to come. Or something. If you lost track: the KOTOR remake was first announced at a 2021 PlayStation Showcase as a collaboration between Sony and Aspyr. A little later, Sony was reportedly so disappointed by a vertical slice demo Aspyr showed off that it delayed the game indefinitely and the project got handed over, at some point, to Saber…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
-   "date": "2026-12-08T14:08:42+00:00"
-  },
-  {
    "title": "F1 LIVE Milan: Everything you need to know about F1 2027 season launch",
    "url": "https://www.planetf1.com/news/f1-live-milan-2027-how-to-buy-tickets-prices",
    "source": "PlanetF1",
@@ -848,16 +968,6 @@
    "summary": "Global equities pulled back under an AI-led technology sell-off and expectations of a Federal Reserve rate hike. Bitcoin stabilised near US$46,900 to US$47,800 after recent volatility. That split matters. Wall Street reduced exposure to the areas that led the last rally, while digital assets enjoyed a relief bounce without a clear independent driver. In my view, equity stress still sets the tone for the broader risk landscape, and the crypto rebound looks more mechanical than conviction-driven. As I mentioned yesterday , the combined signal is caution rather than panic because defensive sectors attracted money while volatility rose. Technology carried the heaviest burden. Nvidia (NVDA) fell…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-2.png",
    "date": "2026-12-08T09:34:31+00:00"
-  },
-  {
-   "title": "F1 results: Abu Dhabi post-season test (Morning session, Yas Marina)",
-   "url": "https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026-morning",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "A complete rundown of the F1 results from the morning session in Abu Dhabi.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08080826%2Fcharles-leclerc-ferrari-sf-26-f1-2026-abu-dhabi-test.jpg",
-   "date": "2026-12-08T09:17:16+00:00"
   },
   {
    "title": "‘Why, Vani?’: How a Telugu indie film sold out at IFFI Goa",
@@ -1110,16 +1220,6 @@
    "date": "2026-12-07T16:39:26+00:00"
   },
   {
-   "title": "Maurten Shares the Fueling Plan Agnes Ngetich Used to Win the Valencia Marathon",
-   "url": "https://marathonhandbook.com/agnes-ngetich-valencia-marathon-fueling-plan/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The 10K world record holder won her debut in 2:15:31 on a plan of about 205 grams of carbohydrate that was reworked the day before the race, and she missed one of her bottles at 23K. The post Maurten Shares the Fueling Plan Agnes Ngetich Used to Win the Valencia Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/42K_Ganadora_2-1300x867.jpg",
-   "date": "2026-12-07T16:27:00+00:00"
-  },
-  {
    "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
    "url": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1210,26 +1310,6 @@
    "date": "2026-12-07T08:47:01+00:00"
   },
   {
-   "title": "Papaya raises US$3M to teach its restaurant POS to catch the till thief",
-   "url": "https://e27.co/papaya-raises-us3m-to-teach-its-restaurant-pos-to-catch-the-till-thief-20261207/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Papaya CEO Kush Sodhia A cashier who keeps discounting cash bills is the kind of problem a restaurant owner usually finds out about months too late, if at all. Bangkok-based Papaya says its software caught one. It now has US$3 million in fresh capital to sell that pitch to more Thai restaurants. The pre-Series A round was led by Taiwania Hive. Raisewell Ventures, Tekton Ventures, returning investor BEENEXT and angel investors also took part, according to a company announcement distributed in Thailand on December 4. Papaya did not disclose its valuation, its revenue or how much each investor put in. Also Read: Can Thailand close the gap between US$1B in waiting capital and US$120M in actual…",
-   "image": "https://e27.co/wp-content/uploads/2024/07/Papaya_funding_news.png",
-   "date": "2026-12-07T08:19:30+00:00"
-  },
-  {
-   "title": "Bitcoin reclaims US$46,000 while volume drops 52.15%: A rally built on what?",
-   "url": "https://e27.co/bitcoin-reclaims-us46000-while-volume-drops-52-15-a-rally-built-on-what-20261207/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Bitcoin has delivered a violent relief rally that demands scrutiny rather than celebration. The asset climbed 7.25 per cent to US$46,359.13 in 24 hours, broadly matching a 6.25 per cent rise across the total crypto market. That move added roughly US$100 billion in value, lifting aggregate market capitalisation from about US$1.61 trillion to US$1.71 trillion, a gain of 5.95 per cent. Bitcoin remains down 22.63 per cent over seven days. These figures tell conflicting stories at once. A sharp bounce inside a still damaged trend usually reflects position unwinding and fear relief, not a fresh wave of durable demand. Investors should treat this as a tradable rebound with a short shelf life…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/e27-1.png",
-   "date": "2026-12-07T07:34:11+00:00"
-  },
-  {
    "title": "Vishnu Vishal, Mamitha Baiju's Irandu Vaanam to hit screens on December 25",
    "url": "https://www.dtnext.in/entertainment/cinema/vishnu-vishal-mamitha-baijus-irandu-vaanam-to-now-hit-screens-on-december-25",
    "source": "DT Next Cinema",
@@ -1250,16 +1330,6 @@
    "date": "2026-12-07T06:26:10+00:00"
   },
   {
-   "title": "From answers to actions: AI Hay raises fresh funds to build agentic AI for Vietnamese users",
-   "url": "https://e27.co/from-answers-to-actions-ai-hay-raises-fresh-funds-to-build-agentic-ai-for-vietnamese-users-20261207/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Vietnamese consumer AI startup AI Hay has closed a new funding round led by Gentree Fund, taking its total capital raised to more than US$26 million. It did not disclose the size of the round. The startup’s July 2025 Series A had brought its cumulative funding to just over US$18 million, which suggests the new cheque is about US$8 million. The new backers are OSK-SBI Venture Partners, EverYi, GenAI Fund and Andreas Ehn, Spotify’s former chief technology officer. Existing investors Argor Capital, Square Peg, AppWorks and Phoenix Holdings also put in more money. Also Read: Tevo secures US$10M from PvX to scale its consumer AI apps without selling equity The pitch to investors rests on two…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/AI_Hay_news.jpeg",
-   "date": "2026-12-07T05:46:15+00:00"
-  },
-  {
    "title": "Sarath Kumar's first look as Dasaradhi Raghuram in Kiran Abbavaram's 'Reality' released",
    "url": "https://www.dtnext.in/entertainment/cinema/sarath-kumars-first-look-as-dasaradhi-raghuram-in-kiran-abbavarams-reality-released",
    "source": "DT Next Cinema",
@@ -1268,56 +1338,6 @@
    "summary": "HYDERABAD: The makers of actor and director Kiran Abbavaram's upcoming film, 'Reality', have now revealed actor Sarath Kumar's character as Dasaradhi Raghuram and released his look in the film. Taking to his X timeline to share Sarath Kumar's first look poster, actor and director Kiran Abbavaram wrote, \"Happy working with you sir @realsarathkumar #REALITY.\" The first look poster made it evident that Sarath Kumar plays a character called Dasaradhi Raghuram. The actor is seen greeting crowds surrounding him, even as he prepares to get into his car. The first look poster gives the impression that Sarath Kumar plays a politician in the film. For the unaware, promising hero Kiran Abbavaram is…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-07%2F0nb5qbgc%2Fsarath-kumar.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-07T05:36:53+00:00"
-  },
-  {
-   "title": "OECD tells Vietnam: open services to foreign capital if you want AI to stick",
-   "url": "https://e27.co/oecd-tells-vietnam-open-services-to-foreign-capital-if-you-want-ai-to-stick-20261207/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Vietnam’s economy is growing so fast that the Organisation for Economic Co-operation and Development (OECD) has had to rewrite its own forecasts. The Paris-based body’s December Economic Outlook, released on Friday, now pegs 2026 growth at 8.9 per cent, well above the 6.5 per cent it projected in June, and lifts its 2027 estimate to 8.3 per cent from 6.2 per cent, with 7.5 per cent pencilled in for 2028. Behind the headline upgrade sits a quieter message that matters more to founders and investors. Vietnam’s AI ambitions will hit a ceiling unless Hanoi relaxes the limits on foreign investment in its services sector. Also Read: Why Singapore, Indonesia, and Vietnam are losing the AI race…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/Vietnam_AI.jpeg",
-   "date": "2026-12-07T05:24:19+00:00"
-  },
-  {
-   "title": "Garuda Ram's character in Balakrishna's 'Dada' revealed",
-   "url": "https://www.dtnext.in/entertainment/cinema/garuda-rams-character-in-balakrishnas-dada-revealed",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "HYDERABAD: The makers of director Gopichand Malineni’s highly anticipated action entertainer 'Dada', featuring Telugu star Nandamuri Balakrishna in the lead, have now revealed the character actor Garuda Ram plays in the film. Taking to its social media timelines, Vriddhi Cinemas, the production house producing the film, wrote,\"And that’s @GarudaRaam in his element. BALLA PATNAIK. A presence with an impact of the HIGHEST MAGNITUDE. #DADA #DadaOnDec24th.\" The makers of the film have already disclosed that actress Kajal Aggarwal plays a character called Suryadevara Nandini Varma in the film. Kajal Aggarwal's first look poster showed her dressed in a green saree and sporting spectacles. With a…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-07%2Fh3wh32pc%2Fdada.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-07T05:21:05+00:00"
-  },
-  {
-   "title": "Singapore’s building efficiency gap isn’t about technology, it’s about financing",
-   "url": "https://e27.co/singapore-s-building-efficiency-gap-isnt-about-technology-it-s-about-financing-20261104/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Buildings make up about 20 per cent of Singapore’s emissions . While newer buildings are generally efficient, there is a bigger opportunity in older commercial and industrial buildings, as well as small and mid-size properties that have not yet adopted available efficiency solutions. Climate-tech companies have proven their technology works, but payment and financing still slow down projects. Why existing buildings take longer Older buildings often lack enough data to show how they perform. Before installing digital controls or upgrading equipment, we survey the facility, collect readings, and create a baseline. In buildings over 15 years old, we often find building management systems that…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/a.png",
-   "date": "2026-12-07T04:00:54+00:00"
-  },
-  {
-   "title": "Learning AI and making money from AI are two different games",
-   "url": "https://e27.co/learning-ai-and-making-money-from-ai-are-two-different-games-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "In 2026, I spent more time than ever learning AI tools, testing models, and rebuilding production workflows. Video models became more capable, image generation more controllable, and tasks that once required several specialists could increasingly be handled by a smaller team. Each improvement felt like a step toward a bigger opportunity. But one uncomfortable lesson gradually became clear: becoming better at using AI does not automatically mean becoming better at making money with AI. Production was getting easier. Finding customers wasn’t. Better production does not guarantee more business I work in AI-assisted commercial video production, helping turn creative ideas into visual content…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/4d51276c-7257-4717-b492-84982165400a.png",
-   "date": "2026-12-07T03:00:16+00:00"
-  },
-  {
-   "title": "When your first big client starts running your startup",
-   "url": "https://e27.co/when-your-first-big-client-starts-running-your-startup-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "For a young startup, signing a multinational corporation can feel like the moment everything changes. After months of pitching, product demonstrations and difficult negotiations, a major company finally agrees to become a customer. The contract brings revenue, credibility and a reference that may help convince future buyers. Investors become more interested, employees feel reassured and the founders can finally point to evidence that their technology solves a problem worth paying for. Yet this commercial breakthrough can introduce a risk that is rarely discussed during the celebrations. When one customer represents a substantial share of a startup’s revenue, that customer can gradually…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/6a98f1a2-d679-49ff-b4d8-06e9c719e3f2.png",
-   "date": "2026-12-07T02:00:29+00:00"
   },
   {
    "title": "McLaren considering right of review request after Norris penalty",
@@ -1400,16 +1420,6 @@
    "date": "2026-12-06T16:09:32+00:00"
   },
   {
-   "title": "Radhikaa Sarathkumar, Ilaiyaraaja team up for school-based drama",
-   "url": "https://www.dtnext.in/entertainment/cinema/radhikaa-sarathkumar-ilaiyaraaja-team-up-for-school-based-drama",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Actor Radhikaa Sarathkumar will headline a yet-to-be-titled Tamil film featuring music by maestro Ilaiyaraaja. The project marks the production debut of Udhayakumar Subramaniam, who is backing the film under his banner, Dazzliing Films Pvt Ltd. Lawrence Joseph will direct the film, with Arthur A Wilson handling the cinematography. Set against the backdrop of a school and the lives surrounding it, the film explores school life from a contemporary perspective. The makers say the story will reflect the changing experiences, emotions and circumstances associated with school life across different generations, while offering a fresh take that resonates with present-day audiences. The…",
-   "image": "https://media.assettype.com/dt-next%2F2026-09-03%2Fnwz75xek%2F202609033928289.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-06T15:12:26+00:00"
-  },
-  {
    "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
    "url": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1428,16 +1438,6 @@
    "summary": "Max Verstappen has defeated Oscar Piastri with a penultimate-lap pass to claim his fifth win of Formula 2026 in Abu Dhabi, as McLaren beat Red Bull to third in the constructors' championship - subject to a post-race investigation. Verstappen swept past Piastri on the 57th tour of the 58-lap race, taking not only his fifth win of the season but also ending his partnership with departing race ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s6/lando-norris-mclaren-max-verst-2.jpg",
    "date": "2026-12-06T14:46:02+00:00"
-  },
-  {
-   "title": "Era Saravanan returns with another socially driven story in ‘Nandhan 2’",
-   "url": "https://www.dtnext.in/entertainment/cinema/era-saravanan-returns-with-another-socially-driven-story-in-nandhan-2",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Director Era Saravanan, who addressed a deeply rooted social issue through his film Nandhan, is now working on its sequel, titled Nandhan 2. Produced by Era Entertainment, the film is written and directed by Era Saravanan and features Adithya Madhavan and Yogi Babu in the lead roles. The makers have now unveiled the film’s first-look poster, which has caught attention for its unusual presentation. Unlike conventional film posters, the first look presents a striking rural setting. It features a young man sitting barefoot on the ground near an old building, dressed in soiled clothes. Microphones and cameras belonging to various news organisations are scattered around him. With trees,…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-06%2Fsiyy3o3w%2FIMG3693.PNG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-06T12:53:29+00:00"
   },
   {
    "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
@@ -1478,156 +1478,6 @@
    "summary": "Our F1 correspondent Andrew Benson is doing a weekly Q&A this season, so get your questions in now.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0892/live/e16baa60-f8ea-11ef-9e61-71ee71f26eb1.png",
    "date": "2026-12-04T14:10:57+00:00"
-  },
-  {
-   "title": "2026 Abu Dhabi F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. VOTING IS NOW CLOSED. Who have been the top 3 drivers this season? Who has been the most…",
-   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
-   "date": "2026-11-30T18:31:51+00:00"
-  },
-  {
-   "title": "2026 Qatar F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
-   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
-   "date": "2026-11-24T12:04:51+00:00"
-  },
-  {
-   "title": "2026 Las Vegas F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
-   "date": "2026-11-15T13:23:19+00:00"
-  },
-  {
-   "title": "2026 Interlagos F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
-   "date": "2026-11-04T19:26:53+00:00"
-  },
-  {
-   "title": "2026 Mexico F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
-   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
-   "date": "2026-10-27T11:51:15+00:00"
-  },
-  {
-   "title": "2026 Austin F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
-   "date": "2026-10-19T11:50:12+00:00"
-  },
-  {
-   "title": "2026 Singapore F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
-   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
-   "date": "2026-10-06T10:03:40+00:00"
-  },
-  {
-   "title": "2026 Malaysia F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
-   "date": "2026-09-28T08:51:29+00:00"
-  },
-  {
-   "title": "2026 Baku F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
-   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
-   "date": "2026-09-21T10:16:18+00:00"
-  },
-  {
-   "title": "2026 Madring F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
-   "date": "2026-09-09T09:21:15+00:00"
-  },
-  {
-   "title": "2026 Zandvoort F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
-   "date": "2026-08-17T11:04:53+00:00"
-  },
-  {
-   "title": "2026 Hungary F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
-   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
-   "date": "2026-07-21T12:25:23+00:00"
-  },
-  {
-   "title": "2026 Spa F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
-   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
-   "date": "2026-07-13T07:56:32+00:00"
-  },
-  {
-   "title": "2026 Austria F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
-   "date": "2026-06-22T08:59:57+00:00"
-  },
-  {
-   "title": "2026 Barcelona Driver Power Rankings",
-   "url": "https://f1guydan.substack.com/p/2026-barcelona-driver-power-rankings",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis & Subscribe To Alerts At : theScore Support : Donate! 👋 Goodbye Barcelona SPOILER ALERT - YOU SHOULD ALREADY KNOW THERE IS ONLY 1 OPTION FOR THE TOP SPOT Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Driver Power Rankings 30 years after Michael Schumacher got his first win for Ferrari in Barcelona, Hamilton followed in his footsteps at the very same circuit. Like that magical 1996 moment in Barcelona, this felt like the start of something truly special. In a race that tested tyre management, peak pace, and consistency, Hamilton was in a class of…",
-   "image": "https://substackcdn.com/image/fetch/$s_!GFbY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c8969d-a5a3-472a-8d38-957aae65ccaf_4096x2591.jpeg",
-   "date": "2026-06-16T10:19:05+00:00"
   },
   {
    "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
