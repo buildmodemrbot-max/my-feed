@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:17:00.539299+00:00",
+ "updated": "2026-12-09T07:33:03.924198+00:00",
  "categories": [
   {
    "id": "f1",
@@ -140,7 +140,7 @@
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 50
+   "count": 49
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -179,6 +179,116 @@
   }
  ],
  "items": [
+  {
+   "title": "Popular F1 presenter confirms surprise exit after Abu Dhabi Grand Prix",
+   "url": "https://www.planetf1.com/news/f1-presenter-abu-dhabi-grand-prix-2026-exit",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "\"I'm off to pastures new next year. I want to go and do something else.\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08114941%2Ff1-logo-ferrari-drive-by-planetf1.jpg",
+   "date": "2026-12-09T07:30:24+00:00"
+  },
+  {
+   "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2f52/live/933213b0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
+   "date": "2026-12-09T07:27:48+00:00"
+  },
+  {
+   "title": "Nivetha Thomas interview: We need films like ‘35’ to stop being one-offs in Telugu cinema",
+   "url": "https://www.thehindu.com/entertainment/movies/nivetha-thomas-interview-we-need-films-like-35-to-stop-being-one-offs-in-telugu-cinema/article71786821.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "As ‘Srimathi’ streams on Zee5, Nivetha Thomas talks about her return after a two-year break and why Telugu cinema needs to normalise compact, story-driven films",
+   "image": "https://th-i.thgim.com/public/incoming/9z3tc7/article71794504.ece/alternates/LANDSCAPE_1200/nivetha%20thomas%20-%20srimathi%201%20new.jpg",
+   "date": "2026-12-09T07:15:56+00:00"
+  },
+  {
+   "title": "Actor S.J. Suryah’s car hits woman, injures her in Kasimedu",
+   "url": "https://www.thehindu.com/news/cities/chennai/actor-sj-suryah-car-hits-pedestrian-in-kasimedu-woman-injured/article71794400.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "The car driven by Mr. Suryah was proceeding from Royapuram towards Tiruvottiyur when the accident occurred",
+   "image": "https://th-i.thgim.com/public/incoming/c7yk6p/article71794472.ece/alternates/LANDSCAPE_1200/HP216306.jpg",
+   "date": "2026-12-09T07:10:13+00:00"
+  },
+  {
+   "title": "Berlinale 2026 | Iranian filmmaker-activist Mahnaz Mohammadi: ‘I’m not making political films’",
+   "url": "https://www.thehindu.com/entertainment/movies/berlinale-2026-iranian-filmmaker-activist-mahnaz-mohammadi-im-not-making-political-films/article70662764.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "From prison cells to clandestine sets, Mohammadi discusses Berlinale-premiered ‘Roya’, resistance, hope and why ‘cinema can’t bring justice — but can create hope’",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/9wvdhc/article70662752.ece/alternates/LANDSCAPE_1200/Copy%20of%20G2%20Cover.jpg",
+   "date": "2026-12-09T06:49:22+00:00"
+  },
+  {
+   "title": "Kimi Antonelli sends Toto Wolff message as F1 2026 season concludes",
+   "url": "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-message-f1-2026-finale",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Kimi Antonelli has shared public thoughts on Toto Wolff, after his first title-winning season in Formula 1.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07124210%2Ftoto-wolff-kimi-antonelli-conversation-mercedes-planetf1.jpg",
+   "date": "2026-12-09T06:44:54+00:00"
+  },
+  {
+   "title": "‘Godzilla x Kong: Supernova’ trailer: SpaceGodzilla debuts as Kong falls victim to a mysterious infection",
+   "url": "https://www.thehindu.com/entertainment/movies/godzilla-x-kong-supernova-trailer-spacegodzilla-debuts-as-kong-falls-victim-to-a-mysterious-infection/article71794372.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The first trailer for ‘Godzilla x Kong: Supernova’ teases the arrival of SpaceGodzilla in Legendary’s MonsterVerse, as a mysterious extraterrestrial threat infects Kong and sets the stage for another colossal showdown",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/1oe0o4/article71794369.ece/alternates/LANDSCAPE_1200/HZCmjBIWsAA5lhs.jpg",
+   "date": "2026-12-09T06:40:21+00:00"
+  },
+  {
+   "title": "Max Verstappen opens up on ’emotional’ Abu Dhabi victory as key relationship ends",
+   "url": "https://www.planetf1.com/news/max-verstappen-crying-abu-dhabi",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "A rare display from Verstappen.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07100331%2FIMAGE-WITH-COLOUR-NEON-29.jpg",
+   "date": "2026-12-09T06:05:16+00:00"
+  },
+  {
+   "title": "Visa counts 1.2M AI Builders worldwide, but Southeast Asia is missing from its map",
+   "url": "https://e27.co/visa-counts-1-2m-ai-builders-worldwide-but-southeast-asia-is-missing-from-its-map-20261209/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "The usual way to count new entrepreneurs is to wait for the paperwork: a company registration, a tax number, a first hire. Visa is offering a faster, if narrower, way to measure it: the card statement. In research released on December 8, the payments giant says it has found more than 1.2 million “AI Builders” globally. These are consumer or small-business cardholders who spend at least US$200 a month on AI tools and also pay for business services such as domain hosting, digital advertising or courier deliveries. Visa says more than 100,000 new ones have appeared every month since February 2026. Also Read: The one-person AI business is coming for the agency model The group is small but…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Visa_AI_study.jpeg",
+   "date": "2026-12-09T05:58:54+00:00"
+  },
+  {
+   "title": "Chennai: Elderly woman injured as SJ Suryah’s car hits two-wheeler",
+   "url": "https://www.dtnext.in/news/chennai/chennai-elderly-woman-injured-as-sj-suryahs-car-hits-two-wheeler",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI : An elderly woman was seriously injured after a car carrying actor and filmmaker SJ Suryah collided with a two-wheeler near Ennore in Chennai on Tuesday morning. The woman, who was riding pillion, sustained a head injury and was rushed to a private hospital for treatment. According to a Daily Thanthi report , Suryah was travelling to a film shoot when the accident occurred. The car, reportedly driven by his driver, hit the two-wheeler travelling ahead of it, throwing the elderly woman onto the road. Following the collision, Suryah got out of the car and, with the help of members of the public, assisted in rescuing the injured woman. She was subsequently transported in an…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-09%2F6x5dcgog%2Fdailythanthi2026-12-09lmmctwcp9.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-09T05:35:49+00:00"
+  },
+  {
+   "title": "Elon Musk takes another swipe at Lewis Hamilton over hunger comments",
+   "url": "https://www.planetf1.com/news/elon-musk-takes-another-swipe-at-lewis-hamilton-over-hunger-comments",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "\"And also, you have several hundred million dollars. Why don’t you help them out?\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05105759%2Flewis-hamilton-ferrari-elon-musk-abu-dhabi-2026-planetf1.jpg",
+   "date": "2026-12-09T04:32:42+00:00"
+  },
   {
    "title": "“My product had an accent”: 23 founders on the customer lessons investors missed",
    "url": "https://e27.co/my-product-had-an-accent-23-founders-on-the-customer-lessons-investors-missed-20261209/",
@@ -340,7 +450,7 @@
    "date": "2026-12-08T23:31:09+00:00"
   },
   {
-   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
    "source": "TechCrunch",
    "category": "biz",
@@ -630,16 +740,6 @@
    "date": "2026-12-08T17:00:00+00:00"
   },
   {
-   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-   "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Ever since I saw Guild Wars 3 in action back at Gamescom, I've been simultaneously buzzing with excitement and extremely frustrated with the slow passage of time. What am I going to do with myself between now and autumn 2027, when the beta kicks off? Thankfully, Arenanet has a solution. The Hall of Monuments is back. The OG system launched back in 2007 to allow Guild Wars players to prepare for the sequel by linking their accomplishments in the original game to the follow-up. As of today, you'll be able to do the same for Guild Wars 2 and 3. Here's how it works: Guild Wars 2 now features a Hall of Monuments panel in the top menu bar which will list objectives and accomplishments that will…",
-   "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-2116-80.jpg",
-   "date": "2026-12-08T17:00:00+00:00"
-  },
-  {
    "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
    "url": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
    "source": "PC Gamer",
@@ -647,6 +747,16 @@
    "sub": "",
    "summary": "Since its initial launch in 2013, Warframe's time on the market has coincided with the ascension, dominance, and—more recently—retraction of the live service game as the aspirational model for the games industry. But at a time when even Destiny 2, the other guntoting space wizard mainstay, has fallen out of publisher favor, Warframe is releasing major updates like Warframe: Tau, an expansion adding a second star system for players to explore and setting the scene for years of upcoming storytelling. In an interview with PC Gamer, creative director Rebecca Ford says Warframe owes its durability to a number of creative and strategic factors. But first and foremost, she says Warframe's still…",
    "image": "https://cdn.mos.cms.futurecdn.net/Kysh7KvCA9XWHHnQKaTx24-1920-80.jpg",
+   "date": "2026-12-08T17:00:00+00:00"
+  },
+  {
+   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
+   "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Ever since I saw Guild Wars 3 in action back at Gamescom, I've been simultaneously buzzing with excitement and extremely frustrated with the slow passage of time. What am I going to do with myself between now and autumn 2027, when the beta kicks off? Thankfully, Arenanet has a solution. The Hall of Monuments is back. The OG system launched back in 2007 to allow Guild Wars players to prepare for the sequel by linking their accomplishments in the original game to the follow-up. As of today, you'll be able to do the same for Guild Wars 2 and 3. Here's how it works: Guild Wars 2 now features a Hall of Monuments panel in the top menu bar which will list objectives and accomplishments that will…",
+   "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-2116-80.jpg",
    "date": "2026-12-08T17:00:00+00:00"
   },
   {
@@ -860,16 +970,6 @@
    "date": "2026-12-08T12:11:55+00:00"
   },
   {
-   "title": "McLaren announces ‘new era’ for driver development amid triple junior departure",
-   "url": "https://www.planetf1.com/news/mclaren-driver-development-triple-departure",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "There's the exit.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08111421%2FIMAGE-WITH-COLOUR-NEON-36.jpg",
-   "date": "2026-12-08T11:49:00+00:00"
-  },
-  {
    "title": "‘Road House 2’ teaser: Jake Gyllenhaal breaks bones in rugged return to brutal actioner",
    "url": "https://www.thehindu.com/entertainment/movies/road-house-2-teaser-jake-gyllenhaal-breaks-bones-in-rugged-return-to-brutal-actioner/article71791176.ece",
    "source": "The Hindu Cinema",
@@ -910,26 +1010,6 @@
    "date": "2026-12-08T11:21:00+00:00"
   },
   {
-   "title": "Mercedes to launch investigation into race-defining Abu Dhabi GP call",
-   "url": "https://www.planetf1.com/news/mercedes-abu-dhabi-gp-investigation",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Did Mercedes get the strategy wrong in Abu Dhabi?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07100524%2FMercedes-F1-Abu-Dhabi-GP-1.jpg",
-   "date": "2026-12-08T11:19:41+00:00"
-  },
-  {
-   "title": "Damon Hill delivers verdict on Max Verstappen’s season-ending Abu Dhabi GP win",
-   "url": "https://www.planetf1.com/news/damon-hill-emotional-max-verstappen-2026-abu-dhabi-gp",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Damon Hill didn't hold back...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08064405%2Fmax-verstappen-emotional-camera-abu-dhabi-1.jpg",
-   "date": "2026-12-08T10:42:48+00:00"
-  },
-  {
    "title": "‘Makkal Kaavalan’ row: Controversy erupts over censoring Ambedkar’s name in Manikandan’s film",
    "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-controversy-ambedkar-manikandan-censor-board-cbfc-pa-ranjith/article71786133.ece",
    "source": "The Hindu Cinema",
@@ -938,16 +1018,6 @@
    "summary": "Netizens have called the censorship as ironical, given that the film speaks about the trials and tribulations that a man named after an anti-caste revolutionary like Ambedkar goes through in a casteist society",
    "image": "https://th-i.thgim.com/public/entertainment/movies/zh9jwt/article71786191.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
    "date": "2026-12-08T10:05:18+00:00"
-  },
-  {
-   "title": "Fernando Alonso makes Minardi quip in ‘borderline unsafe’ Aston Martin assessment",
-   "url": "https://www.planetf1.com/news/fernando-alonso-borderline-unsafe-aston-martin-speed",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Fernando Alonso felt 'borderline unsafe' at times behind the wheel at Aston Martin in 2026.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07104338%2Ffernando-alonso-downturned-face-abu-dhabi-planetf1.jpg",
-   "date": "2026-12-08T09:44:01+00:00"
   },
   {
    "title": "CBFC denies censorship, defends decision to mute ‘Ambedkar’ in Makkal Kaavalan",
@@ -1050,46 +1120,6 @@
    "date": "2026-12-08T07:37:54+00:00"
   },
   {
-   "title": "Advance booking for Avengers: Doomsday on hold in Keralam as single-screen theatres, distributor lock horns over revenue-sharing",
-   "url": "https://www.thehindu.com/news/national/kerala/advance-booking-for-avengers-doomsday-on-hold-in-keralam-as-single-screen-theatres-distributor-lock-horns-over-revenue-sharing/article71789988.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Film Exhibitors United Organisation of Kerala to hold general body meeting in Kochi on December 9 to take a decision on the matter",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/at5vte/article71790288.ece/alternates/LANDSCAPE_1200/movie.jpg",
-   "date": "2026-12-08T07:01:24+00:00"
-  },
-  {
-   "title": "Marvellous Marghazhi: Kamal Haasan, Carnatic musicians walk the ramp in Chennai",
-   "url": "https://www.thehindu.com/entertainment/music/marvellous-marghazhi-kamal-haasan-carnatic-musicians-walk-the-ramp-in-chennai/article71790016.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Chennai’s vibrant cultural season got bigger, with musicians and cultural icons walking the ramp in a special fashion event",
-   "image": "https://th-i.thgim.com/public/incoming/2o82l3/article71790061.ece/alternates/LANDSCAPE_1200/12.JPG",
-   "date": "2026-12-08T06:53:13+00:00"
-  },
-  {
-   "title": "In pictures: Marghazhi on the ramp",
-   "url": "https://www.thehindu.com/entertainment/music/in-pictures-marghazhi-on-the-ramp/article71790031.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Marvellous Marghazhi: Chennai's vibrant cultural season got bigger, with musicians and cultural icons walking the ramp in a special fashion event held recently",
-   "image": "https://th-i.thgim.com/public/incoming/z82tar/article71790241.ece/alternates/LANDSCAPE_1200/12.JPG",
-   "date": "2026-12-08T06:36:53+00:00"
-  },
-  {
-   "title": "‘Maatrubhumi’ movie review: A leaner Salman Khan makes a fervent plea for peace",
-   "url": "https://www.thehindu.com/entertainment/movies/maatrubhumi-movie-review-a-leaner-salman-khan-makes-a-fervent-plea-for-peace/article71777118.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Director Apoorva Lakhia’s sobering look at the human cost of border conflict is weighed down by a thin plot, banner-like messaging, and the leading star’s stiff dialogue delivery.",
-   "image": "https://th-i.thgim.com/public/newsletter/first-day-first-show/xclpqk/article71777161.ece/alternates/LANDSCAPE_1200/Salman%20Khan%20in%20%E2%80%98Maatrubhumi%E2%80%99",
-   "date": "2026-12-08T06:29:09+00:00"
-  },
-  {
    "title": "Vijay Deverakonda, Keerthy Suresh-starrer Rowdy Janardhana's unit wraps up  ongoing schedule",
    "url": "https://www.dtnext.in/entertainment/cinema/vijay-deverakonda-keerthy-suresh-starrer-rowdy-janardhanas-unit-wraps-up-ongoing-schedule",
    "source": "DT Next Cinema",
@@ -1188,16 +1218,6 @@
    "summary": "Most writing about responsible AI in the newsroom comes from one of two places: editors drafting guidelines, or vendors selling a detection tool. Both are useful. Neither tells you much about what happens when an AI-drafted news site has to decide, story by story, what is allowed to go live. That is the seat I sit in. LazyFounder covers startups, funding and AI for founders and operators, and an AI model drafts the stories from the facts in their sources. So the hard questions aren’t philosophical for us. They come down to which checks run, in what order, and what happens when one fails. Here is how that pipeline works, where it holds up, and where it doesn’t. Start with the inputs, not the…",
    "image": "https://e27.co/wp-content/uploads/2026/11/6fd6f65d-f7f4-4578-859b-474c0758372e.png",
    "date": "2026-12-08T02:00:26+00:00"
-  },
-  {
-   "title": "How vibe coding could help smaller contractors catch up on digital transformation",
-   "url": "https://e27.co/how-vibe-coding-could-help-smaller-contractors-catch-up-on-digital-transformation-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "The construction industry has long struggled with digital transformation initiatives, and bridging the gap between the rapid evolution of high-tech solutions and a workforce that’s long depended on traditional practices. Now, as vibe coding broadens the capabilities of resource-scarce contractors, we could see more meaningful change help to transform the industry. When applied to construction, vibe coding has the ability to create custom software through plain-language prompts to AI rather than writing code. This helps to replace the necessity of enterprise platforms with more simple and tailored micro-tools. In terms of productivity, it can also mark a step away from bloated off-the-shelf…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/b8dd95b9-6c16-4572-9840-9ddc2c92931a.png",
-   "date": "2026-12-08T01:00:40+00:00"
   },
   {
    "title": "Report: Fotyen Tesfay Couldn’t Feel Her Hands During the Valencia Marathon",
@@ -1330,16 +1350,6 @@
    "date": "2026-12-07T06:26:10+00:00"
   },
   {
-   "title": "Sarath Kumar's first look as Dasaradhi Raghuram in Kiran Abbavaram's 'Reality' released",
-   "url": "https://www.dtnext.in/entertainment/cinema/sarath-kumars-first-look-as-dasaradhi-raghuram-in-kiran-abbavarams-reality-released",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "HYDERABAD: The makers of actor and director Kiran Abbavaram's upcoming film, 'Reality', have now revealed actor Sarath Kumar's character as Dasaradhi Raghuram and released his look in the film. Taking to his X timeline to share Sarath Kumar's first look poster, actor and director Kiran Abbavaram wrote, \"Happy working with you sir @realsarathkumar #REALITY.\" The first look poster made it evident that Sarath Kumar plays a character called Dasaradhi Raghuram. The actor is seen greeting crowds surrounding him, even as he prepares to get into his car. The first look poster gives the impression that Sarath Kumar plays a politician in the film. For the unaware, promising hero Kiran Abbavaram is…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-07%2F0nb5qbgc%2Fsarath-kumar.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-07T05:36:53+00:00"
-  },
-  {
    "title": "McLaren considering right of review request after Norris penalty",
    "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1468,16 +1478,6 @@
    "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1928/live/a85f0020-efea-11f1-94e8-f5fc2bd6120d.jpg",
    "date": "2026-12-04T15:19:52+00:00"
-  },
-  {
-   "title": "Andrew Benson Q&A: Send us your questions",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Our F1 correspondent Andrew Benson is doing a weekly Q&A this season, so get your questions in now.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0892/live/e16baa60-f8ea-11ef-9e61-71ee71f26eb1.png",
-   "date": "2026-12-04T14:10:57+00:00"
   },
   {
    "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
