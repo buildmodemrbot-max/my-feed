@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:38:18.045579+00:00",
+ "updated": "2026-12-10T10:40:04.382196+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 13
+   "count": 16
   },
   {
    "source": "BBC Sport F1",
@@ -188,6 +188,96 @@
    "summary": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
    "date": "2026-12-25T15:36:25+00:00"
+  },
+  {
+   "title": "Max Verstappen to Daytona triggers Lewis Hamilton F1 title admission",
+   "url": "https://www.planetf1.com/news/max-verstappen-daytona-lewis-hamilton-formula-1",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "As Max Verstappen gears up for Daytona, Lewis Hamilton was quizzed on whether he has racing plans outside of Formula 1.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09160058%2Flewis-hamilton-ferrari-abu-dhabi-2026-planetf1-4.jpg",
+   "date": "2026-12-10T10:30:48+00:00"
+  },
+  {
+   "title": "How to Transition From a Half to Full Marathon",
+   "url": "https://marathonhandbook.com/how-to-transition-from-a-half-to-full-marathon/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast The post How to Transition From a Half to Full Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/how-to-transition-from-a-half-to-full-marathon-LSu_CvUN7y8.jpg",
+   "date": "2026-12-10T10:15:21+00:00"
+  },
+  {
+   "title": "Lando Norris penalty incident a Hamilton-Verstappen 2021 controversy ‘replay’",
+   "url": "https://www.planetf1.com/news/lando-norris-abu-dhabi-penalty-hamilton-verstappen-2021",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "A mirror image?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10100056%2FIMAGE-WITH-COLOUR-NEON-41.jpg",
+   "date": "2026-12-10T10:09:28+00:00"
+  },
+  {
+   "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
+   "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Nvidia's Reflex 2 input latency-reducing tech has been a long, long time coming. We first saw the company unveil it for CES 2025 —yes, 2025, not 2026. But now, at last, it's officially out, though only for The Finals to begin with. The claim is that latency can be reduced by up to 74% on RTX GPUs and RTX Spark. That's a bold claim (though it's the same they made way back when, in 2025). We'll have to try it ourselves to see how it stacks up. It's using tech that Nvidia is calling 'Frame Warp', which promises a reduction in mouse movement and camera rotation latency (not click latency). Given Nvidia's push into predictive generation with DLSS frame gen and neural rendering, I'm sure many of…",
+   "image": "https://cdn.mos.cms.futurecdn.net/eGamKtyphm56YS2LYUXS5m-1907-80.jpg",
+   "date": "2026-12-10T10:00:00+00:00"
+  },
+  {
+   "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
+   "url": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Fred Vaseur has claimed “it’s quite obvious” which weaknesses Ferrari needs to improve for the 2027 Formula 1 season because the transition is much easier than in 2026. This year F1 introduced its latest regulation overhaul with significant changes to both the chassis and power unit, meaning teams were quite blind when developing their 2026 cars. But the process for 2027 has been ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlK8VVY/s6/charles-leclerc-ferrari-2.jpg",
+   "date": "2026-12-10T09:13:34+00:00"
+  },
+  {
+   "title": "F1 2026 season driver ratings part 1 – Isack Hadjar falls outside top 10",
+   "url": "https://www.planetf1.com/features/f1-2026-driver-ratings-averages-midfield",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "We have calculated our full F1 2026 season driver ratings, so here is where the bottom half of our average scorers ranked.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09173315%2Fisack-hadjar-earphones-cooling-vest-planetf1.jpg",
+   "date": "2026-12-10T09:01:49+00:00"
+  },
+  {
+   "title": "Japan shuts Cool Japan Fund after US$335M losses, and SEA startups inherit a forced seller",
+   "url": "https://e27.co/japan-shuts-cool-japan-fund-after-us335m-losses-and-sea-startups-inherit-a-forced-seller-20261210/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Japan’s attempt to export soft power through a state-backed investment fund is being shut down. Cool Japan Fund was set up in 2013 to help anime, Japanese food and other cultural exports win buyers abroad. It will be dissolved after building up a cumulative deficit of about ¥54 billion (US$335 million) by the end of fiscal 2025. An expert panel at the Ministry of Economy, Trade and Industry (METI) concluded that the fund should be dissolved promptly. Economy, Trade and Industry Minister Ryosei Akazawa says the ministry will move ahead with the procedures and aims to finish within 2028, several years before the fund’s original March 2034 end date. Also Read: Japan’s innovation problem is…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Cool_Japan_fund.jpeg",
+   "date": "2026-12-10T08:28:16+00:00"
+  },
+  {
+   "title": "From Cantonese to the rest of Asia: Votee AI takes its language playbook to Southeast Asia",
+   "url": "https://e27.co/from-cantonese-to-the-rest-of-asia-votee-ai-takes-its-language-playbook-to-southeast-asia-20261210/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Hong Kong-based enterprise AI firm Votee AI has signed a memorandum of understanding (MoU) with AI Singapore (AISG) to explore building large language models (LLMs) for Southeast Asian languages. The deal pairs a startup best known for its Cantonese AI work with the state-backed programme behind SEA-LION, the region’s most visible home-grown model family. The key word is “explore”. The MoU is neither a product launch nor a funding commitment. It covers joint research and development, technical knowledge sharing, shared evaluation benchmarks and co-authored research papers. Even the most basic question, which languages to work on, is left for the two partners to settle together. Also Read:…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Votee_AI_news.jpeg",
+   "date": "2026-12-10T07:58:41+00:00"
+  },
+  {
+   "title": "Helmut Marko hits back at Lewis Hamilton after ‘rid of the old guy’ jab",
+   "url": "https://www.planetf1.com/news/helmut-marko-hits-back-lewis-hamilton-red-bull-dig-ferrari",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Helmut Marko has fired back at Lewis Hamilton with a pointed Ferrari dig...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F05172227%2Flewis-hamilton-ferrari-helmut-marko-red-bull-f1-2026-abu-dhabi-grand-prix.jpg",
+   "date": "2026-12-10T07:57:54+00:00"
   },
   {
    "title": "Liam Lawson makes ‘waiting for me to fail’ claim amid Racing Bulls contract saga",
@@ -780,16 +870,6 @@
    "date": "2026-12-09T16:00:00+00:00"
   },
   {
-   "title": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas",
-   "url": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "One of the most impressive feats of Overwatch is how it's still able to add heroes that bring something new to team fights years after release. With Hudson, the roster will be 55 heroes strong, and amid all of them, no two heroes are the same. Sure, some heroes are similar , whether that be in their strengths or roles. Soldier 76 and Emre are both known as the standard shooter heroes, D.Mon and Reinhardt are lethal close-range tanks because of their huge sword and battle axe, and then you have snipers like Ana and Widowmaker. But you couldn't switch one hero out for another and see no difference; each one has a place in the game. (Image credit: Blizzard Entertainment) Overwatch's newest…",
-   "image": "https://cdn.mos.cms.futurecdn.net/GDUxvNcJi8fCp6vYDDV4ea-1404-80.png",
-   "date": "2026-12-09T15:08:41+00:00"
-  },
-  {
    "title": "Can You Train Your Best AND Make Running Content? | For Better or For Worse",
    "url": "https://marathonhandbook.com/can-you-train-your-best-and-make-running-content-for-better-or-for-worse/",
    "source": "Marathon Handbook",
@@ -826,7 +906,7 @@
    "category": "tamil",
    "sub": "news",
    "summary": "A layered narrative, atmospheric settings and understated storytelling make this Dheeren Ramkumar-starrer watchable, even if the film loses steam in the end",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/obzdm7/article71796021.ece/alternates/LANDSCAPE_1200/Pabbar.JPEG",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/fnboau/article71796021.ece/alternates/LANDSCAPE_1200/Pabbar.JPEG",
    "date": "2026-12-09T14:08:17+00:00"
   },
   {
@@ -900,16 +980,6 @@
    "date": "2026-12-09T11:22:48+00:00"
   },
   {
-   "title": "Lando Norris explains bizarre McLaren strategy after $95m penalty",
-   "url": "https://www.planetf1.com/news/lando-norris-explains-mclaren-strategy",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Did McLaren mess up?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07134802%2FIMAGE-WITH-COLOUR-NEON-32.jpg",
-   "date": "2026-12-09T11:01:13+00:00"
-  },
-  {
    "title": "‘America Aavi’: How Nepoleon turned his new US home into a film idea",
    "url": "https://www.thehindu.com/entertainment/movies/america-aavi-how-nepoleon-turned-his-new-us-home-into-a-film-idea/article71790813.ece",
    "source": "The Hindu Cinema",
@@ -968,16 +1038,6 @@
    "summary": "Two newsroom announcements landed within weeks of each other this autumn. Anyone who covers Southeast Asian tech should read them side by side. On 2 December, Business Insider said it would cut about 25 per cent of its staff. That is its fourth round of layoffs this year, and it blamed falling web traffic and the rise of AI-generated answers. Singapore was hit harder than most. Bureau chief Meghan Morris wrote on LinkedIn that “Business Insider’s global layoffs claimed nearly half of the Singapore bureau.” According to The Straits Times , the bureau had nine staff before the cuts. Also Read: AI is buying the news. Southeast Asia’s newsrooms aren’t on the invoice In late October, Sophie…",
    "image": "https://e27.co/wp-content/uploads/2026/12/newsroom_layoff_oped.jpeg",
    "date": "2026-12-09T09:03:47+00:00"
-  },
-  {
-   "title": "Lewis Hamilton responds to Elon Musk ‘hypocrite’ attack",
-   "url": "https://www.planetf1.com/news/lewis-hamilton-responds-hypocrisy-claims-elon-musk-criticism",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lewis Hamilton has a message for his critics after 'hypocrite' accusations...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F04141605%2FLewis-Hamilton-F1-Abu-Dhabi-GP-2.jpg",
-   "date": "2026-12-09T09:03:12+00:00"
   },
   {
    "title": "Actor S.J. Suryah’s car hits woman, injures her in Kasimedu",
@@ -1080,26 +1140,6 @@
    "date": "2026-12-09T03:18:01+00:00"
   },
   {
-   "title": "Atome borrows US$170M as Malaysia’s BNPL rulebook tightens",
-   "url": "https://e27.co/atome-borrows-us170m-as-malaysias-bnpl-rulebook-tightens-20261209/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Atome has done what most Southeast Asian fintechs now do when they need to grow: it has borrowed instead of selling more equity. The buy now, pay later (BNPL) and digital credit platform has closed a RM695 million (about US$170 million) senior secured revolving credit facility for its Malaysian business. It is the company’s first syndicated loan in ringgit. A revolving facility works much like a corporate credit card: Atome can draw on the line, repay it and draw on it again. “Senior secured” means the lenders get repaid first and hold collateral. Atome did not say what assets back the facility, but lending platforms usually pledge their loan receivables. Also Read: Malaysia’s digital…",
-   "image": "https://e27.co/wp-content/uploads/2026/01/Atome_debt_2026.png",
-   "date": "2026-12-09T03:07:23+00:00"
-  },
-  {
-   "title": "Winning Singapore in 2027 doesn’t mean you’ve won Southeast Asia",
-   "url": "https://e27.co/winning-singapore-in-2027-doesnt-mean-youve-won-southeast-asia-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Singapore is one of the best places to build a startup with regional ambitions. Access to capital, sophisticated customers, international talent and a business-friendly environment make it an ideal launchpad. But success in Singapore can also create a dangerous sense of confidence about what comes next. You’ve raised funding, landed impressive customers and built a strong team. Your pitch deck already says Southeast Asia, your website talks about regional leadership, and investors are eager to see expansion into Indonesia, Vietnam or Thailand. The problem is that winning Singapore doesn’t mean you’ve won Southeast Asia. Having spent years building and running PRecious Communications across…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/e27-68-1.png",
-   "date": "2026-12-09T03:00:56+00:00"
-  },
-  {
    "title": "Arya's Vettuvam promises a dystopian action spectacle; teaser out",
    "url": "https://www.dtnext.in/entertainment/cinema/aryas-vettuvam-promises-a-dystopian-action-spectacle-teaser-out",
    "source": "DT Next Cinema",
@@ -1158,16 +1198,6 @@
    "summary": "Staff from every Formula 1 team, plus Formula One and the FIA, will run on the Saturday of the 2027 London Marathon for the Grand Prix Trust and the Brain & Spine Foundation. The post All 11 Formula 1 Teams Are Sending Runners to the 2027 London Marathon appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/F1.jpg",
    "date": "2026-12-08T17:32:33+00:00"
-  },
-  {
-   "title": "Two Strangers Carried a Collapsed Marathoner the Last 20 Meters to His Boston Qualifier",
-   "url": "https://marathonhandbook.com/cim-runners-carry-collapsed-marathoner-boston-qualifier/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Connor Mackey finished the California International Marathon in 2:49:53 after Joseph Lewis and Casey Roche lifted him over the line, 5:07 inside his Boston standard. The post Two Strangers Carried a Collapsed Marathoner the Last 20 Meters to His Boston Qualifier appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/CIM-Collapse-1.jpg",
-   "date": "2026-12-08T17:16:15+00:00"
   },
   {
    "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
@@ -1450,14 +1480,14 @@
    "date": "2026-12-06T16:09:32+00:00"
   },
   {
-   "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
-   "url": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
+   "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "max",
-   "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix. Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-06T15:07:39+00:00"
+   "sub": "race",
+   "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, ready for use on the 2027 car. Third driver Fred Vesti ran the wing and reported it worked well.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Technical/GettyImages-2308792578.webp",
+   "date": ""
   },
   {
    "title": "The 5 drivers who could win the 2027 F1 title",
@@ -1547,16 +1577,6 @@
    "sub": "pad",
    "summary": "The Abu Dhabi post-season test completes the 2026 campaign, with a mix of full-time drivers and fresh faces taking to the Yas Marina Circuit.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Post_Season_Testing_in_Abu_Dhabi/2308841901.webp",
-   "date": ""
-  },
-  {
-   "title": "Win 'encapsulated everything we've been through' – Lambiase",
-   "url": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen's race engineer Gianpiero Lambiase has reflected on his final race alongside the Dutchman, stating that the Abu Dhabi Grand Prix \"encapsulated everything that we've been through in the last 11 years together\".",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308521591.webp",
    "date": ""
   }
  ]
