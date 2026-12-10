@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:59:28.000807+00:00",
+ "updated": "2026-12-10T01:17:14.500082+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "source": "BBC Sport F1",
@@ -190,6 +190,56 @@
    "date": "2026-12-25T15:36:25+00:00"
   },
   {
+   "title": "A Vietnamese outsourcer is hiring for AI skills its biggest clients won’t let it use",
+   "url": "https://e27.co/a-vietnamese-outsourcer-is-hiring-for-ai-skills-its-biggest-clients-wont-let-it-use-20261207/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "More than 70 per cent of the engineers TMA has hired this year are juniors, and one thing the Vietnamese software company looks for in them is fluency in AI. Many of its biggest customers will not let them use it to write code. Hong Tran, TMA’s deputy general director, is hiring for a market that has only partly arrived. The company, founded in Ho Chi Minh City in 1997 with six engineers and now about 4,000 strong, writes software for telecoms groups, carmakers, banks and healthcare firms. Many of those customers restrict the technology he recruits were picked for. Tran does not see the restrictions as a competitive advantage, not yet, he says, and he does not know how long they will last.…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/270babe8-4cfd-4e97-8e51-f28ee2789506.png",
+   "date": "2026-12-10T01:00:52+00:00"
+  },
+  {
+   "title": "How to pull off the perfect Cartel Heist in GTA 6",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The GTA 6 Cartel Heist mission has two outcomes: perfect and, well, not great. I've lost count of how many times I've tested strategies for a perfect run, but after so much confusion over what does and does not matter, I obsessively tested it with the help of my colleagues. I've outlined the major (spoiler-heavy) outcomes below, along with in-depth guidance on how to score your own perfect heist with Raul and the crew. Cracking the vault is by far the hardest part, followed by Jason's race to stop the security team on the roof, but rest assured it's really not that bad if you're well prepared and make liberal use of checkpoints. Prepare for the perfect heist Mission choices and requirements…",
+   "image": "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-2000-80.jpg",
+   "date": "2026-12-10T00:41:20+00:00"
+  },
+  {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+   "date": "2026-12-10T00:38:14+00:00"
+  },
+  {
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200",
+   "date": "2026-12-09T22:26:39+00:00"
+  },
+  {
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
+   "date": "2026-12-09T22:19:32+00:00"
+  },
+  {
    "title": "Lucasfilm Games veteran Hal Barwood has died",
    "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
    "source": "PC Gamer",
@@ -205,7 +255,7 @@
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
    "date": "2026-12-09T21:48:56+00:00"
   },
@@ -500,16 +550,6 @@
    "date": "2026-12-09T16:37:02+00:00"
   },
   {
-   "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-   "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.34.57-AM.png?resize=1200,903",
-   "date": "2026-12-09T16:33:45+00:00"
-  },
-  {
    "title": "Flavio Briatore sets bold target for Alpine in 2027",
    "url": "https://www.planetf1.com/news/flavio-briatore-alpine-2027-target",
    "source": "PlanetF1",
@@ -518,16 +558,6 @@
    "summary": "An ambition too far?",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07153949%2FIMAGE-WITH-COLOUR-NEON-33.jpg",
    "date": "2026-12-09T16:33:07+00:00"
-  },
-  {
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
-   "date": "2026-12-09T16:30:00+00:00"
   },
   {
    "title": "‘Let everything survive’: Shashi Tharoor on why the Ramayana belongs to everyone",
@@ -545,19 +575,9 @@
    "source": "PC Gamer",
    "category": "pc",
    "sub": "",
-   "summary": "After the Australian Classification Board accidentally leaked it in November, Bethesda confirmed the truth—there really was a Fallout hidden-object game called A Wasteland Full of Cats in development by Devcats, an indie studio known for games like A Planet Full of Cats . Here's another surprising development: A Wasteland Full of Cats is out today. Bethesda also announced that it's donating its revenue share to Dallas Pets Alive, a nonprofit animal rescue the studio's been working with for over 10 years. This is part of a larger celebration of Fallout pets that includes the World Pets update for Fallout 76 released on December 1, which lets players summon their pet cat, dog, roadhog, or…",
+   "summary": "After the Australian Classification Board accidentally leaked it in November, Bethesda confirmed the truth—there really was a Fallout hidden-object game called A Wasteland Full of Cats in development by Devcats, an indie studio known for games like A Planet Full of Cats . Here's another surprising development: A Wasteland Full of Cats is out today. Bethesda also announced that it's donating up to $250,000 if its revenue share to Dallas Pets Alive, a nonprofit animal rescue the studio's been working with for over 10 years. This is part of a larger celebration of Fallout pets that includes the World Pets update for Fallout 76 released on December 1, which lets players summon their pet cat,…",
    "image": "https://cdn.mos.cms.futurecdn.net/ihCVmjEU6bvoWnNujnhjbc-1920-80.jpg",
    "date": "2026-12-09T16:00:00+00:00"
-  },
-  {
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/agentphone.png?resize=1200,630",
-   "date": "2026-12-09T15:25:26+00:00"
   },
   {
    "title": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas",
@@ -980,16 +1000,6 @@
    "date": "2026-12-09T02:59:54+00:00"
   },
   {
-   "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
-   "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Frank Miller died in hospital on Sunday of atherosclerotic cardiovascular disease, the New York Times reports. He was 69. Miller is best known for his work in comics as writer and artist of influential runs of Daredevil and Batman, as well as his own creations Sin City and 300. His Batman miniseries The Dark Knight Returns, which imagined an aging Bruce Wayne returning from retirement in a cyberpunk-ish near future, cemented the grim-and-gritty interpretation of the character for decades afterwards, culminating in Christopher Nolan's 2008 film, The Dark Knight. Miller also wrote comics based on RoboCop, as well as a screenplay for RoboCop 2 that ultimately went unused. The videogame RoboCop…",
-   "image": "https://cdn.mos.cms.futurecdn.net/G7MsBeTFv5BfuivrZGPBv6-1920-80.jpg",
-   "date": "2026-12-09T02:23:59+00:00"
-  },
-  {
    "title": "Arya's Vettuvam promises a dystopian action spectacle; teaser out",
    "url": "https://www.dtnext.in/entertainment/cinema/aryas-vettuvam-promises-a-dystopian-action-spectacle-teaser-out",
    "source": "DT Next Cinema",
@@ -1288,16 +1298,6 @@
    "summary": "Most bad AI writing does not happen because someone used AI. It happens because they asked for a full article too early, got back something fluent, and moved straight into light editing instead of forcing the piece through a real writing process. We have seen this happen with practical work articles. Someone has a decent topic. Maybe they want to write about using Automaid at work, building a workflow, or fixing a repeated admin problem. They open the tool, type a broad instruction, and get back a clean-looking draft. The introduction sounds sensible. The paragraphs connect. The ending lands in a tidy way. On a quick read, it feels finished. But when you read it properly, the piece often…",
    "image": "https://e27.co/wp-content/uploads/2026/11/c047ff0e-68bd-4170-a2ef-f182e8f3aa51.png",
    "date": "2026-12-08T04:00:19+00:00"
-  },
-  {
-   "title": "Lock the fridge before you fear the quantum computer: a16z’s Neuberger on AI-era security",
-   "url": "https://e27.co/lock-the-fridge-before-you-fear-the-quantum-computer-a16zs-neuberger-on-ai-era-security-20261208/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "(L-R) Neuberger, Christine Tsai (500 Global CEO), and WIRED UK’s founding editor-in-chief David Rowan The sell-off came before the summit did. On 2 December, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed US government guidance urging organisations to move to post-quantum encryption “as soon as possible”. Within days, Bitcoin had slid 10.71 per cent to US$52,928.94, even though nobody had cracked anything. So when Anne Neuberger, General Partner and Head of Global Affairs at Andreessen Horowitz (a16z), took the stage at the GITEX Summit in Dubai on 7 December, the first question was predictable. David Rowan, founding editor-in-chief of WIRED UK and the…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/e27-1-1.png",
-   "date": "2026-12-08T03:42:15+00:00"
   },
   {
    "title": "Makkal Kaavalan movie row: Why ‘Ambedkar’ muted, SC/ST panel asks CBFC",
