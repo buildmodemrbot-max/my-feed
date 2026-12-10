@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:06:54.800207+00:00",
+ "updated": "2026-12-10T22:09:14.501557+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,106 @@
   }
  ],
  "items": [
+  {
+   "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+   "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
+   "date": "2026-12-10T21:58:08+00:00"
+  },
+  {
+   "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "This week is a big moment for World of Warcraft: Forever : Its first raid dropped last night, giving players their first taste of high-level group activities in the spin-off MMO. Early reports made it clear the new raid, Hyjal Summit, wasn't messing around, and Blizzard has since admitted that it might've \"overshot\" the tuning a bit.It isn't just a matter of learning how the boss fights work, players are struggling to make a dent in their health bars, even with what is considered best-in-slot gear. \"Main tank's a [protection warrior] rocking full 0.5 set and the man lives and breathes warrior across all versions of the game and he was getting shredded,\" one Reddit user said of the bloodbath…",
+   "image": "https://cdn.mos.cms.futurecdn.net/TJXTnMEBeZGYSwDNJNZ4k5-1920-80.jpg",
+   "date": "2026-12-10T21:26:45+00:00"
+  },
+  {
+   "title": "Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sale",
+   "url": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Epic Games Store has kicked off its annual Holiday Sale , offering discounts of an array of games and of course the usual freebies—starting with a giveaway of the world's first (and, as far as I know, only) 'quadruple-A' game. That's right, I'm talking about Skull and Bones , the game Ubisoft CEO Yves Guillemot famously attached four 'As' to in 2024. Yes, that was a bit much, but Skull and Bones isn't a bad game at all, especially when you consider two factors: One, it's been updated and improved considerably in the nearly three years since its launch, and two, it's free . Also, Epic is giving away the deluxe edition, which comes with three fully equipped ships and a resource pack, so…",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZW7gKTc94wRkih5rr6vfK6-2560-80.png",
+   "date": "2026-12-10T21:26:28+00:00"
+  },
+  {
+   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+   "date": "2026-12-10T21:20:03+00:00"
+  },
+  {
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+   "date": "2026-12-10T21:14:59+00:00"
+  },
+  {
+   "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829",
+   "date": "2026-12-10T21:09:57+00:00"
+  },
+  {
+   "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/patel-2294916405.jpg?resize=1200,894",
+   "date": "2026-12-10T21:09:39+00:00"
+  },
+  {
+   "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
+   "url": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Just three days after announcing the end of the early access PvP action game Arkheron and the studio that makes it , Bonfire Studios has had a small change of heart. In a video message, Bonfire's Min \"Stove\" Kim said news of the looming shutdown \"brought us more attention than we've ever gotten,\" and so the team is taking one more run at keeping the lights on. Kim's message begins with acknowledgement that releasing Arkheron \"into the shadow of the biggest game launch in history\"—that'd be Grand Theft Auto 6 —was not ideal, and never the plan. But performance issues were a problem, and not everyone took to the Ascension battle royale mode, which was initially Arkheron's only game mode.…",
+   "image": "https://cdn.mos.cms.futurecdn.net/CVsiQZtTVzJ3ThvzrncYeM-2560-80.jpg",
+   "date": "2026-12-10T19:55:01+00:00"
+  },
+  {
+   "title": "Allstate’s website is down again, while agents complain of continued outages",
+   "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+   "date": "2026-12-10T19:18:10+00:00"
+  },
+  {
+   "title": "‘Pride and Prejudice’ series review: Rufus Sewell and Olivia Colman make for a delightful Papa and Mama Bennet",
+   "url": "https://www.thehindu.com/entertainment/movies/pride-and-prejudice-series-review-rufus-sewell-and-olivia-colman-make-for-a-delightful-papa-and-mama-bennet/article71799316.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "While inexplicable changes have been made to Jane Austen’s classic novel of manners, and there is a marked lack of chemistry between Emma Corrin’s Elizabeth and Jack Lowden’s Darcy, Rufus Sewell and Olivia Colman save the day with their charming portrayals of the Bennets",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/8d6xoj/article71801436.ece/alternates/LANDSCAPE_1200/AAAAQRDkI1qHdH-9vekWlWlAdIUBWSbKdTJ22nqfFO0-bkSW8abEk7aOtbzkw9I3drmBPMyVejk_cWb-8J4rmb6ImA5g-KZFniJ7CyUs6BYF5OelkNNE941nKXG006Pzzl9BET-DEPCKRmGMCN-vjtlMaoD4mQE.jpg",
+   "date": "2026-12-10T19:04:15+00:00"
+  },
   {
    "title": "Liam Lawson reveals Daytona 24 Hours interest after Verstappen announcement",
    "url": "https://www.planetf1.com/news/liam-lawson-daytona-24-hours-interest",
@@ -256,7 +356,7 @@
    "category": "f1",
    "sub": "pad",
    "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/76a5/live/65bf1260-f4a8-11f1-8a37-6ddfb44ce7fc.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b300/live/6022d100-f4d2-11f1-9160-45f9eb3457b6.jpg",
    "date": "2026-12-10T17:02:49+00:00"
   },
   {
@@ -410,7 +510,7 @@
    "date": "2026-12-10T14:26:53+00:00"
   },
   {
-   "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+   "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
    "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
    "source": "TechCrunch",
    "category": "biz",
@@ -428,6 +528,16 @@
    "summary": "Runners from Sunday's race have until Dec. 14 to claim one of 37,000 places before the ballot opens Dec. 15. Last year's draw had 57,572 entries for 20,755 places. The post Registration for the 2027 Valencia Marathon Is Now Open appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-Marathon-2-2.jpg",
    "date": "2026-12-10T13:43:13+00:00"
+  },
+  {
+   "title": "IFFK 2026: Film buff Louis Mathew on being part of all editions of the festival",
+   "url": "https://www.thehindu.com/entertainment/movies/31st-edition-iffk-thiruvananthapuram-festival-memories/article71790983.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "",
+   "image": "https://th-i.thgim.com/public/incoming/hh5qpi/article71798586.ece/alternates/LANDSCAPE_1200/10tvm%20iffk.jpg",
+   "date": "2026-12-10T13:42:45+00:00"
   },
   {
    "title": "IFFK 2026: Writer-director Nisanth Latha talks about his connect with the festival",
@@ -486,7 +596,7 @@
    "category": "biz",
    "sub": "",
    "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/altman-passport.jpg?resize=1200,705",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
    "date": "2026-12-10T13:00:08+00:00"
   },
   {
@@ -498,26 +608,6 @@
    "summary": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac man Sergio Perez will not seek to remain in Formula 1 beyond his current contract. Ahead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 season. But it will then be very much \"three and done\", as Perez revealed in a round-table interview with select ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg",
    "date": "2026-12-10T13:00:02+00:00"
-  },
-  {
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
-   "date": "2026-12-10T13:00:00+00:00"
-  },
-  {
-   "title": "Uber launches EV charging features to get more drivers to go electric",
-   "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/EAxUber-1.jpg?resize=1200,900",
-   "date": "2026-12-10T13:00:00+00:00"
   },
   {
    "title": "Max Verstappen complication emerges ahead of Daytona 24 Hours debut",
@@ -588,16 +678,6 @@
    "summary": "Science in Sport takes over from Lucozade at the 2027 Double, with Beta Fuel gels, drinks and chews at six stations for 100,000 runners. The post The London Marathon Is Changing Its Course Fuel for the First Time in Two Decades appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/SiS-London.jpg",
    "date": "2026-12-10T12:01:43+00:00"
-  },
-  {
-   "title": "IFFK 2026: Film buff Louis Mathew on being part of all editions of the festival",
-   "url": "https://www.thehindu.com/entertainment/movies/31st-edition-iffk-thiruvananthapuram-festival-memories/article71790983.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "",
-   "image": "https://th-i.thgim.com/public/incoming/hh5qpi/article71798586.ece/alternates/LANDSCAPE_1200/10tvm%20iffk.jpg",
-   "date": "2026-12-10T12:01:11+00:00"
   },
   {
    "title": "‘Spaceballs: The New One’ teaser: Mel Brooks and Rick Moranis return to parody ‘Dune’ and ‘Avatar’ in hilarious sequel",
@@ -920,16 +1000,6 @@
    "date": "2026-12-10T03:00:35+00:00"
   },
   {
-   "title": "When does Silksong: Sea of Sorrow release?",
-   "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Silksong 's Sea of Sorrow release is imminent, bringing the free major expansion to the game, exploring Pharloom's far seas and, presumably, facing all sorts of spectacular tear-inducing bosses. We don't know all that much about Sea of Sorrow and there hasn't been an official release time announcement as of yet, but we do know the game releases on December 11, and it's easy to speculate what the release times likely are considering the original Silksong release date announcement, the game release itself, and the DLC release date reveal all happened at around the same time: West Coast US : 7 am PST (December 11) East Coast US : 10 EST (December 11) UK : 3 pm GMT (December 11) Europe : 4 pm…",
-   "image": "https://cdn.mos.cms.futurecdn.net/AQu4fZLHU9hwcnhXx3Y97K-1785-80.png",
-   "date": "2026-12-10T03:00:00+00:00"
-  },
-  {
    "title": "Why every app is quietly becoming a social network",
    "url": "https://e27.co/every-app-is-becoming-a-social-network-20261117/",
    "source": "e27",
@@ -940,26 +1010,6 @@
    "date": "2026-12-10T02:00:25+00:00"
   },
   {
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675",
-   "date": "2026-12-10T02:00:00+00:00"
-  },
-  {
-   "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
-   "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The end of another year is here which means its GOTY season. Among oh so many other award-giving bodies (PC Gamer included, not for nuthin'), the flashiest of them is The Game Awards hosted by Geoff Keighley live from Los Angeles. As always, TGA will have musical performances, world premiere trailers, and guest appearances. Oh, and they'll probably remember to hand out some awards too. What time are The Game Awards 2026? The Game Awards take place live in Los Angeles at 4:30 pm Pacific on Thursday, December 10 this year. It streams on basically any service you can name, and a few I didn't even realize aired live events: YouTube , Twitch , Facebook , Spotify , and, for some reason,…",
-   "image": "https://cdn.mos.cms.futurecdn.net/d3GDWQw79MfNTGgYBGiFA9-2560-80.jpg",
-   "date": "2026-12-10T02:00:00+00:00"
-  },
-  {
    "title": "A Vietnamese outsourcer is hiring for AI skills its biggest clients won’t let it use",
    "url": "https://e27.co/a-vietnamese-outsourcer-is-hiring-for-ai-skills-its-biggest-clients-wont-let-it-use-20261207/",
    "source": "e27",
@@ -968,46 +1018,6 @@
    "summary": "More than 70 per cent of the engineers TMA has hired this year are juniors, and one thing the Vietnamese software company looks for in them is fluency in AI. Many of its biggest customers will not let them use it to write code. Hong Tran, TMA’s deputy general director, is hiring for a market that has only partly arrived. The company, founded in Ho Chi Minh City in 1997 with six engineers and now about 4,000 strong, writes software for telecoms groups, carmakers, banks and healthcare firms. Many of those customers restrict the technology he recruits were picked for. Tran does not see the restrictions as a competitive advantage, not yet, he says, and he does not know how long they will last.…",
    "image": "https://e27.co/wp-content/uploads/2026/12/270babe8-4cfd-4e97-8e51-f28ee2789506.png",
    "date": "2026-12-10T01:00:52+00:00"
-  },
-  {
-   "title": "How to pull off the perfect Cartel Heist in GTA 6",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The GTA 6 Cartel Heist mission has two outcomes: perfect and, well, not great. I've lost count of how many times I've tested strategies for a perfect run, but after so much confusion over what does and does not matter, I obsessively tested it with the help of my colleagues. I've outlined the major (spoiler-heavy) outcomes below, along with in-depth guidance on how to score your own perfect heist with Raul and the crew. Cracking the vault is by far the hardest part, followed by Jason's race to stop the security team on the roof, but rest assured it's really not that bad if you're well prepared and make liberal use of checkpoints. Prepare for the perfect heist Mission choices and requirements…",
-   "image": "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-2000-80.jpg",
-   "date": "2026-12-10T00:41:20+00:00"
-  },
-  {
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-   "date": "2026-12-10T00:38:14+00:00"
-  },
-  {
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200",
-   "date": "2026-12-09T22:26:39+00:00"
-  },
-  {
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
-   "date": "2026-12-09T22:19:32+00:00"
   },
   {
    "title": "‘Dune: Part Three’ | Denis Villeneuve, Timothée Chalamet, Zendaya, Anya Taylor-Joy and Jason Momoa on the end of an epic trilogy",
@@ -1098,16 +1108,6 @@
    "summary": "CHENNAI: His name, which they removed from dialogues, the school register, his police name badge, and even his own signature, was S Ambethkar. After muting and erasing the protagonist’s name from the recent Tamil film, ‘ Makkal Kaavalan ’, the Central Board for Film Certification (CBFC) was forced to retreat following nationwide outrage – which hurt the BJP-led Union government at a time when there are several Assembly elections around the corner. Seeking to douse the fire over the erasure of Dr BR Ambedkar's name, the board reconsidered and reversed its decision. Sources said it was based on the “post-certification modifications sought by the filmmaker”. The filmmakers said when they were…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fc7ctmisd%2FKaavalan-1.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-09T12:32:41+00:00"
-  },
-  {
-   "title": "100 years of Prem Nath: Rediscovering a forgotten star of Hindi cinema",
-   "url": "https://www.thehindu.com/entertainment/100-years-of-prem-nath-rediscovering-a-forgotten-star-of-hindi-cinema/article71723328.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "He could hold fort against Dilip Kumar, charm audiences in ‘Barsaat’ (1949) and command the screen as a villain in ‘Johny Mera Naam’ (1970). Yet, Prem Nath’s remarkable versatility remained underappreciated. On his birth centenary, we revisit the career of a gifted actor who deserved far more.",
-   "image": "https://th-i.thgim.com/public/incoming/3ejatn/article71795168.ece/alternates/LANDSCAPE_1200/Prem%20Nath",
-   "date": "2026-12-09T11:40:58+00:00"
   },
   {
    "title": "Pa Ranjith unveils first look of ‘REI’",
