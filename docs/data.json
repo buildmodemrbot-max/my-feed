@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:38:00.185544+00:00",
+ "updated": "2026-12-10T07:38:18.045579+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "source": "BBC Sport F1",
@@ -188,6 +188,126 @@
    "summary": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
    "date": "2026-12-25T15:36:25+00:00"
+  },
+  {
+   "title": "Liam Lawson makes ‘waiting for me to fail’ claim amid Racing Bulls contract saga",
+   "url": "https://www.planetf1.com/news/liam-lawson-waiting-for-me-to-fail-racing-bulls-contract",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "\"At times, I almost feel like they were waiting for me to fail a little bit, almost.\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F10%2F26111746%2Fliam-lawson-hand-on-head-1.jpg",
+   "date": "2026-12-10T07:03:39+00:00"
+  },
+  {
+   "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
+   "date": "2026-12-10T06:56:12+00:00"
+  },
+  {
+   "title": "Forget humanoids: RoboSpec says the real prize in physical AI is the brain",
+   "url": "https://e27.co/forget-humanoids-robospec-says-the-real-prize-in-physical-ai-is-the-brain-20261210/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Winston Zhou (R) introducing RoboSpec to Singapore’s former Deputy PM, Heng Swee Keat A banana sits on a green block. A standard robot arm — told to work with the block — reaches out, meets the fruit and stops dead. RoboSpec’s HERO, given the same job, does something no engineer explicitly built it to do: it moves the banana aside first, then gets on with the task. For Winston Zhou, founder and CEO of the Singapore physical AI startup, the first time one of his robots did something sensible that his team had not imagined felt “a little like watching your own baby grow up.” He suspects researchers at OpenAI and Anthropic know the feeling well: the moment a system starts surprising the people…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Robospec_feature.jpeg",
+   "date": "2026-12-10T06:09:21+00:00"
+  },
+  {
+   "title": "Rajinikanth: No truth in rumours that my name is being considered for country's Presidency",
+   "url": "https://www.dtnext.in/entertainment/cinema/rajinikanth-no-truth-in-rumours-that-my-name-is-being-considered-for-countrys-presidency",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Trashing rumours doing the rounds on social media that his name was being considered for the country's President's post, Superstar Rajinikanth on Thursday said that there was no truth in the claim even as he made it clear that it was unlikely to be true in the future as well. Taking to his X timeline to set the record straight, Rajinikanth wrote in Tamil, \"Kudiyarasu Thalaivar pathavikku ennadhu peyar pariseelanaiyil iruppathaaga sameebakaalamaga samuga valaithalangalilum vudagangalilum thavaraana thagaval ondru paravi varugirathu (A false claim has recently been circulating on social media and in the media that my name is under consideration for the presidency).\" He went on to…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-10%2Fua8ddb3a%2Frajini.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-10T06:03:53+00:00"
+  },
+  {
+   "title": "Toto Wolff makes ‘traumatised kids’ claim as he declares ‘teammate is a bit misleading’",
+   "url": "https://www.planetf1.com/news/toto-wolff-f1-teammates-lewis-hamilton-charles-leclerc-rivalry",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "\"I think you need to acknowledge first that drivers, at the end of the day, they are little traumatised kids...\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F07105803%2FLewis-Hamilton-Charles-Leclerc-Ferrari-1.jpg",
+   "date": "2026-12-10T05:54:13+00:00"
+  },
+  {
+   "title": "Mysskin, on a ‘train’ of thought",
+   "url": "https://www.thehindu.com/entertainment/movies/director-mysskin-interview-train-vijay-sethupathi-shruti-haasan-kalaipuli-s-thanu/article71793093.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Mysskin takes us through the making of his labyrinthine ‘whydunnit’ film ‘Train’, his intuitive approach to cinema, the obsession with the imperfections of a shot, his eventual plans to walk away from cinema, and more",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/c1xv2o/article71793091.ece/alternates/LANDSCAPE_1200/Mysskin.JPG",
+   "date": "2026-12-10T05:13:13+00:00"
+  },
+  {
+   "title": "Nivetha Thomas interview: We need films like ‘35’ to stop being one-offs in Telugu cinema",
+   "url": "https://www.thehindu.com/entertainment/movies/nivetha-thomas-interview-we-need-films-like-35-to-stop-being-one-offs-in-telugu-cinema/article71786821.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "As ‘Srimathi’ streams on Zee5, Nivetha Thomas talks about her return after a two-year break and why Telugu cinema needs to normalise compact, story-driven films",
+   "image": "https://th-i.thgim.com/public/incoming/37yt6s/article71794504.ece/alternates/LANDSCAPE_1200/nivetha%20thomas%20-%20srimathi%201%20new.jpg",
+   "date": "2026-12-10T05:10:28+00:00"
+  },
+  {
+   "title": "Priyadarshi on ‘Idupu Kayitham’: We chose to make a good film rather than counter social media narratives",
+   "url": "https://www.thehindu.com/entertainment/movies/priyadarshi-on-idupu-kayitham-we-chose-to-make-a-good-film-rather-than-counter-social-media-narratives/article71794488.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The actor talks about backing debut director Vamsi Reddy Dondapati, the Telangana dialect and how content-driven films keep winning audiences",
+   "image": "https://th-i.thgim.com/public/incoming/pi586t/article71794796.ece/alternates/LANDSCAPE_1200/priyadarshi%20-%20idupu%20kayitham%203%20new.jpg",
+   "date": "2026-12-10T05:09:22+00:00"
+  },
+  {
+   "title": "Looks like Injustice 3 has leaked right before The Game Awards",
+   "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The last time the possibility of NetherRealm making Injustice 3 leaked was in May, thanks to the résumé of a Warner Bros. Games employee . And it's not like anybody was surprised the studio that has made four Kombats Mortal might be making a third Injustice. It is interesting that the latest leak has come so close to The Game Awards, however. Add it to the list of things to expect, just below confirmed stuff like something Witcher-related and whatever \"Soul\" turns out to be , but above Half-Life 3. The leak is a piece of key art showing Batman and Superman, with menacing red eyes, as well as three screens showing Batwoman and Batman, who seems to be piloting a version of the Justice Buster…",
+   "image": "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg",
+   "date": "2026-12-10T05:00:46+00:00"
+  },
+  {
+   "title": "Enterprises trust AI to assist. Only one in 10 lets it act alone",
+   "url": "https://e27.co/enterprises-trust-ai-to-assist-only-one-in-10-lets-it-act-alone-20261210/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "There is a polite fiction in most boardroom talk about AI agents: that autonomy is just around the corner. A new global study from Tata Consultancy Services (TCS) suggests that corner is a lot further away than the keynote slides imply. The study, TCS Enterprise AI Study: Intelligence that is Real , polled 1,333 senior business and technology leaders across 25 countries and 12 industries, at companies with annual revenues between US$500 million and more than US$20 billion. Its headline finding pulls in two directions. Eighty-four per cent of executives rank productivity as the biggest source of value from their AI spending. Yet only 10 per cent of enterprises let AI agents execute decisions…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/TCS_survey.jpeg",
+   "date": "2026-12-10T04:55:37+00:00"
+  },
+  {
+   "title": "IFFK 2026 | What does this year’s festival logo mean?",
+   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-what-does-this-iffk-logo-mean-suku-yesudasan/article71794260.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Designed by architect-cartoonist Suku Yesudasan, the logo of the 31st IFFK festival in Thiruvananthapuram, pays tribute to the logo designed by G Aravindan, featuring a Tholpavakoothu puppet of Lankalakshmi, a character from the Ramayana story of Tholpavakoothu",
+   "image": "https://th-i.thgim.com/public/incoming/9r8fp1/article71795412.ece/alternates/LANDSCAPE_1200/iffk%201.jpg",
+   "date": "2026-12-10T04:52:12+00:00"
+  },
+  {
+   "title": "Malayalam film world: Breaking conventions, finding new vistas",
+   "url": "https://www.thehindu.com/news/national/kerala/malayalam-film-world-breaking-conventions-finding-new-vistas/article70506650.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Malayalam cinema, now being discovered and garnering praise from the unlikeliest of places, became what it is today through multi-layered churns over the years, both within the industry and in the larger Kerala society.",
+   "image": "https://th-i.thgim.com/public/news/39eox7/article70506648.ece/alternates/LANDSCAPE_1200/collage_1.jpg",
+   "date": "2026-12-10T04:28:14+00:00"
   },
   {
    "title": "The AI race will hit a power wall before it hits a chip wall, says DigitalBridge’s Ganzi",
@@ -730,16 +850,6 @@
    "date": "2026-12-09T13:11:24+00:00"
   },
   {
-   "title": "Anthropic shuts AI cybersecurity barn door, horses still missing",
-   "url": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Anthropic has announced new safeguards and an updated usage policy for its Claude Opus 5.5, Fable 5.2, and Mythos 5.2 AI models, which the company says will prohibit using Claude to develop \"novel or improved methods to break widely used cryptography or to solve the mathematical problems its security relies on.\" The announcement comes at a time when many observers and industry insiders alike are warning of the threat advanced AI models pose to cybersecurity, and amid increasing reports of AI-enhanced hacking incidents around the world. Concerns are now rife that AI model development is accelerating progress towards Q-Day , and that new models are getting closer to breaking existing…",
-   "image": "https://cdn.mos.cms.futurecdn.net/cXze4y7LVSGXDpoFEpENJD-1920-80.jpg",
-   "date": "2026-12-09T13:11:03+00:00"
-  },
-  {
    "title": "His name is S Ambethkar: CBFC caves in, reverses decision on ‘Makkal Kaavalan’",
    "url": "https://www.dtnext.in/entertainment/cinema/after-outrage-cbfc-okays-post-certification-changes-in-makkal-kaavalan-sources",
    "source": "DT Next Cinema",
@@ -748,26 +858,6 @@
    "summary": "CHENNAI: His name, which they removed from dialogues, the school register, his police name badge, and even his own signature, was S Ambethkar. After muting and erasing the protagonist’s name from the recent Tamil film, ‘ Makkal Kaavalan ’, the Central Board for Film Certification (CBFC) was forced to retreat following nationwide outrage – which hurt the BJP-led Union government at a time when there are several Assembly elections around the corner. Seeking to douse the fire over the erasure of Dr BR Ambedkar's name, the board reconsidered and reversed its decision. Sources said it was based on the “post-certification modifications sought by the filmmaker”. The filmmakers said when they were…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fc7ctmisd%2FKaavalan-1.jpg?rect=0%2C0%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-09T12:32:41+00:00"
-  },
-  {
-   "title": "IFFK 2026 | What does this year’s festival logo mean?",
-   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-what-does-this-iffk-logo-mean-suku-yesudasan/article71794260.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Designed by architect-cartoonist Suku Yesudasan, the logo of the 31st IFFK festival in Thiruvananthapuram, pays tribute to the logo designed by G Aravindan, featuring a Tholpavakoothu puppet of Lankalakshmi, a character from the Ramayana story of Tholpavakoothu",
-   "image": "https://th-i.thgim.com/public/incoming/9r8fp1/article71795412.ece/alternates/LANDSCAPE_1200/iffk%201.jpg",
-   "date": "2026-12-09T12:09:59+00:00"
-  },
-  {
-   "title": "Mysskin, on a ‘train’ of thought",
-   "url": "https://www.thehindu.com/entertainment/movies/director-mysskin-interview-train-vijay-sethupathi-shruti-haasan-kalaipuli-s-thanu/article71793093.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Mysskin takes us through the making of his labyrinthine ‘whydunnit’ film ‘Train’, his intuitive approach to cinema, the obsession with the imperfections of a shot, his eventual plans to walk away from cinema, and more",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/c1xv2o/article71793091.ece/alternates/LANDSCAPE_1200/Mysskin.JPG",
-   "date": "2026-12-09T11:58:40+00:00"
   },
   {
    "title": "Colton Herta reveals next step after losing out on Cadillac F1 seat",
@@ -828,16 +918,6 @@
    "summary": "Actor Nepoleon on his upcoming Tamil horror comedy titled ‘America Aavi’, shot in the US",
    "image": "https://th-i.thgim.com/public/entertainment/movies/dbgc6k/article71794460.ece/alternates/LANDSCAPE_1200/2.jpg%202.jpeg",
    "date": "2026-12-09T10:52:37+00:00"
-  },
-  {
-   "title": "Priyadarshi on ‘Idupu Kayitham’: We chose to make a good film rather than counter social media narratives",
-   "url": "https://www.thehindu.com/entertainment/movies/priyadarshi-on-idupu-kayitham-we-chose-to-make-a-good-film-rather-than-counter-social-media-narratives/article71794488.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The actor talks about backing debut director Vamsi Reddy Dondapati, the Telangana dialect and how content-driven films keep winning audiences",
-   "image": "https://th-i.thgim.com/public/incoming/pi586t/article71794796.ece/alternates/LANDSCAPE_1200/priyadarshi%20-%20idupu%20kayitham%203%20new.jpg",
-   "date": "2026-12-09T10:27:59+00:00"
   },
   {
    "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
@@ -910,26 +990,6 @@
    "date": "2026-12-09T08:17:36+00:00"
   },
   {
-   "title": "Nivetha Thomas interview: We need films like ‘35’ to stop being one-offs in Telugu cinema",
-   "url": "https://www.thehindu.com/entertainment/movies/nivetha-thomas-interview-we-need-films-like-35-to-stop-being-one-offs-in-telugu-cinema/article71786821.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "As ‘Srimathi’ streams on Zee5, Nivetha Thomas talks about her return after a two-year break and why Telugu cinema needs to normalise compact, story-driven films",
-   "image": "https://th-i.thgim.com/public/incoming/37yt6s/article71794504.ece/alternates/LANDSCAPE_1200/nivetha%20thomas%20-%20srimathi%201%20new.jpg",
-   "date": "2026-12-09T08:10:58+00:00"
-  },
-  {
-   "title": "Popular F1 presenter confirms surprise exit after Abu Dhabi Grand Prix",
-   "url": "https://www.planetf1.com/news/f1-presenter-abu-dhabi-grand-prix-2026-exit",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "\"I'm off to pastures new next year. I want to go and do something else.\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08114941%2Ff1-logo-ferrari-drive-by-planetf1.jpg",
-   "date": "2026-12-09T07:30:24+00:00"
-  },
-  {
    "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -950,16 +1010,6 @@
    "date": "2026-12-09T06:49:22+00:00"
   },
   {
-   "title": "Kimi Antonelli sends Toto Wolff message as F1 2026 season concludes",
-   "url": "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-message-f1-2026-finale",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Kimi Antonelli has shared public thoughts on Toto Wolff, after his first title-winning season in Formula 1.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07124210%2Ftoto-wolff-kimi-antonelli-conversation-mercedes-planetf1.jpg",
-   "date": "2026-12-09T06:44:54+00:00"
-  },
-  {
    "title": "‘Godzilla x Kong: Supernova’ trailer: SpaceGodzilla debuts as Kong falls victim to a mysterious infection",
    "url": "https://www.thehindu.com/entertainment/movies/godzilla-x-kong-supernova-trailer-spacegodzilla-debuts-as-kong-falls-victim-to-a-mysterious-infection/article71794372.ece",
    "source": "The Hindu Cinema",
@@ -968,16 +1018,6 @@
    "summary": "The first trailer for ‘Godzilla x Kong: Supernova’ teases the arrival of SpaceGodzilla in Legendary’s MonsterVerse, as a mysterious extraterrestrial threat infects Kong and sets the stage for another colossal showdown",
    "image": "https://th-i.thgim.com/public/entertainment/movies/1oe0o4/article71794369.ece/alternates/LANDSCAPE_1200/HZCmjBIWsAA5lhs.jpg",
    "date": "2026-12-09T06:40:21+00:00"
-  },
-  {
-   "title": "Max Verstappen opens up on ’emotional’ Abu Dhabi victory as key relationship ends",
-   "url": "https://www.planetf1.com/news/max-verstappen-crying-abu-dhabi",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "A rare display from Verstappen.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07100331%2FIMAGE-WITH-COLOUR-NEON-29.jpg",
-   "date": "2026-12-09T06:05:16+00:00"
   },
   {
    "title": "Visa counts 1.2M AI Builders worldwide, but Southeast Asia is missing from its map",
@@ -1060,16 +1100,6 @@
    "date": "2026-12-09T03:00:56+00:00"
   },
   {
-   "title": "A 20% haircut for Bitcoin and a 2% haircut for stablecoins. Who wins?",
-   "url": "https://e27.co/a-20-haircut-for-bitcoin-and-a-2-haircut-for-stablecoins-who-wins-20261209/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "The crypto market gave investors two distinct signals this week. One was a sharp but narrow Bitcoin bounce that looks more like a tactical squeeze than a trend change. The other was a formal SEC proposal on broker-dealer crypto custody that could reshape how mainstream firms hold digital assets, even though it remains a draft. The bounce deserves scepticism and the SEC draft deserves close scrutiny. The first is short-term price action. The second is market structure. I would see the price move as a test of nerves and the regulatory move as a test of institutional intent. Bitcoin rose 1.27 per cent to US$47,397.16 in 24 hours, modestly ahead of the broader crypto market’s 0.67 per cent…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/e27-5.png",
-   "date": "2026-12-09T02:59:54+00:00"
-  },
-  {
    "title": "Arya's Vettuvam promises a dystopian action spectacle; teaser out",
    "url": "https://www.dtnext.in/entertainment/cinema/aryas-vettuvam-promises-a-dystopian-action-spectacle-teaser-out",
    "source": "DT Next Cinema",
@@ -1078,16 +1108,6 @@
    "summary": "CHENNAI: Pa Ranjith's upcoming film Vettuvam has been drawing attention for its intriguing premise and ambitious dystopian setting. Now, the release of its teaser has added to the curiosity surrounding the film, offering a glimpse into a world marked by power struggles, discrimination and impending destruction. The film is slated to hit theatres during Pongal 2027. Pa Ranjith is producing Vettuvam under his Neelam Productions banner, in association with S Sai Devanand and S Sai Venkateswaran of Learn and Teach Production. The teaser begins with a foreboding voiceover describing a world on the brink of destruction, where discrimination and the abuse of power have taken hold. It then offers…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fa02fmsc0%2F1-6.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-09T02:19:11+00:00"
-  },
-  {
-   "title": "Will the AI companies Amazonise the software and services industries?",
-   "url": "https://e27.co/will-the-ai-companies-amazonise-the-software-and-services-industries-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "AI companies are turning their subscriptions into competitors for software and services that people currently buy separately. OpenAI has added health and personal finance services to its ChatGPT assistant, while Meta promises more business services. Their ambition is to make the assistant the place customers go to get things done. A specialist business, selling a particular service separately, could find itself competing against something already included in its customer’s subscription. This is how AI could “Amazonise” services: bring more purchases into one customer relationship. Some functions would be supplied directly; others would come from outside businesses. An AI company could gain…",
-   "image": "https://e27.co/wp-content/uploads/2026/10/e27-67.png",
-   "date": "2026-12-09T02:00:52+00:00"
   },
   {
    "title": "Frank Miller, comic book icon behind 'Dark Knight Returns', 'Sin City', passes away",
@@ -1188,16 +1208,6 @@
    "summary": "Richard Madden and Gugu Mbatha-Raw put considerable effort into generating interest in this end-of-days submarine mini-series, but to no avail",
    "image": "https://th-i.thgim.com/public/entertainment/movies/wb077a/article71791520.ece/alternates/LANDSCAPE_1200/AAAAQcdsMq_bGzFcC_IvxzVGw4RF79tXvuzIXsBnZQOmpc8E1nKpdoKBerPLlGyusPA1jc3bSo8WqscNGAEyWWDl5xy7nQXNOvi5QvfNOCbn9oR8_gDEYC_0nzsIVSPxmpI7p93t3VAIngjbmXTG3PUQh9JmuTs.jpg",
    "date": "2026-12-08T12:44:15+00:00"
-  },
-  {
-   "title": "The New York Times acquires Letterboxd for $330 million in major expansion beyond news",
-   "url": "https://www.thehindu.com/entertainment/movies/the-new-york-times-acquires-letterboxd-for-330-million-in-major-expansion-beyond-news/article71790737.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The New York Times Company has agreed to acquire the popular film discovery and social networking platform Letterboxd for $330 million, bringing its community of more than 35 million film fans into the publisher’s growing portfolio of lifestyle and subscription products",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/32ih8r/article71790733.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-08%20143742.png",
-   "date": "2026-12-08T12:33:32+00:00"
   },
   {
    "title": "F1 prospect, 16, signals change in McLaren focus",
@@ -1308,16 +1318,6 @@
    "summary": "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender by 2030. The German marque made its F1 debut this year and finished in eighth place in the world constructors' standings with 29 points, with its factory power unit a clear weakness compared to its rivals. It was deemed over 4% down on benchmark ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg",
    "date": "2026-12-07T15:00:47+00:00"
-  },
-  {
-   "title": "Hello Kadhal movie review: A refreshing take on love, relationships",
-   "url": "https://www.dtnext.in/entertainment/cinema/hello-kadhal-movie-review-a-refreshing-take-on-love-relationships",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Hello Kadhal is a heartwarming tale of love, breakups, unexpected coincidences and the importance of closure. The film explores how a happy ending need not always mean two people getting together. Sometimes, relationships do not work out, and what matters is parting ways without grudges or emotional baggage. Through its characters, the film conveys this message with humour and emotion. The film opens in Bengaluru, where Veena (Nikhila Vimal), a nurse, meets Shruthi (Vaishnavi Chaitanya) at a hospital. The two cross paths again later that night on a bus, leading to a conversation in which Shruthi begins recounting her past. The narrative takes us back to her college days in…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-07%2F8osav1nd%2Fimages.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-07T14:09:29+00:00"
   },
   {
    "title": "Ex-team principal Krack to leave Aston Martin",
@@ -1458,16 +1458,6 @@
    "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix. Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-06T15:07:39+00:00"
-  },
-  {
-   "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
-   "date": "2026-12-05T18:09:12+00:00"
   },
   {
    "title": "The 5 drivers who could win the 2027 F1 title",
