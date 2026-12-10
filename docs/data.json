@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:29:56.139027+00:00",
+ "updated": "2026-12-10T16:32:05.319009+00:00",
  "categories": [
   {
    "id": "f1",
@@ -144,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Marathon Handbook",
@@ -179,6 +179,166 @@
   }
  ],
  "items": [
+  {
+   "title": "Jonathan Wheatley confirmed at Aston Martin in Adrian Newey reunion",
+   "url": "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Adrian Newey has found his successor at Aston Martin, with former Red Bull colleague Jonathan Wheatley confirmed as the team's new team principal...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F03%2F20130447%2Fjonathan-wheatley-audi-f1-2026-bahrain-pre-season-tetsing-press-conference.jpg",
+   "date": "2026-12-10T16:30:29+00:00"
+  },
+  {
+   "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Meta video editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704",
+   "date": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+   "date": "2026-12-10T16:00:00+00:00"
+  },
+  {
+   "title": "McLaren to use new footage in £7.7m appeal",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b221/live/1556e860-f4ae-11f1-99bd-dd77511731ba.jpg",
+   "date": "2026-12-10T15:45:56+00:00"
+  },
+  {
+   "title": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
+   "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "In an interview recorded for Globant's Converge showcase on \"how the world’s leading companies are reimagining how they operate, compete, and grow with AI,\" PlayStation Studios chief technology officer Luis Villegas said game development budgets are growing to the point where they're \"dangerous for us as an industry\" because they're simply too big to fail. The solution, he said, is two-fold: Making smaller games, and embracing AI. \"We're looking at budgets of $200 million, right—in some cases, higher. Like, trying to keep them smaller, but the reality is some of these games are huge, and then it means you're too big to fail. So then you start aggregating that risk, and I think it's…",
+   "image": "https://cdn.mos.cms.futurecdn.net/L2WH4mt4ZkrLgBJUyxkcQM-2560-80.jpg",
+   "date": "2026-12-10T15:32:31+00:00"
+  },
+  {
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200",
+   "date": "2026-12-10T15:20:13+00:00"
+  },
+  {
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
+   "date": "2026-12-10T14:58:02+00:00"
+  },
+  {
+   "title": "Wahoo KICKR RUN Review: Finally, A Treadmill That Doesn’t Suck",
+   "url": "https://marathonhandbook.com/wahoo-kickr-run-review/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Now there is a treadmill out there that’s fast, quiet, high-tech and decidedly not boring: the Wahoo KICKR RUN. The post Wahoo KICKR RUN Review: Finally, A Treadmill That Doesn’t Suck appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/kickr-run-full-side-alex.jpg",
+   "date": "2026-12-10T14:47:10+00:00"
+  },
+  {
+   "title": "Andreas Almgren Will Wait Until the Fall of 2027 to Run Another Marathon",
+   "url": "https://marathonhandbook.com/andreas-almgren-no-spring-marathon/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The New York City Marathon champion's only confirmed race next year is a 10,000m in Stockholm on June 6, where he plans to go after his own Swedish record. The post Andreas Almgren Will Wait Until the Fall of 2027 to Run Another Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Andreas-Almgren-wide.jpg",
+   "date": "2026-12-10T14:46:58+00:00"
+  },
+  {
+   "title": "Molly Seidel Will Race the Honolulu Marathon After a Year of Ultras",
+   "url": "https://marathonhandbook.com/molly-seidel-honolulu-marathon/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The Olympic bronze medalist faces defending champion Calli Hauger-Thackery, who won last year's race while unknowingly pregnant and gave birth to her son in August. The post Molly Seidel Will Race the Honolulu Marathon After a Year of Ultras appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Honolulu-Marathon-1.jpg",
+   "date": "2026-12-10T14:34:21+00:00"
+  },
+  {
+   "title": "Where to find the Takashiro region Treasure Hunt in Forza Horizon 6",
+   "url": "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "(Image credit: Playground Games) Key deets (Image credit: Playground Games) The treasure chest is on top of a hill at the centre of the farmland west of Soni Circuit in central Takashiro. Autumn is here in Forza Horizon 6 's Horizon Holidays festival playlist, and with it, a new Takashiro Treasure Hunt to track down for season points. This week's chest is in central Takashiro, just to the west of Soni Circuit, on a hill in the centre of the farmland area with the hedgerows. This one does require a bit of uphill off-roading, so consider your car choice. To get here, all you need to do is: Head west from Soni Circuit and take the first right onto the gravel road. Continue following that road…",
+   "image": "https://cdn.mos.cms.futurecdn.net/jM4L8tpv2xd2JszSK9Q7vV-2320-80.jpg",
+   "date": "2026-12-10T14:33:25+00:00"
+  },
+  {
+   "title": "Sergio Perez confirms F1 retirement plan in Cadillac contract admission",
+   "url": "https://www.planetf1.com/news/sergio-perez-f1-retirement-2029-cadillac-contract",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Cadillac F1 driver Sergio Perez, who recently signed a new long-term contract, has announced when he will retire.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10142535%2Fsergio-perez-cadillac-abu-dhabi-2026-planetf1.jpg",
+   "date": "2026-12-10T14:26:53+00:00"
+  },
+  {
+   "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+   "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hubber_founders_hivis_logo_v2.jpg?resize=1200,800",
+   "date": "2026-12-10T14:00:00+00:00"
+  },
+  {
+   "title": "Registration for the 2027 Valencia Marathon Is Now Open",
+   "url": "https://marathonhandbook.com/valencia-marathon-2027-registration/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Runners from Sunday's race have until Dec. 14 to claim one of 37,000 places before the ballot opens Dec. 15. Last year's draw had 57,572 entries for 20,755 places. The post Registration for the 2027 Valencia Marathon Is Now Open appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-Marathon-2-2.jpg",
+   "date": "2026-12-10T13:43:13+00:00"
+  },
+  {
+   "title": "IFFK 2026: Writer-director Nisanth Latha talks about his connect with the festival",
+   "url": "https://www.thehindu.com/entertainment/movies/nisanth-latha-on-his-connect-with-the-iffk/article71792598.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "Writer, director and creative producer Nisanth Latha has been attending the IFFK since 2004. Active in the television industry, he is currently working with JioHotstar on special shows. Recent project is Teacher Amma aired on Asianet",
+   "image": "https://th-i.thgim.com/public/incoming/txh3jt/article71799582.ece/alternates/LANDSCAPE_1200/10tvm%20iffk3.jpg",
+   "date": "2026-12-10T13:35:13+00:00"
+  },
+  {
+   "title": "IFFK 2026: Debut director Nainan Anto on bringing his film to the festival",
+   "url": "https://www.thehindu.com/entertainment/movies/naina-anto-debut-film-malayalam-mosco-iffk-screening/article71794578.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Mosco is a political satire, set against the collective outrage over a trivial issue. Director Nainan Anto belongs to a group of film buffs who have been regulars at the IFFK",
+   "image": "https://th-i.thgim.com/public/incoming/g6r62b/article71798463.ece/alternates/LANDSCAPE_1200/10tvm%20still.jpg",
+   "date": "2026-12-10T13:34:36+00:00"
+  },
   {
    "title": "Basil Joseph-starrer Raawadi's release postponed",
    "url": "https://www.dtnext.in/entertainment/cinema/basil-joseph-starrer-raawadis-release-postponed",
@@ -316,8 +476,18 @@
    "category": "run",
    "sub": "",
    "summary": "Science in Sport takes over from Lucozade at the 2027 Double, with Beta Fuel gels, drinks and chews at six stations for 100,000 runners. The post The London Marathon Is Changing Its Course Fuel for the First Time in Two Decades appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/SiS-London.jpg",
    "date": "2026-12-10T12:01:43+00:00"
+  },
+  {
+   "title": "IFFK 2026: Film buff Louis Mathew on being part of all editions of the festival",
+   "url": "https://www.thehindu.com/entertainment/movies/31st-edition-iffk-thiruvananthapuram-festival-memories/article71790983.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "",
+   "image": "https://th-i.thgim.com/public/incoming/hh5qpi/article71798586.ece/alternates/LANDSCAPE_1200/10tvm%20iffk.jpg",
+   "date": "2026-12-10T12:01:11+00:00"
   },
   {
    "title": "‘Spaceballs: The New One’ teaser: Mel Brooks and Rick Moranis return to parody ‘Dune’ and ‘Avatar’ in hilarious sequel",
@@ -338,16 +508,6 @@
    "summary": "Whoopsie-doodle: after some purported screens of Aspyr's (now canned) Star Wars: Knights of the Old Republic remake leaked yesterday, it looks like someone at Microsoft has gone and accidentally released a trailer for the actual , currently-in-production version of the RPG from Saber. Uploaded, it seems, a little early to the Microsoft Store (it's since come down), the trailer does the 'game remake trailer' thing of showing a snippet of the original game's opening cutscene before blowing up the resolution and texture quality to the remake's proportions. The Endar Spire—the ship you start KOTOR on—goes from a shiny tin can in space to a honking great vessel bristling with hi-def details.…",
    "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
    "date": "2026-12-10T11:42:33+00:00"
-  },
-  {
-   "title": "IFFK 2026: Film buff Louis Mathew on being part of all editions of the festival",
-   "url": "https://www.thehindu.com/entertainment/movies/31st-edition-iffk-thiruvananthapuram-festival-memories/article71790983.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "",
-   "image": "https://th-i.thgim.com/public/incoming/hh5qpi/article71798586.ece/alternates/LANDSCAPE_1200/10tvm%20iffk.jpg",
-   "date": "2026-12-10T11:39:00+00:00"
   },
   {
    "title": "Manoj Manchu completes dubbing for his portions in Balakrishna's 'Dada'",
@@ -396,7 +556,7 @@
    "category": "run",
    "sub": "",
    "summary": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast The post How to Transition From a Half to Full Marathon appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/how-to-transition-from-a-half-to-full-marathon-LSu_CvUN7y8.jpg",
    "date": "2026-12-10T10:15:21+00:00"
   },
   {
@@ -780,16 +940,6 @@
    "date": "2026-12-09T21:17:22+00:00"
   },
   {
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800",
-   "date": "2026-12-09T20:53:13+00:00"
-  },
-  {
    "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
    "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
    "source": "PC Gamer",
@@ -798,16 +948,6 @@
    "summary": "A writer likes a game about words? May as well say a dog likes belly rubs. Who's a good little investigator of plural noun formations? Me, me, I'm a good word nerd who's totally taken by yet another dorky game about reading old letters and piecing them together to translate a non-existent language. It's called The Archives of Trevosa and you can play its public playtest on Steam until December 17. In Trevosa, you're trying to uncover the true heir to the throne of a forgotten country by unpicking all the connections in its giant family tree. A trove of old letters and official documents have all the clues, but they're in a language you don't speak. They've been partially translated, but…",
    "image": "https://cdn.mos.cms.futurecdn.net/L2EckrVHghdntyaV6QtXsh-2299-80.jpg",
    "date": "2026-12-09T20:25:38+00:00"
-  },
-  {
-   "title": "You might be able to get an iPhone Duo for the holidays after all",
-   "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Apple-iPhone-Duo-display-sizes-260909_big.jpg.large_2x.jpg?resize=1200,675",
-   "date": "2026-12-09T20:21:26+00:00"
   },
   {
    "title": "‘Dune: Part Three’ | Denis Villeneuve, Timothée Chalamet, Zendaya, Anya Taylor-Joy and Jason Momoa on the end of an epic trilogy",
@@ -826,7 +966,7 @@
    "category": "run",
    "sub": "",
    "summary": "The 78-year-old ran 3:41:04 in Sacramento on Sunday, 34 minutes ahead of the next woman in her division and already half an hour inside the 80-84 world record. The post Jeannie Rice Returns From Knee Surgery to Win Her Age Group at CIM at 78 appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Jeannie-Rice-1.jpg",
    "date": "2026-12-09T20:13:25+00:00"
   },
   {
@@ -836,18 +976,8 @@
    "category": "run",
    "sub": "",
    "summary": "New CEO Heidi O'Neill is ending the footwear business the brand started with the women's Blissfeel in 2022, with 53 jobs going at its Portland office as sales keep falling. The post Lululemon Will Stop Selling Running Shoes in 2027 appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Lululemon-Shoes-1.jpg",
    "date": "2026-12-09T20:06:24+00:00"
-  },
-  {
-   "title": "AI’s Jevons paradox may be losing steam",
-   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
-   "date": "2026-12-09T20:04:30+00:00"
   },
   {
    "title": "How to get the Pegassi Toros in GTA 6",
@@ -866,7 +996,7 @@
    "category": "run",
    "sub": "",
    "summary": "The 40-year-old spent close to a week in an induced coma in Colombia. His first post from hospital came a day after Sir Kevin Sinfield sent him a video message, and donations to his fundraiser have nearly doubled since the crash. The post British Runner Mike Humphreys Is Awake After the Crash That Stopped His Run Across South America appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Mike-Humphreys.jpg",
    "date": "2026-12-09T19:23:56+00:00"
   },
   {
@@ -880,54 +1010,14 @@
    "date": "2026-12-09T19:11:44+00:00"
   },
   {
-   "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
-   "date": "2026-12-09T19:11:23+00:00"
-  },
-  {
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Anthropic is also releasing a curated page of public artifacts.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
-   "date": "2026-12-09T19:00:00+00:00"
-  },
-  {
    "title": "Nike Brings Its Marathon Sponsorships and Fuel Partners Together in World of Race",
    "url": "https://marathonhandbook.com/nike-world-of-race/",
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
    "summary": "The program adds a race-weekend concierge Nike tested at the Chicago Marathon and a new fuel partner, The Feed, to race deals that stretch from Shanghai to San Antonio. The post Nike Brings Its Marathon Sponsorships and Fuel Partners Together in World of Race appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/1-14-82.jpg",
    "date": "2026-12-09T18:48:13+00:00"
-  },
-  {
-   "title": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
-   "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "A San Francisco Chronicle report says Charles \"Chuck\" O'Rear, the photographer who took the photo that became world famous as the default wallpaper of Windows XP, has died after a battle with cancer. You may not recognize O'Rear's name, but you're almost certainly familiar with Bliss, an image so iconic it has its own Wikipedia entry . Originally entitled Bucolic Green Hills, the photo was taken in 1996 near California's Napa-Sonoma county line: The hill in the photo had been covered with vineyards at one point, but they were cleared years earlier because of an insect infestation. It was reported in 2025 that vineyards on the hill have since been restored . The image was initially offered…",
-   "image": "https://cdn.mos.cms.futurecdn.net/VVxYMB4ju8evTtzf4aF9pP-1920-80.jpg",
-   "date": "2026-12-09T18:42:19+00:00"
-  },
-  {
-   "title": "A Cameraman Went Viral for Outrunning the Runners He Was Filming in Singapore",
-   "url": "https://marathonhandbook.com/singapore-marathon-cameraman-justin-broughton/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Justin Broughton, 33, says he ran about 150 meters with the elite pack, carrying a 3.5- to 4-kilogram camera rig, to get a backlit shot of the runners coming off a bridge. The post A Cameraman Went Viral for Outrunning the Runners He Was Filming in Singapore appeared first on Marathon Handbook .",
-   "image": "",
-   "date": "2026-12-09T18:12:48+00:00"
   },
   {
    "title": "Max Verstappen reacts as striking Red Bull Daytona livery breaks cover",
@@ -938,16 +1028,6 @@
    "summary": "Remember that Red Bull can F1 livery from back in the day...",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09175543%2Fmax-verstappen-red-bull-abu-dhabi-2026-planetf1-2.jpg",
    "date": "2026-12-09T17:56:50+00:00"
-  },
-  {
-   "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
-   "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Twin Peaks has inspired plenty of videogames—Deadly Premonition, Alan Wake, and Thimbleweed Park to name a few—but it's never had an official videogame adaptation. That's about to change, as announced during the Day of the Devs showcase by Tim Schafer himself. Twin Peaks the game is being developed by Observer Interactive. The hook is that it picks up where the show's infamous 1991 cliffhanger left off. \"Our game takes place between series two and three, where Dale Cooper's trapped in the Black Lodge,\" Observer Interactive's COO/design director Matty McGrory said. \"He's trying to reconstruct what happened to him and what happened to Laura Palmer.\" While the story of Twin Peaks eventually…",
-   "image": "https://cdn.mos.cms.futurecdn.net/ELJMYS5ocYm3CREvBUvrgg-1920-80.jpg",
-   "date": "2026-12-09T17:56:40+00:00"
   },
   {
    "title": "FIA confirms McLaren appeal date after $95 million Lando Norris penalty",
@@ -978,46 +1058,6 @@
    "summary": "The cop drama, starring South star Manikandan has been at the centre of an intense national debate surrounding the protagonist’s name, which was muted in the film",
    "image": "https://th-i.thgim.com/public/entertainment/movies/zh9jwt/article71786191.ece/alternates/LANDSCAPE_1200/Makkal%20Kaavalan.jpeg",
    "date": "2026-12-09T17:05:57+00:00"
-  },
-  {
-   "title": "Flavio Briatore sets bold target for Alpine in 2027",
-   "url": "https://www.planetf1.com/news/flavio-briatore-alpine-2027-target",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "An ambition too far?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F07153949%2FIMAGE-WITH-COLOUR-NEON-33.jpg",
-   "date": "2026-12-09T16:33:07+00:00"
-  },
-  {
-   "title": "Can You Train Your Best AND Make Running Content? | For Better or For Worse",
-   "url": "https://marathonhandbook.com/can-you-train-your-best-and-make-running-content-for-better-or-for-worse/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Watch or listen to the latest episode of For Better Or For Worse below. More From For Better Or For Worse The post Can You Train Your Best AND Make Running Content? | For Better or For Worse appeared first on Marathon Handbook .",
-   "image": "",
-   "date": "2026-12-09T14:58:09+00:00"
-  },
-  {
-   "title": "Red Bull responds after ‘very embarrassing’ Isack Hadjar Abu Dhabi GP comment",
-   "url": "https://www.planetf1.com/news/isack-hadjar-very-embarrassing-comment-red-bull-response",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Isack Hadjar slipped from a maiden pole position, calling his late-race pace 'very embarrassing' in Abu Dhabi.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08104721%2Fisack-hadjar-red-bull-garage-abu-dhabi-planetf1.jpg",
-   "date": "2026-12-09T14:38:31+00:00"
-  },
-  {
-   "title": "A French Running Coach Ran the Entire Paris-Roubaix Route in Under 48 Hours",
-   "url": "https://marathonhandbook.com/paris-roubaix-route-on-foot-gaspacho/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Gaspard Degryse ran all 266.7K of the Paris-Roubaix route in 47:28:32, and three-time winner Johan Museeuw met him on the Roubaix velodrome with a cobblestone. The post A French Running Coach Ran the Entire Paris-Roubaix Route in Under 48 Hours appeared first on Marathon Handbook .",
-   "image": "",
-   "date": "2026-12-09T14:11:05+00:00"
   },
   {
    "title": "‘Pabbar’ movie review: Sandeep Sunkad expands his canvas with an understated, atmospheric thriller",
@@ -1058,16 +1098,6 @@
    "summary": "CHENNAI: Director Pa Ranjith has unveiled the first-look poster of the upcoming Tamil film ‘REI’, directed by Manokaran Arumugam. Presented by Kalimuthu, Ramadurai and Naveen Kumar under the banner of KKR Entertainment, the film will be distributed by MG Studios, headed by APV Maran and Ganesh K Babu. The film features Raanav, Jeya Sooriya, Mime Gopi, Santhosh, Vignesh Deva, Mahin Parvvath, Arun Nagarajan and Vani Karuppu, among others. The first-look poster, released with the tagline inviting audiences into the world of REI, presents an intense setting with a group of young men, hinting at an action thriller. NS Robert Sargunam, who composed music for ‘Satham’, is the music director, while…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fbc23ocok%2FPHOTO-2026-12-09-15-26-56-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-09T11:22:48+00:00"
-  },
-  {
-   "title": "‘America Aavi’: How Nepoleon turned his new US home into a film idea",
-   "url": "https://www.thehindu.com/entertainment/movies/america-aavi-how-nepoleon-turned-his-new-us-home-into-a-film-idea/article71790813.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Actor Nepoleon on his upcoming Tamil horror comedy titled ‘America Aavi’, shot in the US",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/dbgc6k/article71794460.ece/alternates/LANDSCAPE_1200/2.jpg%202.jpeg",
-   "date": "2026-12-09T10:52:37+00:00"
   },
   {
    "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
@@ -1120,16 +1150,6 @@
    "date": "2026-12-09T09:03:47+00:00"
   },
   {
-   "title": "Actor S.J. Suryah’s car hits woman, injures her in Kasimedu",
-   "url": "https://www.thehindu.com/news/cities/chennai/actor-sj-suryah-car-hits-pedestrian-in-kasimedu-woman-injured/article71794400.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "The car driven by Mr. Suryah was proceeding from Royapuram towards Tiruvottiyur when the accident occurred",
-   "image": "https://th-i.thgim.com/public/incoming/c7yk6p/article71794472.ece/alternates/LANDSCAPE_1200/HP216306.jpg",
-   "date": "2026-12-09T08:17:36+00:00"
-  },
-  {
    "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1178,16 +1198,6 @@
    "summary": "Building an AI product often starts with an exciting idea: automate a process, introduce an intelligent assistant, or use generative AI to improve an existing service. But the most important early decision is not which model to use or which technology stack to adopt. It is choosing the right workflow. For industry experts considering their first AI product, this decision can determine whether the result becomes a useful business tool or remains an interesting technical experiment. The challenge is that industry knowledge does not automatically translate into a good AI use case. Experts understand their field, its challenges, and its inefficiencies. However, identifying which of those…",
    "image": "https://e27.co/wp-content/uploads/2026/11/0a2795b8-bfe5-4ab3-bc8b-fea020c6d3c9.png",
    "date": "2026-12-09T04:00:46+00:00"
-  },
-  {
-   "title": "Marathon Power Rankings: Ngetich, Deriba and Abdalla Enter the Top 10 After Valencia",
-   "url": "https://marathonhandbook.com/marathon-power-rankings-ngetich-deriba-and-abdalla-enter-the-top-10-after-valencia/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Abdalla, Ngetich and Deriba break into our world top 10 after Valencia, while the sport’s best men hold their places. The post Marathon Power Rankings: Ngetich, Deriba and Abdalla Enter the Top 10 After Valencia appeared first on Marathon Handbook .",
-   "image": "https://www.youtube.com/embed/sLqWn4bvnhQ",
-   "date": "2026-12-09T03:54:12+00:00"
   },
   {
    "title": "Sasikumar releases first look of Pugazh-starrer 'Kalyanam Aagiyum Brammachari'",
@@ -1470,166 +1480,6 @@
    "date": "2026-12-06T16:58:02+00:00"
   },
   {
-   "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
-   "date": "2026-12-05T18:09:12+00:00"
-  },
-  {
-   "title": "2026 Abu Dhabi F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. VOTING IS NOW CLOSED. Who have been the top 3 drivers this season? Who has been the most…",
-   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
-   "date": "2026-11-30T18:31:51+00:00"
-  },
-  {
-   "title": "2026 Qatar F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
-   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
-   "date": "2026-11-24T12:04:51+00:00"
-  },
-  {
-   "title": "2026 Las Vegas F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
-   "date": "2026-11-15T13:23:19+00:00"
-  },
-  {
-   "title": "2026 Interlagos F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
-   "date": "2026-11-04T19:26:53+00:00"
-  },
-  {
-   "title": "2026 Mexico F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
-   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
-   "date": "2026-10-27T11:51:15+00:00"
-  },
-  {
-   "title": "2026 Austin F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
-   "date": "2026-10-19T11:50:12+00:00"
-  },
-  {
-   "title": "2026 Singapore F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
-   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
-   "date": "2026-10-06T10:03:40+00:00"
-  },
-  {
-   "title": "2026 Malaysia F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
-   "date": "2026-09-28T08:51:29+00:00"
-  },
-  {
-   "title": "2026 Baku F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
-   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
-   "date": "2026-09-21T10:16:18+00:00"
-  },
-  {
-   "title": "2026 Madring F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
-   "date": "2026-09-09T09:21:15+00:00"
-  },
-  {
-   "title": "2026 Zandvoort F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
-   "date": "2026-08-17T11:04:53+00:00"
-  },
-  {
-   "title": "2026 Hungary F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
-   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
-   "date": "2026-07-21T12:25:23+00:00"
-  },
-  {
-   "title": "2026 Spa F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
-   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
-   "date": "2026-07-13T07:56:32+00:00"
-  },
-  {
-   "title": "2026 Austria F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
-   "date": "2026-06-22T08:59:57+00:00"
-  },
-  {
-   "title": "2026 Barcelona Driver Power Rankings",
-   "url": "https://f1guydan.substack.com/p/2026-barcelona-driver-power-rankings",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis & Subscribe To Alerts At : theScore Support : Donate! 👋 Goodbye Barcelona SPOILER ALERT - YOU SHOULD ALREADY KNOW THERE IS ONLY 1 OPTION FOR THE TOP SPOT Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Driver Power Rankings 30 years after Michael Schumacher got his first win for Ferrari in Barcelona, Hamilton followed in his footsteps at the very same circuit. Like that magical 1996 moment in Barcelona, this felt like the start of something truly special. In a race that tested tyre management, peak pace, and consistency, Hamilton was in a class of…",
-   "image": "https://substackcdn.com/image/fetch/$s_!GFbY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5c8969d-a5a3-472a-8d38-957aae65ccaf_4096x2591.jpeg",
-   "date": "2026-06-16T10:19:05+00:00"
-  },
-  {
    "title": "QUIZ: Can you identify the stars of the 2026 F1 season?",
    "url": "https://www.formula1.com/en/latest/article/trivia-guess-who.Fe3pVzZy3lzDRL8KvfsDp",
    "source": "Formula 1",
@@ -1640,7 +1490,7 @@
    "date": ""
   },
   {
-   "title": "Sainz picks out highlight of Williams’ ‘long, tough year’ as Albon reflects on ‘mentally demanding’ season",
+   "title": "The highs and lows of Williams’ season",
    "url": "https://www.formula1.com/en/latest/article/sainz-picks-out-highlight-of-williams-long-tough-year-as-albon-reflects-on-mentally-demanding-season.2kUTguKuzULbByCPKdfBHc",
    "source": "Formula 1",
    "category": "f1",
@@ -1657,6 +1507,16 @@
    "sub": "race",
    "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, ready for use on the 2027 car. Third driver Fred Vesti ran the wing and reported it worked well.",
    "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Technical/GettyImages-2308792578.webp",
+   "date": ""
+  },
+  {
+   "title": "F1 The Show – Tickets now on sale for 2027 season launch in Milan",
+   "url": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, are now on general sale.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/campaign/support-f1/F1%20The%20Show/F1%20Live%20Milan%20The%20Show%20KV%201%20(1).webp",
    "date": ""
   },
   {
@@ -1717,16 +1577,6 @@
    "sub": "max",
    "summary": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engineer Gianpiero Lambiase in style. But who else impressed our Power Rankings judges? Check out the latest scores and overall leaderboard below…",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Power%20Rankings%202026/Power%20Rankings%20Hero%20Image%202026%20HEADER.webp",
-   "date": ""
-  },
-  {
-   "title": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
-   "url": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The curtain came down on the final running of the 2026 season with Isack Hadjar setting the pace in the post-season test in Abu Dhabi.",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Post_Season_Testing_in_Abu_Dhabi/2308839435.webp",
    "date": ""
   }
  ]
