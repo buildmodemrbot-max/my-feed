@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:31:48.864214+00:00",
+ "updated": "2026-12-11T10:34:04.881366+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,12 +135,12 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 50
+   "count": 51
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -179,6 +179,106 @@
   }
  ],
  "items": [
+  {
+   "title": "Max Verstappen takes fresh shot at George Russell after Antonelli defeat",
+   "url": "https://www.planetf1.com/news/max-verstappen-george-russell-kimi-antonelli-no-rival",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen and George Russell do not see eye-to-eye.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F29142314%2Fmax-verstappen-red-bull-qatar-2026-planetf1.jpg",
+   "date": "2026-12-11T09:55:44+00:00"
+  },
+  {
+   "title": "The 6 New Rules of Marathon Training Nutrition",
+   "url": "https://marathonhandbook.com/new-rules-of-marathon-training-nutrition/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Ask a group of marathon runners about nutrition, and the conversation will probably get to gels pretty quickly. Which ones? How many? How often? Those are useful questions. But zoom out from the race itself and there’s a much bigger opportunity: eating enough to absorb the training, arriving at key workouts with fuel available, and ... Read more The post The 6 New Rules of Marathon Training Nutrition appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Half-Marathon-Nutrition.jpg",
+   "date": "2026-12-11T09:53:43+00:00"
+  },
+  {
+   "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
+   "url": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in Shanghai greenlit a framework for the 2030 power unit regulations, which confirm a return to V8 engines one year ahead of schedule. F1 will implement 2.1 litre turbocharged ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+   "date": "2026-12-11T09:31:08+00:00"
+  },
+  {
+   "title": "‘Love & War’ trailer: Ranbir Kapoor, Alia Bhatt and Vicky Kaushal show promise in Bhansali’s epic saga",
+   "url": "https://www.thehindu.com/entertainment/movies/love-amp-war-trailer-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-show-promise-in-bhansalis-epic-saga/article71799063.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The film will be released in theatres on January 21, 2027",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/2411p4/article71799075.ece/alternates/LANDSCAPE_1200/Ranbir%20Kapoor%20Alia%20Bhatt%20and%20Vicky%20Kaushal%20in%20the%20trailer%20of%20%E2%80%98Love%20%20War%E2%80%99",
+   "date": "2026-12-11T08:52:31+00:00"
+  },
+  {
+   "title": "Sea is building the data centre its CEO said it didn’t need",
+   "url": "https://e27.co/sea-is-building-the-data-centre-its-ceo-said-it-didnt-need-20261211/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "A month ago, Forrest Li told investors that Sea would not pour money into concrete. On the group’s third-quarter earnings call, he said Sea Cloud would lean on partners and customer prepayments to fund its computing gear, and would build dedicated capacity only when customers made firm commitments. On Thursday, Sea signed a memorandum of intent with Singapore’s Economic Development Board (EDB) for a 40MW AI data centre on Jurong Island. It is the first facility the parent of Shopee, Garena and Monee will design and build itself. The commitment is more than SGD1.2 billion (about US$930 million) over ten years, with ground broken in early 2027 and operations starting by 2029. Also Read: Know…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Sea_Data_centre.jpeg",
+   "date": "2026-12-11T08:52:00+00:00"
+  },
+  {
+   "title": "Lewis Hamilton breakthrough as Ferrari boss casts F1 2026 verdict",
+   "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-f1-2026-progress-fred-vasseur",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "\"But please don't try to say that he is designing the car.\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09120200%2Flewis-hamilton-ferrari-abu-dhabi-2026-planetf1-3.jpg",
+   "date": "2026-12-11T08:30:37+00:00"
+  },
+  {
+   "title": "Australian tribunal rules The Kerala Story screenings breached religious vilification law",
+   "url": "https://www.thehindu.com/news/international/australian-tribunal-rules-the-kerala-story-screenings-breached-religious-vilification-law/article71803191.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The Tribunal calls ‘Love Jihad’ a conspiracy theory, likens it to the white supremacist Great Replacement Theory",
+   "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-kerala/z5h6s3/article68044810.ece/alternates/LANDSCAPE_1200/BJP-welcomes-scGLHCL6007.3.jpg.jpg",
+   "date": "2026-12-11T08:14:38+00:00"
+  },
+  {
+   "title": "Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud",
+   "url": "https://e27.co/huawei-cloud-deepens-ecosystem-collaboration-in-asia-pacific-to-build-an-open-agentic-cloud-at-inspire-apac-2026-20261211/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Dr. Peter Zhou, Director of the Board at Huawei and CEO of Huawei Cloud Huawei Cloud INSPIRE APAC 2026 concluded on December 10, 2026, in Singapore. At the event, Huawei Cloud launched a suite of enterprise-grade agent platforms and products for the APAC market, and teamed up with regional customers and partners to kick off the Huawei Cloud AgentArts Co-Innovation Program and the Huawei Cloud CodeArts Agent Accelerator Program. These initiatives aim to accelerate the large-scale adoption of industry agents and foster an open, thriving AI ecosystem across APAC. “APAC is a key market in Huawei Cloud’s global presence and one of the most dynamic regions for agentic AI innovation,” said Dr.…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/photo2.jpg",
+   "date": "2026-12-11T08:00:22+00:00"
+  },
+  {
+   "title": "Sky F1 goes off air after Abu Dhabi Grand Prix as darts takes centre stage",
+   "url": "https://www.planetf1.com/news/sky-f1-2026-darts-channel",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "The change has been made just days after the 2026 season finale.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11074737%2Fmartin-brundle-nico-rosberg-sky-f1-2026-season.jpg",
+   "date": "2026-12-11T07:59:25+00:00"
+  },
+  {
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
+   "date": "2026-12-11T07:41:20+00:00"
+  },
   {
    "title": "First Adrian Newey reaction as Aston Martin makes Jonathan Wheatley announcement",
    "url": "https://www.planetf1.com/news/adrian-newey-jonathan-wheatley-aston-martin-reaction",
@@ -740,16 +840,6 @@
    "date": "2026-12-10T16:30:29+00:00"
   },
   {
-   "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704",
-   "date": "2026-12-10T16:00:00+00:00"
-  },
-  {
    "title": "McLaren to use new footage in £7.7m appeal",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -890,16 +980,6 @@
    "date": "2026-12-10T12:36:42+00:00"
   },
   {
-   "title": "F1 V8 breakthrough as new 2030 engine details emerge",
-   "url": "https://www.planetf1.com/news/f1-v8-2030-engine-details",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The framework for the new Formula 1 V8 engines, set to arrive in 2030, has been approved.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F08%2F17094905%2Faustralian-gp-start-2026-planetf1.jpg",
-   "date": "2026-12-10T12:13:32+00:00"
-  },
-  {
    "title": "FIA WMSC approves F1's return to V8s in 2030",
    "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -950,16 +1030,6 @@
    "date": "2026-12-10T11:32:05+00:00"
   },
   {
-   "title": "Max Verstappen to Daytona triggers Lewis Hamilton F1 title admission",
-   "url": "https://www.planetf1.com/news/max-verstappen-daytona-lewis-hamilton-formula-1",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "As Max Verstappen gears up for Daytona, Lewis Hamilton was quizzed on whether he has racing plans outside of Formula 1.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09160058%2Flewis-hamilton-ferrari-abu-dhabi-2026-planetf1-4.jpg",
-   "date": "2026-12-10T10:30:48+00:00"
-  },
-  {
    "title": "How to Transition From a Half to Full Marathon",
    "url": "https://marathonhandbook.com/how-to-transition-from-a-half-to-full-marathon/",
    "source": "Marathon Handbook",
@@ -968,16 +1038,6 @@
    "summary": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast The post How to Transition From a Half to Full Marathon appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/how-to-transition-from-a-half-to-full-marathon-LSu_CvUN7y8.jpg",
    "date": "2026-12-10T10:15:21+00:00"
-  },
-  {
-   "title": "Lando Norris penalty incident a Hamilton-Verstappen 2021 controversy ‘replay’",
-   "url": "https://www.planetf1.com/news/lando-norris-abu-dhabi-penalty-hamilton-verstappen-2021",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "A mirror image?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10100056%2FIMAGE-WITH-COLOUR-NEON-41.jpg",
-   "date": "2026-12-10T10:09:28+00:00"
   },
   {
    "title": "Priyadarshi on ‘Idupu Kayitham’: We chose to make a good film rather than counter social media narratives",
@@ -1100,26 +1160,6 @@
    "date": "2026-12-10T04:55:37+00:00"
   },
   {
-   "title": "IFFK 2026 | What does this year’s festival logo mean?",
-   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-what-does-this-iffk-logo-mean-suku-yesudasan/article71794260.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Designed by architect-cartoonist Suku Yesudasan, the logo of the 31st IFFK festival in Thiruvananthapuram, pays tribute to the logo designed by G Aravindan, featuring a Tholpavakoothu puppet of Lankalakshmi, a character from the Ramayana story of Tholpavakoothu",
-   "image": "https://th-i.thgim.com/public/incoming/9r8fp1/article71795412.ece/alternates/LANDSCAPE_1200/iffk%201.jpg",
-   "date": "2026-12-10T04:52:12+00:00"
-  },
-  {
-   "title": "Malayalam film world: Breaking conventions, finding new vistas",
-   "url": "https://www.thehindu.com/news/national/kerala/malayalam-film-world-breaking-conventions-finding-new-vistas/article70506650.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Malayalam cinema, now being discovered and garnering praise from the unlikeliest of places, became what it is today through multi-layered churns over the years, both within the industry and in the larger Kerala society.",
-   "image": "https://th-i.thgim.com/public/news/39eox7/article70506648.ece/alternates/LANDSCAPE_1200/collage_1.jpg",
-   "date": "2026-12-10T04:28:14+00:00"
-  },
-  {
    "title": "The AI race will hit a power wall before it hits a chip wall, says DigitalBridge’s Ganzi",
    "url": "https://e27.co/the-ai-race-will-hit-a-power-wall-before-it-hits-a-chip-wall-says-digitalbridges-ganzi-20261210/",
    "source": "e27",
@@ -1150,26 +1190,6 @@
    "date": "2026-12-10T03:08:40+00:00"
   },
   {
-   "title": "Can Indonesia’s retail sales recovery last through 2026?",
-   "url": "https://e27.co/can-indonesias-retail-sales-recovery-last-through-2026-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Indonesia’s retail sales have started to recover after declining for three consecutive months from April to June 2026. However, amid rising food prices and pressure on household consumption, the recovery may not continue smoothly through the end of the year. Data from Bank Indonesia (BI) shows that the Real Sales Index (RSI) grew by 1.1 per cent year-on-year in July 2026, before increasing further to 1.3 per cent in August. Does this trend signal a sustained recovery, or will retail sales continue to face challenges in the fourth quarter? Pradipta Adhi Cipta analysed data from BI and BPS-Statistics Indonesia to examine retail sales trends and potential opportunities as the country…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/c40a95c8-1ab9-4fce-94c2-d478f7d1faa5.png",
-   "date": "2026-12-10T03:00:35+00:00"
-  },
-  {
-   "title": "Why every app is quietly becoming a social network",
-   "url": "https://e27.co/every-app-is-becoming-a-social-network-20261117/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "For more than a decade, social networking was dominated by a handful of giant platforms. If you wanted to be discovered, to talk or to belong, you went where everyone else already was. That grip is loosening. Social networking is no longer a destination people visit after they have used an app. It is becoming a layer inside the apps they already open every day. The big general networks still matter for reach. They are a good place to be found. But the centre of gravity is moving. People are spending more of their social time in smaller, topic specific spaces, and companies that once built tools for a single task are now building rooms where people stay, talk and come back. When a utility…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/2c31e14d-4790-4b18-94f7-f7937ecce824.png",
-   "date": "2026-12-10T02:00:25+00:00"
-  },
-  {
    "title": "Jeannie Rice Returns From Knee Surgery to Win Her Age Group at CIM at 78",
    "url": "https://marathonhandbook.com/jeannie-rice-cim-2026/",
    "source": "Marathon Handbook",
@@ -1188,16 +1208,6 @@
    "summary": "New CEO Heidi O'Neill is ending the footwear business the brand started with the women's Blissfeel in 2022, with 53 jobs going at its Portland office as sales keep falling. The post Lululemon Will Stop Selling Running Shoes in 2027 appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Lululemon-Shoes-1.jpg",
    "date": "2026-12-09T20:06:24+00:00"
-  },
-  {
-   "title": "British Runner Mike Humphreys Is Awake After the Crash That Stopped His Run Across South America",
-   "url": "https://marathonhandbook.com/mike-humphreys-awake-colombia-crash/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The 40-year-old spent close to a week in an induced coma in Colombia. His first post from hospital came a day after Sir Kevin Sinfield sent him a video message, and donations to his fundraiser have nearly doubled since the crash. The post British Runner Mike Humphreys Is Awake After the Crash That Stopped His Run Across South America appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Mike-Humphreys.jpg",
-   "date": "2026-12-09T19:23:56+00:00"
   },
   {
    "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
@@ -1430,16 +1440,6 @@
    "date": "2026-12-07T10:00:24+00:00"
   },
   {
-   "title": "Red Bull and McLaren \"have a plan\" for Lambiase switch",
-   "url": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract. The British engineer, who was also Red Bull's head of racing, is free to move to McLaren in ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lLD372/s6/gianpiero-lambiase-head-of-rac-4.jpg",
-   "date": "2026-12-07T09:26:12+00:00"
-  },
-  {
    "title": "The Chequered Flag Podcast",
    "url": "https://www.bbc.co.uk/iplayer/episode/m0032wf3?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1478,6 +1478,16 @@
    "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e7f0/live/0f5a0190-f184-11f1-b8ec-f71800d56289.jpg",
    "date": "2026-12-06T18:45:30+00:00"
+  },
+  {
+   "title": "V8 power unit framework approved by FIA for 2030",
+   "url": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines.",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2280340096.webp",
+   "date": ""
   },
   {
    "title": "Why Aston Martin turned to Wheatley",
@@ -1567,16 +1577,6 @@
    "sub": "pad",
    "summary": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a strong 2026 season.",
    "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308509389.webp",
-   "date": ""
-  },
-  {
-   "title": "Official race start times for 2027 F1 season confirmed",
-   "url": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Formula 1 has announced its race start times for the 2027 season.",
-   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/GettyImages-2293815735.webp",
    "date": ""
   }
  ]
