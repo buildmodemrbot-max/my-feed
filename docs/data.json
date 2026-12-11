@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:09:14.501557+00:00",
+ "updated": "2026-12-11T01:09:26.805568+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,86 @@
   }
  ],
  "items": [
+  {
+   "title": "Greeting cards, live captions and outreach lists: How I actually use AI in community building",
+   "url": "https://e27.co/greeting-cards-live-captions-and-outreach-lists-how-i-actually-use-ai-in-community-building-20261202/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Most conversations about AI focus on what it can build. In my work organising tech communities and events across Vietnam, I’ve found its most useful role is quieter: it lowers the barrier between having a question and being able to do something with the answer. That shows up in small, practical ways: finding the right partners for a meetup, helping first-time builders make something in 30 minutes, letting more people follow the same conversation at an event, and making specialist knowledge easier to explore. Here are four examples from my own work, and what AI did and didn’t replace in each. Turning community outreach into a repeatable system When I was organising an esports meetup series,…",
+   "image": "https://e27.co/wp-content/uploads/2026/10/137a074f-4501-419e-b649-33dcc0b75915.png",
+   "date": "2026-12-11T01:00:33+00:00"
+  },
+  {
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
+   "date": "2026-12-11T00:55:42+00:00"
+  },
+  {
+   "title": "Besiege Together brings 4-player co-op chaos to the hit medieval destruction simulator",
+   "url": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Six years after releasing its hit physics game Besiege —during which time it sold nearly six million copies—Spiderling Studios has revealed its next big thing: Besiege Together, a \"co-op castle sieging game\" for up to four players, who band together as knights with a knack for medieval-inspired building and destruction. Spiderling said the building systems in Besiege Together are intuitive enough for newcomers but offer the depth required to construct truly diabolical machinery. But construction is only half the battle, as players will also have to cooperate to unleash their creations on the field of battle and bring down enemy fortresses. \"When we combined these clumsy little physics…",
+   "image": "https://cdn.mos.cms.futurecdn.net/YEy4ieLdpVEnCfyMJXW24F-2560-80.jpg",
+   "date": "2026-12-11T00:36:15+00:00"
+  },
+  {
+   "title": "Rival F1 boss weighs in on Lando Norris penalty situation",
+   "url": "https://www.planetf1.com/news/allan-mcnish-lando-norris-abu-dhabi-penalty",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "What do you do?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10155218%2FIMAGE-WITH-COLOUR-NEON-44.jpg",
+   "date": "2026-12-10T23:59:52+00:00"
+  },
+  {
+   "title": "The Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks",
+   "url": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Out of the blue, the Bioshock bundle that previously contained the 2016 remasters of the first two games and the then-recent regular version of Bioshock Infinite has been updated to become the Bioshock Legacy Collection. You can find it on the Steam , Epic , and Xbox shopfronts, joining Game Pass Premium on the latter. What's changed? All three games have \"New lore-expanding collectibles: Following this update, players can find new text-based Newspaper and Journal collectibles added throughout the game, which contain new or deepened backstories.\" There are achievements for collecting all of them, because of course there are. Each game also received some technical love, with the first two…",
+   "image": "https://cdn.mos.cms.futurecdn.net/BcwyFmKigZkQzv2yXvXxPS-1920-80.jpg",
+   "date": "2026-12-10T23:11:34+00:00"
+  },
+  {
+   "title": "It shouldn’t be this easy to launch an online smear campaign",
+   "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The weird beef between Bitcoiners and CloudFlare on X has had some real world consequences. It really should not be so easy to fabricate a panic like this.",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/12/Matthew-Prince-CloudflareDSC00252.jpg?resize=1200,800",
+   "date": "2026-12-10T23:08:36+00:00"
+  },
+  {
+   "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+   "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/svc-mv-logo.jpg?resize=1200,675",
+   "date": "2026-12-10T22:56:36+00:00"
+  },
+  {
+   "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+   "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+   "date": "2026-12-10T22:26:15+00:00"
+  },
   {
    "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
    "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
@@ -225,17 +305,17 @@
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+   "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
    "date": "2026-12-10T21:14:59+00:00"
   },
   {
-   "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+   "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+   "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829",
    "date": "2026-12-10T21:09:57+00:00"
   },
@@ -248,6 +328,16 @@
    "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/patel-2294916405.jpg?resize=1200,894",
    "date": "2026-12-10T21:09:39+00:00"
+  },
+  {
+   "title": "Column | How Hollywood got its mojo back in 2026",
+   "url": "https://www.thehindu.com/entertainment/how-hollywood-got-its-mojo-back-in-2026/article71790788.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "2026 brought a box-office rebound, YouTube-bred talent and a return to artistic risk-taking",
+   "image": "https://th-i.thgim.com/public/entertainment/jz4rxf/article71801514.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-12-11T020358.360.jpg",
+   "date": "2026-12-10T21:02:40+00:00"
   },
   {
    "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
@@ -440,26 +530,6 @@
    "date": "2026-12-10T15:32:31+00:00"
   },
   {
-   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200",
-   "date": "2026-12-10T15:20:13+00:00"
-  },
-  {
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
-   "date": "2026-12-10T14:58:02+00:00"
-  },
-  {
    "title": "Wahoo KICKR RUN Review: Finally, A Treadmill That Doesn’t Suck",
    "url": "https://marathonhandbook.com/wahoo-kickr-run-review/",
    "source": "Marathon Handbook",
@@ -508,16 +578,6 @@
    "summary": "Cadillac F1 driver Sergio Perez, who recently signed a new long-term contract, has announced when he will retire.",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10142535%2Fsergio-perez-cadillac-abu-dhabi-2026-planetf1.jpg",
    "date": "2026-12-10T14:26:53+00:00"
-  },
-  {
-   "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
-   "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hubber_founders_hivis_logo_v2.jpg?resize=1200,800",
-   "date": "2026-12-10T14:00:00+00:00"
   },
   {
    "title": "Registration for the 2027 Valencia Marathon Is Now Open",
@@ -588,16 +648,6 @@
    "summary": "You may have heard about the drinking roguelite that had its demo cancelled after its developers were scared it would be cloned by AI vibe coders before its release. Instead, they opted for closed sessions, making sure to apologise to players who had been looking forward to trying it out in the demo. But a few months later, it's finally released for all to enjoy, and it has done very well. Drunken Goddess Reflux has made its way onto Steam's most- played list with a recent peak of 128,399 players within just two days of its release, putting it above Slay the Spire 2 and Call of Duty on Steam. It's also been received spectacularly, with 96% of its 5,484 reviews being overwhelmingly positive.…",
    "image": "https://cdn.mos.cms.futurecdn.net/wfJJ98tuFh9XAYfNfbJbsH-1920-80.jpg",
    "date": "2026-12-10T13:00:25+00:00"
-  },
-  {
-   "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-   "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-   "date": "2026-12-10T13:00:08+00:00"
   },
   {
    "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
@@ -760,16 +810,6 @@
    "date": "2026-12-10T10:09:28+00:00"
   },
   {
-   "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
-   "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Nvidia's Reflex 2 input latency-reducing tech has been a long, long time coming. We first saw the company unveil it for CES 2025 —yes, 2025, not 2026. But now, at last, it's officially out, though only for The Finals to begin with. The claim is that latency can be reduced by up to 74% on RTX GPUs and RTX Spark. That's a bold claim (though it's the same they made way back when, in 2025). We'll have to try it ourselves to see how it stacks up. It's using tech that Nvidia is calling 'Frame Warp', which promises a reduction in mouse movement and camera rotation latency (not click latency). Given Nvidia's push into predictive generation with DLSS frame gen and neural rendering, I'm sure many of…",
-   "image": "https://cdn.mos.cms.futurecdn.net/eGamKtyphm56YS2LYUXS5m-1907-80.jpg",
-   "date": "2026-12-10T10:00:00+00:00"
-  },
-  {
    "title": "Priyadarshi on ‘Idupu Kayitham’: We chose to make a good film rather than counter social media narratives",
    "url": "https://www.thehindu.com/entertainment/movies/priyadarshi-on-idupu-kayitham-we-chose-to-make-a-good-film-rather-than-counter-social-media-narratives/article71794488.ece",
    "source": "The Hindu Cinema",
@@ -880,16 +920,6 @@
    "date": "2026-12-10T06:03:53+00:00"
   },
   {
-   "title": "Toto Wolff makes ‘traumatised kids’ claim as he declares ‘teammate is a bit misleading’",
-   "url": "https://www.planetf1.com/news/toto-wolff-f1-teammates-lewis-hamilton-charles-leclerc-rivalry",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "\"I think you need to acknowledge first that drivers, at the end of the day, they are little traumatised kids...\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F07105803%2FLewis-Hamilton-Charles-Leclerc-Ferrari-1.jpg",
-   "date": "2026-12-10T05:54:13+00:00"
-  },
-  {
    "title": "‘Raftaar’: Rajkummar Rao-Keerthy Suresh starrer gets new release date",
    "url": "https://www.thehindu.com/entertainment/movies/raftaar-rajkummar-rao-keerthy-suresh-starrer-gets-new-release-date/article71798428.ece",
    "source": "The Hindu Cinema",
@@ -918,16 +948,6 @@
    "summary": "As ‘Srimathi’ streams on Zee5, Nivetha Thomas talks about her return after a two-year break and why Telugu cinema needs to normalise compact, story-driven films",
    "image": "https://th-i.thgim.com/public/incoming/37yt6s/article71794504.ece/alternates/LANDSCAPE_1200/nivetha%20thomas%20-%20srimathi%201%20new.jpg",
    "date": "2026-12-10T05:10:28+00:00"
-  },
-  {
-   "title": "Looks like Injustice 3 has leaked right before The Game Awards",
-   "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The last time the possibility of NetherRealm making Injustice 3 leaked was in May, thanks to the résumé of a Warner Bros. Games employee . And it's not like anybody was surprised the studio that has made four Kombats Mortal might be making a third Injustice. It is interesting that the latest leak has come so close to The Game Awards, however. Add it to the list of things to expect, just below confirmed stuff like something Witcher-related and whatever \"Soul\" turns out to be , but above Half-Life 3. The leak is a piece of key art showing Batman and Superman, with menacing red eyes, as well as three screens showing Batwoman and Batman, who seems to be piloting a version of the Justice Buster…",
-   "image": "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg",
-   "date": "2026-12-10T05:00:46+00:00"
   },
   {
    "title": "Enterprises trust AI to assist. Only one in 10 lets it act alone",
@@ -1090,16 +1110,6 @@
    "date": "2026-12-09T17:05:57+00:00"
   },
   {
-   "title": "‘Pabbar’ movie review: Sandeep Sunkad expands his canvas with an understated, atmospheric thriller",
-   "url": "https://www.thehindu.com/entertainment/movies/pabbar-movie-review-dheeren-ramkumar-sandeep-sunkad-geetha-pictures-amrutha-prem-thriller/article71795189.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "A layered narrative, atmospheric settings and understated storytelling make this Dheeren Ramkumar-starrer watchable, even if the film loses steam in the end",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/fnboau/article71796021.ece/alternates/LANDSCAPE_1200/Pabbar.JPEG",
-   "date": "2026-12-09T14:08:17+00:00"
-  },
-  {
    "title": "His name is S Ambethkar: CBFC caves in, reverses decision on ‘Makkal Kaavalan’",
    "url": "https://www.dtnext.in/entertainment/cinema/after-outrage-cbfc-okays-post-certification-changes-in-makkal-kaavalan-sources",
    "source": "DT Next Cinema",
@@ -1208,16 +1218,6 @@
    "summary": "Investors ask founders about market size. Customers ask about spare parts. That gap, between the questions asked in the boardroom and the ones asked on the factory floor, the hotel lobby or the WhatsApp support chat, is where many startups are quietly made or broken. A pitch deck can survive a sceptical VC. It rarely survives a customer who simply stops paying. So for the second instalment of our year-ender series, we asked founders across Southeast Asia to share one specific moment in 2026 when a customer, user, merchant or partner changed how they think about their product or business. We wanted the moments no investor update would ever include. Also Read: If 2026 were a startup: 23…",
    "image": "https://e27.co/wp-content/uploads/2026/12/Listicle_customers_learning.jpeg",
    "date": "2026-12-09T04:14:44+00:00"
-  },
-  {
-   "title": "How industry experts can choose the right workflow for their first AI product",
-   "url": "https://e27.co/how-industry-experts-can-choose-the-right-workflow-for-their-first-ai-product-20261117/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Building an AI product often starts with an exciting idea: automate a process, introduce an intelligent assistant, or use generative AI to improve an existing service. But the most important early decision is not which model to use or which technology stack to adopt. It is choosing the right workflow. For industry experts considering their first AI product, this decision can determine whether the result becomes a useful business tool or remains an interesting technical experiment. The challenge is that industry knowledge does not automatically translate into a good AI use case. Experts understand their field, its challenges, and its inefficiencies. However, identifying which of those…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/0a2795b8-bfe5-4ab3-bc8b-fea020c6d3c9.png",
-   "date": "2026-12-09T04:00:46+00:00"
   },
   {
    "title": "Sasikumar releases first look of Pugazh-starrer 'Kalyanam Aagiyum Brammachari'",
