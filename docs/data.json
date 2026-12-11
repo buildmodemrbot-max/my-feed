@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:34:04.881366+00:00",
+ "updated": "2026-12-11T13:16:14.293167+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "source": "BBC Sport F1",
@@ -180,6 +180,136 @@
  ],
  "items": [
   {
+   "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+   "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Epic has released Unreal Engine 5.9, presumably the last major iteration before Unreal Engine 6 releases into early access at some point in 2027. And those familiar with Epic CEO Tim Sweeney's AI-defending ways will be unsurprised to learn that the latest version is full of artificial intelligence integrations. Unreal Engine 5.8 debuted an MCP plugin for LLM integration, but the UE 5.9 release page goes all-in on the experimental AI bells and whistles. Unreal MCP now launches automatically with the editor and keeps AI agents connected across restarts, while linked agents can see viewport screenshots and use \"expended toolsets\" to \"render scenes, profile performance, debug and test gameplay,…",
+   "image": "https://cdn.mos.cms.futurecdn.net/a9XUeRihaQM2NW5a7UrFWj-2560-80.jpg",
+   "date": "2026-12-11T13:12:52+00:00"
+  },
+  {
+   "title": "What GP Lambiase will miss about ‘true athlete’ Max Verstappen",
+   "url": "https://www.planetf1.com/news/max-verstappen-miss-gianpiero-lambiase-red-bull-departure",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Max Verstappen and GianPiero Lambiase are no longer the 'old married couple' of driver-engineer duos.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11115938%2Fmax-verstappen-gianpiero-lambiase-abu-dhabi-grid.jpg",
+   "date": "2026-12-11T12:49:43+00:00"
+  },
+  {
+   "title": "FIA makes announcement as F1 reserve driver lands surprise presenting role",
+   "url": "https://www.planetf1.com/news/fia-gala-zhou-guanyu-host",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "\"I knew I had to be involved.\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11122403%2Fzhou-guanyu-cadillac-f1-2026-abu-dhabi-test.jpg",
+   "date": "2026-12-11T12:35:14+00:00"
+  },
+  {
+   "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
+   "url": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It's officially Christmas time, and Deadlock has just released its festive update. Valve has gone pretty hard for previous holidays like Thanksgiving and Halloween, but I wasn't expecting the devs to do so much for Christmas—and I'm loving it. You'll see what I'm talking about straight away, as the hideout is covered head to toe in Christmas decorations. There are piles of snow (which may or may not be asbestos), a steam train making its way around the tracks, presents, snowmen, a Christmas tree, hell, even Rabies Ronnie has a candy cane. (Image credit: Valve) But the most exciting part of the latest update isn't all the festive cheer, it's the presents, because isn't that what the holiday…",
+   "image": "https://cdn.mos.cms.futurecdn.net/K2TSUWpLFLpJy4rwarhbFQ-1920-80.png",
+   "date": "2026-12-11T12:31:23+00:00"
+  },
+  {
+   "title": "Honda F1 chief addresses exit amid F1 2026 admission",
+   "url": "https://www.planetf1.com/news/koji-watanabe-honda-f1-2026",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "\"It weighed heavily on my heart to step down at the moment when we haven't delivered the performance you all expect and deserve...\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09144213%2Ffernando-alonso-aston-martin-honda-abu-dhabi-2026-planetf1.jpg",
+   "date": "2026-12-11T12:07:09+00:00"
+  },
+  {
+   "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
+   "image": "https://cdn.mos.cms.futurecdn.net/MZFtBqATCrmK4emph47sxC-1920-80.png",
+   "date": "2026-12-11T12:02:40+00:00"
+  },
+  {
+   "title": "Adidas Hyperboost Edge Review: The Best Super Trainer of the Year (With One Painful Flaw)",
+   "url": "https://marathonhandbook.com/adidas-hyperboost-edge-review/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "There’s something about this shoe that makes it one of the very best super trainers in the world, but at the same time, it has a defect that I’m really struggling to overlook. The post Adidas Hyperboost Edge Review: The Best Super Trainer of the Year (With One Painful Flaw) appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/adidas-hyperboost-edge-side.jpg",
+   "date": "2026-12-11T11:54:40+00:00"
+  },
+  {
+   "title": "‘Hubballi Hunters’ movie review: A gag-heavy narrative that needed more naunce",
+   "url": "https://www.thehindu.com/entertainment/movies/hubballi-hunters-movie-review-samarth-kadkol-udaal-pavvya-pramod-shetty-hubballi-hunters-review/article71803695.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Samarth Kadkol’s horror-comedy ‘Hubballi Hunters’ boasts an energetic young cast but struggles to turn reel-style humour into big-screen laughs",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/no7xqp/article71803742.ece/alternates/LANDSCAPE_1200/Hubballi%20Hunters.jpeg",
+   "date": "2026-12-11T11:35:15+00:00"
+  },
+  {
+   "title": "F1 team principals: How long has each team boss been in charge?",
+   "url": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Only one team principal in F1 has been in post since before 2022...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F03%2F11164732%2Ftoto-wolff-aus-gp-2026-press-conference-planetf1.jpg",
+   "date": "2026-12-11T11:15:13+00:00"
+  },
+  {
+   "title": "F1 2026 season driver ratings top 10: Hamilton outclasses Leclerc, Antonelli beaten to top spot",
+   "url": "https://www.planetf1.com/features/f1-2026-season-driver-ratings-top-10-drivers",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Our PlanetF1.com driver ratings have been calculated for F1 2026. Here is the top 10...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11105657%2Flewis-hamilton-charles-leclerc-ferrari-f1-2026-barcelona-grand-prix-press-conference.jpg",
+   "date": "2026-12-11T11:03:19+00:00"
+  },
+  {
+   "title": "Brooks Hyperion Max 4 Review: Light, Comfortable… and Finally Powerful",
+   "url": "https://marathonhandbook.com/brooks-hyperion-max-4-review/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "It’s solidifying Brooks as a brand that’s able to make not only light shoes and comfortable shoes, but powerful running shoes. The post Brooks Hyperion Max 4 Review: Light, Comfortable… and Finally Powerful appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Super-Trainers-Brooks-Hyperion-Max-4.jpg",
+   "date": "2026-12-11T10:46:23+00:00"
+  },
+  {
+   "title": "ASICS Sonicblast 2 Review: ASICS’ Greatest Interval Shoe?",
+   "url": "https://marathonhandbook.com/asics-sonicblast-2-review/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The forgotten shoe was the Sonicblast, and ASICS clearly thinks it’s worth your attention, because they’ve just released a second one. The post ASICS Sonicblast 2 Review: ASICS’ Greatest Interval Shoe? appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/asics-sonicblast-2-review-featured-image.jpg",
+   "date": "2026-12-11T10:46:01+00:00"
+  },
+  {
+   "title": "Nike Pegasus Plus 2 Review: Nike’s Best Shoe of the Year?",
+   "url": "https://marathonhandbook.com/nike-pegasus-plus-2-review/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Nike’s trying again, and I think the Pegasus Plus 2 might actually be their best shoe of 2026. The post Nike Pegasus Plus 2 Review: Nike’s Best Shoe of the Year? appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/nike-pegasus-plus-2-side-full.jpg",
+   "date": "2026-12-11T10:45:38+00:00"
+  },
+  {
    "title": "Max Verstappen takes fresh shot at George Russell after Antonelli defeat",
    "url": "https://www.planetf1.com/news/max-verstappen-george-russell-kimi-antonelli-no-rival",
    "source": "PlanetF1",
@@ -210,6 +340,16 @@
    "date": "2026-12-11T09:31:08+00:00"
   },
   {
+   "title": "Australian tribunal rules The Kerala Story screenings breached religious vilification law",
+   "url": "https://www.thehindu.com/news/international/australian-tribunal-rules-the-kerala-story-screenings-breached-religious-vilification-law/article71803191.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The Tribunal calls ‘Love Jihad’ a conspiracy theory, likens it to the white supremacist Great Replacement Theory",
+   "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-kerala/z5h6s3/article68044810.ece/alternates/LANDSCAPE_1200/BJP-welcomes-scGLHCL6007.3.jpg.jpg",
+   "date": "2026-12-11T09:16:13+00:00"
+  },
+  {
    "title": "‘Love & War’ trailer: Ranbir Kapoor, Alia Bhatt and Vicky Kaushal show promise in Bhansali’s epic saga",
    "url": "https://www.thehindu.com/entertainment/movies/love-amp-war-trailer-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-show-promise-in-bhansalis-epic-saga/article71799063.ece",
    "source": "The Hindu Cinema",
@@ -238,16 +378,6 @@
    "summary": "\"But please don't try to say that he is designing the car.\"",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09120200%2Flewis-hamilton-ferrari-abu-dhabi-2026-planetf1-3.jpg",
    "date": "2026-12-11T08:30:37+00:00"
-  },
-  {
-   "title": "Australian tribunal rules The Kerala Story screenings breached religious vilification law",
-   "url": "https://www.thehindu.com/news/international/australian-tribunal-rules-the-kerala-story-screenings-breached-religious-vilification-law/article71803191.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The Tribunal calls ‘Love Jihad’ a conspiracy theory, likens it to the white supremacist Great Replacement Theory",
-   "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-kerala/z5h6s3/article68044810.ece/alternates/LANDSCAPE_1200/BJP-welcomes-scGLHCL6007.3.jpg.jpg",
-   "date": "2026-12-11T08:14:38+00:00"
   },
   {
    "title": "Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud",
@@ -530,26 +660,6 @@
    "date": "2026-12-11T02:47:13+00:00"
   },
   {
-   "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
-   "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "During his acceptance speech for Big Walk's \"Games for Impact\" win at The Game Awards, House House co-founder Jake Strasser made a statement about the ongoing genocide in Gaza and called on viewers to boycott Xbox: \"I'd like to dedicate this award to anyone who found meaning in our game. We just set the table. It's what players bring to it that makes Big Walk special,\" said Strasser. \"And I couldn't stand up here talking about the impact we have on each other and the world without saying this: Free Palestine. There are things we can do together to try and end this genocide: Cancel your Game Pass subscription. Boycott Xbox Games. Free Palestine.\" House House recently announced that it…",
-   "image": "https://cdn.mos.cms.futurecdn.net/phCfLGu7pwPELiwbWc6ax9-1920-80.png",
-   "date": "2026-12-11T02:44:00+00:00"
-  },
-  {
-   "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
-   "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Well what do ya know: That rumored Simpsons: Hit & Run redux is real and, contrary to recent scuttlebut , not cancelled. Announced just now at The Game Awards, the new Hit & Run (which Activision is calling a remaster, not a remake) is coming Summer 2027, and it's being developed internally at Activision by Beenox. That's pretty much all Activision is saying for now, though the publisher did share some before/after screenshots: Activision Blizzard Activision Blizzard Activision Blizzard Activision Blizzard Activision Blizzard Activision Blizzard Activision Blizzard Activision Blizzard Activision Blizzard Activision Blizzard Hit & Run is Beenox's second remake project after 2019's Crash Team…",
-   "image": "https://cdn.mos.cms.futurecdn.net/3fNw4u5BhmPo4vVQ6WNMA3-1920-80.jpg",
-   "date": "2026-12-11T02:32:12+00:00"
-  },
-  {
    "title": "Not child's play",
    "url": "https://www.dtnext.in/entertainment/cinema/not-childs-play",
    "source": "DT Next Cinema",
@@ -558,16 +668,6 @@
    "summary": "BRIAN RAFTERY In 1986, writer Alan Moore and illustrator Dave Gibbons made a visit to the Manhattan headquarters of DC Comics — “a fabulous, hallowed place for us,” recalled Gibbons. The publisher had recently debuted Moore and Gibbons’ Watchmen, a 12-part series about a disbanded group of crime fighters who reunite when an ex-teammate is murdered. Watchmen was unlike anything else on the spinner racks: a thrilling yet solemn tale of personal and political warfare, featuring few clear-cut heroes. The series challenged decades of comic book mythmaking, and Moore and Gibbons — both based in the UK — were unsure how their peers would react. They needn’t have worried. “Alan and I walked in, and…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-11%2Fnkcjnjrh%2F1-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-11T02:14:11+00:00"
-  },
-  {
-   "title": "Everyone's favorite communism-hating robot, Liberty Prime, just appeared in the teaser for Fallout Season 3",
-   "url": "https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "\"You're not the scariest thing out here anymore.\" That's for sure. The Game Awards just granted us a sneak peek at Fallout Season 3, which is coming in summer of 2027, and deadly as Walton Goggins' ghoul is, he doesn't really hold a candle to Liberty Prime. Liberty Prime was built before the bombs even dropped, but wasn't activated for a couple hundred years. The Brotherhood of Steel finally got the big clanker working, and he's 40 feet of warhead-flingin' anti-Communist propaganda-spewin' mayhem. The giant bot was teased near the end of Fallout Season 2, and he takes his first steps in the teaser above. That's not all we get a look at. Lucy, Max, and The Ghoul are all in the teaser, too,…",
-   "image": "https://cdn.mos.cms.futurecdn.net/UCsCBT4Xnvanozm2HcBvGU-1213-80.jpg",
-   "date": "2026-12-11T02:12:04+00:00"
   },
   {
    "title": "Rafael Camara reveals Lewis Hamilton assist after Qatar exhaustion",
@@ -830,16 +930,6 @@
    "date": "2026-12-10T16:31:49+00:00"
   },
   {
-   "title": "Jonathan Wheatley confirmed at Aston Martin in Adrian Newey reunion",
-   "url": "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Adrian Newey has found his successor at Aston Martin, with former Red Bull colleague Jonathan Wheatley confirmed as the team's new team principal...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F03%2F20130447%2Fjonathan-wheatley-audi-f1-2026-bahrain-pre-season-tetsing-press-conference.jpg",
-   "date": "2026-12-10T16:30:29+00:00"
-  },
-  {
    "title": "McLaren to use new footage in £7.7m appeal",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -878,16 +968,6 @@
    "summary": "The Olympic bronze medalist faces defending champion Calli Hauger-Thackery, who won last year's race while unknowingly pregnant and gave birth to her son in August. The post Molly Seidel Will Race the Honolulu Marathon After a Year of Ultras appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Honolulu-Marathon-1.jpg",
    "date": "2026-12-10T14:34:21+00:00"
-  },
-  {
-   "title": "Sergio Perez confirms F1 retirement plan in Cadillac contract admission",
-   "url": "https://www.planetf1.com/news/sergio-perez-f1-retirement-2029-cadillac-contract",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Cadillac F1 driver Sergio Perez, who recently signed a new long-term contract, has announced when he will retire.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10142535%2Fsergio-perez-cadillac-abu-dhabi-2026-planetf1.jpg",
-   "date": "2026-12-10T14:26:53+00:00"
   },
   {
    "title": "Registration for the 2027 Valencia Marathon Is Now Open",
@@ -940,16 +1020,6 @@
    "date": "2026-12-10T13:17:45+00:00"
   },
   {
-   "title": "Zak Brown presents unique theory in fresh Cadillac F1 sale backlash",
-   "url": "https://www.planetf1.com/news/zak-brown-cadillac-f1-twg-sale",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Zak Brown has an idea as rumours swirl over TWG Global's ownership stake in the Cadillac F1 team.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09133127%2Fzak-brown-mclaren-las-vegas-2026-planetf1.jpg",
-   "date": "2026-12-10T13:09:54+00:00"
-  },
-  {
    "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
    "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -960,26 +1030,6 @@
    "date": "2026-12-10T13:00:02+00:00"
   },
   {
-   "title": "Max Verstappen complication emerges ahead of Daytona 24 Hours debut",
-   "url": "https://www.planetf1.com/news/max-verstappen-daytona-24-hours-test-setback-2027",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Four-time F1 world champion and Daytona 24 Hours winner?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F26190924%2Fmax-verstappen-media-interview-qatar-2026-planetf1.jpg",
-   "date": "2026-12-10T12:50:25+00:00"
-  },
-  {
-   "title": "Charles Leclerc relieved after Lewis Hamilton battle ends without fresh Ferrari controversy",
-   "url": "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-abu-dhabi-battle",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Charles Leclerc was glad to finish the season without further \"pain\"...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F27152907%2FIMAGE-WITH-COLOUR-NEON-60.jpg",
-   "date": "2026-12-10T12:36:42+00:00"
-  },
-  {
    "title": "FIA WMSC approves F1's return to V8s in 2030",
    "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -988,16 +1038,6 @@
    "summary": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between the stakeholders earlier this month. While the formula introduced this year was originally due to remain until the expiry of the current Concorde Agreement at the end of 2030, widespread dissatisfaction with the ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/2GzGaxE0/s6/a-huge-fia-flag-flies-on-the-g-2.jpg",
    "date": "2026-12-10T12:09:56+00:00"
-  },
-  {
-   "title": "The London Marathon Is Changing Its Course Fuel for the First Time in Two Decades",
-   "url": "https://marathonhandbook.com/london-marathon-science-in-sport-replaces-lucozade/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Science in Sport takes over from Lucozade at the 2027 Double, with Beta Fuel gels, drinks and chews at six stations for 100,000 runners. The post The London Marathon Is Changing Its Course Fuel for the First Time in Two Decades appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/SiS-London.jpg",
-   "date": "2026-12-10T12:01:43+00:00"
   },
   {
    "title": "‘Spaceballs: The New One’ teaser: Mel Brooks and Rick Moranis return to parody ‘Dune’ and ‘Avatar’ in hilarious sequel",
@@ -1030,16 +1070,6 @@
    "date": "2026-12-10T11:32:05+00:00"
   },
   {
-   "title": "How to Transition From a Half to Full Marathon",
-   "url": "https://marathonhandbook.com/how-to-transition-from-a-half-to-full-marathon/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast The post How to Transition From a Half to Full Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/how-to-transition-from-a-half-to-full-marathon-LSu_CvUN7y8.jpg",
-   "date": "2026-12-10T10:15:21+00:00"
-  },
-  {
    "title": "Priyadarshi on ‘Idupu Kayitham’: We chose to make a good film rather than counter social media narratives",
    "url": "https://www.thehindu.com/entertainment/movies/priyadarshi-on-idupu-kayitham-we-chose-to-make-a-good-film-rather-than-counter-social-media-narratives/article71794488.ece",
    "source": "The Hindu Cinema",
@@ -1066,7 +1096,7 @@
    "category": "sg",
    "sub": "",
    "summary": "Japan’s attempt to export soft power through a state-backed investment fund is being shut down. Cool Japan Fund was set up in 2013 to help anime, Japanese food and other cultural exports win buyers abroad. It will be dissolved after building up a cumulative deficit of about ¥54 billion (US$335 million) by the end of fiscal 2025. An expert panel at the Ministry of Economy, Trade and Industry (METI) concluded that the fund should be dissolved promptly. Economy, Trade and Industry Minister Ryosei Akazawa says the ministry will move ahead with the procedures and aims to finish within 2028, several years before the fund’s original March 2034 end date. Also Read: Japan’s innovation problem is…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/Cool_Japan_fund.jpeg",
+   "image": "https://e27.co/e27_og.png",
    "date": "2026-12-10T08:28:16+00:00"
   },
   {
@@ -1106,7 +1136,7 @@
    "category": "sg",
    "sub": "",
    "summary": "Winston Zhou (R) introducing RoboSpec to Singapore’s former Deputy PM, Heng Swee Keat A banana sits on a green block. A standard robot arm — told to work with the block — reaches out, meets the fruit and stops dead. RoboSpec’s HERO, given the same job, does something no engineer explicitly built it to do: it moves the banana aside first, then gets on with the task. For Winston Zhou, founder and CEO of the Singapore physical AI startup, the first time one of his robots did something sensible that his team had not imagined felt “a little like watching your own baby grow up.” He suspects researchers at OpenAI and Anthropic know the feeling well: the moment a system starts surprising the people…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/Robospec_feature.jpeg",
+   "image": "https://e27.co/e27_og.png",
    "date": "2026-12-10T06:09:21+00:00"
   },
   {
@@ -1138,16 +1168,6 @@
    "summary": "Mysskin takes us through the making of his labyrinthine ‘whydunnit’ film ‘Train’, his intuitive approach to cinema, the obsession with the imperfections of a shot, his eventual plans to walk away from cinema, and more",
    "image": "https://th-i.thgim.com/public/entertainment/movies/c1xv2o/article71793091.ece/alternates/LANDSCAPE_1200/Mysskin.JPG",
    "date": "2026-12-10T05:13:13+00:00"
-  },
-  {
-   "title": "Nivetha Thomas interview: We need films like ‘35’ to stop being one-offs in Telugu cinema",
-   "url": "https://www.thehindu.com/entertainment/movies/nivetha-thomas-interview-we-need-films-like-35-to-stop-being-one-offs-in-telugu-cinema/article71786821.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "As ‘Srimathi’ streams on Zee5, Nivetha Thomas talks about her return after a two-year break and why Telugu cinema needs to normalise compact, story-driven films",
-   "image": "https://th-i.thgim.com/public/incoming/37yt6s/article71794504.ece/alternates/LANDSCAPE_1200/nivetha%20thomas%20-%20srimathi%201%20new.jpg",
-   "date": "2026-12-10T05:10:28+00:00"
   },
   {
    "title": "Enterprises trust AI to assist. Only one in 10 lets it act alone",
@@ -1188,26 +1208,6 @@
    "summary": "The Federal Reserve raised its benchmark interest rate by 25 basis points , to a target range of four per cent to 4.25 per cent, at its meeting on December 9, 2026, in Singapore. The vote was unanimous. This marked the central bank’s second rate increase in 2026 after a similar move in September. Projections point to at least two more quarter-point hikes, or 50 basis points, in 2027, with eight of 18 officials forecasting a third. Fed Chair Kevin Warsh and policymakers cited persistent inflation from factors including energy prices, tariffs and AI-related demand, despite White House pressure to cut rates. My reading is that this combination should have weighed on crypto. The digital asset…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-6.png",
    "date": "2026-12-10T03:08:40+00:00"
-  },
-  {
-   "title": "Jeannie Rice Returns From Knee Surgery to Win Her Age Group at CIM at 78",
-   "url": "https://marathonhandbook.com/jeannie-rice-cim-2026/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The 78-year-old ran 3:41:04 in Sacramento on Sunday, 34 minutes ahead of the next woman in her division and already half an hour inside the 80-84 world record. The post Jeannie Rice Returns From Knee Surgery to Win Her Age Group at CIM at 78 appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Jeannie-Rice-1.jpg",
-   "date": "2026-12-09T20:13:25+00:00"
-  },
-  {
-   "title": "Lululemon Will Stop Selling Running Shoes in 2027",
-   "url": "https://marathonhandbook.com/lululemon-stops-selling-footwear/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "New CEO Heidi O'Neill is ending the footwear business the brand started with the women's Blissfeel in 2022, with 53 jobs going at its Portland office as sales keep falling. The post Lululemon Will Stop Selling Running Shoes in 2027 appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Lululemon-Shoes-1.jpg",
-   "date": "2026-12-09T20:06:24+00:00"
   },
   {
    "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
@@ -1480,6 +1480,16 @@
    "date": "2026-12-06T18:45:30+00:00"
   },
   {
+   "title": "Norris has been a great Champion – and doubtless will be again",
+   "url": "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "F1 Hall of Fame journalist David Tremayne on how Norris has matured this year after clinching the title in 2025.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Brazil/2304161426.webp",
+   "date": ""
+  },
+  {
    "title": "V8 power unit framework approved by FIA for 2030",
    "url": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
    "source": "Formula 1",
@@ -1567,16 +1577,6 @@
    "sub": "pad",
    "summary": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308510929.webp",
-   "date": ""
-  },
-  {
-   "title": "Lawson ‘didn’t like’ that contract delay was ‘dragged out’",
-   "url": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a strong 2026 season.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308509389.webp",
    "date": ""
   }
  ]
