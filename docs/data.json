@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:16:14.293167+00:00",
+ "updated": "2026-12-11T16:25:44.236700+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,12 +135,12 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 17
+   "count": 20
   },
   {
    "source": "BBC Sport F1",
    "ok": true,
-   "count": 51
+   "count": 50
   },
   {
    "source": "F1GuyDan's DRS Zone",
@@ -180,6 +180,156 @@
  ],
  "items": [
   {
+   "title": "‘How to Train Your Dragon 2’ trailer: Cate Blanchett returns as Hiccup’s mother Valka in live-action sequel",
+   "url": "https://www.thehindu.com/entertainment/movies/how-to-train-your-dragon-2-trailer-cate-blanchett-returns-as-hiccups-mother-valka-in-live-action-sequel/article71805392.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Hiccup and Toothless venture beyond Berk in the first trailer for ‘How to Train Your Dragon 2’, which introduces Cate Blanchett as Valka and teases a new threat to the fragile peace between humans and dragons",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/84reva/article71805419.ece/alternates/LANDSCAPE_1200/images%202.jpg",
+   "date": "2026-12-11T16:13:40+00:00"
+  },
+  {
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+   "date": "2026-12-11T16:10:27+00:00"
+  },
+  {
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+   "date": "2026-12-11T16:05:06+00:00"
+  },
+  {
+   "title": "‘Slayground’ trailer: Cory Michael Smith leads Jeremy Saulnier’s A24 thriller about a Halloween-night massacre",
+   "url": "https://www.thehindu.com/entertainment/movies/slayground-trailer-cory-michael-smith-leads-jeremy-saulniers-a24-thriller-about-a-halloween-night-massacre/article71805380.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "A Halloween-night massacre leaves a scare actor surrounded by dead bodies and unable to remember what happened in the new trailer for ‘Slayground’, the latest thriller from ‘Green Room’ and ‘Rebel Ridge’ filmmaker Jeremy Saulnier",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/r4ikgy/article71805363.ece/alternates/LANDSCAPE_1200/images%201.jpg",
+   "date": "2026-12-11T16:01:54+00:00"
+  },
+  {
+   "title": "Jensen Huang had another bad day in Congress",
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+   "date": "2026-12-11T15:59:27+00:00"
+  },
+  {
+   "title": "How to start Sea of Sorrow in Silksong",
+   "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-how-to-start-access/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Sea of Sorrow is accessible through an obstruction on the far right side of the Putrified Ducts (Image credit: Team Cherry) Silksong 's new Sea of Sorrow DLC is here, but that doesn't mean you'll know how to access the new nautical content which sees Hornet exploring Pharloom's seas. You can start the DLC either midway through Act 2 or in Act 3 via The Forgotten Sea request on the Bellhart wish wall noticeboard. This will send you to the couriers on the upper level, Tipp and Pill, who will direct you to Fleatopia on the shore of the Pale Lake in the Putrified Ducts. Once there: Swim across the lake to the far right side and continue up the tunnel. Smash the obstruction to enter a series of…",
+   "image": "https://cdn.mos.cms.futurecdn.net/anx4JZeHHZaKUnxUGa22z5-1545-80.png",
+   "date": "2026-12-11T15:49:12+00:00"
+  },
+  {
+   "title": "‘Sonic the Hedgehog 4’ trailer: Kristen Bell’s Amy Rose joins Sonic and Shadow to battle Metal Sonic in time-travel adventure",
+   "url": "https://www.thehindu.com/entertainment/movies/sonic-the-hedgehog-4-trailer-kristen-bells-amy-rose-joins-sonic-and-shadow-to-battle-metal-sonic-in-time-travel-adventure/article71805316.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Sonic and his friends are heading across different eras in the first trailer for ‘Sonic the Hedgehog 4’, which introduces Kristen Bell as Amy Rose and brings back Jim Carrey’s Dr. Robotnik, alongside a formidable new threat in Metal Sonic",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/l0r439/article71805292.ece/alternates/LANDSCAPE_1200/images.jpg",
+   "date": "2026-12-11T15:48:46+00:00"
+  },
+  {
+   "title": "‘Club Kid’ movie review: Jordan Firstman’s ebullient coming-of-age comedy is a bumping good time",
+   "url": "https://www.thehindu.com/entertainment/movies/club-kid-movie-review-jordan-firstmann-a24-queer-comedy-reggie-absolom/article71804325.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "In da clerb, we all fam — Jordan Firstman’s raucous love letter to queer nightlife finds a whole lot of heart amid the unbridled hedonism",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/uy529c/article71804501.ece/alternates/LANDSCAPE_1200/HZJQTNxXkAAv9W1.jpg",
+   "date": "2026-12-11T15:36:18+00:00"
+  },
+  {
+   "title": "FIA orders Russia to close offices in occupied Ukraine",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c849/live/126cfde0-f569-11f1-a177-cdd300155b36.jpg",
+   "date": "2026-12-11T15:31:48+00:00"
+  },
+  {
+   "title": "Mexico incident adds an edge to the latest on-track battle",
+   "url": "https://www.planetf1.com/news/ollie-bearman-abu-dhabi",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ollie Bearman has explained why he refused to give Nico Hulkenberg a millimetre of space more than the rules demand in a tense Abu Dhabi battle.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10133211%2FIMAGE-WITH-COLOUR-NEON-43.jpg",
+   "date": "2026-12-11T15:27:15+00:00"
+  },
+  {
+   "title": "The 10 Most Anticipated Running Shoes and – the 5 Biggest Running Shoe Trends –  Of 2027",
+   "url": "https://marathonhandbook.com/most-anticipated-running-shoes-2027/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Michael Doyle and Alex Cyr just got back from The Running Event (TRE) in San Antonio, where they saw the biggest brands’ full 2027 lineups. These are their top 10 most anticipated running shoes of 2027, plus the 5 biggest running shoe trends. The post The 10 Most Anticipated Running Shoes and – the 5 Biggest Running Shoe Trends – Of 2027 appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/most-anticipated-running-shoes-2027-featured.jpg",
+   "date": "2026-12-11T14:40:38+00:00"
+  },
+  {
+   "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+   "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "I want to end this year on a high. Now, I can't do that by announcing there's going to be a flurry of new graphics cards dropping tomorrow, with price tags and VRAM levels that will allow PC gaming to become affordable again. Ah, I've already made myself feel sad. But no, I want to be positive, and so I'm going to look for any shards of light in the gloom, however slight they may be. And the spot price for DDR5 falling by around 5% week-on-week is absolutely something . That's the fifth week in a row that the spot price for DDR5 memory has declined, and the signs are from DDRWatcher that the trend is accelerating. The same is true for DDR4, too, with spot prices for the older memory tech…",
+   "image": "https://cdn.mos.cms.futurecdn.net/BRiyKci5oMQaNxoePoG9GC-1920-80.jpg",
+   "date": "2026-12-11T14:19:27+00:00"
+  },
+  {
+   "title": "Formula 2 makes new engine announcement after Abu Dhabi GP",
+   "url": "https://www.planetf1.com/news/formula-2-formula-3-new-engine-oreca",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "It is the end of an era in Formula 2 and 3...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11133345%2Fformula-2-race-start-qatar-2026-planetf1.jpg",
+   "date": "2026-12-11T14:08:39+00:00"
+  },
+  {
+   "title": "Bearman acknowledges ‘obvious’ shared goal ahead of Ferrari junior battle",
+   "url": "https://www.planetf1.com/news/ferrari-junior-oliver-bearman-rafael-camara-shared-goal",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ferrari will have two of its junior drivers alongside each other at Haas in F1 2027.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08165607%2Foliver-bearman-rafael-camara-f1-2026-grid-photo-planetf1.jpg",
+   "date": "2026-12-11T13:28:51+00:00"
+  },
+  {
+   "title": "Arivu film review: A powerful lesson in equality and education",
+   "url": "https://www.dtnext.in/entertainment/cinema/arivu-film-review-a-powerful-lesson-in-equality-and-education",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: In today’s world, where conversations around gender equality and women’s empowerment have become increasingly common, are women truly treated as equals? Does every woman, irrespective of where she comes from, enjoy the same rights and opportunities? While urban spaces may have made progress in certain aspects, the reality in rural and tribal communities can be vastly different. From being denied access to education to facing discrimination in their everyday lives, women continue to struggle against deeply rooted prejudices and inequalities. This is what director Sathya Siva (of Kazhugu fame) explores in Arivu, set in a tribal hamlet on the outskirts of Theni district. The film…",
+   "image": "https://media.assettype.com/dt-next%2F2026-11-15%2Fy13p0oap%2FArivu.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-11T13:22:36+00:00"
+  },
+  {
    "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
    "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
    "source": "PC Gamer",
@@ -188,6 +338,16 @@
    "summary": "Epic has released Unreal Engine 5.9, presumably the last major iteration before Unreal Engine 6 releases into early access at some point in 2027. And those familiar with Epic CEO Tim Sweeney's AI-defending ways will be unsurprised to learn that the latest version is full of artificial intelligence integrations. Unreal Engine 5.8 debuted an MCP plugin for LLM integration, but the UE 5.9 release page goes all-in on the experimental AI bells and whistles. Unreal MCP now launches automatically with the editor and keeps AI agents connected across restarts, while linked agents can see viewport screenshots and use \"expended toolsets\" to \"render scenes, profile performance, debug and test gameplay,…",
    "image": "https://cdn.mos.cms.futurecdn.net/a9XUeRihaQM2NW5a7UrFWj-2560-80.jpg",
    "date": "2026-12-11T13:12:52+00:00"
+  },
+  {
+   "title": "‘Idupu Kayitham’ movie review: Priyadarshi and Naga Durga’s performances steer a sharp, relatable marriage drama",
+   "url": "https://www.thehindu.com/entertainment/movies/idupu-kayitham-movie-review-priyadarshi-and-naga-durgas-performances-steer-a-sharp-relatable-marriage-drama/article71799419.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Vamsi Reddy Dondapati makes an assured directorial debut with a story set in rural Telangana, where its characters reflect the complexities that can overpower a couple’s relationship",
+   "image": "https://th-i.thgim.com/public/incoming/tsx8ce/article71799432.ece/alternates/LANDSCAPE_1200/idupu%20kayitham%201.jpeg",
+   "date": "2026-12-11T13:12:31+00:00"
   },
   {
    "title": "What GP Lambiase will miss about ‘true athlete’ Max Verstappen",
@@ -240,16 +400,6 @@
    "date": "2026-12-11T12:02:40+00:00"
   },
   {
-   "title": "Adidas Hyperboost Edge Review: The Best Super Trainer of the Year (With One Painful Flaw)",
-   "url": "https://marathonhandbook.com/adidas-hyperboost-edge-review/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "There’s something about this shoe that makes it one of the very best super trainers in the world, but at the same time, it has a defect that I’m really struggling to overlook. The post Adidas Hyperboost Edge Review: The Best Super Trainer of the Year (With One Painful Flaw) appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/adidas-hyperboost-edge-side.jpg",
-   "date": "2026-12-11T11:54:40+00:00"
-  },
-  {
    "title": "‘Hubballi Hunters’ movie review: A gag-heavy narrative that needed more naunce",
    "url": "https://www.thehindu.com/entertainment/movies/hubballi-hunters-movie-review-samarth-kadkol-udaal-pavvya-pramod-shetty-hubballi-hunters-review/article71803695.ece",
    "source": "The Hindu Cinema",
@@ -280,34 +430,14 @@
    "date": "2026-12-11T11:03:19+00:00"
   },
   {
-   "title": "Brooks Hyperion Max 4 Review: Light, Comfortable… and Finally Powerful",
-   "url": "https://marathonhandbook.com/brooks-hyperion-max-4-review/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "It’s solidifying Brooks as a brand that’s able to make not only light shoes and comfortable shoes, but powerful running shoes. The post Brooks Hyperion Max 4 Review: Light, Comfortable… and Finally Powerful appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Super-Trainers-Brooks-Hyperion-Max-4.jpg",
-   "date": "2026-12-11T10:46:23+00:00"
-  },
-  {
-   "title": "ASICS Sonicblast 2 Review: ASICS’ Greatest Interval Shoe?",
-   "url": "https://marathonhandbook.com/asics-sonicblast-2-review/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The forgotten shoe was the Sonicblast, and ASICS clearly thinks it’s worth your attention, because they’ve just released a second one. The post ASICS Sonicblast 2 Review: ASICS’ Greatest Interval Shoe? appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/asics-sonicblast-2-review-featured-image.jpg",
-   "date": "2026-12-11T10:46:01+00:00"
-  },
-  {
-   "title": "Nike Pegasus Plus 2 Review: Nike’s Best Shoe of the Year?",
-   "url": "https://marathonhandbook.com/nike-pegasus-plus-2-review/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Nike’s trying again, and I think the Pegasus Plus 2 might actually be their best shoe of 2026. The post Nike Pegasus Plus 2 Review: Nike’s Best Shoe of the Year? appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/nike-pegasus-plus-2-side-full.jpg",
-   "date": "2026-12-11T10:45:38+00:00"
+   "title": "Revealed: Top 10 most expensive F1 cars ever to be sold at auction",
+   "url": "https://www.planetf1.com/features/top-10-most-expensive-f1-cars-auction",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "What we wouldn't give to own one of these iconic F1 cars...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F05%2F26104819%2Fmost-expensive-f1-cars-auction-planetf1.jpg",
+   "date": "2026-12-11T11:00:52+00:00"
   },
   {
    "title": "Max Verstappen takes fresh shot at George Russell after Antonelli defeat",
@@ -640,26 +770,6 @@
    "date": "2026-12-11T03:00:09+00:00"
   },
   {
-   "title": "Here comes a singleplayer Ready or Not spinoff where you arrest people as a plain clothes cop",
-   "url": "https://www.pcgamer.com/games/fps/here-comes-a-singleplayer-ready-or-not-spinoff-where-you-arrest-people-as-a-plain-clothes-cop/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Void Interactive, developer of SWAT shooter Ready or Not, is expanding the world of its popular co-op FPS. Announced today at The Game Awards, Warrants: A Ready or Not Story is a singleplayer FPS that takes place in the same city as the original game: Los Sueños, the fictional stand-in for Los Angeles. Contrary to Ready or Not's organized SWAT scenarios, Warrants will put you in the shoes of a solo warrant officer—a plain clothes cop tasked with serving arrest warrants to suspects. Void is overseeing development of Warrants through its publishing arm, and Free Range Games (a studio known for performance capture and support work) is making it. \"You're basically going into places to arrest…",
-   "image": "https://cdn.mos.cms.futurecdn.net/PEJwB6fPFNxYQNjLopFN6d-1280-80.png",
-   "date": "2026-12-11T02:52:08+00:00"
-  },
-  {
-   "title": "Back 4 Blood 2 is a ferocious follow-up to Turtle Rock's co-op zombie FPS with big maps, bigger bosses, and custom characters",
-   "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "I'd almost forgotten about Turtle Rock Studios after it went dark a few years ago to work on something new . It's been almost two decades since it codified the co-op zombie shooter genre with Left 4 Dead, and five years since it released a spiritual successor of sorts with 2021's Back 4 Blood . Despite its clever twists on the genre, Back 4 Blood didn't look like the kind of explosive success that would help keep the studio's lights on in a time when the threat of closure and layoffs looms over the entire industry. But looks can be deceiving because Turtle Rock says it was actually \"a big success,\" selling over 10 million copies and bringing in more than 20 million players. It moved on from…",
-   "image": "https://cdn.mos.cms.futurecdn.net/jNnrSAkT44FxraCRLhiKY9-1280-80.jpg",
-   "date": "2026-12-11T02:47:13+00:00"
-  },
-  {
    "title": "Not child's play",
    "url": "https://www.dtnext.in/entertainment/cinema/not-childs-play",
    "source": "DT Next Cinema",
@@ -718,16 +828,6 @@
    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
    "date": "2026-12-11T00:55:42+00:00"
-  },
-  {
-   "title": "Rival F1 boss weighs in on Lando Norris penalty situation",
-   "url": "https://www.planetf1.com/news/allan-mcnish-lando-norris-abu-dhabi-penalty",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "What do you do?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10155218%2FIMAGE-WITH-COLOUR-NEON-44.jpg",
-   "date": "2026-12-10T23:59:52+00:00"
   },
   {
    "title": "It shouldn’t be this easy to launch an online smear campaign",
@@ -850,46 +950,6 @@
    "date": "2026-12-10T19:04:15+00:00"
   },
   {
-   "title": "Liam Lawson reveals Daytona 24 Hours interest after Verstappen announcement",
-   "url": "https://www.planetf1.com/news/liam-lawson-daytona-24-hours-interest",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Liam Lawson has his eyes set on future challenges outside Formula 1, following in Max Verstappen's footsteps.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08134843%2Fliam-lawson-racing-bulls-abu-dhabi-planetf1.jpg",
-   "date": "2026-12-10T19:02:45+00:00"
-  },
-  {
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
-   "date": "2026-12-10T18:49:39+00:00"
-  },
-  {
-   "title": "Jonathan Wheatley joins Aston Martin; Perez retirement plan; Verstappen Daytona complication – roundup",
-   "url": "https://www.planetf1.com/news/jonathan-wheatley-joins-aston-martin-sergio-perez-retirement-plan",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Your latest F1 news roundup is go, go, go!",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10175452%2Fjonathan-wheatley-aston-martin-silverstone-2026-planetf1.jpg",
-   "date": "2026-12-10T17:59:29+00:00"
-  },
-  {
-   "title": "McLaren sell 2027 F1 car for $9 million before it races",
-   "url": "https://www.planetf1.com/news/mclaren-auction-2027",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Another win for RM Sotheby auction...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10113343%2FIMAGE-WITH-COLOUR-NEON-42.jpg",
-   "date": "2026-12-10T17:12:03+00:00"
-  },
-  {
    "title": "Wheatley to become Aston Martin team principal",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -898,26 +958,6 @@
    "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b300/live/6022d100-f4d2-11f1-9160-45f9eb3457b6.jpg",
    "date": "2026-12-10T17:02:49+00:00"
-  },
-  {
-   "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-   "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
-   "date": "2026-12-10T17:00:00+00:00"
-  },
-  {
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
-   "date": "2026-12-10T16:39:55+00:00"
   },
   {
    "title": "Aston Martin confirms Wheatley as new F1 team principal",
@@ -1040,14 +1080,14 @@
    "date": "2026-12-10T12:09:56+00:00"
   },
   {
-   "title": "‘Spaceballs: The New One’ teaser: Mel Brooks and Rick Moranis return to parody ‘Dune’ and ‘Avatar’ in hilarious sequel",
-   "url": "https://www.thehindu.com/entertainment/movies/spaceballs-the-new-one-teaser-mel-brooks-and-rick-moranis-return-to-parody-dune-and-avatar-in-hilarious-sequel/article71799504.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Forty years after the original offered a spoof of the ‘Star Wars’ films, ‘Spaceballs: The New One’ brings back the absurdity with older cast and newer ones joining the fun",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/xdxlz4/article71799516.ece/alternates/LANDSCAPE_1200/cvr%20-%202026-12-10T170938.425.jpg",
-   "date": "2026-12-10T11:42:41+00:00"
+   "title": "The London Marathon Is Changing Its Course Fuel for the First Time in Two Decades",
+   "url": "https://marathonhandbook.com/london-marathon-science-in-sport-replaces-lucozade/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Science in Sport takes over from Lucozade at the 2027 Double, with Beta Fuel gels, drinks and chews at six stations for 100,000 runners. The post The London Marathon Is Changing Its Course Fuel for the First Time in Two Decades appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/SiS-London.jpg",
+   "date": "2026-12-10T12:01:43+00:00"
   },
   {
    "title": "Manoj Manchu completes dubbing for his portions in Balakrishna's 'Dada'",
@@ -1070,14 +1110,14 @@
    "date": "2026-12-10T11:32:05+00:00"
   },
   {
-   "title": "Priyadarshi on ‘Idupu Kayitham’: We chose to make a good film rather than counter social media narratives",
-   "url": "https://www.thehindu.com/entertainment/movies/priyadarshi-on-idupu-kayitham-we-chose-to-make-a-good-film-rather-than-counter-social-media-narratives/article71794488.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The actor talks about backing debut director Vamsi Reddy Dondapati, the Telangana dialect and how content-driven films keep winning audiences",
-   "image": "https://th-i.thgim.com/public/incoming/pi586t/article71794796.ece/alternates/LANDSCAPE_1200/priyadarshi%20-%20idupu%20kayitham%203%20new.jpg",
-   "date": "2026-12-10T09:14:22+00:00"
+   "title": "How to Transition From a Half to Full Marathon",
+   "url": "https://marathonhandbook.com/how-to-transition-from-a-half-to-full-marathon/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast The post How to Transition From a Half to Full Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/how-to-transition-from-a-half-to-full-marathon-LSu_CvUN7y8.jpg",
+   "date": "2026-12-10T10:15:21+00:00"
   },
   {
    "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
@@ -1096,7 +1136,7 @@
    "category": "sg",
    "sub": "",
    "summary": "Japan’s attempt to export soft power through a state-backed investment fund is being shut down. Cool Japan Fund was set up in 2013 to help anime, Japanese food and other cultural exports win buyers abroad. It will be dissolved after building up a cumulative deficit of about ¥54 billion (US$335 million) by the end of fiscal 2025. An expert panel at the Ministry of Economy, Trade and Industry (METI) concluded that the fund should be dissolved promptly. Economy, Trade and Industry Minister Ryosei Akazawa says the ministry will move ahead with the procedures and aims to finish within 2028, several years before the fund’s original March 2034 end date. Also Read: Japan’s innovation problem is…",
-   "image": "https://e27.co/e27_og.png",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Cool_Japan_fund.jpeg",
    "date": "2026-12-10T08:28:16+00:00"
   },
   {
@@ -1120,23 +1160,13 @@
    "date": "2026-12-10T06:56:12+00:00"
   },
   {
-   "title": "‘Let everything survive’: Shashi Tharoor on why the ‘Ramayana’ belongs to everyone",
-   "url": "https://www.thehindu.com/entertainment/movies/let-everything-survive-shashi-tharoor-on-why-the-ramayana-belongs-to-everyone/article71794317.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "As Discovery’s docuseries ‘Itihasa: Ramayana Beyond Borders’ reaches our living rooms, Shashi Tharoor reflects on how the epic transcended borders and faiths to become Southeast Asia’s shared cultural heartbeat and why celebrating its countless retellings is vital to India’s pluralist spirit",
-   "image": "https://th-i.thgim.com/public/incoming/1kta92/article71794318.ece/alternates/LANDSCAPE_1200/Dr%20Shashi%20Tharoor%20still%202.jpg",
-   "date": "2026-12-10T06:34:16+00:00"
-  },
-  {
    "title": "Forget humanoids: RoboSpec says the real prize in physical AI is the brain",
    "url": "https://e27.co/forget-humanoids-robospec-says-the-real-prize-in-physical-ai-is-the-brain-20261210/",
    "source": "e27",
    "category": "sg",
    "sub": "",
    "summary": "Winston Zhou (R) introducing RoboSpec to Singapore’s former Deputy PM, Heng Swee Keat A banana sits on a green block. A standard robot arm — told to work with the block — reaches out, meets the fruit and stops dead. RoboSpec’s HERO, given the same job, does something no engineer explicitly built it to do: it moves the banana aside first, then gets on with the task. For Winston Zhou, founder and CEO of the Singapore physical AI startup, the first time one of his robots did something sensible that his team had not imagined felt “a little like watching your own baby grow up.” He suspects researchers at OpenAI and Anthropic know the feeling well: the moment a system starts surprising the people…",
-   "image": "https://e27.co/e27_og.png",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Robospec_feature.jpeg",
    "date": "2026-12-10T06:09:21+00:00"
   },
   {
@@ -1148,26 +1178,6 @@
    "summary": "CHENNAI: Trashing rumours doing the rounds on social media that his name was being considered for the country's President's post, Superstar Rajinikanth on Thursday said that there was no truth in the claim even as he made it clear that it was unlikely to be true in the future as well. Taking to his X timeline to set the record straight, Rajinikanth wrote in Tamil, \"Kudiyarasu Thalaivar pathavikku ennadhu peyar pariseelanaiyil iruppathaaga sameebakaalamaga samuga valaithalangalilum vudagangalilum thavaraana thagaval ondru paravi varugirathu (A false claim has recently been circulating on social media and in the media that my name is under consideration for the presidency).\" He went on to…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-10%2Fua8ddb3a%2Frajini.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-10T06:03:53+00:00"
-  },
-  {
-   "title": "‘Raftaar’: Rajkummar Rao-Keerthy Suresh starrer gets new release date",
-   "url": "https://www.thehindu.com/entertainment/movies/raftaar-rajkummar-rao-keerthy-suresh-starrer-gets-new-release-date/article71798428.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The film was earlier set to come out on October 16",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/coe6h3/article71798450.ece/alternates/LANDSCAPE_1200/Rajkummar%20Rao%20and%20Keerthy%20Suresh",
-   "date": "2026-12-10T05:25:11+00:00"
-  },
-  {
-   "title": "Mysskin, on a ‘train’ of thought",
-   "url": "https://www.thehindu.com/entertainment/movies/director-mysskin-interview-train-vijay-sethupathi-shruti-haasan-kalaipuli-s-thanu/article71793093.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Mysskin takes us through the making of his labyrinthine ‘whydunnit’ film ‘Train’, his intuitive approach to cinema, the obsession with the imperfections of a shot, his eventual plans to walk away from cinema, and more",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/c1xv2o/article71793091.ece/alternates/LANDSCAPE_1200/Mysskin.JPG",
-   "date": "2026-12-10T05:13:13+00:00"
   },
   {
    "title": "Enterprises trust AI to assist. Only one in 10 lets it act alone",
@@ -1208,6 +1218,16 @@
    "summary": "The Federal Reserve raised its benchmark interest rate by 25 basis points , to a target range of four per cent to 4.25 per cent, at its meeting on December 9, 2026, in Singapore. The vote was unanimous. This marked the central bank’s second rate increase in 2026 after a similar move in September. Projections point to at least two more quarter-point hikes, or 50 basis points, in 2027, with eight of 18 officials forecasting a third. Fed Chair Kevin Warsh and policymakers cited persistent inflation from factors including energy prices, tariffs and AI-related demand, despite White House pressure to cut rates. My reading is that this combination should have weighed on crypto. The digital asset…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-6.png",
    "date": "2026-12-10T03:08:40+00:00"
+  },
+  {
+   "title": "Jeannie Rice Returns From Knee Surgery to Win Her Age Group at CIM at 78",
+   "url": "https://marathonhandbook.com/jeannie-rice-cim-2026/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The 78-year-old ran 3:41:04 in Sacramento on Sunday, 34 minutes ahead of the next woman in her division and already half an hour inside the 80-84 world record. The post Jeannie Rice Returns From Knee Surgery to Win Her Age Group at CIM at 78 appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Jeannie-Rice-1.jpg",
+   "date": "2026-12-09T20:13:25+00:00"
   },
   {
    "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
@@ -1278,16 +1298,6 @@
    "summary": "With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2f52/live/933213b0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
    "date": "2026-12-09T07:27:48+00:00"
-  },
-  {
-   "title": "Chennai: Elderly woman injured as SJ Suryah’s car hits two-wheeler",
-   "url": "https://www.dtnext.in/news/chennai/chennai-elderly-woman-injured-as-sj-suryahs-car-hits-two-wheeler",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI : An elderly woman was seriously injured after a car carrying actor and filmmaker SJ Suryah collided with a two-wheeler near Ennore in Chennai on Tuesday morning. The woman, who was riding pillion, sustained a head injury and was rushed to a private hospital for treatment. According to a Daily Thanthi report , Suryah was travelling to a film shoot when the accident occurred. The car, reportedly driven by his driver, hit the two-wheeler travelling ahead of it, throwing the elderly woman onto the road. Following the collision, Suryah got out of the car and, with the help of members of the public, assisted in rescuing the injured woman. She was subsequently transported in an…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-09%2F6x5dcgog%2Fdailythanthi2026-12-09lmmctwcp9.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-09T05:35:49+00:00"
   },
   {
    "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
@@ -1470,14 +1480,14 @@
    "date": "2026-12-06T19:23:00+00:00"
   },
   {
-   "title": "Emotional Verstappen passes Piastri for thrilling win",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
+   "title": "Inside the operation to photograph F1’s season finale",
+   "url": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "max",
-   "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
-   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e7f0/live/0f5a0190-f184-11f1-b8ec-f71800d56289.jpg",
-   "date": "2026-12-06T18:45:30+00:00"
+   "sub": "race",
+   "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/GettyImages-2250534290.webp",
+   "date": ""
   },
   {
    "title": "Norris has been a great Champion – and doubtless will be again",
@@ -1567,16 +1577,6 @@
    "sub": "pad",
    "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, are now on general sale.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/campaign/support-f1/F1%20The%20Show/F1%20Live%20Milan%20The%20Show%20KV%201%20(1).webp",
-   "date": ""
-  },
-  {
-   "title": "The 5 drivers who could win the 2027 F1 title",
-   "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title.",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2308510929.webp",
    "date": ""
   }
  ]
