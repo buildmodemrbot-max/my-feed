@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:57:43.454558+00:00",
+ "updated": "2026-12-12T15:53:22.553926+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,86 @@
   }
  ],
  "items": [
+  {
+   "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+   "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "State of Decay 3 developer Undead Labs was one of numerous studios to be cast adrift during Xbox's \"reset\" that began earlier this year . It could easily have been the end of the road for Undead Labs, but the studio has managed, for the moment at least, to secure its future through a new publishing deal and an employee-owned structure. Yet according to studio head Philip Holt, the road to becoming (mostly) self-sufficient has been far from easy. In an interview for Edge Magazine's Knowledge newsletter, Holt revealed that he was informed of Xbox's decision to divest from Undead Labs \"a matter of weeks\" before the public announcement. Despite this sudden change in fortunes—and the subsequent…",
+   "image": "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1613-80.jpg",
+   "date": "2026-12-12T15:41:46+00:00"
+  },
+  {
+   "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
+   "url": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Mandrake team has doubled. Mind you, that only means 12 people, rather than the six that have been cultivating the gardening sim for some time now. \"It feels like a hive of industry at the moment,\" says narrative director Chris Gardiner. \"I'm aware of lots of things going on that I'm not super involved in, but every now and again, something like a fishing system will appear.\" Failbetter Games is one of Britain's finest cottage developers—with the emphasis on cottage, since Mandrake aims to conjure a feeling of fireside menace: sitting by the grate on a dark, stormy evening, logs crackling in conversation with the branches that beat against the windows. (Image credit: Failbetter Games)…",
+   "image": "https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-2204-80.jpg",
+   "date": "2026-12-12T15:00:00+00:00"
+  },
+  {
+   "title": "FIA President handed surprise award by Toto Wolff with special message",
+   "url": "https://www.planetf1.com/news/fia-president-unexpected-award-toto-wolff",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The FIA President was handing many awards out in Shanghai, but received one of his own.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12144012%2Fmohammed-ben-sulayem-fia-mercedes-garage-planetf1.jpg",
+   "date": "2026-12-12T14:54:12+00:00"
+  },
+  {
+   "title": "Kimi Antonelli and Mercedes officially crowned F1 champions",
+   "url": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Champions, at last.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12142733%2FIMAGE-WITH-COLOUR-NEON-49.jpg",
+   "date": "2026-12-12T14:30:34+00:00"
+  },
+  {
+   "title": "Tyson Fury’s father makes bold statement in motorsport vs boxing debate",
+   "url": "https://www.planetf1.com/news/tyson-fury-boxing-motorsport-danger",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Combat sports or motorsport?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12130438%2FIMAGE-WITH-COLOUR-NEON-48.jpg",
+   "date": "2026-12-12T14:04:22+00:00"
+  },
+  {
+   "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
+   "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "max",
+   "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the Dakar Rally for the second time in his career in January, while Max Verstappen will compete in the Rolex 24 at Daytona, which, following the Nurburgring 24 Hours, will mark his ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMdpo5K2/s6/fernando-alonso-aston-martin-f-3.jpg",
+   "date": "2026-12-12T14:00:02+00:00"
+  },
+  {
+   "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+   "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "We got two helpings of BioShock at The Game Awards this week. Not only has the long-anticipated BioShock 4 been revealed as BioShock: Memento Mori (a name which, I'll be honest, I'm not thrilled by) but 2K games has also announced that a remake of the original BioShock is in the works. Built by Certain Affinity in collaboration with Memento Mori developers Lightspeed Studio, the remake aims to be a 'ground-up' redux of the acclaimed FPS, with an overhauled Rapture, modernised combat, and even a deeper narrative. Yet while the studio working on the remake is very different from the team that built the original BioShock, it does have at least one connection to Irrational Games. During the…",
+   "image": "https://cdn.mos.cms.futurecdn.net/8pNgFy5D7EwxPoGj2YTirY-1920-80.jpg",
+   "date": "2026-12-12T13:43:24+00:00"
+  },
+  {
+   "title": "F1 Fast Track: Nikola Tsolov crowned despite Alex Dunne late surge",
+   "url": "https://www.planetf1.com/features/f1-fast-track-nikola-tsolov-formula-2-winner",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Alex Dunne is champion, but Nikola Tsolov does not go away empty-handed.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11120820%2Fnikola-tsolov-racing-bulls-mexico-city-2026-planetf1.jpg",
+   "date": "2026-12-12T13:04:29+00:00"
+  },
   {
    "title": "Suriya unveils first glimpse of his 49th film",
    "url": "https://www.dtnext.in/entertainment/cinema/suriya-unveils-first-glimpse-of-his-49th-film",
@@ -690,16 +770,6 @@
    "date": "2026-12-11T16:31:07+00:00"
   },
   {
-   "title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
-   "url": "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "We're getting a new Spyro game soon—not a remake, not a collectable toys game, an honest-to-Sparx, bonafide, new Spyro the Dragon game with fresh ideas and concepts. A new gameplay trailer dropped at The Game Awards and I have noticed some, uh… dissenting opinions in both the comments of the trailer itself and other fan communities . I won't laboriously quote said opinions, but the general gist is that people are upset that Spyro has a timed dodge, something that smacks a lot more of the Legend of Spyro series of games than the original trilogy. Y'know, the one where Elijah Wood voiced Spyro, for some reason. These games played more like action adventures than the normal Spyro games, which…",
-   "image": "https://cdn.mos.cms.futurecdn.net/ULY3NxAQpGoPKYYmeH4wfA-1920-80.png",
-   "date": "2026-12-11T16:22:43+00:00"
-  },
-  {
    "title": "‘How to Train Your Dragon 2’ trailer: Cate Blanchett returns as Hiccup’s mother Valka in live-action sequel",
    "url": "https://www.thehindu.com/entertainment/movies/how-to-train-your-dragon-2-trailer-cate-blanchett-returns-as-hiccups-mother-valka-in-live-action-sequel/article71805392.ece",
    "source": "The Hindu Cinema",
@@ -750,16 +820,6 @@
    "date": "2026-12-11T15:59:27+00:00"
   },
   {
-   "title": "How to start Sea of Sorrow in Silksong",
-   "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-how-to-start-access/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Sea of Sorrow is accessible through an obstruction on the far right side of the Putrified Ducts (Image credit: Team Cherry) Silksong 's new Sea of Sorrow DLC is here, but that doesn't mean you'll know how to access the new nautical content which sees Hornet exploring Pharloom's seas. You can start the DLC either midway through Act 2 or in Act 3 via The Forgotten Sea request on the Bellhart wish wall noticeboard. This will send you to the couriers on the upper level, Tipp and Pill, who will direct you to Fleatopia on the shore of the Pale Lake in the Putrified Ducts. Once there: Swim across the lake to the far right side and continue up the tunnel. Smash the obstruction to enter a series of…",
-   "image": "https://cdn.mos.cms.futurecdn.net/anx4JZeHHZaKUnxUGa22z5-1545-80.png",
-   "date": "2026-12-11T15:49:12+00:00"
-  },
-  {
    "title": "FIA orders Russia to close offices in occupied Ukraine",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -770,16 +830,6 @@
    "date": "2026-12-11T15:31:48+00:00"
   },
   {
-   "title": "Mexico incident adds an edge to the latest on-track battle",
-   "url": "https://www.planetf1.com/news/ollie-bearman-abu-dhabi",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Ollie Bearman has explained why he refused to give Nico Hulkenberg a millimetre of space more than the rules demand in a tense Abu Dhabi battle.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10133211%2FIMAGE-WITH-COLOUR-NEON-43.jpg",
-   "date": "2026-12-11T15:27:15+00:00"
-  },
-  {
    "title": "The 10 Most Anticipated Running Shoes and – the 5 Biggest Running Shoe Trends –  Of 2027",
    "url": "https://marathonhandbook.com/most-anticipated-running-shoes-2027/",
    "source": "Marathon Handbook",
@@ -788,36 +838,6 @@
    "summary": "Michael Doyle and Alex Cyr just got back from The Running Event (TRE) in San Antonio, where they saw the biggest brands’ full 2027 lineups. These are their top 10 most anticipated running shoes of 2027, plus the 5 biggest running shoe trends. The post The 10 Most Anticipated Running Shoes and – the 5 Biggest Running Shoe Trends – Of 2027 appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/most-anticipated-running-shoes-2027-featured.jpg",
    "date": "2026-12-11T14:40:38+00:00"
-  },
-  {
-   "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
-   "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "I want to end this year on a high. Now, I can't do that by announcing there's going to be a flurry of new graphics cards dropping tomorrow, with price tags and VRAM levels that will allow PC gaming to become affordable again. Ah, I've already made myself feel sad. But no, I want to be positive, and so I'm going to look for any shards of light in the gloom, however slight they may be. And the spot price for DDR5 falling by around 5% week-on-week is absolutely something . That's the fifth week in a row that the spot price for DDR5 memory has declined, and the signs are from DDRWatcher that the trend is accelerating. The same is true for DDR4, too, with spot prices for the older memory tech…",
-   "image": "https://cdn.mos.cms.futurecdn.net/BRiyKci5oMQaNxoePoG9GC-1920-80.jpg",
-   "date": "2026-12-11T14:19:27+00:00"
-  },
-  {
-   "title": "Formula 2 makes new engine announcement after Abu Dhabi GP",
-   "url": "https://www.planetf1.com/news/formula-2-formula-3-new-engine-oreca",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "It is the end of an era in Formula 2 and 3...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11133345%2Fformula-2-race-start-qatar-2026-planetf1.jpg",
-   "date": "2026-12-11T14:08:39+00:00"
-  },
-  {
-   "title": "Bearman acknowledges ‘obvious’ shared goal ahead of Ferrari junior battle",
-   "url": "https://www.planetf1.com/news/ferrari-junior-oliver-bearman-rafael-camara-shared-goal",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Ferrari will have two of its junior drivers alongside each other at Haas in F1 2027.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F08165607%2Foliver-bearman-rafael-camara-f1-2026-grid-photo-planetf1.jpg",
-   "date": "2026-12-11T13:28:51+00:00"
   },
   {
    "title": "Arivu film review: A powerful lesson in equality and education",
@@ -1388,16 +1408,6 @@
    "summary": "The end of the Formula 1 season is the time to take stock. Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the track. Throughout the campaign, there was much talk about the power unit's deficit to the competition, but Vasseur expanded on the issue in Abu Dhabi, questioning the evaluations ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAJXq0/s6/lewis-hamilton-ferrari-2.jpg",
    "date": "2026-12-08T12:11:55+00:00"
-  },
-  {
-   "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
-   "url": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding young drivers in recent years. But with Lando Norris and Oscar Piastri forming a stable, long-term driver line-up in Formula 1, the team found that it was often training youngsters ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg",
-   "date": "2026-12-08T11:26:51+00:00"
   },
   {
    "title": "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
