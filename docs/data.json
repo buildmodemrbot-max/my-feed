@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:55:26.100052+00:00",
+ "updated": "2026-12-12T21:58:23.795473+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "source": "BBC Sport F1",
@@ -180,12 +180,72 @@
  ],
  "items": [
   {
+   "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
+   "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Ted, and Rick have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . I remember seeing The Legend of Melda: The Frogophone of Corruption when it first came out last year. It won the Shroomjam , a Vinesauce -themed game jam, and it just generally seemed like a droll little affair. I thought it was neat, but I just didn't have the time to check it out. Then its developers, Bradley Boothe and…",
+   "image": "https://cdn.mos.cms.futurecdn.net/dg33nQjuFTf4VpkPxTP83b-1280-80.jpg",
+   "date": "2026-12-12T21:02:18+00:00"
+  },
+  {
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+   "date": "2026-12-12T20:50:56+00:00"
+  },
+  {
+   "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+   "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "In a recent interview with Reuters (via GamesIndustry.biz ), CD Projekt Red chief financial officer Piotr Nielubowicz shared some details about the studio's immediate plans—for one, it expects to up its headcount from around 1,500 to over 1,800 by the end of 2027. But it's also weighing its options for the future, both as it works on AI-based gamedev tools and looks at new intellectual properties it could acquire for future games. Of course, AI tools remain as contentious as ever, with estimates suggesting that around 40% of developers use them and over half of developers don't think their impact is positive. Nielubowicz stated in the interview that the creative side of CDPR's games won't…",
+   "image": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
+   "date": "2026-12-12T20:41:42+00:00"
+  },
+  {
+   "title": "Oscar Piastri ‘under no illusion’ about F1 2027 challenge despite late form",
+   "url": "https://www.planetf1.com/news/oscar-piastri-no-illusion-f1-2027-turnaround",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "After a title challenge in 2025, Oscar Piastri fell off the boil for a portion of the F1 2026 season.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12104942%2Foscar-piastri-abu-dhabi-test-paddock-entry-planetf1.jpg",
+   "date": "2026-12-12T20:04:04+00:00"
+  },
+  {
+   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+   "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
+   "date": "2026-12-12T20:00:00+00:00"
+  },
+  {
+   "title": "Lando Norris penalty verdict revealed as McLaren issues statement – round-up",
+   "url": "https://www.planetf1.com/news/lando-norris-penalty-fia-verdict-mclaren-statement",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Your Saturday news round-up is go, go, go!",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12121254%2Flando-norris-abu-dhabi-pit-lane-planetf1.jpg",
+   "date": "2026-12-12T19:02:48+00:00"
+  },
+  {
    "title": "Josh Izewski and Natosha Rogers Win the Marathon Project in Arizona",
    "url": "https://marathonhandbook.com/marathon-project-2026-results/",
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
-   "summary": "Izewski, 36, won his first marathon in a course record of 2:08:35, and Rogers led the women's race from the opening 5K to win by four minutes in 2:24:16. The post Josh Izewski and Natosha Rogers Win the Marathon Project in Arizona appeared first on Marathon Handbook .",
+   "summary": "Izewski, 36, set a course record of 2:08:35, and Rogers, 35, won the women's race by four minutes in 2:24:16. It was the first marathon win for both. The post Josh Izewski and Natosha Rogers Win the Marathon Project in Arizona appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Copy-of-Nike-Spike-1.jpg",
    "date": "2026-12-12T18:54:28+00:00"
   },
@@ -790,16 +850,6 @@
    "date": "2026-12-12T00:11:21+00:00"
   },
   {
-   "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
-   "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Last night's Games Awards showcase was a good one for BioShock fans, with first looks at BioShock: Memento Mori and a full-on BioShock remake, plus Ken Levine's Judas, which based on everything we've seen so far is also basically BioShock in all but name. In a follow-up video posted today, we got a bit of a deeper look at what's coming to the next games in the BioShock series (which, to be clear, does not include Judas, that's a whole separate thing). Details on Memento Mori remain slight: Creative director Jono Pelling pretty much repeated Fergusson's Game Awards comments, saying Lightkeeper—formerly known as Cloud Chamber—is building an \"era-defining BioShock game,\" with \"a new, dark,…",
-   "image": "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg",
-   "date": "2026-12-11T22:48:52+00:00"
-  },
-  {
    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
    "source": "TechCrunch",
@@ -808,26 +858,6 @@
    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
    "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
    "date": "2026-12-11T20:57:05+00:00"
-  },
-  {
-   "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
-   "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The blistering pace of our media information ecosystem has a way of making games from as recent as last year feel like distant history. But if Hollow Knight: Silksong has already slid into your rearview, Team Cherry's here to bring you back into your bygone bug era. The studio just released Sea of Sorrow, a free update sending Hornet on a nautical adventure across the Pharloom tides. And from the looks of it, there was no shortage of players waiting for an excuse to dive back in. According to SteamDB, there were over 250,000 Steam users playing Silksong shortly after the Sea of Sorrow update went live. (Image credit: SteamDB) That's nearly half of Silksong's launch day peak player count of…",
-   "image": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg",
-   "date": "2026-12-11T20:56:18+00:00"
-  },
-  {
-   "title": "Oscar Piastri receives ‘too little, too late’ verdict on F1 2026 resurgence",
-   "url": "https://www.planetf1.com/news/oscar-piastri-f1-2026-jacques-villeneuve",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Oscar Piastri stumbled out of the blocks, but ended 2026 strong.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F19082321%2Foscar-piastri-mclaren-brazil-2026-planetf1-1.jpg",
-   "date": "2026-12-11T20:31:05+00:00"
   },
   {
    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
@@ -1010,16 +1040,6 @@
    "date": "2026-12-11T06:45:00+00:00"
   },
   {
-   "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-   "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Prime-Minute.png?w=1184",
-   "date": "2026-12-11T06:13:00+00:00"
-  },
-  {
    "title": "Valencia Marathon Defends Elite Entry for Lilian Rengeruk, Who Served a Doping Ban in 2022",
    "url": "https://marathonhandbook.com/valencia-marathon-rengeruk-doping-elite-bib/",
    "source": "Marathon Handbook",
@@ -1118,16 +1138,6 @@
    "summary": "Most conversations about AI focus on what it can build. In my work organising tech communities and events across Vietnam, I’ve found its most useful role is quieter: it lowers the barrier between having a question and being able to do something with the answer. That shows up in small, practical ways: finding the right partners for a meetup, helping first-time builders make something in 30 minutes, letting more people follow the same conversation at an event, and making specialist knowledge easier to explore. Here are four examples from my own work, and what AI did and didn’t replace in each. Turning community outreach into a repeatable system When I was organising an esports meetup series,…",
    "image": "https://e27.co/wp-content/uploads/2026/10/137a074f-4501-419e-b649-33dcc0b75915.png",
    "date": "2026-12-11T01:00:33+00:00"
-  },
-  {
-   "title": "Nvidia’s stock gives back its Huang bump entirely",
-   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
-   "date": "2026-12-11T00:55:42+00:00"
   },
   {
    "title": "Wheatley to become Aston Martin team principal",
