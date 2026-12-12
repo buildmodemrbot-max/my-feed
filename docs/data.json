@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:58:03.991008+00:00",
+ "updated": "2026-12-12T01:10:59.741566+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,26 @@
   }
  ],
  "items": [
+  {
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+   "date": "2026-12-12T00:11:21+00:00"
+  },
+  {
+   "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
+   "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Last night's Games Awards showcase was a good one for BioShock fans, with first looks at BioShock: Memento Mori and a full-on BioShock remake, plus Ken Levine's Judas, which based on everything we've seen so far is also basically BioShock in all but name. In a follow-up video posted today, we got a bit of a deeper look at what's coming to the next games in the BioShock series (which, to be clear, does not include Judas, that's a whole separate thing). Details on Memento Mori remain slight: Creative director Jono Pelling pretty much repeated Fergusson's Game Awards comments, saying Lightkeeper—formerly known as Cloud Chamber—is building an \"era-defining BioShock game,\" with \"a new, dark,…",
+   "image": "https://cdn.mos.cms.futurecdn.net/EoA6aXVDkq2KzRBv9Pkqcj-1920-80.jpg",
+   "date": "2026-12-11T22:48:52+00:00"
+  },
   {
    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
@@ -405,7 +425,7 @@
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
    "date": "2026-12-11T15:59:27+00:00"
   },
@@ -490,6 +510,16 @@
    "date": "2026-12-11T14:08:39+00:00"
   },
   {
+   "title": "Three months on, directors of films denied IDSFFK censor exemption accuse Keralam govt. of broken promise",
+   "url": "https://www.thehindu.com/news/national/kerala/three-months-on-directors-of-films-denied-idsffk-censor-exemption-accuse-keralam-govt-of-broken-promise/article71803824.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Filmmakers allege that they have not got any response from govt. on the progress of the case or on the promise that the govt. will make arrangements to exhibit the films, despite multiple attempts to reach out",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/i4fffe/article71803834.ece/alternates/LANDSCAPE_1200/parliament%20street.jpg",
+   "date": "2026-12-11T13:33:21+00:00"
+  },
+  {
    "title": "Bearman acknowledges ‘obvious’ shared goal ahead of Ferrari junior battle",
    "url": "https://www.planetf1.com/news/ferrari-junior-oliver-bearman-rafael-camara-shared-goal",
    "source": "PlanetF1",
@@ -548,16 +578,6 @@
    "summary": "\"I knew I had to be involved.\"",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11122403%2Fzhou-guanyu-cadillac-f1-2026-abu-dhabi-test.jpg",
    "date": "2026-12-11T12:35:14+00:00"
-  },
-  {
-   "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
-   "url": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "It's officially Christmas time, and Deadlock has just released its festive update. Valve has gone pretty hard for previous holidays like Thanksgiving and Halloween, but I wasn't expecting the devs to do so much for Christmas—and I'm loving it. You'll see what I'm talking about straight away, as the hideout is covered head to toe in Christmas decorations. There are piles of snow (which may or may not be asbestos), a steam train making its way around the tracks, presents, snowmen, a Christmas tree, hell, even Rabies Ronnie has a candy cane. (Image credit: Valve) But the most exciting part of the latest update isn't all the festive cheer, it's the presents, because isn't that what the holiday…",
-   "image": "https://cdn.mos.cms.futurecdn.net/K2TSUWpLFLpJy4rwarhbFQ-1920-80.png",
-   "date": "2026-12-11T12:31:23+00:00"
   },
   {
    "title": "Honda F1 chief addresses exit amid F1 2026 admission",
@@ -920,16 +940,6 @@
    "date": "2026-12-10T21:20:03+00:00"
   },
   {
-   "title": "Google engineer resigns over ‘reckless pace of AI development’",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
-   "date": "2026-12-10T21:14:59+00:00"
-  },
-  {
    "title": "Column | How Hollywood got its mojo back in 2026",
    "url": "https://www.thehindu.com/entertainment/how-hollywood-got-its-mojo-back-in-2026/article71790788.ece",
    "source": "The Hindu Cinema",
@@ -1038,16 +1048,6 @@
    "summary": "",
    "image": "https://th-i.thgim.com/public/incoming/hh5qpi/article71798586.ece/alternates/LANDSCAPE_1200/10tvm%20iffk.jpg",
    "date": "2026-12-10T13:42:45+00:00"
-  },
-  {
-   "title": "IFFK 2026: Writer-director Nisanth Latha talks about his connect with the festival",
-   "url": "https://www.thehindu.com/entertainment/movies/nisanth-latha-on-his-connect-with-the-iffk/article71792598.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "Writer, director and creative producer Nisanth Latha has been attending the IFFK since 2004. Active in the television industry, he is currently working with JioHotstar on special shows. Recent project is Teacher Amma aired on Asianet",
-   "image": "https://th-i.thgim.com/public/incoming/txh3jt/article71799582.ece/alternates/LANDSCAPE_1200/10tvm%20iffk3.jpg",
-   "date": "2026-12-10T13:35:13+00:00"
   },
   {
    "title": "Basil Joseph-starrer Raawadi's release postponed",
