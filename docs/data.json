@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:10:59.741566+00:00",
+ "updated": "2026-12-12T04:27:36.413802+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,16 @@
   }
  ],
  "items": [
+  {
+   "title": "Jakob Ingebrigtsen’s 2025 Earnings Revealed in Norway’s Tax Lists",
+   "url": "https://marathonhandbook.com/jakob-ingebrigtsen-income-norway-tax-lists/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Norway's public tax lists show the 26-year-old reported 19.7 million kroner ($2 million) for 2025, more than in his Olympic gold year and ahead of Karsten Warholm. The post Jakob Ingebrigtsen’s 2025 Earnings Revealed in Norway’s Tax Lists appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Jakob-2-1.jpg",
+   "date": "2026-12-12T03:15:47+00:00"
+  },
   {
    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -268,6 +278,16 @@
    "summary": "Finding the Squib Jig locations is one of the first quests you'll get in Silksong's Sea of Sorrow DLC, alongside the request to find Groll Eggs on the Pharloom Bay wish wall. There are four of these to track down across the initial isles of Pharloom's sea. I'll run through the locations below and how to access them. Pharloom Bay Squib Jig location (Image credit: Team Cherry) The first Squib Jig is located in a jumping puzzle area filled with maggot pools in the upper left corner of Pharloom Bay. Simply climb up the platforms to the left of town into the area where the Grolls are, and then break open a wall on the upper left side to enter the jumping puzzle. This puzzle is entirely linear…",
    "image": "https://cdn.mos.cms.futurecdn.net/BdtLiDCnsKkspuBdH7nDyb-1847-80.png",
    "date": "2026-12-11T19:10:15+00:00"
+  },
+  {
+   "title": "‘An artist must comfort the disturbed’: Manikandan opens up on ‘Makkal Kaavalan’ controversy",
+   "url": "https://www.thehindu.com/entertainment/movies/manikandan-interview-makkal-kaavalan-ambedkar-controversy-bitcoin-of-tamil-cinema-pa-ranjith/article71803388.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Actor Manikandan speaks about the ‘Makkal Kaavalan’ censorship controversy, the significance of Dr. BR Ambedkar’s name and its assertion of castelessness, his approach to playing the protagonist, and the responsibility that comes with being called the ‘Bitcoin of Tamil cinema’",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/7dr9u2/article71804336.ece/alternates/LANDSCAPE_1200/Actor%20Manikandan%20.jpg",
+   "date": "2026-12-11T19:03:05+00:00"
   },
   {
    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
@@ -400,6 +420,16 @@
    "date": "2026-12-11T16:10:27+00:00"
   },
   {
+   "title": "‘Sulaimani’: Filmmaker Vinnie Ann Bose on her Oscar-qualified stop-motion short film about migration",
+   "url": "https://www.thehindu.com/entertainment/movies/sulaimani-filmmaker-vinnie-ann-bose-on-her-oscar-qualified-stop-motion-short-film-about-migration/article71802738.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Sulaimani, a French-Malayalam film, follows two Keralam-born women, Alia and Neena, as they navigate life in France during Christmas, using a Malayali restaurant setting in Paris to explore identity, belonging, and the choices that shape migration",
+   "image": "https://th-i.thgim.com/public/incoming/qjxzuv/article71805244.ece/alternates/LANDSCAPE_1200/1.158.1_1.158.1.jpg",
+   "date": "2026-12-11T16:05:53+00:00"
+  },
+  {
    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
    "source": "TechCrunch",
@@ -478,6 +508,16 @@
    "summary": "Ollie Bearman has explained why he refused to give Nico Hulkenberg a millimetre of space more than the rules demand in a tense Abu Dhabi battle.",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10133211%2FIMAGE-WITH-COLOUR-NEON-43.jpg",
    "date": "2026-12-11T15:27:15+00:00"
+  },
+  {
+   "title": "Rajinikanth turns 76: Rajini re-releases to watch on superstar’s birthday",
+   "url": "https://www.thehindu.com/entertainment/movies/superstar-rajinikanth-birthday-rajini-rereleases-sivaji-the-boss-thalapathi-murattu-kaalai/article71803468.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The practice of re-releasing Rajinikanth’s films on his birthday has, over the years, become an integral part of the annual celebrations",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/b1d6wl/article71803861.ece/alternates/LANDSCAPE_1200/rajini%20rerelease%201.jpg",
+   "date": "2026-12-11T15:22:25+00:00"
   },
   {
    "title": "The 10 Most Anticipated Running Shoes and – the 5 Biggest Running Shoe Trends –  Of 2027",
@@ -950,26 +990,6 @@
    "date": "2026-12-10T21:02:40+00:00"
   },
   {
-   "title": "‘Timberlake’ series premiere review: A nostalgic attempt at reintroducing a popstar",
-   "url": "https://www.thehindu.com/entertainment/movies/justin-timberlake-apple-tv-docuseries-premiere-review/article71799585.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "In the first two episodes, the docuseries, Justin Timberlake, and his loved ones find themselves reciting short lines over archival footage, as nostalgia takes center stage",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/nl31yh/article71801452.ece/alternates/LANDSCAPE_1200/Timberlake_103_F00629F_f.jpg.photo_modal_show_home_large.jpg",
-   "date": "2026-12-10T19:21:28+00:00"
-  },
-  {
-   "title": "‘Pride and Prejudice’ series review: Rufus Sewell and Olivia Colman make for a delightful Papa and Mama Bennet",
-   "url": "https://www.thehindu.com/entertainment/movies/pride-and-prejudice-series-review-rufus-sewell-and-olivia-colman-make-for-a-delightful-papa-and-mama-bennet/article71799316.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "While inexplicable changes have been made to Jane Austen’s classic novel of manners, and there is a marked lack of chemistry between Emma Corrin’s Elizabeth and Jack Lowden’s Darcy, Rufus Sewell and Olivia Colman save the day with their charming portrayals of the Bennets",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/8d6xoj/article71801436.ece/alternates/LANDSCAPE_1200/AAAAQRDkI1qHdH-9vekWlWlAdIUBWSbKdTJ22nqfFO0-bkSW8abEk7aOtbzkw9I3drmBPMyVejk_cWb-8J4rmb6ImA5g-KZFniJ7CyUs6BYF5OelkNNE941nKXG006Pzzl9BET-DEPCKRmGMCN-vjtlMaoD4mQE.jpg",
-   "date": "2026-12-10T19:04:15+00:00"
-  },
-  {
    "title": "Wheatley to become Aston Martin team principal",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1038,16 +1058,6 @@
    "summary": "Runners from Sunday's race have until Dec. 14 to claim one of 37,000 places before the ballot opens Dec. 15. Last year's draw had 57,572 entries for 20,755 places. The post Registration for the 2027 Valencia Marathon Is Now Open appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-Marathon-2-2.jpg",
    "date": "2026-12-10T13:43:13+00:00"
-  },
-  {
-   "title": "IFFK 2026: Film buff Louis Mathew on being part of all editions of the festival",
-   "url": "https://www.thehindu.com/entertainment/movies/31st-edition-iffk-thiruvananthapuram-festival-memories/article71790983.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "",
-   "image": "https://th-i.thgim.com/public/incoming/hh5qpi/article71798586.ece/alternates/LANDSCAPE_1200/10tvm%20iffk.jpg",
-   "date": "2026-12-10T13:42:45+00:00"
   },
   {
    "title": "Basil Joseph-starrer Raawadi's release postponed",
@@ -1218,16 +1228,6 @@
    "summary": "The Federal Reserve raised its benchmark interest rate by 25 basis points , to a target range of four per cent to 4.25 per cent, at its meeting on December 9, 2026, in Singapore. The vote was unanimous. This marked the central bank’s second rate increase in 2026 after a similar move in September. Projections point to at least two more quarter-point hikes, or 50 basis points, in 2027, with eight of 18 officials forecasting a third. Fed Chair Kevin Warsh and policymakers cited persistent inflation from factors including energy prices, tariffs and AI-related demand, despite White House pressure to cut rates. My reading is that this combination should have weighed on crypto. The digital asset…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-6.png",
    "date": "2026-12-10T03:08:40+00:00"
-  },
-  {
-   "title": "Jeannie Rice Returns From Knee Surgery to Win Her Age Group at CIM at 78",
-   "url": "https://marathonhandbook.com/jeannie-rice-cim-2026/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The 78-year-old ran 3:41:04 in Sacramento on Sunday, 34 minutes ahead of the next woman in her division and already half an hour inside the 80-84 world record. The post Jeannie Rice Returns From Knee Surgery to Win Her Age Group at CIM at 78 appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Jeannie-Rice-1.jpg",
-   "date": "2026-12-09T20:13:25+00:00"
   },
   {
    "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
