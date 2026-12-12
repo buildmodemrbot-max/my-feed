@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:14:51.571475+00:00",
+ "updated": "2026-12-12T10:10:40.563531+00:00",
  "categories": [
   {
    "id": "f1",
@@ -144,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Marathon Handbook",
@@ -179,6 +179,106 @@
   }
  ],
  "items": [
+  {
+   "title": "Santhanam's horror comedy 'Love Bite' was shot in 56 days, says director Selvin Raj Xavier",
+   "url": "https://www.dtnext.in/entertainment/cinema/santhanams-horror-comedy-love-bite-was-shot-in-56-days-says-director-selvin-raj-xavier",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Director Selvin Raj Xavier, who is now gearing up for the release of his horror comedy 'Love Bite', featuring actor Santhanam in the lead, says that they shot the entire film in a matter of 56 days. Talking exclusively to IANS, the director said, \"We shot the entire film in 56 days. We shot it as fast as we could.\" When asked about the major challenges that the team faced while making this film, director Selvin Raj said, \"There were three major challenges for us as far as this film is concerned. The first was that a major portion of the story happens in the night time. So, all the artistes had to stay awake all through the night for shooting this film. If they arrived at six in the…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-12%2Fj23g0bkc%2Flove-bite.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-12T10:05:21+00:00"
+  },
+  {
+   "title": "IFFK 2026: Ridham Janve uses untrained actors from Himachali village for rare Gaddi language film Hunter’s Moon",
+   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-ridham-janve-uses-untrained-actors-from-himachali-village-for-rare-gaddi-language-film-hunters-moon/article71807325.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "‘To tell stories, I don’t think they need to be transcribed into Hindi or English, which might not be able to do justice to stories deeply rooted in a culture or community,’ says Ridham Janve",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/35jyv7/article71807320.ece/alternates/LANDSCAPE_1200/Hunters%20Moon%20-%20Screenshot%204.tiff",
+   "date": "2026-12-12T10:00:05+00:00"
+  },
+  {
+   "title": "IFFK 2026 | ‘Rose’ movie review: Sandra Hüller shines in a compelling period drama highlighting rigid gender roles",
+   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-rose-movie-review-sandra-huller-shines-in-a-compelling-period-drama-highlighting-rigid-gender-roles/article71807298.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Directed by Austrian auteur Markus Schleinzer, ‘Rose’ is a riveting commentary on the attributes society assigns to gender, told through a stark black-and-white period setting.",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/no2vrq/article71807354.ece/alternates/LANDSCAPE_1200/Sandra%20H%C3%BCller%20in%20%E2%80%98Rose%E2%80%99",
+   "date": "2026-12-12T09:34:01+00:00"
+  },
+  {
+   "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
+   "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "race",
+   "summary": "McLaren has lost its bid to overturn a five-second penalty for Lando Norris at the Abu Dhabi Grand Prix - so Red Bull has retained third in the 2026 Formula 1 constructors' championship. Norris finished fourth at Yas Marina last Sunday but was penalised for cutting the Turn 6-7 chicane, while defending from George Russell on the inside late on. The Mercedes driver therefore jumped up to ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjd4nY/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-12T09:03:53+00:00"
+  },
+  {
+   "title": "FIA makes final decision on $95million Lando Norris penalty",
+   "url": "https://www.planetf1.com/news/fia-rejects-mclaren-appeal-lando-norris-penalty",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The FIA has had its final say.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F09%2F13173927%2Flando-norris-mclaren-madrid-2026-planetf1.jpg",
+   "date": "2026-12-12T09:00:31+00:00"
+  },
+  {
+   "title": "F1 2027 regulation changes: Race distance, engine tweaks and more",
+   "url": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The F1 2027 regulations have been agreed, with changes on the sporting and technical side.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11150511%2F3G9P3Y9-1.jpg",
+   "date": "2026-12-12T08:52:59+00:00"
+  },
+  {
+   "title": "A R Rahman to score music for director Venkat Prabhu's next film",
+   "url": "https://www.dtnext.in/entertainment/cinema/a-r-rahman-to-score-music-for-director-venkat-prabhus-next-film",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Oscar winning music director A R Rahman is to score the music of well known Tamil filmmaker Venkat Prabhu's upcoming film, which incidentally will be his 13th film as a director. Music director A R Rahman, who shared an announcement video on his X timeline, wrote, \"My dear listeners … a new musical journey with Venkat Prabu. Excited to be a part of it and share the music with you all. @vp_offl @DrumsticksProd #vp13 #VPxARRspectacle.\" Venkat Prabhu, for his part, wrote, \"My next #vp13 @arrahman @DrumsticksProd.\" The film is being produced by Drumsticks Productions. The production house, on its X timeline, said, \"VP X ARR: Two distinctive creative forces. One exciting collaboration.…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-12%2Fcb9yesh1%2FAR-Rahman.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-12T08:20:44+00:00"
+  },
+  {
+   "title": "Don Palathara: ‘Ekadesham is me making up for the regret of being a failed physicist’",
+   "url": "https://www.thehindu.com/entertainment/don-palathara-ekadesham-film-interview/article71798893.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The Malayalam director on his Roshan Mathew-Divya Prabha-starrer Ekadesham (The Uncertainty Principle) and why indie films need not rebel",
+   "image": "https://th-i.thgim.com/public/incoming/ksyooz/article71807214.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-12-12T123524.744.jpg",
+   "date": "2026-12-12T08:11:53+00:00"
+  },
+  {
+   "title": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory",
+   "url": "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-tension-normal",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ferrari ended on a harmonious note after several Lewis Hamilton and Charles Leclerc clashes in 2026.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10133727%2Fcharles-leclerc-ferrari-abu-dhabi-2026-planetf1.jpg",
+   "date": "2026-12-12T08:11:20+00:00"
+  },
+  {
+   "title": "‘An artist must comfort the disturbed’: Manikandan opens up on ‘Makkal Kaavalan’ controversy",
+   "url": "https://www.thehindu.com/entertainment/movies/manikandan-interview-makkal-kaavalan-ambedkar-controversy-bitcoin-of-tamil-cinema-pa-ranjith/article71803388.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Actor Manikandan speaks about the ‘Makkal Kaavalan’ censorship controversy, the significance of Dr. BR Ambedkar’s name and its assertion of castelessness, his approach to playing the protagonist, and the responsibility that comes with being called the ‘Bitcoin of Tamil cinema’",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/7dr9u2/article71804336.ece/alternates/LANDSCAPE_1200/Actor%20Manikandan%20.jpg",
+   "date": "2026-12-12T07:28:07+00:00"
+  },
   {
    "title": "Lawrence Stroll casts Adrian Newey verdict after Jonathan Wheatley appointed team principal",
    "url": "https://www.planetf1.com/news/lawrence-stroll-adrian-newey-final-verdict",
@@ -248,16 +348,6 @@
    "summary": "CHENNAI: Superstar Rajinikanth turns 76 on Saturday, with fans across Tamil Nadu celebrating the occasion through special screenings of his popular films and gatherings, while political leaders joined in extending birthday wishes to the iconic actor. Born on December 12, 1950, Rajinikanth's birthday has once again turned into a celebration for his legion of admirers, with festivities reported from different parts of the State. Fans gathered outside his residence in Chennai to extend their wishes to the actor. The celebrations have also been accompanied by excitement over Rajinikanth's upcoming film Dharman, directed by Ashwath Marimuthu. Ahead of his birthday, the makers unveiled a special…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-12%2Fi0vlrj9p%2Frajini.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-12T05:35:08+00:00"
-  },
-  {
-   "title": "‘An artist must comfort the disturbed’: Manikandan opens up on ‘Makkal Kaavalan’ controversy",
-   "url": "https://www.thehindu.com/entertainment/movies/manikandan-interview-makkal-kaavalan-ambedkar-controversy-bitcoin-of-tamil-cinema-pa-ranjith/article71803388.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Actor Manikandan speaks about the ‘Makkal Kaavalan’ censorship controversy, the significance of Dr. BR Ambedkar’s name and its assertion of castelessness, his approach to playing the protagonist, and the responsibility that comes with being called the ‘Bitcoin of Tamil cinema’",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/7dr9u2/article71804336.ece/alternates/LANDSCAPE_1200/Actor%20Manikandan%20.jpg",
-   "date": "2026-12-12T04:53:31+00:00"
   },
   {
    "title": "‘Idupu Kayitham’ movie review: Priyadarshi and Naga Durga’s performances steer a sharp, relatable marriage drama",
@@ -570,16 +660,6 @@
    "date": "2026-12-11T15:48:46+00:00"
   },
   {
-   "title": "‘Club Kid’ movie review: Jordan Firstman’s ebullient coming-of-age comedy is a bumping good time",
-   "url": "https://www.thehindu.com/entertainment/movies/club-kid-movie-review-jordan-firstmann-a24-queer-comedy-reggie-absolom/article71804325.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "In da clerb, we all fam — Jordan Firstman’s raucous love letter to queer nightlife finds a whole lot of heart amid the unbridled hedonism",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/uy529c/article71804501.ece/alternates/LANDSCAPE_1200/HZJQTNxXkAAv9W1.jpg",
-   "date": "2026-12-11T15:36:18+00:00"
-  },
-  {
    "title": "FIA orders Russia to close offices in occupied Ukraine",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -628,16 +708,6 @@
    "summary": "It is the end of an era in Formula 2 and 3...",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11133345%2Fformula-2-race-start-qatar-2026-planetf1.jpg",
    "date": "2026-12-11T14:08:39+00:00"
-  },
-  {
-   "title": "Three months on, directors of films denied IDSFFK censor exemption accuse Keralam govt. of broken promise",
-   "url": "https://www.thehindu.com/news/national/kerala/three-months-on-directors-of-films-denied-idsffk-censor-exemption-accuse-keralam-govt-of-broken-promise/article71803824.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Filmmakers allege that they have not got any response from govt. on the progress of the case or on the promise that the govt. will make arrangements to exhibit the films, despite multiple attempts to reach out",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/i4fffe/article71803834.ece/alternates/LANDSCAPE_1200/parliament%20street.jpg",
-   "date": "2026-12-11T13:33:21+00:00"
   },
   {
    "title": "Bearman acknowledges ‘obvious’ shared goal ahead of Ferrari junior battle",
@@ -700,16 +770,6 @@
    "date": "2026-12-11T12:07:09+00:00"
   },
   {
-   "title": "‘Hubballi Hunters’ movie review: A gag-heavy narrative that needed more naunce",
-   "url": "https://www.thehindu.com/entertainment/movies/hubballi-hunters-movie-review-samarth-kadkol-udaal-pavvya-pramod-shetty-hubballi-hunters-review/article71803695.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Samarth Kadkol’s horror-comedy ‘Hubballi Hunters’ boasts an energetic young cast but struggles to turn reel-style humour into big-screen laughs",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/no7xqp/article71803742.ece/alternates/LANDSCAPE_1200/Hubballi%20Hunters.jpeg",
-   "date": "2026-12-11T11:35:15+00:00"
-  },
-  {
    "title": "F1 team principals: How long has each team boss been in charge?",
    "url": "https://www.planetf1.com/features/f1-longest-serving-team-principals",
    "source": "PlanetF1",
@@ -718,36 +778,6 @@
    "summary": "Only one team principal in F1 has been in post since before 2022...",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F03%2F11164732%2Ftoto-wolff-aus-gp-2026-press-conference-planetf1.jpg",
    "date": "2026-12-11T11:15:13+00:00"
-  },
-  {
-   "title": "F1 2026 season driver ratings top 10: Hamilton outclasses Leclerc, Antonelli beaten to top spot",
-   "url": "https://www.planetf1.com/features/f1-2026-season-driver-ratings-top-10-drivers",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Our PlanetF1.com driver ratings have been calculated for F1 2026. Here is the top 10...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11105657%2Flewis-hamilton-charles-leclerc-ferrari-f1-2026-barcelona-grand-prix-press-conference.jpg",
-   "date": "2026-12-11T11:03:19+00:00"
-  },
-  {
-   "title": "Revealed: Top 10 most expensive F1 cars ever to be sold at auction",
-   "url": "https://www.planetf1.com/features/top-10-most-expensive-f1-cars-auction",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "What we wouldn't give to own one of these iconic F1 cars...",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F05%2F26104819%2Fmost-expensive-f1-cars-auction-planetf1.jpg",
-   "date": "2026-12-11T11:00:52+00:00"
-  },
-  {
-   "title": "Max Verstappen takes fresh shot at George Russell after Antonelli defeat",
-   "url": "https://www.planetf1.com/news/max-verstappen-george-russell-kimi-antonelli-no-rival",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Max Verstappen and George Russell do not see eye-to-eye.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F29142314%2Fmax-verstappen-red-bull-qatar-2026-planetf1.jpg",
-   "date": "2026-12-11T09:55:44+00:00"
   },
   {
    "title": "The 6 New Rules of Marathon Training Nutrition",
@@ -1020,16 +1050,6 @@
    "date": "2026-12-10T16:31:49+00:00"
   },
   {
-   "title": "The 2026 Golden Wheel Awards",
-   "url": "https://f1guydan.substack.com/p/the-2026-golden-wheel-awards",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "🏆 Welcome To The Award Ceremony Your votes are in & the 2026 Formula 1 season is officially in the books. That means it’s time to hand out awards to all the drivers who impressed you. Each winner was selected by the audience that voted in the Abu Dhabi Stat Pack. FYI, voting was conducted before the start of Sunday’s race, which means you won’t see Max Verstappen’s win in Abu Dhabi or Isack Hadjar’s pole in any of the results. Thanks for making the second annual Golden Wheel Awards a ton of fun. Now let’s get into the results! Thanks for reading F1GuyDan's DRS Zone! Subscribe for free to receive new posts and support my work. 1. Who was the top driver? 👏 3. Lando Norris, McLaren Norris…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4Dsk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5031!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4eb1dc0-4334-40e3-bd0b-1f5bd0e65e42_6000x4000.jpeg",
-   "date": "2026-12-10T16:14:07+00:00"
-  },
-  {
    "title": "McLaren to use new footage in £7.7m appeal",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1270,16 +1290,6 @@
    "date": "2026-12-09T12:32:41+00:00"
   },
   {
-   "title": "Pa Ranjith unveils first look of ‘REI’",
-   "url": "https://www.dtnext.in/entertainment/cinema/pa-ranjith-unveils-first-look-of-rei",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Director Pa Ranjith has unveiled the first-look poster of the upcoming Tamil film ‘REI’, directed by Manokaran Arumugam. Presented by Kalimuthu, Ramadurai and Naveen Kumar under the banner of KKR Entertainment, the film will be distributed by MG Studios, headed by APV Maran and Ganesh K Babu. The film features Raanav, Jeya Sooriya, Mime Gopi, Santhosh, Vignesh Deva, Mahin Parvvath, Arun Nagarajan and Vani Karuppu, among others. The first-look poster, released with the tagline inviting audiences into the world of REI, presents an intense setting with a group of young men, hinting at an action thriller. NS Robert Sargunam, who composed music for ‘Satham’, is the music director, while…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fbc23ocok%2FPHOTO-2026-12-09-15-26-56-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-09T11:22:48+00:00"
-  },
-  {
    "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
    "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1288,16 +1298,6 @@
    "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The seven-time world champion finished sixth at Yas Marina on Sunday and one spot above Leclerc, after both successfully obeyed team orders from lap 47 until the end of the 57-tour contest. It started with Leclerc ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
    "date": "2026-12-09T10:06:58+00:00"
-  },
-  {
-   "title": "Rajinikanth’s ‘Murattu Kaalai’ set for re-release on December 11",
-   "url": "https://www.dtnext.in/entertainment/cinema/rajinikanths-murattu-kaalai-set-for-re-release-on-december-11",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI : Superstar Rajinikanth’s blockbuster film ‘Murattu Kaalai’, directed by SP Muthuraman, is set to return to theatres in an upgraded version on December 11, ahead of the actor’s birthday on December 12. Tejaswini Films will handle the grand re-release. Produced by AVM Productions, the 1980 film marked a significant milestone in Rajinikanth’s career, elevating his popularity with its commercial success. Interestingly, veteran actor Jai Shankar, whom Rajinikanth held in high regard and addressed as Jai Sir, played the antagonist for the first time in his career. The two had earlier shared screen space in ‘Gayatri’ (1977). The film featured Rati Agnihotri as the female lead, while…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-09%2Fqzmw9zfl%2F1-8.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-09T09:27:31+00:00"
   },
   {
    "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
@@ -1430,16 +1430,6 @@
    "date": "2026-12-07T11:54:05+00:00"
   },
   {
-   "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
-   "url": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "It had been on the cards for some time, but has now been officially confirmed following the final race of the 2026 Formula 1 season: Mike Krack is leaving Aston Martin. The Luxembourger was brought in as team principal at the start of 2022, succeeding Otmar Szafnauer. In that capacity, he oversaw the progress of Lawrence Stroll’s team in 2023 – including eight podium finishes for Fernando ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyK4XGY/s6/mike-krack-aston-martin-chief--2.jpg",
-   "date": "2026-12-07T11:31:18+00:00"
-  },
-  {
    "title": "Ferrari need 'reset' following 'anonymous' end to season",
    "url": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1490,144 +1480,14 @@
    "date": "2026-12-06T19:23:00+00:00"
   },
   {
-   "title": "2026 Abu Dhabi F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
+   "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. VOTING IS NOW CLOSED. Who have been the top 3 drivers this season? Who has been the most…",
-   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
-   "date": "2026-11-30T18:31:51+00:00"
-  },
-  {
-   "title": "2026 Qatar F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
-   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
-   "date": "2026-11-24T12:04:51+00:00"
-  },
-  {
-   "title": "2026 Las Vegas F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
-   "date": "2026-11-15T13:23:19+00:00"
-  },
-  {
-   "title": "2026 Interlagos F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
-   "date": "2026-11-04T19:26:53+00:00"
-  },
-  {
-   "title": "2026 Mexico F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
-   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
-   "date": "2026-10-27T11:51:15+00:00"
-  },
-  {
-   "title": "2026 Austin F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
-   "date": "2026-10-19T11:50:12+00:00"
-  },
-  {
-   "title": "2026 Singapore F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
-   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
-   "date": "2026-10-06T10:03:40+00:00"
-  },
-  {
-   "title": "2026 Malaysia F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
-   "date": "2026-09-28T08:51:29+00:00"
-  },
-  {
-   "title": "2026 Baku F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
-   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
-   "date": "2026-09-21T10:16:18+00:00"
-  },
-  {
-   "title": "2026 Madring F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
-   "date": "2026-09-09T09:21:15+00:00"
-  },
-  {
-   "title": "2026 Zandvoort F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
-   "date": "2026-08-17T11:04:53+00:00"
-  },
-  {
-   "title": "2026 Hungary F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
-   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
-   "date": "2026-07-21T12:25:23+00:00"
-  },
-  {
-   "title": "2026 Spa F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
-   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
-   "date": "2026-07-13T07:56:32+00:00"
-  },
-  {
-   "title": "2026 Austria F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
-   "date": "2026-06-22T08:59:57+00:00"
+   "sub": "race",
+   "summary": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Abu%20Dhabi/GettyImages-2306858042.webp",
+   "date": ""
   },
   {
    "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
@@ -1640,7 +1500,7 @@
    "date": ""
   },
   {
-   "title": "Inside the operation to photograph F1’s season finale",
+   "title": "Inside the operation to photograph an F1 season finale",
    "url": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
    "source": "Formula 1",
    "category": "f1",
@@ -1717,16 +1577,6 @@
    "sub": "pad",
    "summary": "Carlos Sainz and Alex Albon faced a challenging season in 2026, with Williams slipping backwards to a final position of P9.",
    "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Italy___Qualifying/2293673310.webp",
-   "date": ""
-  },
-  {
-   "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
-   "url": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, ready for use on the 2027 car. Third driver Fred Vesti ran the wing and reported it worked well.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Technical/GettyImages-2308792578.webp",
    "date": ""
   }
  ]
