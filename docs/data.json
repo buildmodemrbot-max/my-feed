@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:58:43.545230+00:00",
+ "updated": "2026-12-13T21:54:22.937630+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,96 @@
   }
  ],
  "items": [
+  {
+   "title": "Next year, Apple could launch smart glasses and so many iPhones",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+   "date": "2026-12-13T21:51:05+00:00"
+  },
+  {
+   "title": "Aston Martin ditch sponsor that supplies Israeli army",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport F1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
+   "date": "2026-12-13T21:14:00+00:00"
+  },
+  {
+   "title": "Full Results: 2026 Honolulu Marathon",
+   "url": "https://marathonhandbook.com/honolulu-marathon-2026-results/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Molly Seidel ran a negative split to finish third, 19 seconds behind defending champion Calli Hauger-Thackery, in the first marathon she has finished since 2023. The post Full Results: 2026 Honolulu Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Honolulu-Marathon-2-1.jpg",
+   "date": "2026-12-13T20:19:27+00:00"
+  },
+  {
+   "title": "Nadia Battocletti and Yann Schrub Win European Cross-Country Titles in Belgrade",
+   "url": "https://marathonhandbook.com/european-cross-country-championships-battocletti-schrub/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The Olympic 10,000m silver medalist won in 25:47, and Schrub and Kwizera were both timed in 22:42 after a sprint to the line. The post Nadia Battocletti and Yann Schrub Win European Cross-Country Titles in Belgrade appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Nadia-Battocletti.jpg",
+   "date": "2026-12-13T20:04:24+00:00"
+  },
+  {
+   "title": "The best apps to make new friends right now",
+   "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+   "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-596631439.jpg?resize=1200,800",
+   "date": "2026-12-13T20:00:00+00:00"
+  },
+  {
+   "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
+   "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company featured on the nose of the AMR26 run by Fernando Alonso and Lance Stroll in Las Vegas, Qatar and Abu Dhabi. The deal ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
+   "date": "2026-12-13T19:33:21+00:00"
+  },
+  {
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+   "date": "2026-12-13T19:33:17+00:00"
+  },
+  {
+   "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+   "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The following is an excerpt from chapter five of Knee-Deep in the '90s: The First-Person Shooter s That Defined a Decade by David L. Craddock, published here with permission from the author. The book, which is available now from Amazon and Books 2 Read , covers the origin of the FPS genre through to the classics that came just before the turn of the millennium, including Half-Life, Quake 3, and Unreal Tournament, and is based on over 50 interviews conducted by the author over the past decade. An excerpt from Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade Hype has surrounded Doom since before its release. Excited to build their next game, id Software's developers put…",
+   "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
+   "date": "2026-12-13T19:31:40+00:00"
+  },
+  {
+   "title": "Jack Doohan accepts Toyota test invite after Haas F1 2027 driver decision",
+   "url": "https://www.planetf1.com/news/jack-doohan-haas-toyota-f1-2027-super-formula-test",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "\"It’s a great platform for the future.”",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F04%2F02155015%2Fjack-doohan-haas-f1-2026-season.jpg",
+   "date": "2026-12-13T19:02:32+00:00"
+  },
   {
    "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
    "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
@@ -620,16 +710,6 @@
    "date": "2026-12-12T20:41:42+00:00"
   },
   {
-   "title": "Oscar Piastri ‘under no illusion’ about F1 2027 challenge despite late form",
-   "url": "https://www.planetf1.com/news/oscar-piastri-no-illusion-f1-2027-turnaround",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "After a title challenge in 2025, Oscar Piastri fell off the boil for a portion of the F1 2026 season.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12104942%2Foscar-piastri-abu-dhabi-test-paddock-entry-planetf1.jpg",
-   "date": "2026-12-12T20:04:04+00:00"
-  },
-  {
    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
    "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
    "source": "TechCrunch",
@@ -638,16 +718,6 @@
    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
    "image": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
    "date": "2026-12-12T20:00:00+00:00"
-  },
-  {
-   "title": "Lando Norris penalty verdict revealed as McLaren issues statement – round-up",
-   "url": "https://www.planetf1.com/news/lando-norris-penalty-fia-verdict-mclaren-statement",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Your Saturday news round-up is go, go, go!",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12121254%2Flando-norris-abu-dhabi-pit-lane-planetf1.jpg",
-   "date": "2026-12-12T19:02:48+00:00"
   },
   {
    "title": "Josh Izewski and Natosha Rogers Win the Marathon Project in Arizona",
@@ -698,16 +768,6 @@
    "summary": "Padayaatra is replete with plot situations and turns that could have turned into powerful cinematic moments, if not for the way that these were treated",
    "image": "https://th-i.thgim.com/public/news/national/kerala/6p0ria/article71808697.ece/alternates/LANDSCAPE_1200/padayaatra.jpg",
    "date": "2026-12-12T18:21:48+00:00"
-  },
-  {
-   "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
-   "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "As reported by GamesRadar , CD Projekt Red has added 18 modders to Cyberpunk 2077's credits in the game's latest update, 2.51. Cyberpunk 2077 designer Paweł Sasko, who is now associate game director on Cyberpunk's sequel, explained the reasoning behind the inclusions over on X, \"The Everything App.\" \"Choomfs, in the patch 2.51 we have updated the credits for Cyberpunk 2077 to honor our most dedicated and deserving modders, who contributed to foundations, tooling or documentation of modding our game,\" Sasko wrote, including a screenshot of the new section of the credits. \"My deepest gratitude and respect.\" Here's a full list of the modders thanked: Oxsombra Octavian \"WopsS\" Dima Leon…",
-   "image": "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1992-80.jpg",
-   "date": "2026-12-12T18:06:18+00:00"
   },
   {
    "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
@@ -980,36 +1040,6 @@
    "date": "2026-12-12T03:15:47+00:00"
   },
   {
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
-   "date": "2026-12-12T00:11:21+00:00"
-  },
-  {
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
-   "date": "2026-12-11T20:57:05+00:00"
-  },
-  {
-   "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-   "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842",
-   "date": "2026-12-11T18:35:40+00:00"
-  },
-  {
    "title": "FIA orders Russia to close offices in occupied Ukraine",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1100,16 +1130,6 @@
    "date": "2026-12-11T06:46:14+00:00"
   },
   {
-   "title": "Valencia Marathon Defends Elite Entry for Lilian Rengeruk, Who Served a Doping Ban in 2022",
-   "url": "https://marathonhandbook.com/valencia-marathon-rengeruk-doping-elite-bib/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The race refused Therese Johaug an elite bib two weeks earlier. In written answers to Marathon Handbook, its organizers explained where they draw the line. The post Valencia Marathon Defends Elite Entry for Lilian Rengeruk, Who Served a Doping Ban in 2022 appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/valencia-2.jpg",
-   "date": "2026-12-11T05:41:00+00:00"
-  },
-  {
    "title": "Singapore’s learners are pairing agentic AI courses with critical thinking, Coursera data shows",
    "url": "https://e27.co/singapores-learners-are-pairing-agentic-ai-courses-with-critical-thinking-coursera-data-shows-20261211/",
    "source": "e27",
@@ -1198,16 +1218,6 @@
    "summary": "BBC Sport gives an inside look into the evidence McLaren will use in their appeal against Lando Norris' five-second deduction.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b221/live/1556e860-f4ae-11f1-99bd-dd77511731ba.jpg",
    "date": "2026-12-10T15:45:56+00:00"
-  },
-  {
-   "title": "Wahoo KICKR RUN Review: Finally, A Treadmill That Doesn’t Suck",
-   "url": "https://marathonhandbook.com/wahoo-kickr-run-review/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Now there is a treadmill out there that’s fast, quiet, high-tech and decidedly not boring: the Wahoo KICKR RUN. The post Wahoo KICKR RUN Review: Finally, A Treadmill That Doesn’t Suck appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/kickr-run-full-side-alex.jpg",
-   "date": "2026-12-10T14:47:10+00:00"
   },
   {
    "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
@@ -1370,16 +1380,6 @@
    "date": "2026-12-08T20:18:25+00:00"
   },
   {
-   "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
-   "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando Norris and Frederik Vesti. Ferrari’s regular drivers encountered technical problems, although Dino Beganovic was the most productive driver of the day in the other SF-26 ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1Ax2/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "date": "2026-12-08T14:36:48+00:00"
-  },
-  {
    "title": "F1 prospect, 16, signals change in McLaren focus",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1448,16 +1448,6 @@
    "summary": "This was Kimi Antonelli's year in F1 but it ended with Max Verstappen reminding everyone of his status as the pre-eminent driver of his generation.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ec5e/live/11c718e0-f1a3-11f1-b840-d5fc1d3f36fd.jpg",
    "date": "2026-12-06T19:27:42+00:00"
-  },
-  {
-   "title": "F1: Chequered Flag",
-   "url": "https://www.bbc.co.uk/sounds/play/p0prtt8b?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport F1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Verstappen wins the season finale as a Norris penalty costs McLaren in the standings.",
-   "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0n5q1dv.jpg",
-   "date": "2026-12-06T19:23:00+00:00"
   },
   {
    "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
