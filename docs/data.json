@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:59:20.617580+00:00",
+ "updated": "2026-12-13T15:56:14.078257+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "source": "BBC Sport F1",
@@ -144,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 20
   },
   {
    "source": "Marathon Handbook",
@@ -179,6 +179,96 @@
   }
  ],
  "items": [
+  {
+   "title": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’",
+   "url": "https://www.planetf1.com/news/fernando-alonso-adrian-newey-quality-never-seen",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Adrian Newey is known as the man who can 'see air', but Fernando Alonso marked him out for more than that.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F09133704%2Fadrian-newey-mexico-paddock-aston-martin-planetf1.jpg",
+   "date": "2026-12-13T15:40:34+00:00"
+  },
+  {
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
+   "date": "2026-12-13T15:00:00+00:00"
+  },
+  {
+   "title": "Dawn of War 4 has made me embrace evil, immortal machines",
+   "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4-has-made-me-embrace-evil-immortal-machines/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. Warhammer 40,000: Dawn of War 4 is the best RTS I have played in the last 15 years—and I've played a lot of them. This is the RTS I've been waiting for: one that offers up a banquet of singleplayer campaigns (four of them!) with one of the strongest asymmetric faction lineups I've ever seen. At launch, Dawn of War 4 is more generous and full featured than most…",
+   "image": "https://cdn.mos.cms.futurecdn.net/9ZdJLJHqcnovjeEtN5r7hJ-2560-80.jpg",
+   "date": "2026-12-13T15:00:00+00:00"
+  },
+  {
+   "title": "IFFK 2026 | ‘Josephine’ movie review: A haunting tale of losing innocence",
+   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-josephine-movie-reviewahauntingtaleoflosinginnocence/article71810660.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Supported by masterful craft and performances, Josephine shines as one of the most important films of the year. It is also a sobering reminder that sometimes, the people who pay the heaviest price for a crime are those who had nothing to do with it",
+   "image": "https://th-i.thgim.com/public/incoming/a7b6u0/article71810723.ece/alternates/LANDSCAPE_1200/IMG_20261213_174909.jpg.jpeg",
+   "date": "2026-12-13T14:19:37+00:00"
+  },
+  {
+   "title": "IFFK 2026 | ‘Ekadesham’ movie review: Don Palathara deftly merges the reel and the real in a film about the industry’s strugglers",
+   "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-ekadesham-movie-review-don-palathara-deftly-merges-the-reel-and-the-real-in-a-film-about-the-industrys-strugglers/article71811117.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The film, which revels in the imperfections and uncertainties in its form and content, almost appears to be a rebellion against the supremely polished and soulless AI art",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/4jhnlv/article71811104.ece/alternates/LANDSCAPE_1200/Ekadesham.jpg",
+   "date": "2026-12-13T14:16:01+00:00"
+  },
+  {
+   "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
+   "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The most famous sourceport for id Software's legendary FPS may have ceased development completely. The GitHub page for GZDoom, upon which countless Doom mods were based, was archived by its owner yesterday, fourteen months after a major rift in the community caused many of its contributors to abandon the project. The rift emerged in October last year when GZDoom's creator Cristoph Oleckers, known online as Graf Zahl, returned from a long absence from the GZDoom community to issue several updates to the sourceport. These updates prompted complaints from other GitHub contributors, who claimed these updates had been vibe-coded, caused disruption among other updates, and likely violated…",
+   "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
+   "date": "2026-12-13T14:15:48+00:00"
+  },
+  {
+   "title": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
+   "image": "https://th-i.thgim.com/public/incoming/a3klj1/article71810473.ece/alternates/LANDSCAPE_1200/P1429274.JPG",
+   "date": "2026-12-13T13:40:39+00:00"
+  },
+  {
+   "title": "Lance Stroll grilled on potential Esteban Ocon role at Aston Martin",
+   "url": "https://www.planetf1.com/news/lance-stroll-esteban-ocon-aston-martin",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "What next for Aston Martin?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F13130243%2FIMAGE-WITH-COLOUR-NEON-53.jpg",
+   "date": "2026-12-13T13:15:15+00:00"
+  },
+  {
+   "title": "Caste identity in Makkal Kaavalan, and making sense of CBFC’s decisions | Explained",
+   "url": "https://www.thehindu.com/entertainment/movies/caste-identity-in-makkal-kaavalan-and-making-sense-of-cbfcs-decisions-explained/article71807020.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The film follows a Dalit trainee sub-inspector who faces caste discrimination within the police system; the protagonist’s name, S. Ambethkar, refers to Dr. B.R. Ambedkar and is central to the film’s exploration of caste identity",
+   "image": "https://th-i.thgim.com/public/news/national/uxulno/article71807014.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-12%20113203.png",
+   "date": "2026-12-13T12:25:49+00:00"
+  },
   {
    "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
    "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
@@ -328,6 +418,16 @@
    "summary": "CHENNAI : Rajinikanth turned 76 on Saturday, celebrating a remarkable journey from a bus conductor in Bengaluru to one of Indian cinema's most celebrated superstars, with fans across Tamil Nadu marking the occasion through celebrations, special screenings, temple prayers to the actor. Fans gathered outside his Poes Garden residence in Chennai, cutting cakes, distributing sweets and exchanging birthday wishes. Celebrations were also organised in different parts of Tamil Nadu. However, since Rajinikanth was reportedly out of station for his latest film shooting \"Dharman\", the fans, who gathered to have a glimpse of their leader near his residence, were disappointed. In the Madurai region,…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-13%2Fw0hf5rvu%2F1-7.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-13T03:48:57+00:00"
+  },
+  {
+   "title": "Don Palathara: ‘Ekadesham is me making up for the regret of being a failed physicist’",
+   "url": "https://www.thehindu.com/entertainment/don-palathara-ekadesham-film-interview/article71798893.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The Malayalam director on his Roshan Mathew-Divya Prabha-starrer Ekadesham (The Uncertainty Principle) and why indie films need not rebel",
+   "image": "https://th-i.thgim.com/public/incoming/ksyooz/article71807214.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-12-12T123524.744.jpg",
+   "date": "2026-12-13T01:46:04+00:00"
   },
   {
    "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
@@ -610,16 +710,6 @@
    "date": "2026-12-12T16:25:20+00:00"
   },
   {
-   "title": "How to fish in Silksong",
-   "url": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Fishing is one of the fun new features that Sea of Sorrow brings to Silksong, but it's actually optional, and you'll have to do a few specific things to unlock the ability to catch \"reelbugs\" across Pharloom's bodies of water. Before you start, make sure to purchase the Simple Key from Squill in Pharloom Bay and unlock Scourer's Fort—you discover the location of this via the main story, looking through the telescope at the top of Twin Isles to find Sharpshoal Reef, and then completing the Strength of the Sea bell puzzle there to find the fort. After that, you need to: Head to the top of Scourer's Fort where Meego is, continue up further to just before where you get the Seafarer Crest, and…",
-   "image": "https://cdn.mos.cms.futurecdn.net/j6uzQZo4tdQJoJ5jihSG24-1751-80.png",
-   "date": "2026-12-12T16:25:12+00:00"
-  },
-  {
    "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
    "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
    "source": "TechCrunch",
@@ -630,46 +720,6 @@
    "date": "2026-12-12T16:12:00+00:00"
   },
   {
-   "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
-   "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "I'm all caught up on everything we saw at The Game Awards , or should I call it Resident Evil showtime? Because, holy moly, did we get a lot of Umbrella action. There was another trailer for the Code: Veronica remake, which looked incredible, a peek at what Requiem's DLC will look like (finally), and the announcement of a new Resident Evil anthology series . Resident Evil Fragments is an animated anthology series with nine episodes, each with a different director and studio working on it. They are all based on events in and around the numbered mainline games, from Resident Evil 0 to Resident Evil 8 . This is amazing news. Not only will we be getting a shiny new look at some of the older…",
-   "image": "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png",
-   "date": "2026-12-12T16:00:00+00:00"
-  },
-  {
-   "title": "FIA President handed surprise award by Toto Wolff with special message",
-   "url": "https://www.planetf1.com/news/fia-president-unexpected-award-toto-wolff",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The FIA President was handing many awards out in Shanghai, but received one of his own.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12144012%2Fmohammed-ben-sulayem-fia-mercedes-garage-planetf1.jpg",
-   "date": "2026-12-12T14:54:12+00:00"
-  },
-  {
-   "title": "Kimi Antonelli and Mercedes officially crowned F1 champions",
-   "url": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Champions, at last.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12162628%2FWhatsApp-Image-2026-12-12-at-16.21.36.jpeg",
-   "date": "2026-12-12T14:30:34+00:00"
-  },
-  {
-   "title": "Tyson Fury’s father makes bold statement in motorsport vs boxing debate",
-   "url": "https://www.planetf1.com/news/tyson-fury-boxing-motorsport-danger",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Combat sports or motorsport?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12130438%2FIMAGE-WITH-COLOUR-NEON-48.jpg",
-   "date": "2026-12-12T14:04:22+00:00"
-  },
-  {
    "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
    "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -678,16 +728,6 @@
    "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the Dakar Rally for the second time in his career in January, while Max Verstappen will compete in the Rolex 24 at Daytona, which, following the Nurburgring 24 Hours, will mark his ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/YMdpo5K2/s6/fernando-alonso-aston-martin-f-3.jpg",
    "date": "2026-12-12T14:00:02+00:00"
-  },
-  {
-   "title": "F1 Fast Track: Nikola Tsolov crowned despite Alex Dunne late surge",
-   "url": "https://www.planetf1.com/features/f1-fast-track-nikola-tsolov-formula-2-winner",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Alex Dunne is champion, but Nikola Tsolov does not go away empty-handed.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11120820%2Fnikola-tsolov-racing-bulls-mexico-city-2026-planetf1.jpg",
-   "date": "2026-12-12T13:04:29+00:00"
   },
   {
    "title": "Suriya unveils first glimpse of his 49th film",
@@ -780,16 +820,6 @@
    "date": "2026-12-12T10:17:40+00:00"
   },
   {
-   "title": "Don Palathara: ‘Ekadesham is me making up for the regret of being a failed physicist’",
-   "url": "https://www.thehindu.com/entertainment/don-palathara-ekadesham-film-interview/article71798893.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The Malayalam director on his Roshan Mathew-Divya Prabha-starrer Ekadesham (The Uncertainty Principle) and why indie films need not rebel",
-   "image": "https://th-i.thgim.com/public/incoming/ksyooz/article71807214.ece/alternates/LANDSCAPE_1200/Untitled%20Design%20-%202026-12-12T123524.744.jpg",
-   "date": "2026-12-12T10:09:43+00:00"
-  },
-  {
    "title": "Santhanam's horror comedy 'Love Bite' was shot in 56 days, says director Selvin Raj Xavier",
    "url": "https://www.dtnext.in/entertainment/cinema/santhanams-horror-comedy-love-bite-was-shot-in-56-days-says-director-selvin-raj-xavier",
    "source": "DT Next Cinema",
@@ -870,16 +900,6 @@
    "date": "2026-12-12T06:29:41+00:00"
   },
   {
-   "title": "Caste identity in Makkal Kaavalan, and making sense of CBFC’s decisions | Explained",
-   "url": "https://www.thehindu.com/entertainment/movies/caste-identity-in-makkal-kaavalan-and-making-sense-of-cbfcs-decisions-explained/article71807020.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The film follows a Dalit trainee sub-inspector who faces caste discrimination within the police system; the protagonist’s name, S. Ambethkar, refers to Dr. B.R. Ambedkar and is central to the film’s exploration of caste identity",
-   "image": "https://th-i.thgim.com/public/news/national/uxulno/article71807014.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-12%20113203.png",
-   "date": "2026-12-12T06:11:08+00:00"
-  },
-  {
    "title": "Rajinikanth turns 76, birthday celebrations sweep Tamil Nadu",
    "url": "https://www.dtnext.in/entertainment/cinema/rajinikanth-turns-76-birthday-celebrations-sweep-tamil-nadu",
    "source": "DT Next Cinema",
@@ -898,16 +918,6 @@
    "summary": "Vamsi Reddy Dondapati makes an assured directorial debut with a story set in rural Telangana, where its characters reflect the complexities that can overpower a couple’s relationship",
    "image": "https://th-i.thgim.com/public/incoming/tsx8ce/article71799432.ece/alternates/LANDSCAPE_1200/idupu%20kayitham%201.jpeg",
    "date": "2026-12-12T04:48:29+00:00"
-  },
-  {
-   "title": "Rajinikanth turns 76: Rajini re-releases to watch on superstar’s birthday",
-   "url": "https://www.thehindu.com/entertainment/movies/superstar-rajinikanth-birthday-rajini-rereleases-sivaji-the-boss-thalapathi-murattu-kaalai/article71803468.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The practice of re-releasing Rajinikanth’s films on his birthday has, over the years, become an integral part of the annual celebrations",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/b1d6wl/article71803861.ece/alternates/LANDSCAPE_1200/rajini%20rerelease%201.jpg",
-   "date": "2026-12-12T04:48:12+00:00"
   },
   {
    "title": "Jakob Ingebrigtsen’s 2025 Earnings Revealed in Norway’s Tax Lists",
@@ -960,26 +970,6 @@
    "date": "2026-12-11T17:45:13+00:00"
   },
   {
-   "title": "‘The Land of Nod’ teaser: ‘Skinamarink’ director Kyle Edward Ball unleashes a shared nightmare on an Arctic town",
-   "url": "https://www.thehindu.com/entertainment/movies/the-land-of-nod-trailer-skinamarink-director-kyle-edward-ball-unleashes-a-shared-nightmare-on-an-arctic-town/article71805475.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "An entire town begins experiencing the same terrifying night visions in the first teaser for ‘The Land of Nod’, the new A24 horror film from ‘Skinamarink’ filmmaker Kyle Edward Ball, which is set to premiere at the 2027 Sundance Film Festival",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/oqm3y7/article71805469.ece/alternates/LANDSCAPE_1200/HZQjV1NaUAAPf9O.jpg",
-   "date": "2026-12-11T17:23:40+00:00"
-  },
-  {
-   "title": "‘How to Train Your Dragon 2’ trailer: Cate Blanchett returns as Hiccup’s mother Valka in live-action sequel",
-   "url": "https://www.thehindu.com/entertainment/movies/how-to-train-your-dragon-2-trailer-cate-blanchett-returns-as-hiccups-mother-valka-in-live-action-sequel/article71805392.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Hiccup and Toothless venture beyond Berk in the first trailer for ‘How to Train Your Dragon 2’, which introduces Cate Blanchett as Valka and teases a new threat to the fragile peace between humans and dragons",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/84reva/article71805419.ece/alternates/LANDSCAPE_1200/images%202.jpg",
-   "date": "2026-12-11T16:13:40+00:00"
-  },
-  {
    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "source": "TechCrunch",
@@ -998,16 +988,6 @@
    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
    "date": "2026-12-11T16:05:06+00:00"
-  },
-  {
-   "title": "Jensen Huang had another bad day in Congress",
-   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-   "date": "2026-12-11T15:59:27+00:00"
   },
   {
    "title": "FIA orders Russia to close offices in occupied Ukraine",
@@ -1188,6 +1168,16 @@
    "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Autosport revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg",
    "date": "2026-12-10T16:31:49+00:00"
+  },
+  {
+   "title": "The 2026 Golden Wheel Awards",
+   "url": "https://f1guydan.substack.com/p/the-2026-golden-wheel-awards",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "🏆 Welcome To The Award Ceremony Your votes are in & the 2026 Formula 1 season is officially in the books. That means it’s time to hand out awards to all the drivers who impressed you. Each winner was selected by the audience that voted in the Abu Dhabi Stat Pack. FYI, voting was conducted before the start of Sunday’s race, which means you won’t see Max Verstappen’s win in Abu Dhabi or Isack Hadjar’s pole in any of the results. Thanks for making the second annual Golden Wheel Awards a ton of fun. Now let’s get into the results! Thanks for reading F1GuyDan's DRS Zone! Subscribe for free to receive new posts and support my work. 1. Who was the top driver? 👏 3. Lando Norris, McLaren Norris…",
+   "image": "https://substackcdn.com/image/fetch/$s_!4Dsk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5031!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4eb1dc0-4334-40e3-bd0b-1f5bd0e65e42_6000x4000.jpeg",
+   "date": "2026-12-10T16:14:07+00:00"
   },
   {
    "title": "McLaren to use new footage in £7.7m appeal",
@@ -1470,6 +1460,156 @@
    "date": "2026-12-06T19:23:00+00:00"
   },
   {
+   "title": "2026 Abu Dhabi F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. VOTING IS NOW CLOSED. Who have been the top 3 drivers this season? Who has been the most…",
+   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
+   "date": "2026-11-30T18:31:51+00:00"
+  },
+  {
+   "title": "2026 Qatar F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
+   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
+   "date": "2026-11-24T12:04:51+00:00"
+  },
+  {
+   "title": "2026 Las Vegas F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
+   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
+   "date": "2026-11-15T13:23:19+00:00"
+  },
+  {
+   "title": "2026 Interlagos F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
+   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
+   "date": "2026-11-04T19:26:53+00:00"
+  },
+  {
+   "title": "2026 Mexico F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
+   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
+   "date": "2026-10-27T11:51:15+00:00"
+  },
+  {
+   "title": "2026 Austin F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
+   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
+   "date": "2026-10-19T11:50:12+00:00"
+  },
+  {
+   "title": "2026 Singapore F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
+   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
+   "date": "2026-10-06T10:03:40+00:00"
+  },
+  {
+   "title": "2026 Malaysia F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
+   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
+   "date": "2026-09-28T08:51:29+00:00"
+  },
+  {
+   "title": "2026 Baku F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
+   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
+   "date": "2026-09-21T10:16:18+00:00"
+  },
+  {
+   "title": "2026 Madring F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
+   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
+   "date": "2026-09-09T09:21:15+00:00"
+  },
+  {
+   "title": "2026 Zandvoort F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
+   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
+   "date": "2026-08-17T11:04:53+00:00"
+  },
+  {
+   "title": "2026 Hungary F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
+   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
+   "date": "2026-07-21T12:25:23+00:00"
+  },
+  {
+   "title": "2026 Spa F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
+   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
+   "date": "2026-07-13T07:56:32+00:00"
+  },
+  {
+   "title": "2026 Austria F1 Stat Pack",
+   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
+   "source": "F1GuyDan's DRS Zone",
+   "category": "f1",
+   "sub": "stats",
+   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
+   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
+   "date": "2026-06-22T08:59:57+00:00"
+  },
+  {
+   "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
+   "url": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Kimi Antonelli and Mercedes were officially crowned the 2026 Formula 1 World Champions as they collected their trophies at the FIA Awards in Shanghai.",
+   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/FIA_Awards_2026/2309504004.webp",
+   "date": ""
+  },
+  {
    "title": "The 5 teams who could win the 2027 F1 title",
    "url": "https://www.formula1.com/en/latest/article/the-5-teams-who-are-most-likely-to-win-the-2027-constructors-championship-title.tCHovqkk5X6NNEOPvB0ae",
    "source": "Formula 1",
@@ -1557,16 +1697,6 @@
    "sub": "pad",
    "summary": "Jonathan Wheatley is joining Aston Martin as their new Team Principal, with the Silverstone-based outfit making another round of managerial changes after the 2026 season.",
    "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Aston%20Martin/jonathan%20wheatley%20aston%20martin%20team%20principal.webp",
-   "date": ""
-  },
-  {
-   "title": "F1 The Show Official Watch Party. Tickets Coming Soon",
-   "url": "https://www.formula1.com/en/latest/article/f1-the-show-official-watch-party-tickets-coming-soon.5bE36sVCqwWdGXbhnEchRk",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "F1 The Show Official Watch Party. Tickets Coming Soon",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/Unlocked2026/F1LM_WatchParty_1920x1080%20(1)%20(1).webp",
    "date": ""
   }
  ]
