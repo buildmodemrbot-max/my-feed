@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:46:26.105870+00:00",
+ "updated": "2026-12-13T10:18:56.091872+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,46 @@
   }
  ],
  "items": [
+  {
+   "title": "Martin Brundle makes Fernando Alonso F1 2027 wish with ‘tear in my eye’",
+   "url": "https://www.planetf1.com/news/martin-brundle-fernando-alonso-aston-martin-honda-better",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Martin Brundle set out his Fernando Alonso wish for F1 2027 with a \"tear in my eye.\"",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F08%2F31134454%2Ffernando-alonso-jenson-button.jpg",
+   "date": "2026-12-13T09:25:38+00:00"
+  },
+  {
+   "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+   "url": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the Formula 1 Commission and the power unit manufacturers. The fact that the framework establishes the basic technical principles for the years from 2030 onwards is well known – a ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
+   "date": "2026-12-13T09:15:24+00:00"
+  },
+  {
+   "title": "Rajinikanth's daughter Soundarya says, 'Being your daughter is the greatest blessing'",
+   "url": "https://www.dtnext.in/entertainment/cinema/rajinikanths-daughter-soundarya-says-being-your-daughter-is-the-greatest-blessing",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "MUMBAI : Rajinikanth's daughter, Soundarya Rajinikanth, claimed that being the daughter of the superstar is the greatest blessing of her life. As Thalaiva turned 76 years old on Saturday, Soundarya wished her father on his special day by compiling a sweet post on her Instagram handle. Calling Rajinikanth the 'forever emperor', she penned on the photo-sharing app, \"My home, my everything, my greatest strength. The forever Emperor, the one and only Superstar .. my dearest Appa (Red heart and stars emojis) No words will ever be enough to express how much I love you. Being your daughter is the greatest blessing of my life. Happy birthday, Appa (sic).\" Along with the family members, many from…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-13%2Fmssozael%2F1-15.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-13T08:54:01+00:00"
+  },
+  {
+   "title": "Max Verstappen beaten by non-F1 star in greatest driver debate",
+   "url": "https://www.planetf1.com/news/max-verstappen-kyle-larson-greatest-driver",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Who is the greatest driver in the world?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F16150221%2Fmax-verstappen-red-bull-f1-2026-mexican-grand-prix-fia-press-conference.jpg",
+   "date": "2026-12-13T08:12:27+00:00"
+  },
   {
    "title": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory",
    "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-influence-jenson-button",
@@ -750,26 +790,6 @@
    "date": "2026-12-12T09:03:53+00:00"
   },
   {
-   "title": "FIA makes final decision on $95million Lando Norris penalty",
-   "url": "https://www.planetf1.com/news/fia-rejects-mclaren-appeal-lando-norris-penalty",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The FIA has had its final say.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F09%2F13173927%2Flando-norris-mclaren-madrid-2026-planetf1.jpg",
-   "date": "2026-12-12T09:00:31+00:00"
-  },
-  {
-   "title": "F1 2027 regulation changes: Race distance, engine tweaks and more",
-   "url": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "The F1 2027 regulations have been agreed, with changes on the sporting and technical side.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11150511%2F3G9P3Y9-1.jpg",
-   "date": "2026-12-12T08:52:59+00:00"
-  },
-  {
    "title": "A R Rahman to score music for director Venkat Prabhu's next film",
    "url": "https://www.dtnext.in/entertainment/cinema/a-r-rahman-to-score-music-for-director-venkat-prabhus-next-film",
    "source": "DT Next Cinema",
@@ -778,16 +798,6 @@
    "summary": "CHENNAI: Oscar winning music director A R Rahman is to score the music of well known Tamil filmmaker Venkat Prabhu's upcoming film, which incidentally will be his 13th film as a director. Music director A R Rahman, who shared an announcement video on his X timeline, wrote, \"My dear listeners … a new musical journey with Venkat Prabu. Excited to be a part of it and share the music with you all. @vp_offl @DrumsticksProd #vp13 #VPxARRspectacle.\" Venkat Prabhu, for his part, wrote, \"My next #vp13 @arrahman @DrumsticksProd.\" The film is being produced by Drumsticks Productions. The production house, on its X timeline, said, \"VP X ARR: Two distinctive creative forces. One exciting collaboration.…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-12%2Fcb9yesh1%2FAR-Rahman.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-12T08:20:44+00:00"
-  },
-  {
-   "title": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory",
-   "url": "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-tension-normal",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Ferrari ended on a harmonious note after several Lewis Hamilton and Charles Leclerc clashes in 2026.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10133727%2Fcharles-leclerc-ferrari-abu-dhabi-2026-planetf1.jpg",
-   "date": "2026-12-12T08:11:20+00:00"
   },
   {
    "title": "‘An artist must comfort the disturbed’: Manikandan opens up on ‘Makkal Kaavalan’ controversy",
@@ -1150,16 +1160,6 @@
    "date": "2026-12-11T02:00:20+00:00"
   },
   {
-   "title": "Cinema and society are constantly evolving, says Makkal Kaavalan team",
-   "url": "https://www.dtnext.in/entertainment/cinema/cinema-and-society-are-constantly-evolving-says-makkal-kaavalan-team",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Makkal Kaavalan has been in the spotlight following the CBFC's decision to remove the protagonist's name, S Ambethkar, from dialogues and visuals, and its subsequent reversal after nationwide outrage. Ahead of the film's release, its lead actors Manikandan, Divya Sriprada and Unnimaya Prasad visited the DT Next office for a chat. For Manikandan, the film marks his return to theatres after a gap of nearly two years, following Kudumbasthan, which released in January 2025. He admitted that the intervening period was not easy. “I was planning to do another film, but that did not happen. I also completed a film during this period, which is yet to be released. Naturally, I was worried…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-10%2Fudo7rf45%2F1-2.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-11T01:30:00+00:00"
-  },
-  {
    "title": "Greeting cards, live captions and outreach lists: How I actually use AI in community building",
    "url": "https://e27.co/greeting-cards-live-captions-and-outreach-lists-how-i-actually-use-ai-in-community-building-20261202/",
    "source": "e27",
@@ -1388,16 +1388,6 @@
    "summary": "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside Austin in 2022 but has since also seen Las Vegas make a loud entrance the following year. Austin is F1's Coachella, a huge mass-attendance festival with a theme park vibe and newly-added ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg",
    "date": "2026-12-08T14:15:28+00:00"
-  },
-  {
-   "title": "F1 75 to be replicated with Milan season launch event for 2027",
-   "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event organised by F1 owner Liberty Media, following a glittering ceremony at London’s O2 Arena in 2025. After the success of the inaugural event, F1 had already been keen to revisit ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0k7WEPA0/s6/f1-75-show-2.jpg",
-   "date": "2026-12-08T13:05:22+00:00"
   },
   {
    "title": "F1 prospect, 16, signals change in McLaren focus",
