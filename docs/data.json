@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:40:01.586156+00:00",
+ "updated": "2026-12-13T07:46:26.105870+00:00",
  "categories": [
   {
    "id": "f1",
@@ -134,8 +134,8 @@
   },
   {
    "source": "PlanetF1",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 15
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,26 @@
   }
  ],
  "items": [
+  {
+   "title": "‘Not the Lewis Hamilton I knew’ – Jenson Button presents Ferrari theory",
+   "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-influence-jenson-button",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lewis Hamilton and Jenson Button were McLaren teammates.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F04141605%2FLewis-Hamilton-F1-Abu-Dhabi-GP-2.jpg",
+   "date": "2026-12-13T07:08:31+00:00"
+  },
+  {
+   "title": "F1 2026 predictions revisited: Hamilton and Antonelli spring surprises",
+   "url": "https://www.planetf1.com/features/f1-2026-predictions-revisited-hamilton-and-antonelli-spring-surprises",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "It's the most wonderful time of the year. No, not Christmas, but our PlanetF1.com F1 2026 predictions revisited.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12093814%2Flewis-hamilton-kimi-antonelli-embrace-mexico-city-planetf1.jpg",
+   "date": "2026-12-13T06:02:48+00:00"
+  },
   {
    "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
    "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
@@ -280,6 +300,16 @@
    "date": "2026-12-12T20:41:42+00:00"
   },
   {
+   "title": "Oscar Piastri ‘under no illusion’ about F1 2027 challenge despite late form",
+   "url": "https://www.planetf1.com/news/oscar-piastri-no-illusion-f1-2027-turnaround",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "After a title challenge in 2025, Oscar Piastri fell off the boil for a portion of the F1 2026 season.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12104942%2Foscar-piastri-abu-dhabi-test-paddock-entry-planetf1.jpg",
+   "date": "2026-12-12T20:04:04+00:00"
+  },
+  {
    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
    "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
    "source": "TechCrunch",
@@ -288,6 +318,16 @@
    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
    "image": "https://techcrunch.com/wp-content/uploads/2019/09/GettyImages-1048258424.jpg?resize=1200,801",
    "date": "2026-12-12T20:00:00+00:00"
+  },
+  {
+   "title": "Lando Norris penalty verdict revealed as McLaren issues statement – round-up",
+   "url": "https://www.planetf1.com/news/lando-norris-penalty-fia-verdict-mclaren-statement",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Your Saturday news round-up is go, go, go!",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12121254%2Flando-norris-abu-dhabi-pit-lane-planetf1.jpg",
+   "date": "2026-12-12T19:02:48+00:00"
   },
   {
    "title": "Josh Izewski and Natosha Rogers Win the Marathon Project in Arizona",
@@ -440,6 +480,16 @@
    "date": "2026-12-12T16:35:55+00:00"
   },
   {
+   "title": "Max Verstappen misses FIA gala as absence explained",
+   "url": "https://www.planetf1.com/news/max-verstappen-fia-absent",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Where was he?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12163339%2FIMAGE-WITH-COLOUR-NEON-50.jpg",
+   "date": "2026-12-12T16:34:40+00:00"
+  },
+  {
    "title": "How to complete Reelers' Rite in Silksong",
    "url": "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations/",
    "source": "PC Gamer",
@@ -490,6 +540,36 @@
    "date": "2026-12-12T15:41:46+00:00"
   },
   {
+   "title": "FIA President handed surprise award by Toto Wolff with special message",
+   "url": "https://www.planetf1.com/news/fia-president-unexpected-award-toto-wolff",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The FIA President was handing many awards out in Shanghai, but received one of his own.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12144012%2Fmohammed-ben-sulayem-fia-mercedes-garage-planetf1.jpg",
+   "date": "2026-12-12T14:54:12+00:00"
+  },
+  {
+   "title": "Kimi Antonelli and Mercedes officially crowned F1 champions",
+   "url": "https://www.planetf1.com/news/kimi-antonelli-and-mercedes-officially-crowned-f1-champions",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Champions, at last.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12162628%2FWhatsApp-Image-2026-12-12-at-16.21.36.jpeg",
+   "date": "2026-12-12T14:30:34+00:00"
+  },
+  {
+   "title": "Tyson Fury’s father makes bold statement in motorsport vs boxing debate",
+   "url": "https://www.planetf1.com/news/tyson-fury-boxing-motorsport-danger",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Combat sports or motorsport?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12130438%2FIMAGE-WITH-COLOUR-NEON-48.jpg",
+   "date": "2026-12-12T14:04:22+00:00"
+  },
+  {
    "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
    "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -500,6 +580,16 @@
    "date": "2026-12-12T14:00:02+00:00"
   },
   {
+   "title": "F1 Fast Track: Nikola Tsolov crowned despite Alex Dunne late surge",
+   "url": "https://www.planetf1.com/features/f1-fast-track-nikola-tsolov-formula-2-winner",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Alex Dunne is champion, but Nikola Tsolov does not go away empty-handed.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11120820%2Fnikola-tsolov-racing-bulls-mexico-city-2026-planetf1.jpg",
+   "date": "2026-12-12T13:04:29+00:00"
+  },
+  {
    "title": "Suriya unveils first glimpse of his 49th film",
    "url": "https://www.dtnext.in/entertainment/cinema/suriya-unveils-first-glimpse-of-his-49th-film",
    "source": "DT Next Cinema",
@@ -508,6 +598,16 @@
    "summary": "CHENNAI: Actor Suriya on Saturday unveiled a new poster of his upcoming 49th film, tentatively titled S49, which is to be directed by filmmaker Arun Matheswaran and feature music by Anirudh Ravichander. Taking to his Instagram timeline, Suriya shared the poster and expressed his excitement about the project, tagging Arun Matheswaran, Anirudh Ravichander and producer Sahu Garapati. The poster features a close-up of an intense eye reflected on a camera monitor, hinting at a gritty cinematic narrative. It also carries the tagline, \"Family is a bond, blood is the price.\" The film is being produced by Sahu Garapati in association with Suriya's 2D Entertainment. Kanishka Gopisethy, Jaishree…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-12%2Fck0hq04u%2FUntitled-Design-1.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-12T12:50:00+00:00"
+  },
+  {
+   "title": "Honda clarifies F1 2027 update fast-tracked to Abu Dhabi",
+   "url": "https://www.planetf1.com/news/honda-f1-2027-software-update-abu-dhabi",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Honda cautioned a theory regarding its F1 2027 update fast-tracked for Abu Dhabi.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F01112805%2Ffernando-alonso-aston-martin-honda-qatar-2026-planetf1.jpg",
+   "date": "2026-12-12T12:22:42+00:00"
   },
   {
    "title": "Yogi Babu’s 300th film ‘Arjunan Per Pathu’ to hit screens on January 1",
@@ -560,6 +660,16 @@
    "date": "2026-12-12T11:30:00+00:00"
   },
   {
+   "title": "Final FIA decision under major McLaren scrutiny after $95m penalty",
+   "url": "https://www.planetf1.com/news/mclaren-fia-penalty-verdict",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "McLaren wants answers...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12114522%2Flando-norris-mclaren-abu-dhabi-2026-planetf1-3.jpg",
+   "date": "2026-12-12T11:28:11+00:00"
+  },
+  {
    "title": "FIA rejects McLaren bid to overturn Norris penalty",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -568,6 +678,16 @@
    "summary": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
    "date": "2026-12-12T11:27:56+00:00"
+  },
+  {
+   "title": "Mercedes issues F1 V8 return verdict as FIA announcement made",
+   "url": "https://www.planetf1.com/news/mercedes-f1-v8-verdict",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Mercedes made a dominant start to Formula 1's new era, but V8s are coming.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11151441%2Fkimi-antonelli-mercedes-abu-dhabi-2026-planetf1-1.jpg",
+   "date": "2026-12-12T10:43:36+00:00"
   },
   {
    "title": "From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
@@ -630,6 +750,26 @@
    "date": "2026-12-12T09:03:53+00:00"
   },
   {
+   "title": "FIA makes final decision on $95million Lando Norris penalty",
+   "url": "https://www.planetf1.com/news/fia-rejects-mclaren-appeal-lando-norris-penalty",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The FIA has had its final say.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F09%2F13173927%2Flando-norris-mclaren-madrid-2026-planetf1.jpg",
+   "date": "2026-12-12T09:00:31+00:00"
+  },
+  {
+   "title": "F1 2027 regulation changes: Race distance, engine tweaks and more",
+   "url": "https://www.planetf1.com/news/f1-2027-regulation-changes-technical-sporting",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "The F1 2027 regulations have been agreed, with changes on the sporting and technical side.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F11150511%2F3G9P3Y9-1.jpg",
+   "date": "2026-12-12T08:52:59+00:00"
+  },
+  {
    "title": "A R Rahman to score music for director Venkat Prabhu's next film",
    "url": "https://www.dtnext.in/entertainment/cinema/a-r-rahman-to-score-music-for-director-venkat-prabhus-next-film",
    "source": "DT Next Cinema",
@@ -638,6 +778,16 @@
    "summary": "CHENNAI: Oscar winning music director A R Rahman is to score the music of well known Tamil filmmaker Venkat Prabhu's upcoming film, which incidentally will be his 13th film as a director. Music director A R Rahman, who shared an announcement video on his X timeline, wrote, \"My dear listeners … a new musical journey with Venkat Prabu. Excited to be a part of it and share the music with you all. @vp_offl @DrumsticksProd #vp13 #VPxARRspectacle.\" Venkat Prabhu, for his part, wrote, \"My next #vp13 @arrahman @DrumsticksProd.\" The film is being produced by Drumsticks Productions. The production house, on its X timeline, said, \"VP X ARR: Two distinctive creative forces. One exciting collaboration.…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-12%2Fcb9yesh1%2FAR-Rahman.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-12T08:20:44+00:00"
+  },
+  {
+   "title": "Charles Leclerc presents Lewis Hamilton Ferrari ‘tension’ theory",
+   "url": "https://www.planetf1.com/news/charles-leclerc-lewis-hamilton-ferrari-tension-normal",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ferrari ended on a harmonious note after several Lewis Hamilton and Charles Leclerc clashes in 2026.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F10133727%2Fcharles-leclerc-ferrari-abu-dhabi-2026-planetf1.jpg",
+   "date": "2026-12-12T08:11:20+00:00"
   },
   {
    "title": "‘An artist must comfort the disturbed’: Manikandan opens up on ‘Makkal Kaavalan’ controversy",
