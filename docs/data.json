@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:56:14.078257+00:00",
+ "updated": "2026-12-13T18:58:43.545230+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "source": "BBC Sport F1",
@@ -144,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Marathon Handbook",
@@ -179,6 +179,116 @@
   }
  ],
  "items": [
+  {
+   "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903",
+   "date": "2026-12-13T18:46:34+00:00"
+  },
+  {
+   "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+   "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "I was raised on quest markers, but as I've matured, I've come to appreciate a game that just leaves you to figure stuff out on your own. The Thief series is peak figuring stuff out on your own, and I'm glad Nightdive's remaster doesn't change that. But I'm always open to quality of life tweaks, particularly from modders, and I really dig the approach Athlon-x64 has taken with TDS HUD - Deadly Shadows Style Light Gem Compass . The whole thing is in the name: It adds an unobtrusive compass to the Thief remaster's HUD, anchored to the light gem and emulating the one in Thief 3: Deadly Shadows. (Image credit: Nightdive, Athlon-x64 ) The two classic Thief games do already have an in-game compass…",
+   "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1280-80.jpg",
+   "date": "2026-12-13T18:41:21+00:00"
+  },
+  {
+   "title": "Major FIA change confirmed as Jenson Button makes Lewis Hamilton claim – round-up",
+   "url": "https://www.planetf1.com/news/fia-lewis-hamilton-jenson-button",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Your Sunday news round-up is go, go, go!",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F13155143%2FIMAGE-WITH-COLOUR-NEON-54.jpg",
+   "date": "2026-12-13T18:05:07+00:00"
+  },
+  {
+   "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+   "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Critical Hit (Image credit: Future) Welcome to Critical Hit , where I (or someone else on the PC Gamer team) celebrate and lament all things videogame music, audio design, and the ways our favourite games make our ears tingle. Rockstar has done something with Grand Theft Auto 6 that I don't think we'll see in a videogame again for a very long time. It's managed to craft tons of bespoke songs from some of this century's top artists, licence a bunch more tracks beyond that, and enlist an excellent French musical duo (Justice, not Daft Punk) to create a soundtrack that doesn't feel like stereotypical videogame music—something which makes sense when you look at GQ's interview with the artist…",
+   "image": "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg",
+   "date": "2026-12-13T18:00:00+00:00"
+  },
+  {
+   "title": "Charles Leclerc warns of F1 burnout with schedule ‘on the absolute limit’",
+   "url": "https://www.planetf1.com/news/charles-leclerc-f1-calendar-burnout",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Is 24 races too much already?",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F13171247%2FIMAGE-WITH-COLOUR-NEON-56.jpg",
+   "date": "2026-12-13T17:19:11+00:00"
+  },
+  {
+   "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-korosec-2.jpg?resize=1200,900",
+   "date": "2026-12-13T17:05:00+00:00"
+  },
+  {
+   "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
+   "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like \"How tidy is your desktop?\" and \"What game will you never uninstall?\" Anthony Gallegos grew up playing games like Pitfall and Kung Fu on the family PC, but the first PC game to truly capture his imagination was 1993's Star Wars: X-Wing . \"I spent hours playing that without a joystick, and also no mouse back then, so you'd just be using all the keyboard controls,\" he says. \"I was horrid at it as a child ... but the power distribution system, and the sense of actually…",
+   "image": "https://cdn.mos.cms.futurecdn.net/GBPaiGzXSukv6QpUYrPuSY-2140-80.png",
+   "date": "2026-12-13T17:00:00+00:00"
+  },
+  {
+   "title": "The story behind F1's world championship trophy",
+   "url": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Winning a Formula 1 world championship secures a place in history and receiving the world championship trophy means holding that history in your hands. More than a symbol of the ultimate achievement in F1, it is a link between generations of champions. Engraved on its surface are the names of the drivers who have shaped the championship, creating a connection between past, present and ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
+   "date": "2026-12-13T16:00:03+00:00"
+  },
+  {
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
+   "date": "2026-12-13T16:00:00+00:00"
+  },
+  {
+   "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
+   "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "How dedicated are you to a bit? I know the answer: Nowhere near as dedicated as YouTuber and streamer Lilie, who, in her bravery (or madness, either one) destroyed Balteus for 799 consecutive days until Armored Core 7 came out. While it's not technically called Armored Core 7, Armored Core Prisoner's Vigil isn't some piddly add-on or expansion pack; announced at this year's Game Awards, it's going to be \"the largest entry in the Armored Core franchise\", so if that doesn't constitute a sequel, I don't know what does. Lilie herself has spent over two entire years killing Balteus , widely considered to be the game's proper first major wall—I, myself, had to change up my build to defeat this…",
+   "image": "https://cdn.mos.cms.futurecdn.net/W5734Y9sbGgVqVEejKtj9a-1920-80.jpg",
+   "date": "2026-12-13T16:00:00+00:00"
+  },
+  {
+   "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+   "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Marathon 's recent Symbiosis update has been a much-needed hit for developer Bungie, with the addition of PvE bringing in the largest influx of players since the extraction shooter was released back in March. While Marathon is still a long way from reaching the popularity of Destiny 2 in its heyday, it's still a promising end to the year for Bungie's stylish FPS. It probably helps that Marathon is free to play for the next few days, but Bungie is nonetheless keen to carry this recent momentum forward. On Friday, two days after Symbiosis' launch, Bungie published a new Steam blog detailing its plans around Marathon for the end of this year and the first part of 2027. The post starts with…",
+   "image": "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg",
+   "date": "2026-12-13T15:50:27+00:00"
+  },
   {
    "title": "Alonso reveals Adrian Newey trait which ‘I never saw in my life’",
    "url": "https://www.planetf1.com/news/fernando-alonso-adrian-newey-quality-never-seen",
@@ -620,16 +730,6 @@
    "date": "2026-12-12T18:00:00+00:00"
   },
   {
-   "title": "Grand Theft Auto: Vice City review (2003)",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Special commentary on this classic PC Gamer review provided by: From the archives: The review below appears as originally rwritten, with only minor changes in formatting and screenshots. By Alec Meer. Grand Theft Auto: Vice City review - PC Gamer #124 (July 2003) I've been naughty. I've been bad. I've even been evil. I've lied to parents and I've lied to girlfriends. I've stolen, I've threatened, I've cheated. I even once tried to beat up the one boy in the school (and probably the nation) smaller and weaker than me with a Tupperware lunchbox full of Dairylea sandwiches. Now I regret everything and nothing. But in Vice City, at least I have an excuse for being a terrible, horrible person. I…",
-   "image": "https://cdn.mos.cms.futurecdn.net/MpG4sq4nhSBfgJKr5qJzrT-1920-80.jpg",
-   "date": "2026-12-12T18:00:00+00:00"
-  },
-  {
    "title": "OpenAI reportedly sees major revenue slowdown",
    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "source": "TechCrunch",
@@ -638,16 +738,6 @@
    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
    "date": "2026-12-12T17:27:55+00:00"
-  },
-  {
-   "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
-   "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Australian developer House House confirmed to The Verge that it has pulled its second game, 2019's Untitled Goose Game, from sale on the Xbox store. The move is in line with House House's avid support of the Boycott, Divestment, and Sanctions (BDS) movement against Israel over the genocide of Palestinians in Gaza and illegal settlement of the West Bank. BDS has designated Xbox as a priority boycott target in response to parent company Microsoft's extensive business dealings with the Israeli military. House House refused to put its latest game , Big Walk, on the Xbox store for the same reason. Untitled Goose Game remained on sale on the Xbox Store following the publisher's 2025 designation…",
-   "image": "https://cdn.mos.cms.futurecdn.net/xKT9SfKYH4LgBeupNcFLfW-1920-80.png",
-   "date": "2026-12-12T17:17:19+00:00"
   },
   {
    "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
@@ -660,26 +750,6 @@
    "date": "2026-12-12T17:04:09+00:00"
   },
   {
-   "title": "Where to find Boatbug in Silksong",
-   "url": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "\"Where is Boatbug?\" I found myself asking after the Bluebloods attacked Pharloom Bay in Silksong's Sea of Sorrow DLC. I'd grown quite attached to my ferrybug shouting ATOOOGA everytime we set sail. The good news is that you can rescue Boatbug after you complete the main story via the Sea of Sorrow quest for Meego, which appears on the Pharloom Bay wish wall after you fight Captain Blueblood the first time. 1. Head to Sharpshoal Reef and find the wrecked ship This only appears after the main story quest is complete (Image credit: Team Cherry) You can find this to the far right side of the reef, where you rang the final bell in the Strength of the Sea quest. You'll discover a wrecked…",
-   "image": "https://cdn.mos.cms.futurecdn.net/KD9QgUc6VZrkLAu6oFXmcG-1877-80.png",
-   "date": "2026-12-12T17:00:55+00:00"
-  },
-  {
-   "title": "How much customisation is too much customisation in MMOs?",
-   "url": "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Terminally Online (Image credit: Future) This is Terminally Online : PC Gamer's very own MMO column. Every other week, I'll be sharing my thoughts on the genre, interviewing fellow MMO-heads like me, taking a deep-dive into mechanics we've all taken for granted, and, occasionally, bringing in guest writers to talk about their MMO of choice. So I've been messing around with Final Fantasy 14's new character customisation options—well, I say 'new', they're in the benchmark for Evercold, so they're not actually in the game yet. Still, like Dawntrail before it, the benchmark serves as an opportunity for people to mess around with new customisation options, and, uh. (Image credit: Square Enix)…",
-   "image": "https://cdn.mos.cms.futurecdn.net/WRpnUaQdKSjNgFdsCJYzP8-1920-80.png",
-   "date": "2026-12-12T17:00:00+00:00"
-  },
-  {
    "title": "The best apps for tracking your reading and discovering new books",
    "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
    "source": "TechCrunch",
@@ -688,26 +758,6 @@
    "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
    "image": "https://techcrunch.com/wp-content/uploads/2023/11/GettyImages-2244201844.jpg?resize=1200,800",
    "date": "2026-12-12T16:35:55+00:00"
-  },
-  {
-   "title": "Max Verstappen misses FIA gala as absence explained",
-   "url": "https://www.planetf1.com/news/max-verstappen-fia-absent",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Where was he?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F12163339%2FIMAGE-WITH-COLOUR-NEON-50.jpg",
-   "date": "2026-12-12T16:34:40+00:00"
-  },
-  {
-   "title": "How to complete Reelers' Rite in Silksong",
-   "url": "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Reelers' Rite is a wish to catch 12 fish, or \"reelbugs\" as the game calls them, which you'll unlock with Saltservant Scratch when you acquire the ability to fish from him at Saltbreak Manor. There are over 12 unique reelbugs you can find throughout the undersea, so yes, it's possible to complete this quest without having to trek back through the Putrified Ducts to central Pharloom . Here are the 12 I caught and where I got them, though it's worth noting there is some reelbug crossover in terms of what you can find where: Squibble - Saltcrest Manor Flinnlin - Saltcrest Manor Cuegong - Saltcrest Manor Slig - Pharloom Bay Sea Criggle - Pharloom Bay Salt Urchin - Clambite Cove Spindlefin - The…",
-   "image": "https://cdn.mos.cms.futurecdn.net/w3cG7nCsQSiec2hmqdjmK5-1931-80.png",
-   "date": "2026-12-12T16:25:20+00:00"
   },
   {
    "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
@@ -960,36 +1010,6 @@
    "date": "2026-12-11T18:35:40+00:00"
   },
   {
-   "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-   "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/02/threads-finger-GettyImages-2232887912.jpg?w=1024",
-   "date": "2026-12-11T17:45:13+00:00"
-  },
-  {
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
-   "date": "2026-12-11T16:10:27+00:00"
-  },
-  {
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
-   "date": "2026-12-11T16:05:06+00:00"
-  },
-  {
    "title": "FIA orders Russia to close offices in occupied Ukraine",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1168,16 +1188,6 @@
    "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Autosport revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to focus on technical matters, with Wheatley set to replace him. Wheatley’s Audi exit was announced the next ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg",
    "date": "2026-12-10T16:31:49+00:00"
-  },
-  {
-   "title": "The 2026 Golden Wheel Awards",
-   "url": "https://f1guydan.substack.com/p/the-2026-golden-wheel-awards",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "🏆 Welcome To The Award Ceremony Your votes are in & the 2026 Formula 1 season is officially in the books. That means it’s time to hand out awards to all the drivers who impressed you. Each winner was selected by the audience that voted in the Abu Dhabi Stat Pack. FYI, voting was conducted before the start of Sunday’s race, which means you won’t see Max Verstappen’s win in Abu Dhabi or Isack Hadjar’s pole in any of the results. Thanks for making the second annual Golden Wheel Awards a ton of fun. Now let’s get into the results! Thanks for reading F1GuyDan's DRS Zone! Subscribe for free to receive new posts and support my work. 1. Who was the top driver? 👏 3. Lando Norris, McLaren Norris…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4Dsk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5031!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4eb1dc0-4334-40e3-bd0b-1f5bd0e65e42_6000x4000.jpeg",
-   "date": "2026-12-10T16:14:07+00:00"
   },
   {
    "title": "McLaren to use new footage in £7.7m appeal",
@@ -1370,16 +1380,6 @@
    "date": "2026-12-08T14:36:48+00:00"
   },
   {
-   "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
-   "url": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside Austin in 2022 but has since also seen Las Vegas make a loud entrance the following year. Austin is F1's Coachella, a huge mass-attendance festival with a theme park vibe and newly-added ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg",
-   "date": "2026-12-08T14:15:28+00:00"
-  },
-  {
    "title": "F1 prospect, 16, signals change in McLaren focus",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1458,146 +1458,6 @@
    "summary": "Verstappen wins the season finale as a Norris penalty costs McLaren in the standings.",
    "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0n5q1dv.jpg",
    "date": "2026-12-06T19:23:00+00:00"
-  },
-  {
-   "title": "2026 Abu Dhabi F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. VOTING IS NOW CLOSED. Who have been the top 3 drivers this season? Who has been the most…",
-   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
-   "date": "2026-11-30T18:31:51+00:00"
-  },
-  {
-   "title": "2026 Qatar F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
-   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
-   "date": "2026-11-24T12:04:51+00:00"
-  },
-  {
-   "title": "2026 Las Vegas F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
-   "date": "2026-11-15T13:23:19+00:00"
-  },
-  {
-   "title": "2026 Interlagos F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
-   "date": "2026-11-04T19:26:53+00:00"
-  },
-  {
-   "title": "2026 Mexico F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
-   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
-   "date": "2026-10-27T11:51:15+00:00"
-  },
-  {
-   "title": "2026 Austin F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
-   "date": "2026-10-19T11:50:12+00:00"
-  },
-  {
-   "title": "2026 Singapore F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
-   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
-   "date": "2026-10-06T10:03:40+00:00"
-  },
-  {
-   "title": "2026 Malaysia F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
-   "date": "2026-09-28T08:51:29+00:00"
-  },
-  {
-   "title": "2026 Baku F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
-   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
-   "date": "2026-09-21T10:16:18+00:00"
-  },
-  {
-   "title": "2026 Madring F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
-   "date": "2026-09-09T09:21:15+00:00"
-  },
-  {
-   "title": "2026 Zandvoort F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
-   "date": "2026-08-17T11:04:53+00:00"
-  },
-  {
-   "title": "2026 Hungary F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
-   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
-   "date": "2026-07-21T12:25:23+00:00"
-  },
-  {
-   "title": "2026 Spa F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
-   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
-   "date": "2026-07-13T07:56:32+00:00"
-  },
-  {
-   "title": "2026 Austria F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
-   "date": "2026-06-22T08:59:57+00:00"
   },
   {
    "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
