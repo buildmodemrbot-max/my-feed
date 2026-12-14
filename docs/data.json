@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:54:22.937630+00:00",
+ "updated": "2026-12-14T01:13:31.906044+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "source": "BBC Sport F1",
@@ -180,7 +180,77 @@
  ],
  "items": [
   {
-   "title": "Next year, Apple could launch smart glasses and so many iPhones",
+   "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
+   "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Thief games get called steampunk, though they lack some of the genre's hallmarks. I don't just mean because Garrett doesn't wear goggles and a top hat with cogs glued on, or fly around in a zeppelin. There's none of the Victoriana, no analogues of the British Empire. Instead it's closer to noir than a gaslamp London. The steampunk elements of Thief are just one ingredient in the gumbo, alongside noir, horror, and fantasy. Speaking to Locke Vincent for an episode of Nightdive's Deep Dive series, Daniel Thron—artist and cutscene director on the original Thief, as well as a voice actor who played everything from The Eye to apebeasts—talked about what makes Thief feel coherent rather than…",
+   "image": "https://cdn.mos.cms.futurecdn.net/43ATXJSV5JVwRRBRSQBBYN-1920-80.jpg",
+   "date": "2026-12-14T01:00:46+00:00"
+  },
+  {
+   "title": "“Confidently wrong”: What SEA founders learnt after handing their businesses to AI agents",
+   "url": "https://e27.co/confidently-wrong-what-sea-founders-learnt-after-handing-their-businesses-to-ai-agents-20261209/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "If 2025 was the year every founder put “AI-powered” on the pitch deck, 2026 was the year AI showed up on the org chart. We asked 25 founders across Southeast Asia a simple question. Which part of your business did you hand over to AI or AI agents this year? What worked, what broke and what surprised you? And did it change roles or headcount on your team? We expected a parade of productivity statistics. What we got was closer to a confession booth. There is a 10-person team claiming to do the work of 50, and a CEO who has filled his entire C-suite with AI. One agent misquoted a price, lost money on the deal and took a beating from the customer. A meeting transcript put a parent’s words in…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Agents_of_Chaos_listicle.jpeg",
+   "date": "2026-12-14T01:00:44+00:00"
+  },
+  {
+   "title": "Can the next employee maintain the AI workflow?",
+   "url": "https://e27.co/can-the-next-employee-maintain-the-ai-workflow-20261129/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "There’s a question I’ve started asking whenever someone shows off an internal AI workflow they’re proud of. I don’t ask how much time it saves or how accurate it is. I ask: if you left next month, who would keep this running? The pause that follows is usually a long one. 2026 was the year AI workflows stopped being experiments. Teams now run ticket routing, contract clause extraction, alert enrichment and weekly digests of customer feedback this way. Many of these were built from the bottom up, by one capable person who saw a tedious task and fixed it over a few evenings. That’s the good news. The bad news is that most were built the way side projects are built: quickly, on personal…",
+   "image": "https://e27.co/wp-content/uploads/2026/11/56b8242f-a5eb-4982-b6a8-bf2b95da23a3.png",
+   "date": "2026-12-14T01:00:03+00:00"
+  },
+  {
+   "title": "A San Diego Runner Crawled Over the Finish Line to Make the Olympic Trials",
+   "url": "https://marathonhandbook.com/jennifer-davis-crawl-olympic-trials-qualifier/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Jennifer Davis, 26, fell twice near the finish in Arizona and was listed six seconds outside the standard before her chip time of 2:37:00 was confirmed. The post A San Diego Runner Crawled Over the Finish Line to Make the Olympic Trials appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Jennifer-Davis.jpg",
+   "date": "2026-12-14T00:12:04+00:00"
+  },
+  {
+   "title": "Aston Martin takes immediate action after sponsor backlash",
+   "url": "https://www.planetf1.com/news/aston-martin-sponsor-ondas-backlash",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Aston Martin has issued a statement after receiving backlash over one of its sponsors.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F13233804%2F3ENP723.jpg",
+   "date": "2026-12-13T23:39:34+00:00"
+  },
+  {
+   "title": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
+   "url": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "There have been innumerable Batmen since Batman was first portrayed by an actor, but few cast a shadow quite like the late Kevin Conroy. He played the character in a huge variety of shows and games, including most of Rocksteady's Arkham games, which remain some of the best superhero games on PC. An unverified report via TheGamer suggests that Roger Craig Smith, who already played a younger Bruce Wayne in Arkham Origins, may be taking up Conroy's cape and cowl in Rocksteady's next Arkham game. Zay, who runs the Lego Games News account on X, is the claim's source: \"Not that it was much of a surprise, but the new Arkham game is developed on Unreal Engine 5 and Roger Craig Smith will be playing…",
+   "image": "https://cdn.mos.cms.futurecdn.net/eKBhYJSm93srEmJVD27erP-1280-80.jpg",
+   "date": "2026-12-13T22:58:37+00:00"
+  },
+  {
+   "title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
+   "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "In case you haven't heard, synth-pop superstar Lady Gaga will play an entirely new sort of monster in the upcoming Witcher 4 : the governor of Cintra and posh people-eater, Aurelia Vanderhoff . CD Projekt Red has cast celebrities in its games before, such as Keanu Reeves and Idris Elba, but somehow Gaga's inclusion still feels novel. That's just as true for the devs as it is for fans, as narrative director Philipp Weber told PC Gamer's US editor-in-chief Tyler Wilde in a recent interview. \"For us, it's still a little great,\" Weber said. \"Even in the studio, for many of us, it was kept as a big secret. Of course, many people inside knew, but it also was very important for us to keep the…",
+   "image": "https://cdn.mos.cms.futurecdn.net/stLMLhJVkSe8nvCxD24qrA-1920-80.jpg",
+   "date": "2026-12-13T22:58:21+00:00"
+  },
+  {
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
    "source": "TechCrunch",
    "category": "biz",
@@ -680,16 +750,6 @@
    "date": "2026-12-12T22:10:44+00:00"
   },
   {
-   "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
-   "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Ted, and Rick have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . I remember seeing The Legend of Melda: The Frogophone of Corruption when it first came out last year. It won the Shroomjam , a Vinesauce -themed game jam, and it just generally seemed like a droll little affair. I thought it was neat, but I just didn't have the time to check it out. Then its developers, Bradley Boothe and…",
-   "image": "https://cdn.mos.cms.futurecdn.net/dg33nQjuFTf4VpkPxTP83b-1280-80.jpg",
-   "date": "2026-12-12T21:02:18+00:00"
-  },
-  {
    "title": "Google may have paused its work with data labeling startup Mercor",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
    "source": "TechCrunch",
@@ -698,16 +758,6 @@
    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
    "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
    "date": "2026-12-12T20:50:56+00:00"
-  },
-  {
-   "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
-   "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "In a recent interview with Reuters (via GamesIndustry.biz ), CD Projekt Red chief financial officer Piotr Nielubowicz shared some details about the studio's immediate plans—for one, it expects to up its headcount from around 1,500 to over 1,800 by the end of 2027. But it's also weighing its options for the future, both as it works on AI-based gamedev tools and looks at new intellectual properties it could acquire for future games. Of course, AI tools remain as contentious as ever, with estimates suggesting that around 40% of developers use them and over half of developers don't think their impact is positive. Nielubowicz stated in the interview that the creative side of CDPR's games won't…",
-   "image": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg",
-   "date": "2026-12-12T20:41:42+00:00"
   },
   {
    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
@@ -748,16 +798,6 @@
    "summary": "Craig Virgin, the two-time world cross country champion, was 16 when he raced the Soviet Union in the Bill Bowerman prototypes. RR Auction expects $250,000 or more, and bidding closes Tuesday. The post World Cross Country Champion Is Auctioning the Bowerman Spikes From Nike’s First Poster appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Nike-Spike.jpg",
    "date": "2026-12-12T18:42:40+00:00"
-  },
-  {
-   "title": "How to use the Knight Sword in Path of Exile 2",
-   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The Knight's Grave is a point of interest in the Cemetery of Eternals Grinding Gear Games You'll have to explore until you find this location and then return the sword Grinding Gear Games The Knight Sword quest item is a bit of a mysterious one in Path of Exile 2 , especially as it involves a quest and point of interest that are both new to the game in 1.0. You'll first get this item in the Cemetery of Eternals, where it drops from a soldier who dies fighting enemies at the first supply outpost you arrive at. The item mentions in its description that it yearns to be returned to its owner. What you need to do is find the \"Knight's Grave\" point of interest in the Cemetery—if you activate a…",
-   "image": "https://cdn.mos.cms.futurecdn.net/VNtkwFeeujdraZRqNkbqkm-1600-80.png",
-   "date": "2026-12-12T18:23:00+00:00"
   },
   {
    "title": "IFFK 2026 | ‘Padayaatra’ movie review: A lifeless film that is not even a patch on Adoor’s classic films",
@@ -1070,16 +1110,6 @@
    "date": "2026-12-11T13:22:36+00:00"
   },
   {
-   "title": "The 6 New Rules of Marathon Training Nutrition",
-   "url": "https://marathonhandbook.com/new-rules-of-marathon-training-nutrition/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Ask a group of marathon runners about nutrition, and the conversation will probably get to gels pretty quickly. Which ones? How many? How often? Those are useful questions. But zoom out from the race itself and there’s a much bigger opportunity: eating enough to absorb the training, arriving at key workouts with fuel available, and ... Read more The post The 6 New Rules of Marathon Training Nutrition appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Half-Marathon-Nutrition.jpg",
-   "date": "2026-12-11T09:53:43+00:00"
-  },
-  {
    "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
    "url": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1308,26 +1338,6 @@
    "summary": "DigitalBridge CEO Marc Ganzi (L) with veteran journalist and author Jacob Ward For two years, the AI arms race has been scored in chips and parameters. Ask the people paying for the data centres underneath it what will run out first, and they name neither. They name electricity. “We will run out of power. That is absolutely true,” said Marc Ganzi, CEO of DigitalBridge, at GITEX GLOBAL 2026 in Dubai. His firm has around 160 data centres under construction worldwide, so the warning comes from someone with a great deal of concrete already in the ground. Also Read: 50 milliseconds from Dubai: What the UAE’s sovereign AI push means for Singapore Southeast Asia has heard this warning before.…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-3.png",
    "date": "2026-12-10T04:26:14+00:00"
-  },
-  {
-   "title": "When AI tools come built in, what should China’s small businesses still pay for?",
-   "url": "https://e27.co/when-ai-tools-come-built-in-what-should-chinas-small-businesses-still-pay-for-20261202/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "For a Chinese online merchant, preparing a product for sale can involve several purchases before the first order arrives: product images, descriptions, translations and promotional content. Increasingly, the platform where the merchant sells also supplies tools to produce those materials. That changes the decision to hire outside help. A business can try generating the work itself before approaching a designer, copywriter or agency. For merchants, the attraction is potentially lower costs and faster production. For independent AI providers and freelancers, the challenge is to explain what customers gain by paying separately. The outcome will depend on how much of the finished job the…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/e27-69-1.png",
-   "date": "2026-12-10T04:00:56+00:00"
-  },
-  {
-   "title": "Bitcoin needs to hold US$50,028 through CPI to turn a squeeze into a recovery",
-   "url": "https://e27.co/bitcoin-needs-to-hold-us50028-through-cpi-to-turn-a-squeeze-into-a-recovery-20261210/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "The Federal Reserve raised its benchmark interest rate by 25 basis points , to a target range of four per cent to 4.25 per cent, at its meeting on December 9, 2026, in Singapore. The vote was unanimous. This marked the central bank’s second rate increase in 2026 after a similar move in September. Projections point to at least two more quarter-point hikes, or 50 basis points, in 2027, with eight of 18 officials forecasting a third. Fed Chair Kevin Warsh and policymakers cited persistent inflation from factors including energy prices, tariffs and AI-related demand, despite White House pressure to cut rates. My reading is that this combination should have weighed on crypto. The digital asset…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/e27-6.png",
-   "date": "2026-12-10T03:08:40+00:00"
   },
   {
    "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
