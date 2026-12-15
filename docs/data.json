@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:28:02.178758+00:00",
+ "updated": "2026-12-15T07:37:00.936591+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,86 @@
   }
  ],
  "items": [
+  {
+   "title": "Samuthirakani's next film titled 'School Bus Voices'",
+   "url": "https://www.dtnext.in/entertainment/cinema/samuthirakanis-next-film-titled-school-bus-voices",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: Acclaimed actor and filmmaker P. Samuthirakani's much-anticipated 28th directorial venture, previously known as #PSK28, has now been titled 'School Bus Voices', its makers announced on Tuesday. While School Bus Voices is a film about students, it is a film that has been made for parents, say sources close to the unit of the film. Speaking about the inspiration behind the film, actor and director Samuthirakani said, “In my research on students, I found that every seat in a school bus has a unique story. Parents need to hear these stories, and this film is where they will hear them.” The film brings together an ensemble cast featuring M. Sasikumar, Mysskin, Kichcha Sudeep, Sai…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-15%2Fnmyxt5a3%2Fschool-bus.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-15T07:28:51+00:00"
+  },
+  {
+   "title": "Stop the filming of Sivakarthikeyan, Kayadu Lohar-starrer SK 27, Dawn Pictures urges Madras High Court",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/stop-the-filming-of-sivakarthikeyan-kayadu-lohar-starrer-sk-27-dawn-pictures-urges-madras-high-court/article71816653.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Justice P.B. Balaji orders notices, returnable by January 5, 2027, to director Ramkumar Balakrishnan and Sathya Jyothi Films",
+   "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/lrqrgk/article71816992.ece/alternates/LANDSCAPE_1200/SK27.jpeg",
+   "date": "2026-12-15T07:16:05+00:00"
+  },
+  {
+   "title": "Controversial Aston Martin partner issues statement after sudden split",
+   "url": "https://www.planetf1.com/news/aston-martin-ondas-statement",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ondas speaks out.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F14130103%2FIMAGE-WITH-COLOUR-NEON-55.jpg",
+   "date": "2026-12-15T07:05:20+00:00"
+  },
+  {
+   "title": "Wanted: Permanent FIA steward as job advert emerges ahead of key F1 2027 change",
+   "url": "https://www.planetf1.com/news/fia-steward-jobs",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Formula 1 will begin a phased introduction of permanent stewards in 2027.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F10%2F02082612%2Ffia-logo-bahrain-gp-penalty.jpg",
+   "date": "2026-12-15T06:47:03+00:00"
+  },
+  {
+   "title": "Keralam actor, social media influencer Amaljith found dead on railway track",
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-actor-social-media-influencer-amaljith-found-dead-on-railway-track/article71816783.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "A Kannur native, Amaljith was known for his association with social media group ‘Team Palli’, through which he gained attention",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/so0usg/article71816801.ece/alternates/LANDSCAPE_1200/amaljith.jpg",
+   "date": "2026-12-15T06:21:09+00:00"
+  },
+  {
+   "title": "Lewis Hamilton’s blunt Christian Horner admission resurfaces amid Ferrari rumours",
+   "url": "https://www.planetf1.com/news/lewis-hamilton-about-christian-horner-ferrari-rumours",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Lewis Hamilton and Christian Horner spent many a year as rivals, but Ferrari now has a team principal vacancy.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F14173801%2Flewis-hamilton-ferrari-water-bottle-planetf1.jpg",
+   "date": "2026-12-15T06:04:30+00:00"
+  },
+  {
+   "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
+   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-fjord-movie-review-cristian-mungius-film-is-dressed-up-as-a-balanced-take-but-clearly-takes-a-side/article71814711.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "One cannot miss the weight of arguments and well-thought-out portrayals the filmmaker adds in favour of the conservative side in what appears as a balanced take on the tussle between conservatism and progressive values",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/h5qww1/article71814710.ece/alternates/LANDSCAPE_1200/fjord.jpg",
+   "date": "2026-12-15T05:46:37+00:00"
+  },
+  {
+   "title": "Mohanlal's 'Athimanoharam' cleared for release with U/A certificate",
+   "url": "https://www.dtnext.in/entertainment/cinema/mohanlals-athimanoharam-cleared-for-release-with-ua-certificate",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "CHENNAI: The Central Board of Film Certification has now cleared director Tharun Moorthy's eagerly awaited upcoming Malayalam film 'Athimanoharam', featuring Malayalam star Mohanlal in the lead, for release with a U/A 16+ certificate. Taking to its Instagram page to share the update, production house Aashiq Usman productions wrote, \"Athimanoharam U/A 16 plus certified. #mohanlal #TharunMoorthy #AshiqUsman. From December 24th in theatres worldwide.\" The film has triggered huge interest in fans and film buffs ever since the makers released a teaser. The teaser showed T S Lovelajan (Mohanlal), a sub-inspector with the Kerala police, taking an oath to serve the country and its constitution in a…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-15%2Fpjj210y8%2Fmohanlal.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-15T05:33:16+00:00"
+  },
   {
    "title": "Bad meetings are quietly draining Malaysia’s hybrid workplaces",
    "url": "https://e27.co/bad-meetings-are-quietly-draining-malaysias-hybrid-workplaces-20261214/",
@@ -275,7 +355,7 @@
    "source": "e27",
    "category": "sg",
    "sub": "",
-   "summary": "Anyone who has flown economy knows the email: bid now, and you might get upgraded to business class. Amornched “Taro” Jinda-apiraksa wants hotels in the Gulf to start sending it too. The Thai founder brought his startup, Sweeet, to Expand North Star, the startup showcase that ran alongside GITEX GLOBAL in Dubai last week, to win over hotels. His approach is to prove the product with customers before chasing capital, and investors in Dubai say that is what they want to see from Southeast Asian founders. Also Read: Tourists first, trade later: Why Southeast Asia’s next boom is coming from the Gulf He was not the only Southeast Asian founder testing the Gulf at the event. Ten other Thai…",
+   "summary": "Anyone who has flown economy knows the email: bid now, and you might get upgraded to business class. Amornched “Taro” Jinda-apiraksa wants hotels in the Gulf to start sending it too. The Thai founder brought his startup, Sweeet, to Expand North Star, the startup showcase that ran alongside GITEX GLOBAL in Dubai last week, to win over hotels. His approach is to prove the product with customers before chasing capital, and investors in Dubai say that is what they want to see from Southeast Asian founders. He was not the only Southeast Asian founder testing the Gulf at the event. Ten other Thai companies exhibited with him at the Thai pavilion. So did Singapore’s post-quantum encryption startup…",
    "image": "https://e27.co/wp-content/uploads/2026/12/e27-8.png",
    "date": "2026-12-15T01:00:44+00:00"
   },
@@ -290,7 +370,7 @@
    "date": "2026-12-15T01:00:40+00:00"
   },
   {
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
    "source": "TechCrunch",
    "category": "biz",
@@ -408,16 +488,6 @@
    "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg?resize=1200,502",
    "date": "2026-12-14T19:13:47+00:00"
-  },
-  {
-   "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
-   "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-fjord-movie-review-cristian-mungius-film-is-dressed-up-as-a-balanced-take-but-clearly-takes-a-side/article71814711.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "One cannot miss the weight of arguments and well-thought-out portrayals the filmmaker adds in favour of the conservative side in what appears as a balanced take on the tussle between conservatism and progressive values",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/h5qww1/article71814710.ece/alternates/LANDSCAPE_1200/fjord.jpg",
-   "date": "2026-12-14T19:04:20+00:00"
   },
   {
    "title": "‘In Waves’ movie review: A moving portrait of youth and grief",
@@ -630,16 +700,6 @@
    "date": "2026-12-14T14:21:26+00:00"
   },
   {
-   "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
-   "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The Knights of the Old Republic Remake trailer was a high point of The Game Awards, despite leaking beforehand . Jennifer Hale, who played Bastila Shan in the original and does so again in the remake, was joined on stage by Alix Wilton Regan and Benn Starr, who will be providing voices for the player-character, who was silent in the original game. This has always been advertised as a remake rather than a remaster, and some changes were inevitable. Changes to the story of such a beloved game might be more contentious, however. Backstage, PC Gamer's US editor-in-chief spoke to game directors Ivan Zorkić and Uroš Banješević and asked how much the script has been altered. \"We use this term we…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
-   "date": "2026-12-14T14:00:00+00:00"
-  },
-  {
    "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
    "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
    "source": "PC Gamer",
@@ -647,6 +707,16 @@
    "sub": "",
    "summary": "Speaking to PCG US editor-in-chief Tyler Wilde at The Game Awards, Knights of the Old Republic Remake game directors Ivan Zorkić and Uroš Banješević provided the first titbits of what we can expect from the revamped RPG's character building and combat. The original game's Dungeons & Dragons Third Edition-derived ruleset sounds like it's fully out. OG KotOR's skills, attributes, feats, and d20-based combat are immediately recognizable to anyone who's played Dungeons & Dragons. I actually had the opposite experience, being introduced to D&D through KotOR and BioWare's other games. But even with that mutual intelligibility, KotOR already made big changes to D&D mechanics to introduce more…",
    "image": "https://cdn.mos.cms.futurecdn.net/YmkcyuuxhRBgPE8XbLp6Ci-2560-80.png",
+   "date": "2026-12-14T14:00:00+00:00"
+  },
+  {
+   "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
+   "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "The Knights of the Old Republic Remake trailer was a high point of The Game Awards, despite leaking beforehand . Jennifer Hale, who played Bastila Shan in the original and does so again in the remake, was joined on stage by Alix Wilton Regan and Benn Starr, who will be providing voices for the player-character, who was silent in the original game. This has always been advertised as a remake rather than a remaster, and some changes were inevitable. Changes to the story of such a beloved game might be more contentious, however. Backstage, PC Gamer's US editor-in-chief spoke to game directors Ivan Zorkić and Uroš Banješević and asked how much the script has been altered. \"We use this term we…",
+   "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
    "date": "2026-12-14T14:00:00+00:00"
   },
   {
@@ -900,16 +970,6 @@
    "date": "2026-12-14T09:11:24+00:00"
   },
   {
-   "title": "Best Grand Prix of the F1 2026 championship",
-   "url": "https://www.planetf1.com/features/best-grand-prix-f1-2026-championship",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "race",
-   "summary": "Why F1's \"unmitigated disaster\" was the best Grand Prix of the season, or should Las Vegas take the honours?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F09%2F21174907%2Ff1-spanish-gp-madrid-start-planetf1.jpg",
-   "date": "2026-12-14T09:01:06+00:00"
-  },
-  {
    "title": "Mahat Raghavendra's upcoming bilingual film to focus on gang wars happening on TN-Andhra Pradesh border",
    "url": "https://www.dtnext.in/entertainment/cinema/mahat-raghavendras-upcoming-bilingual-film-to-focus-on-gang-wars-happening-on-tn-andhra-pradesh-border",
    "source": "DT Next Cinema",
@@ -948,26 +1008,6 @@
    "summary": "CHENNAI: Popular actress Anjali, who has made her mark in both Tamil and Telugu cinema, on Monday released 'Yaaru Yaaru', the first single from director Nazur's eagerly awaited horror comedy 'Kalyanam Aagiyum Brammachari', featuring actor Pugazh in the lead. Taking to her social media timelines, actress Anjali wrote, \"Happy To release Pugazh’s next #KalyanamAagiyumBrammachari. Yaaru Yaaru Lyrical Video. Congratulations Pugazh and the entire team. Get ready for a new kind of horror-comedy. Stay tuned for the More exciting updates! Directed by Nazur.\" The animation video song, which is a romantic number, has been rendered by P N Girish. It has lyrics by Chandru and has been set to tune by…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-14%2Fipg3jmmu%2Fyaaru-yaaru.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-14T07:55:47+00:00"
-  },
-  {
-   "title": "Claire Williams sends message after major F1 2027 TV change confirmed",
-   "url": "https://www.planetf1.com/news/claire-williams-channel-4-f1-2027-coverage",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Former Williams F1 boss Claire Williams has described her stint as \"one of my favourite pieces of work.\"",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F13110749%2Fclaire-williams-f1-2026-car-launch-2019-season.jpg",
-   "date": "2026-12-14T07:43:25+00:00"
-  },
-  {
-   "title": "Adrian Newey confirms worst-kept secret after Jonathan Wheatley announcement",
-   "url": "https://www.planetf1.com/news/adrian-newey-aston-martin-secret",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Jonathan Wheatley will take over from Adrian Newey as Aston Martin team principal.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F13073948%2Fadrian-newey-aston-martin-honda-f1-2026-hungarian-grand-prix-budapest-fia.jpg",
-   "date": "2026-12-14T06:38:47+00:00"
   },
   {
    "title": "IFFK 2026 | ‘Rose’ movie review: Sandra Hüller shines in a compelling period drama highlighting rigid gender roles",
@@ -1130,26 +1170,6 @@
    "date": "2026-12-13T16:00:03+00:00"
   },
   {
-   "title": "IFFK 2026 | ‘Ekadesham’ movie review: Don Palathara deftly merges the reel and the real in a film about the industry’s strugglers",
-   "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-ekadesham-movie-review-don-palathara-deftly-merges-the-reel-and-the-real-in-a-film-about-the-industrys-strugglers/article71811117.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The film, which revels in the imperfections and uncertainties in its form and content, almost appears to be a rebellion against the supremely polished and soulless AI art",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/4jhnlv/article71811104.ece/alternates/LANDSCAPE_1200/Ekadesham.jpg",
-   "date": "2026-12-13T14:16:01+00:00"
-  },
-  {
-   "title": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
-   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
-   "image": "https://th-i.thgim.com/public/incoming/a3klj1/article71810473.ece/alternates/LANDSCAPE_1200/P1429274.JPG",
-   "date": "2026-12-13T13:40:39+00:00"
-  },
-  {
    "title": "Guru - The Mentor movie review: A lesson in entrepreneurship for young India",
    "url": "https://www.dtnext.in/entertainment/cinema/guru-the-mentor-movie-review-a-lesson-in-entrepreneurship-for-young-india",
    "source": "DT Next Cinema",
@@ -1188,26 +1208,6 @@
    "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the Formula 1 Commission and the power unit manufacturers. The fact that the framework establishes the basic technical principles for the years from 2030 onwards is well known – a ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
    "date": "2026-12-13T09:15:24+00:00"
-  },
-  {
-   "title": "Rajinikanth's daughter Soundarya says, 'Being your daughter is the greatest blessing'",
-   "url": "https://www.dtnext.in/entertainment/cinema/rajinikanths-daughter-soundarya-says-being-your-daughter-is-the-greatest-blessing",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "MUMBAI : Rajinikanth's daughter, Soundarya Rajinikanth, claimed that being the daughter of the superstar is the greatest blessing of her life. As Thalaiva turned 76 years old on Saturday, Soundarya wished her father on his special day by compiling a sweet post on her Instagram handle. Calling Rajinikanth the 'forever emperor', she penned on the photo-sharing app, \"My home, my everything, my greatest strength. The forever Emperor, the one and only Superstar .. my dearest Appa (Red heart and stars emojis) No words will ever be enough to express how much I love you. Being your daughter is the greatest blessing of my life. Happy birthday, Appa (sic).\" Along with the family members, many from…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-13%2Fmssozael%2F1-15.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-13T08:54:01+00:00"
-  },
-  {
-   "title": "Five decades of fame, style, superstardom: Rajinikanth turns 76",
-   "url": "https://www.dtnext.in/entertainment/cinema/five-decades-of-fame-style-superstardom-rajinikanth-turns-76",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI : Rajinikanth turned 76 on Saturday, celebrating a remarkable journey from a bus conductor in Bengaluru to one of Indian cinema's most celebrated superstars, with fans across Tamil Nadu marking the occasion through celebrations, special screenings, temple prayers to the actor. Fans gathered outside his Poes Garden residence in Chennai, cutting cakes, distributing sweets and exchanging birthday wishes. Celebrations were also organised in different parts of Tamil Nadu. However, since Rajinikanth was reportedly out of station for his latest film shooting \"Dharman\", the fans, who gathered to have a glimpse of their leader near his residence, were disappointed. In the Madurai region,…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-13%2Fw0hf5rvu%2F1-7.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-13T03:48:57+00:00"
   },
   {
    "title": "European Cross-Country Championships Will Go Ahead After Deadly Explosions Near Belgrade",
