@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:34:43.750926+00:00",
+ "updated": "2026-12-15T13:21:14.213815+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "source": "BBC Sport F1",
@@ -144,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Marathon Handbook",
@@ -180,6 +180,266 @@
  ],
  "items": [
   {
+   "title": "F1 teams make senior staff changes as 2027 reshuffle gathers pace",
+   "url": "https://www.planetf1.com/news/f1-senior-staff-changes-2027-haas-alpine",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Several F1 teams are making senior staff changes ahead of the 2027 season, with Haas and Alpine among those bidding farewell to familiar faces...",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F14134715%2Falpine-sam-mallinson-haas-stuart-morrison-2026.jpg",
+   "date": "2026-12-15T13:18:00+00:00"
+  },
+  {
+   "title": "Doctors Doubt Rhabdomyolysis Caused the Deaths of Rachel Apa and Anthony Ellis",
+   "url": "https://marathonhandbook.com/rhabdomyolysis-doctors-doubt-apa-ellis-deaths/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "No medical examiner has ruled on either cause of death, and the national registry of race-day cardiac arrests has confirmed just one runner whose heart was stopped by the potassium spike rhabdomyolysis can cause. The post Doctors Doubt Rhabdomyolysis Caused the Deaths of Rachel Apa and Anthony Ellis appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Rhabdo.jpg",
+   "date": "2026-12-15T13:15:10+00:00"
+  },
+  {
+   "title": "The 2027 Valencia Marathon Ballot Opens With Fewer Places Than Last Year",
+   "url": "https://marathonhandbook.com/valencia-marathon-2027-ballot/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Returning runners took 17,087 of the 37,000 bibs before the draw, which closes Dec. 21. Last year about one entrant in three got in, far better odds than London or Chicago offer. The post The 2027 Valencia Marathon Ballot Opens With Fewer Places Than Last Year appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-NR.jpg",
+   "date": "2026-12-15T13:11:50+00:00"
+  },
+  {
+   "title": "Who is Massimo Rivola? The surprise contender to replace Fred Vasseur",
+   "url": "https://www.planetf1.com/news/massimo-rivola-ferrari-f1-aprilia-minardi",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Massimo Rivola is being increasingly linked as Ferrari's potential next team principal. Here is more on his backstory.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F15121918%2Fmassimo-rivola-monza-paddock-planetf1.jpg",
+   "date": "2026-12-15T13:07:02+00:00"
+  },
+  {
+   "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
+   "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "We got a fresh look at Spyro: A Realm Beyond during The Game Awards last week, in a new trailer that shows off the scale of its open world. A Realm Beyond's fantasy world is apparently so large that the entire original trilogy could fit inside its first region . Yet despite the massive scale, developer Toys for Bob says the game was made in just two years, with no generative AI involved whatsoever. Speaking to Kotaku , studio head Paul Yan said the Spyro team had \"worked together for many, many years\", crediting its efficiency to the mutual understanding he has with fellow designers like art director Josh Nadelberg and creative director Lou Studdert. \"I understand what Josh is going to be…",
+   "image": "https://cdn.mos.cms.futurecdn.net/RVqptBPforzLT6hPADq5KD-1920-80.jpg",
+   "date": "2026-12-15T12:51:24+00:00"
+  },
+  {
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
+   "date": "2026-12-15T12:41:58+00:00"
+  },
+  {
+   "title": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
+   "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Intel's Arc G3 Extreme chip is, well, extreme, and things are seemingly about to get more extreme next year as Lenovo is reportedly cramming the chip into its Legion Go Gen 2 handheld. That's according to Windows Latest , which reportedly managed to get its hands on product images and listing details for the handheld that is supposedly due to be announced at CES 2027. The new Lenovo Legion Go Gen 2 is reportedly keeping the 8.8-inch OLED display and detachable TrueStrike controllers (like Lenovo's answer to Nintendo's Joy-Cons), but is replacing the AMD Ryzen Z2 Extreme processor in the current lineup with Intel's own flagship handheld chip. If true, this would be Lenovo's first Intel…",
+   "image": "https://cdn.mos.cms.futurecdn.net/Mtd9KE9GGKAYgcADYHEt2L-1920-80.jpg",
+   "date": "2026-12-15T12:37:35+00:00"
+  },
+  {
+   "title": "Family Boy film review: Engaging tale of a missing phone and a broken relationship",
+   "url": "https://www.dtnext.in/entertainment/cinema/family-boy-film-review-engaging-tale-of-a-missing-phone-and-a-broken-relationship",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "CHENNAI : Losing something we take for granted often makes us realise its true worth. Whether it is a possession or a relationship, trying to get back what is lost is not always easy. This theme is explored in Family Boy, which is written and directed by Mithun Manickam, who also plays the protagonist Veera. Veera is a middle-class youngster working as an assistant director. Living with his parents and younger sister, he leads a fairly conventional family life. Things take a turn when he loses his mobile phone, which contains the film he is currently working on. What initially appears to be a simple case of carelessness soon threatens his professional future, with the possibility of huge…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-15%2F8l83y9xs%2FUntitled-Design.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-15T12:26:13+00:00"
+  },
+  {
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
+   "date": "2026-12-15T12:24:20+00:00"
+  },
+  {
+   "title": "Major Fred Vasseur replacement update as leading Ferrari candidate emerges",
+   "url": "https://www.planetf1.com/news/fred-vasseur-massimo-rivola-replacement",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ferrari is making progress in the search for Fred Vasseur's replacement.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F15115002%2Ffred-vasseur-ferrari-f1-2026-abu-dhabi-grand-prix-press-conference.jpg",
+   "date": "2026-12-15T12:13:27+00:00"
+  },
+  {
+   "title": "\"We will conquer...\": Saif Ali Khan shares emotional reaction to son Ibrahim's childhood struggle with hearing impairment",
+   "url": "https://www.dtnext.in/entertainment/cinema/we-will-conquer-saif-ali-khan-shares-emotional-reaction-to-son-ibrahims-childhood-struggle-with-hearing-impairment",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "NEW DELHI: Saif Ali Khan shared an emotional message for his son Ibrahim Ali Khan after the latter opened up about his hearing impairment during his recent appearance on Koffee With Karan Season 9. Recalling a childhood incident involving Ibrahim's hearing aids, the actor praised his son's journey and concluded his message with the words, \"We will conquer!!\" Saif reacted to one of Ibrahim's Instagram post, sharing a personal memory from his son's childhood. Recalling an innocent moment when Ibrahim noticed him wearing an earphone and pointed towards his own hearing aids, Saif wrote, \"Once you saw me wear an earphone and looked at me and pointed at your hearing aids and said 'you need these…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-15%2F8pycsuba%2Fali-khan.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-15T12:06:51+00:00"
+  },
+  {
+   "title": "Aneet Padda's 'Shakti Shalini' to release on Eid 2027; may clash with Akshay Kumar film",
+   "url": "https://www.dtnext.in/entertainment/cinema/aneet-paddas-shakti-shalini-to-release-on-eid-2027-may-clash-with-akshay-kumar-film",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "NEW DELHI: Aneet Padda's next film, 'Shakti Shalini, is set to arrive in theatres on Eid 2027, putting it in the same release window as Akshay Kumar's upcoming collaboration with director Anees Bazmee. Maddock Films announced the new release window for the horror comedy on Monday. The film, which was earlier expected to arrive on a different date, will now arrive in cinemas on Eid 2027. Produced by Dinesh Vijan, 'Shakti Shalini' is the latest addition to the Maddock Horror Comedy Universe (MHCU). The film is directed by Aditya Sarpotdar, who previously helmed 'Munjya' and 'Thamma'. The film marks Padda's entry into the horror comedy franchise following the success of 'Saiyaara'. It also…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-15%2Fy4uctxk3%2Faneet-padda.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-15T12:05:09+00:00"
+  },
+  {
+   "title": "'The Lord of the Rings: The Hunt for Gollum' unveils first teaser, sets Dec 2027 release",
+   "url": "https://www.dtnext.in/entertainment/cinema/the-lord-of-the-rings-the-hunt-for-gollum-unveils-first-teaser-sets-dec-2027-release-2",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "WASHINGTON: The Lord of the Rings: The Hunt for Gollum has unveiled its first teaser, taking fans back to Middle-earth with a story set before the events of the original trilogy. Directed by Andy Serkis, the upcoming film is set to release in cinemas on December 17, 2027. The teaser gives a glimpse of Gollum and his precious ring, while introducing some of the characters who will be part of the new story. The film will explore events that took place before Frodo and his companions came together as the Fellowship. Andy Serkis, who played Gollum in the original films, will return to the role and also direct the upcoming film. The cast includes lan McKellen, Kate Winslet, Jamie Dornan, Leo…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-15%2F71h6pxa1%2F47.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-15T12:04:16+00:00"
+  },
+  {
+   "title": "When Wolff believed Antonelli would become F1 world champion: \"2018\"",
+   "url": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion. After signing with the German brand then – which was made official one year later – Antonelli proved he was deserving of that support with success at every level. He won the WSK Euro Series and the ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-3.jpg",
+   "date": "2026-12-15T12:01:34+00:00"
+  },
+  {
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800",
+   "date": "2026-12-15T12:00:00+00:00"
+  },
+  {
+   "title": "Fernando Alonso explains no Max Verstappen advice for Daytona debut",
+   "url": "https://www.planetf1.com/news/fernando-alonso-max-verstappen-advice-daytona",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "max",
+   "summary": "Fernando Alonso won't be offered Max Verstappen any advice on Daytona.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F24104616%2Fmax-verstappen-red-bull-las-vegas-2026-planetf1-1.jpg",
+   "date": "2026-12-15T11:52:08+00:00"
+  },
+  {
+   "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
+   "image": "https://cdn.mos.cms.futurecdn.net/irLNNbGC9mEpQToqm3vq8T-1920-80.png",
+   "date": "2026-12-15T11:21:21+00:00"
+  },
+  {
+   "title": "Task Manager might have been telling you the wrong CPU speeds since last month, according to MS",
+   "url": "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Task Manager is such a classic bit of Windows software, partly because it's easy to understand and simple. Simply open it up and get a glimpse of how your rig is running. That was until last month, when update KB5132265 (and later) appears to have borked CPU speed reporting. According to Microsoft , \"Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency. Other system monitoring tools might continue to report CPU frequency changes correctly.\" Though Task Manager is displaying the wrong speeds, Microsoft clarifies that this has no bearing on the actual operation of the CPU, and it…",
+   "image": "https://cdn.mos.cms.futurecdn.net/sM9ZgtUVQf9UdK3jNxtbAA-1920-80.jpg",
+   "date": "2026-12-15T11:17:08+00:00"
+  },
+  {
+   "title": "Nvidia confirms how to pronounce ‘en-vid-ee-uh’ after politicians kept getting it wrong at Jensen Huang’s congress hearing",
+   "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Nvidia CEO Jensen Huang's recent appearances in front of US government officials have taught us a few things. For one, the Nvidia chief doesn't appear to recall a lot of the details pertinent to the questioning, as per the recent transcript released from a closed-door interview . But they've also revealed that a surprising number of people, US senators included, don't know how to pronounce Nvidia . Which is something the company's official X account seems keen to clear up. ✅ en-VID-ee-uh❌ nuh-VID-ee-uh December 14, 2026 To be fair, it wasn't just Nvidia's name that was repeatedly mispronounced during the recent public hearing, and the media frenzy surrounding it. Senator Elizabeth Warren…",
+   "image": "https://cdn.mos.cms.futurecdn.net/tnVBJSEsdRiz5SYJ6bjDAL-1690-80.png",
+   "date": "2026-12-15T11:11:52+00:00"
+  },
+  {
+   "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
+   "url": "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Palworld 's first major update since 1.0 has arrived. Developer Pocketpair warned in August that it wouldn't spend a year making a 'massive update' following the creature collect-a-thon's departure from Early Access, and true to that, patch 1.1 isn't as beefy as the game's final alpha update. That said, I think Pocketpair might have undersold the update slightly, as there are some notable changes here. Foremost among these is the ability to recruit all the 'tower bosses' you fight during your adventure as companions. As of 1.1, defeating any tower boss will unlock a chain of side-missions that will explore that boss' backstory and ultimately let them fight alongside you. What's more, once…",
+   "image": "https://cdn.mos.cms.futurecdn.net/24r4BTYCLdGxDczr9WaHk7-1920-80.png",
+   "date": "2026-12-15T11:10:41+00:00"
+  },
+  {
+   "title": "OpenAI claims its new ChatGPT feature is better at using your computer than you",
+   "url": "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Skydive is a new feature in ChatGPT designed to automate using your computer. It sounds a lot like self-driving; taking the implicit human work and replacing it with a bot that acts as a fully automated agent in real-time. And OpenAI reckons Skydive can accomplish more than us regular fleshies. It's built on the latest ChatGPT model, GPT-6, and it accepts both typed or spoken commands, which the AI is said to duly listen to and obey. For now… So, you ask your computer to do something, and then it goes off and does it. You can watch as it makes you redundant in real-time. Or so OpenAI claims; speaking on the benefits of GPT-6 models, the company claims: \"These breakthroughs allow Skydive to…",
+   "image": "https://cdn.mos.cms.futurecdn.net/kcszTQVJeFQf4nhNjHHn6P-1612-80.png",
+   "date": "2026-12-15T11:02:22+00:00"
+  },
+  {
+   "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+   "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1455925032.jpg?resize=1200,675",
+   "date": "2026-12-15T11:00:00+00:00"
+  },
+  {
+   "title": "Kannur: Social media influencer Amal found dead on railway track",
+   "url": "https://www.dtnext.in/entertainment/cinema/kannur-social-media-influencer-amal-found-dead-on-railway-track",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "KANNUR: Malayalam actor and social media influencer Danny, popularly known as Amal, was found dead on a railway track near the Anayidukku railway gate in Kannur on Monday morning. Amal, a native of Punnad in Kannur district, was a popular member of the social media group 'Team Palli'. He was best known as a member of Team Palli, a Malayalam social media group that drew audiences with comedy sketches, reels, and short videos on YouTube and Instagram. Their episodes rely heavily on authentic Kannur dialect, local slang, and everyday Malabar cultural references. His death came to light following the discovery of his body on the railway track. Preliminary reports suggest that Amal may have died…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-15%2Fpdynalrs%2Famal.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-15T10:59:51+00:00"
+  },
+  {
+   "title": "GV Prakash to score music for MR Madhavan’s next, starring Mahat Raghavendra",
+   "url": "https://www.dtnext.in/entertainment/cinema/gv-prakash-to-score-music-for-mr-madhavans-next-starring-mahat-raghavendra",
+   "source": "DT Next Cinema",
+   "category": "tamil",
+   "sub": "ott",
+   "summary": "CHENNAI: Zinema Media and Entertainment Limited, headed by producer Dinesh Raj, has launched its fourth production with a pooja ceremony. Tentatively titled ‘Production No 04’, the Tamil-Telugu bilingual is directed by MR Madhavan, who made his directorial debut with the 2023 film ‘Dinosaurs’. GV Prakash Kumar will compose the music. The film is an intense action drama set against the backdrop of gang wars along the Tamil Nadu-Andhra Pradesh border. It features Mahat Raghavendra, Udhay Karthik, Sunil of ‘Pushpa’ fame, veteran actress Maheswari and Telugu actress Komalee Prasad in prominent roles. Anthony Daasan and Kishore are also part of the cast. The project carries forward the world and…",
+   "image": "https://media.assettype.com/dt-next%2F2026-12-15%2Ft2wwwsxg%2FIMG3958.JPG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "date": "2026-12-15T10:55:56+00:00"
+  },
+  {
+   "title": "‘The Hunt for Gollum’ trailer: Jamie Dornan takes over as Aragorn as Andy Serkis returns to Middle-earth",
+   "url": "https://www.thehindu.com/entertainment/movies/the-hunt-for-gollum-trailer-jamie-dornan-takes-over-as-aragorn-as-andy-serkis-returns-to-middle-earth/article71817756.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Andy Serkis returns as Gollum in the first trailer for ‘The Lord of the Rings: The Hunt for Gollum’, which introduces Jamie Dornan as Aragorn and brings back Ian McKellen, Elijah Wood and Lee Pace for a new adventure set before the original trilogy",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/rf0crk/article71817750.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-15%20161541.png",
+   "date": "2026-12-15T10:47:51+00:00"
+  },
+  {
+   "title": "‘Birds on Ice’: Sahil H. Shah’s new feature film is a deep dive into Ladakh’s ice-hockey culture",
+   "url": "https://www.thehindu.com/entertainment/movies/birds-on-ice-movie-2026-sahil-h-shah-ladakh-ice-hockey-culture/article71817274.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The first-time director on what triggered the film, the rationale behind making it in Ladakhi and how he worked with locals in the region to ensure cultural authenticity",
+   "image": "https://th-i.thgim.com/public/life-and-style/d4qhjp/article71817291.ece/alternates/LANDSCAPE_1200/BOI%201.jpg",
+   "date": "2026-12-15T10:36:10+00:00"
+  },
+  {
    "title": "Revealed: Fred Vasseur’s last press conference as Ferrari team principal",
    "url": "https://www.planetf1.com/news/fred-vasseur-ferrari-press-conference-last",
    "source": "PlanetF1",
@@ -198,6 +458,16 @@
    "summary": "Ferrari's driver management was questionable at times in 2026.",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F14161831%2FIMAGE-WITH-COLOUR-NEON-57.jpg",
    "date": "2026-12-15T09:31:34+00:00"
+  },
+  {
+   "title": "Keralam actor, social media influencer Amaljith found dead on railway track",
+   "url": "https://www.thehindu.com/news/national/kerala/keralam-actor-social-media-influencer-amaljith-found-dead-on-railway-track/article71816783.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "A Kannur native, Amaljith was known for his association with social media group ‘Team Palli’, through which he gained attention",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/so0usg/article71816801.ece/alternates/LANDSCAPE_1200/amaljith.jpg",
+   "date": "2026-12-15T09:01:43+00:00"
   },
   {
    "title": "Worst race of 2026: False Vegas hope, Spa sacrilege, double Madrid vote",
@@ -220,6 +490,16 @@
    "date": "2026-12-15T08:41:37+00:00"
   },
   {
+   "title": "‘King’ trailer: A ruthless Shah Rukh Khan in Siddharth Anand’s action thriller",
+   "url": "https://www.thehindu.com/entertainment/movies/king-trailer-shah-rukh-khan-king-srk-suhana-khan-deepika-padukone-siddharth-anand-anil-kapoor/article71816912.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Shah Rukh Khan’s upcoming film ‘King’, an action-packed revenge saga, has an ensemble cast, including Deepika Padukone, Anil Kapoor and Suhana Khan",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/knonwq/article71817063.ece/alternates/LANDSCAPE_1200/King.jpeg",
+   "date": "2026-12-15T08:19:27+00:00"
+  },
+  {
    "title": "‘The Body’: On glucose, gluttony and the Grace of God",
    "url": "https://www.thehindu.com/entertainment/movies/the-body-netflix-maddie-guilt-gluttony-eating-disorder/article71814741.ece",
    "source": "The Hindu Cinema",
@@ -228,16 +508,6 @@
    "summary": "Through Maddie Delaney in Netflix’s ‘The Body’, an exploration of diabetes, Catholic guilt and the peculiar morality of appetite.",
    "image": "https://th-i.thgim.com/public/entertainment/movies/2cvz3c/article71817083.ece/alternates/LANDSCAPE_1200/3pconCt9mLVtBJJFhami7H.jpg",
    "date": "2026-12-15T07:53:48+00:00"
-  },
-  {
-   "title": "‘King’ trailer: A ruthless Shah Rukh Khan in Siddharth Anand’s action thriller",
-   "url": "https://www.thehindu.com/entertainment/movies/king-trailer-shah-rukh-khan-king-srk-suhana-khan-deepika-padukone-siddharth-anand-anil-kapoor/article71816912.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Shah Rukh Khan’s upcoming film ‘King’, an action-packed revenge saga, has an ensemble cast, including Deepika Padukone, Anil Kapoor and Suhana Khan",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/knonwq/article71817063.ece/alternates/LANDSCAPE_1200/King.jpeg",
-   "date": "2026-12-15T07:39:41+00:00"
   },
   {
    "title": "Samuthirakani's next film titled 'School Bus Voices'",
@@ -278,16 +548,6 @@
    "summary": "Formula 1 will begin a phased introduction of permanent stewards in 2027.",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F10%2F02082612%2Ffia-logo-bahrain-gp-penalty.jpg",
    "date": "2026-12-15T06:47:03+00:00"
-  },
-  {
-   "title": "Keralam actor, social media influencer Amaljith found dead on railway track",
-   "url": "https://www.thehindu.com/news/national/kerala/keralam-actor-social-media-influencer-amaljith-found-dead-on-railway-track/article71816783.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "A Kannur native, Amaljith was known for his association with social media group ‘Team Palli’, through which he gained attention",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/so0usg/article71816801.ece/alternates/LANDSCAPE_1200/amaljith.jpg",
-   "date": "2026-12-15T06:21:09+00:00"
   },
   {
    "title": "Lewis Hamilton’s blunt Christian Horner admission resurfaces amid Ferrari rumours",
@@ -670,16 +930,6 @@
    "date": "2026-12-14T17:00:00+00:00"
   },
   {
-   "title": "Google’s new Gemini agent takes on Muse and Instinct",
-   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
-   "date": "2026-12-14T17:00:00+00:00"
-  },
-  {
    "title": "Shanmuga Pandian’s Vaanavedikai locks January 22 release",
    "url": "https://www.dtnext.in/entertainment/cinema/shanmuga-pandians-vaanavedikai-locks-january-22-release",
    "source": "DT Next Cinema",
@@ -690,56 +940,6 @@
    "date": "2026-12-14T16:54:50+00:00"
   },
   {
-   "title": "Vay is bringing its remotely driven cars to robotaxi country",
-   "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Vay-x-Austin_1.jpg?resize=1200,800",
-   "date": "2026-12-14T16:42:43+00:00"
-  },
-  {
-   "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
-   "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Earlier this month, nWay Inc announced that its fighting game Power Rangers: Battle for the Grid would be delisted from stores and online services would end. No specific reason for this was given at the time, but it turns out that nWay itself is also shutting down. NWay CEO Steve Kuroki announced the studio's closure in a LinkedIn post : \"After 15 years, nWay is closing its doors, and by the end of the year, our final two games, Power Rangers: Legacy Wars and Battle for the Grid, will shut down their online services with it.\" Founded in 2011, nWay described itself as wanting to \"bring the fun of real-time multiplayer games across gaming platforms\". 2019's Battle for the Grid was probably…",
-   "image": "https://cdn.mos.cms.futurecdn.net/gPHmnukusrWZfqPT2WnCxZ-1920-80.jpg",
-   "date": "2026-12-14T16:42:23+00:00"
-  },
-  {
-   "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
-   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
-   "date": "2026-12-14T16:38:52+00:00"
-  },
-  {
-   "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
-   "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods-3840x2160-1.png?resize=1200,675",
-   "date": "2026-12-14T16:21:38+00:00"
-  },
-  {
-   "title": "Swen Vincke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
-   "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Larian Studios will reveal the first gameplay footage of Divinity at PAX East in April next year. In the studio's first community update video for the upcoming fantasy RPG, CEO Swen Vincke announced that Larian would show \"more than an hour\" of the game to a live audience. The announcement was made in rather extravagant and typically Larian fashion, with an armour-clad Vincke accompanied by Larian writing director Adam Smith as they departed Baldursgata (which is an actual street in Reykjavík) on a globetrotting quest to unite the Larian Studios team. It saw Vincke sniff a jar labelled \"Lizard cum\" and What We Do in the Shadows star Natasia Demetriou turn up as a witch, before concluding…",
-   "image": "https://cdn.mos.cms.futurecdn.net/2qA4x2XKKyvHrjZBnQPMkn-2560-80.jpg",
-   "date": "2026-12-14T15:52:12+00:00"
-  },
-  {
    "title": "McLaren highlights Andrea Stella leadership importance amid Ferrari speculation",
    "url": "https://www.planetf1.com/news/andrea-stella-mclaren-leadership-zak-brown",
    "source": "PlanetF1",
@@ -748,66 +948,6 @@
    "summary": "With Andrea Stella 'steering' McLaren, a significant turnaround took place in F1 2026.",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F07%2F07143842%2Fandrea-stella-mclaren.jpg",
    "date": "2026-12-14T15:38:29+00:00"
-  },
-  {
-   "title": "Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'",
-   "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Witcher fans got one hell of a treat at The Game Awards last week, with a cracking cinematic trailer for The Witcher 4 that revealed new characters, lots of witcher stuff, and Lady Gaga. But the star of the show, at least for me, had to be Ciri, played by Ciara Berkeley. We've been looking forward to Ciri taking the reins ever since Geralt passed the baton over to her at the end of The Witcher 3 way back in 2015. Over a decade later, we're now finally getting to see what that looks like, and to no one's surprise, things are going to be a little different now. While Berkeley had to find her footing as Ciri, Philipp Weber, CD Projekt Red's narrative director, explains that The Witcher 4 \"is a…",
-   "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
-   "date": "2026-12-14T14:21:26+00:00"
-  },
-  {
-   "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
-   "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Speaking to PCG US editor-in-chief Tyler Wilde at The Game Awards, Knights of the Old Republic Remake game directors Ivan Zorkić and Uroš Banješević provided the first titbits of what we can expect from the revamped RPG's character building and combat. The original game's Dungeons & Dragons Third Edition-derived ruleset sounds like it's fully out. OG KotOR's skills, attributes, feats, and d20-based combat are immediately recognizable to anyone who's played Dungeons & Dragons. I actually had the opposite experience, being introduced to D&D through KotOR and BioWare's other games. But even with that mutual intelligibility, KotOR already made big changes to D&D mechanics to introduce more…",
-   "image": "https://cdn.mos.cms.futurecdn.net/YmkcyuuxhRBgPE8XbLp6Ci-2560-80.png",
-   "date": "2026-12-14T14:00:00+00:00"
-  },
-  {
-   "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
-   "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "The Knights of the Old Republic Remake trailer was a high point of The Game Awards, despite leaking beforehand . Jennifer Hale, who played Bastila Shan in the original and does so again in the remake, was joined on stage by Alix Wilton Regan and Benn Starr, who will be providing voices for the player-character, who was silent in the original game. This has always been advertised as a remake rather than a remaster, and some changes were inevitable. Changes to the story of such a beloved game might be more contentious, however. Backstage, PC Gamer's US editor-in-chief spoke to game directors Ivan Zorkić and Uroš Banješević and asked how much the script has been altered. \"We use this term we…",
-   "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
-   "date": "2026-12-14T14:00:00+00:00"
-  },
-  {
-   "title": "Pragmata's early builds were so rough that Capcom's QA team asked for 'that development time back' because it had been wasted",
-   "url": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Capcom has enjoyed a run of hits through 2026, from the formidable Resident Evil: Requiem to Onimusha: Way of the Sword . But by far its biggest gamble of the year was Pragmata , a third-person shooter with powerful Xbox 360 vibes that bolts a hacking mechanic onto its over-the-shoulder blasting. The gamble paid off. Pragmata received glowing reviews and shifted 2.5 million copies in its first three months on sale. But the situation looked very different during the early stages of its lengthy development. According to Pragmata producer Naoto Oyama, the game's QA testers were so unimpressed by its early builds they asked the developers to \"give back\" the time they'd seemingly wasted making…",
-   "image": "https://cdn.mos.cms.futurecdn.net/adxDm4NPjw2sAa66FXMp8f-1920-80.jpg",
-   "date": "2026-12-14T13:48:00+00:00"
-  },
-  {
-   "title": "Who is Benedetto Vigna? Ferrari’s new interim team boss as Vasseur resigns",
-   "url": "https://www.planetf1.com/news/who-is-benedetto-vigna-ferrari-ceo",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Fred Vasseur has resigned as Ferrari team principal, with Benedetto Vigna taking over on an interim basis.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F14132823%2Fbenedetto-vigna-ferrari-ceo-grid-sepang-planetf1.jpg",
-   "date": "2026-12-14T13:40:44+00:00"
-  },
-  {
-   "title": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
-   "url": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "I may not have won our audience poll of who has the best desk at PC Gamer , but that's only made me crave the validation even more. I'm working extra hard to level up my desk—I'm actually cleaning it regularly, for starters, though that's made easier by the gear I'm talking about today. Secretlab has just announced a bunch of new accessories for my exact desk, the Magnus Pro, and I've given them all a go. There are four new drops: Magnus Boom Arm Speaker Stand Mount ErgoArch Monitor Light Bar Magnus Lockable Casters (Heavy Duty Edition) Each one features the same design language as the Magnus Pro desk, and looks at-home once installed on mine. Even down to the casters, which are…",
-   "image": "https://cdn.mos.cms.futurecdn.net/ziicexnPjF5iWztHakpPxi-1920-80.jpg",
-   "date": "2026-12-14T13:36:54+00:00"
   },
   {
    "title": "Hollywood’s 2026: The year of rewriting reality",
@@ -848,16 +988,6 @@
    "summary": "The film reunites Imran with director Danish Aslam after the 2010 romantic-comedy, ‘Break Ke Baad’",
    "image": "https://th-i.thgim.com/public/entertainment/movies/725xie/article71814151.ece/alternates/LANDSCAPE_1200/Imran%20Khan%20Bhumi%20Pednekar%20and%20Gurfateh%20Pirzada%20in%20%E2%80%98Adhure%20Hum%20Adhure%20Tum%E2%80%99%20poster",
    "date": "2026-12-14T12:50:57+00:00"
-  },
-  {
-   "title": "Ferrari chairman responds after Fred Vasseur resignation",
-   "url": "https://www.planetf1.com/news/ferrari-john-elkann-response-fred-vasseur-resignation",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Ferrari chairman John Elkann has responded after Fred Vasseur tendered his resignation with the Scuderia.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F14123422%2Fjohn-elkann-ferrari-fred-vasseur-monza-planetf1.jpg",
-   "date": "2026-12-14T12:47:55+00:00"
   },
   {
    "title": "Ravi Mohan’s Karathey Babu likely to have cleared censor process with U/A certificate",
@@ -910,26 +1040,6 @@
    "date": "2026-12-14T11:57:19+00:00"
   },
   {
-   "title": "Ferrari’s next boss? Five intriguing names who could replace Fred Vasseur",
-   "url": "https://www.planetf1.com/news/fred-vasseur-replacement-five-ferrari-team-principal-candidates",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Ferrari has five potential names to consider as it searches for a successor to Fred Vasseur.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F06%2F17161849%2Ffred-vasseur-ferrari-f1-2025-logo-cracked.png",
-   "date": "2026-12-14T11:18:43+00:00"
-  },
-  {
-   "title": "Best Ferrari team bosses: Where does Fred Vasseur rank?",
-   "url": "https://www.planetf1.com/features/best-ferrari-team-bosses-fred-vasseur-rank",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Where does Fred Vasseur rank about Ferrari's greatest team bosses?",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F14103405%2Ffred-vasseur-ferrari-team-principal.jpg",
-   "date": "2026-12-14T11:09:23+00:00"
-  },
-  {
    "title": "'Pushpak Vimaan' to be released on January 6, check out trailer of Netflix's crime caper",
    "url": "https://www.dtnext.in/entertainment/cinema/pushpak-vimaan-to-be-released-on-january-6-check-out-trailer-of-netflixs-crime-caper",
    "source": "DT Next Cinema",
@@ -948,16 +1058,6 @@
    "summary": "This 10-week half marathon training plan is for runners with some experience who want to run a half marathon, whether it’s your first or you’re aiming to improve. Each week has four runs, one strength session and two rest days, and the long run builds from 4 to 10 miles. Who Is This Plan For? ... Read more The post 10 Week Half Marathon Training Plan [Free PDF Download] appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/10-week-half-Marathon-1.jpg",
    "date": "2026-12-14T10:26:51+00:00"
-  },
-  {
-   "title": "‘Kabhi Khushi Kabhie Gham’ at 25: When Karan Johar’s tearful portrait of family subservience meets the frantic age of memes",
-   "url": "https://www.thehindu.com/entertainment/movies/kabhi-khushi-kabhie-gham-at-25-karan-johar-shah-rukh-khan-kajol-kareena-kapoor-khan/article71807176.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Watching the film in 2026 is akin to relishing a relic of the past that has long lost its relevance even though its shine refuses to fade away.",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/2xcgkf/article71813029.ece/alternates/LANDSCAPE_1200/A%20still%20from%20%E2%80%98Kabhi%20Khushi%20Kabhie%20Gham%E2%80%99",
-   "date": "2026-12-14T10:13:17+00:00"
   },
   {
    "title": "Vasseur resigns as Ferrari team boss after difficult season",
@@ -1000,16 +1100,6 @@
    "date": "2026-12-14T08:44:12+00:00"
   },
   {
-   "title": "Director C V Kumar pens emotional post as his film Maayavan completes nine years",
-   "url": "https://www.dtnext.in/entertainment/cinema/director-c-v-kumar-pens-emotional-post-as-his-film-maayavan-completes-nine-years",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Director C V Kumar, who is also a well known producer himself, on Monday penned an emotional post on the occasion of his film 'Maayavan' completing nine years. Taking to his X timeline, the producer-cum-director wrote, \"Nine years of #Maayavan. Nine years of memories, questions, theories and a universe that never left my mind.\" He went on to add, \"And now, after nine long years, we’re returning to that very universe with #XY Some stories don’t end with the credits. They live within us, waiting for the next chapter.\" For the unaware, the unit of the director's eagerly awaited sci-fi thriller 'XY', which interestingly is also a part of the director's Maayavan Cinematic Universe…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-14%2Fy7kl0mzk%2FMAAYAVAN.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-14T08:25:19+00:00"
-  },
-  {
    "title": "Antonelli’s record-breaking F1 campaign in numbers",
    "url": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1018,36 +1108,6 @@
    "summary": "Youngest polesitter Previous record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GP Kimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the Chinese Grand Prix. The Italian outpaced team-mate George Russell by 0.222s to clinch pole at Shanghai ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
    "date": "2026-12-14T08:11:25+00:00"
-  },
-  {
-   "title": "Anjali releases first single 'Yaaru Yaaru' from Pugazh-starrer 'Kalyanam Aagiyum Brammachari'",
-   "url": "https://www.dtnext.in/entertainment/cinema/anjali-releases-first-single-yaaru-yaaru-from-pugazh-starrer-kalyanam-aagiyum-brammachari",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Popular actress Anjali, who has made her mark in both Tamil and Telugu cinema, on Monday released 'Yaaru Yaaru', the first single from director Nazur's eagerly awaited horror comedy 'Kalyanam Aagiyum Brammachari', featuring actor Pugazh in the lead. Taking to her social media timelines, actress Anjali wrote, \"Happy To release Pugazh’s next #KalyanamAagiyumBrammachari. Yaaru Yaaru Lyrical Video. Congratulations Pugazh and the entire team. Get ready for a new kind of horror-comedy. Stay tuned for the More exciting updates! Directed by Nazur.\" The animation video song, which is a romantic number, has been rendered by P N Girish. It has lyrics by Chandru and has been set to tune by…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-14%2Fipg3jmmu%2Fyaaru-yaaru.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-14T07:55:47+00:00"
-  },
-  {
-   "title": "IFFK 2026 | ‘Rose’ movie review: Sandra Hüller shines in a compelling period drama highlighting rigid gender roles",
-   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-rose-movie-review-sandra-huller-shines-in-a-compelling-period-drama-highlighting-rigid-gender-roles/article71807298.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "Directed by Austrian auteur Markus Schleinzer, ‘Rose’ is a riveting commentary on the attributes society assigns to gender, told through a stark black-and-white period setting.",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/no2vrq/article71807354.ece/alternates/LANDSCAPE_1200/Sandra%20H%C3%BCller%20in%20%E2%80%98Rose%E2%80%99",
-   "date": "2026-12-14T06:33:33+00:00"
-  },
-  {
-   "title": "Fahadh's Asareeri teaser raises curiosity with its intriguing visuals",
-   "url": "https://www.dtnext.in/entertainment/cinema/fahadhs-asareeri-teaser-raises-curiosity-with-its-intriguing-visuals",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "CHENNAI: The teaser of Asareeri, starring Fahadh Faasil, introduces audiences to an unsettling character and hints at a story filled with mystery and unexpected turns. Written and directed by C Premkumar, the film marks the first collaboration between the actor and the filmmaker. Fahadh appears as Raja Manickyam, a character whose life seems to be far from ordinary. The teaser offers glimpses of violent incidents, troubled moments and a few disturbing visuals, including a scene involving shock treatment. A shooting sequence and the character's unusual behaviour suggest that there is more to his story than what meets the eye. Though the makers have kept the plot under wraps, the teaser gives…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-14%2Fs00a20tb%2F60.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-14T04:52:29+00:00"
   },
   {
    "title": "A hawkish Fed, 3 central banks, and 1 fragile Bitcoin bounce",
@@ -1170,36 +1230,6 @@
    "date": "2026-12-13T16:00:03+00:00"
   },
   {
-   "title": "Guru - The Mentor movie review: A lesson in entrepreneurship for young India",
-   "url": "https://www.dtnext.in/entertainment/cinema/guru-the-mentor-movie-review-a-lesson-in-entrepreneurship-for-young-india",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: A country like India, with a huge population of youngsters entering the workforce every year, needs not just employees but also employers. While securing a job and building a stable career remain the aspirations of many, the need of the hour is to encourage more youngsters to develop an entrepreneurial mindset and create opportunities for others Several successful businesses, apps and digital platforms that are now worth crores were once ideas conceived by youngsters, often with minimal investment. However, conventional education does not adequately explore entrepreneurship or the practical knowledge required to start a business. Guru - The Mentor, directed by Suresh Chandra Menon,…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-13%2Fxy252d01%2FIMG-20261210-WA0074.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-13T12:09:12+00:00"
-  },
-  {
-   "title": "Rajinikanth pens gratitude note for fans, political leaders & film fraternity after 76th birthday",
-   "url": "https://www.dtnext.in/entertainment/cinema/rajinikanth-pens-gratitude-note-for-fans-political-leaders-film-fraternity-after-76th-birthday",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "CHENNAI: Superstar Rajinikanth used social media to express his gratitude to members of the film fraternity, political leaders and his admirers for showering him with lovely wishes on his 76th birthday on Saturday. In a heartfelt thank-you note uploaded on X (Earlier known as Twitter) Thalaiva named many prominent figures, including M K Stalin, Edappadi K Palaniswami, Nainar Nagendran, Chandrababu Naidu, Kamal Haasan and Mohanlal. Rajinikanth also thanked the media, government institutions and his fans for all their support, terming it the \"force behind his identity\". The superstar wrote on the micro-blogging site, \"On my birthday, I sincerely thank my wonderful friends Mr. M.K. Stalin, Mr.…",
-   "image": "https://media.assettype.com/dt-next%2Fimport%2Fimported%2Fimport%2FImages%2FArticle%2F201705151526319036_If-God-wills-Ill-enter-politics-Rajinikanth_SECVPF.gif?rect=0%2C44%2C620%2C326&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-13T11:48:22+00:00"
-  },
-  {
-   "title": "Not my job to find who was responsible: IFFK director on ‘Padayaatra’ screening delay",
-   "url": "https://www.dtnext.in/entertainment/cinema/not-my-job-to-find-who-was-responsible-iffk-director-on-padayaatra-screening-delay",
-   "source": "DT Next Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "THIRUVANTHAPURAM: The delay in screening 'Padayaatra', starring Mammootty, at the IFFK was caused by a technical issue, festival director Raveendran said on Sunday, declining to comment on who was responsible. He was responding to questions about the screening of the film on Saturday, which was delayed by nearly an hour after the main switch in the projector room was found switched off. The organisers later raised suspicions after CCTV cameras in the vicinity were found to have been repositioned. \"Technical issues can occur. That is all I know about what happened yesterday. It is not my job to find out whose fault it was or who was responsible,\" Raveendran said. He said the matter would be…",
-   "image": "https://media.assettype.com/dt-next%2F2026-12-13%2F2njy4c9t%2F202612054036677.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "date": "2026-12-13T11:03:04+00:00"
-  },
-  {
    "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
    "url": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1208,26 +1238,6 @@
    "summary": "Ahead of the FIA prize giving ceremony in Shanghai, the return of V8 engines to Formula 1 was officially ratified by the FIA World Motor Sport Council. The framework had previously received unanimous approval from the Formula 1 Commission and the power unit manufacturers. The fact that the framework establishes the basic technical principles for the years from 2030 onwards is well known – a ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
    "date": "2026-12-13T09:15:24+00:00"
-  },
-  {
-   "title": "European Cross-Country Championships Will Go Ahead After Deadly Explosions Near Belgrade",
-   "url": "https://marathonhandbook.com/european-cross-country-championships-baric-explosions/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "At least 11 people were killed when an explosives factory in Barič blew up early Saturday. Sunday's races will open with a minute of silence and run without an opening ceremony, music or national anthems. The post European Cross-Country Championships Will Go Ahead After Deadly Explosions Near Belgrade appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Euro-XC.jpg",
-   "date": "2026-12-13T00:22:00+00:00"
-  },
-  {
-   "title": "Mo Farah Names Kenenisa Bekele the Greatest Distance Runner of All Time",
-   "url": "https://marathonhandbook.com/mo-farah-kenenisa-bekele-greatest-distance-runner/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Farah won more Olympic and world titles than Bekele, 10 to eight, but said he does not belong in the conversation himself. Their best years barely overlapped, and in the closest race they ran, Bekele won by one second. The post Mo Farah Names Kenenisa Bekele the Greatest Distance Runner of All Time appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Mo-Farah.jpg",
-   "date": "2026-12-12T22:11:19+00:00"
   },
   {
    "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
@@ -1340,16 +1350,6 @@
    "date": "2026-12-10T16:31:49+00:00"
   },
   {
-   "title": "The 2026 Golden Wheel Awards",
-   "url": "https://f1guydan.substack.com/p/the-2026-golden-wheel-awards",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "🏆 Welcome To The Award Ceremony Your votes are in & the 2026 Formula 1 season is officially in the books. That means it’s time to hand out awards to all the drivers who impressed you. Each winner was selected by the audience that voted in the Abu Dhabi Stat Pack. FYI, voting was conducted before the start of Sunday’s race, which means you won’t see Max Verstappen’s win in Abu Dhabi or Isack Hadjar’s pole in any of the results. Thanks for making the second annual Golden Wheel Awards a ton of fun. Now let’s get into the results! Thanks for reading F1GuyDan's DRS Zone! Subscribe for free to receive new posts and support my work. 1. Who was the top driver? 👏 3. Lando Norris, McLaren Norris…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4Dsk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5031!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4eb1dc0-4334-40e3-bd0b-1f5bd0e65e42_6000x4000.jpeg",
-   "date": "2026-12-10T16:14:07+00:00"
-  },
-  {
    "title": "McLaren to use new footage in £7.7m appeal",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1398,16 +1398,6 @@
    "summary": "What can we learn from how the 2026 season ended for 2027? F1 correspondent Andrew Benson analyses in detail.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
    "date": "2026-12-10T06:56:12+00:00"
-  },
-  {
-   "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
-   "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas Marina but was handed a five-second penalty for cutting the track in his battle with Mercedes driver George Russell. As a result, Russell jumped above him in the final result ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-09T17:25:41+00:00"
   },
   {
    "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
@@ -1490,144 +1480,14 @@
    "date": "2026-12-06T20:00:00+00:00"
   },
   {
-   "title": "2026 Abu Dhabi F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "2026 has been ‘toughest’ season as Williams boss – Vowles",
+   "url": "https://www.formula1.com/en/latest/article/vowles-concedes-2026-has-been-toughest-season-as-williams-boss-after-shocking-year.6hQ0oe7Q2Sf4h9b9jlRDvU",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. VOTING IS NOW CLOSED. Who have been the top 3 drivers this season? Who has been the most…",
-   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
-   "date": "2026-11-30T18:31:51+00:00"
-  },
-  {
-   "title": "2026 Qatar F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
-   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
-   "date": "2026-11-24T12:04:51+00:00"
-  },
-  {
-   "title": "2026 Las Vegas F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
-   "date": "2026-11-15T13:23:19+00:00"
-  },
-  {
-   "title": "2026 Interlagos F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
-   "date": "2026-11-04T19:26:53+00:00"
-  },
-  {
-   "title": "2026 Mexico F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
-   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
-   "date": "2026-10-27T11:51:15+00:00"
-  },
-  {
-   "title": "2026 Austin F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
-   "date": "2026-10-19T11:50:12+00:00"
-  },
-  {
-   "title": "2026 Singapore F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
-   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
-   "date": "2026-10-06T10:03:40+00:00"
-  },
-  {
-   "title": "2026 Malaysia F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
-   "date": "2026-09-28T08:51:29+00:00"
-  },
-  {
-   "title": "2026 Baku F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
-   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
-   "date": "2026-09-21T10:16:18+00:00"
-  },
-  {
-   "title": "2026 Madring F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
-   "date": "2026-09-09T09:21:15+00:00"
-  },
-  {
-   "title": "2026 Zandvoort F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
-   "date": "2026-08-17T11:04:53+00:00"
-  },
-  {
-   "title": "2026 Hungary F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
-   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
-   "date": "2026-07-21T12:25:23+00:00"
-  },
-  {
-   "title": "2026 Spa F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
-   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
-   "date": "2026-07-13T07:56:32+00:00"
-  },
-  {
-   "title": "2026 Austria F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
-   "date": "2026-06-22T08:59:57+00:00"
+   "sub": "pad",
+   "summary": "James Vowles has reflected on the struggles he faced at the helm of Williams over the 2026 season.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Previews/2308022192.webp",
+   "date": ""
   },
   {
    "title": "6 Winners and 5 Losers from the 2026 season",
@@ -1717,16 +1577,6 @@
    "sub": "pad",
    "summary": "We take a look at which teams are most likely to be celebrating winning the team title in 2027.",
    "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Brazil/2304186169.webp",
-   "date": ""
-  },
-  {
-   "title": "What struck me most about Antonelli just hours after his title win",
-   "url": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Mexico/GettyImages-2303048687.webp",
    "date": ""
   }
  ]
