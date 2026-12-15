@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:07:56.881508+00:00",
+ "updated": "2026-12-15T22:00:10.484054+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "source": "BBC Sport F1",
@@ -179,6 +179,106 @@
   }
  ],
  "items": [
+  {
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
+   "date": "2026-12-15T21:34:10+00:00"
+  },
+  {
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+   "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+   "date": "2026-12-15T20:49:47+00:00"
+  },
+  {
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
+   "date": "2026-12-15T20:28:45+00:00"
+  },
+  {
+   "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+   "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Epic Games chief operating officer Daniel Vogel stirred things up recently by saying the \"decomposable features\" of Grand Theft Auto 6 are not \"out of the reach of AI,\" and further, that the process of creating such an experience would be relatively simple and quick. Vogel said on December 11 that the release of OpenAI's GPT-6.3 Astra \"marks a turning point in how 3D content is made.\" \"With models at this level, we’re watching a fundamental shift in artistic expression,\" Vogel wrote on X . \"We’re moving from hands on a mouse and keyboard to manually sculpt, push vertices, and texture, to a workflow where creativity is expressed first through sketches, quick paintings, or words (spoken or…",
+   "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg",
+   "date": "2026-12-15T20:18:58+00:00"
+  },
+  {
+   "title": "Ferrari team principal favourite emerges as Hamilton reacts to Vasseur exit – round-up",
+   "url": "https://www.planetf1.com/news/ferrari-team-principal-contender-lewis-hamilton-reaction",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Off-season? What off-season? Your latest dose of F1 news is go, go, go!",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F09%2F01092429%2Ff1-ferrari-logo-2026-planetf1.jpg",
+   "date": "2026-12-15T20:02:02+00:00"
+  },
+  {
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675",
+   "date": "2026-12-15T19:48:51+00:00"
+  },
+  {
+   "title": "A San Antonio Marathoner Was Diagnosed With Rhabdomyolysis After Blacking Out in the Final Mile",
+   "url": "https://marathonhandbook.com/leroy-calk-san-antonio-marathon-rhabdomyolysis/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Leroy Calk was holding 6:00/mile pace toward a personal best when he went down 25.4 miles into the race on Dec. 6. Rhabdo is the same diagnosis named in two marathon deaths this fall. The post A San Antonio Marathoner Was Diagnosed With Rhabdomyolysis After Blacking Out in the Final Mile appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Leroy-Calk-.jpg",
+   "date": "2026-12-15T19:29:04+00:00"
+  },
+  {
+   "title": "Kenyan Half-Marathoner Emmanuel Wafula Gets Eight-Year Ban for Testosterone and Tampering",
+   "url": "https://marathonhandbook.com/emmanuel-wafula-banned-eight-years/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The Athletics Integrity Unit added four years for tampering after the hospital and dispensary he said treated him reported no record of treating him. The post Kenyan Half-Marathoner Emmanuel Wafula Gets Eight-Year Ban for Testosterone and Tampering appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Emmanuel-Wafula.jpg",
+   "date": "2026-12-15T19:24:40+00:00"
+  },
+  {
+   "title": "Jack Doohan issues Haas F1 2027 status update after Super Formula test",
+   "url": "https://www.planetf1.com/news/jack-doohan-haas-f1-2027-reserve-driver",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Jack Doohan spent the 2026 season as Haas's reserve driver.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F04%2F02154901%2Fjack-doohan-haas-f1-2026.jpg",
+   "date": "2026-12-15T19:19:55+00:00"
+  },
+  {
+   "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+   "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Garry's Mod successor s&box had a rough launch back in April: riddled with bad reviews, lambasted by complaints about AI slop, and weighed down by the backlash to its odd-looking player characters, which resembled offputting sentient sausages. Since then, Facepunch Studios founder Garry Newman has been working to turn the ship around by addressing player complaints ( often at great length ), improving the platform's engine, deep-sixing the sausage people, and making s&box free to play much earlier than planned: today, in fact. You can get s&box for free on Steam as of this morning. Via email, Newman answered a few questions about player feedback to s&box's recent changes, what players can…",
+   "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-2560-80.jpg",
+   "date": "2026-12-15T19:07:27+00:00"
+  },
   {
    "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
    "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
@@ -270,7 +370,7 @@
    "date": "2026-12-15T17:35:05+00:00"
   },
   {
-   "title": "Tesla gets green light to sell its assisted driving software across the EU",
+   "title": "Tesla gets green light to sell its assisted-driving software across the EU",
    "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
    "source": "TechCrunch",
    "category": "biz",
@@ -305,7 +405,7 @@
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+   "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
    "image": "https://techcrunch.com/wp-content/uploads/2025/05/sterling-anderson-gm.jpg?resize=1081,1200",
    "date": "2026-12-15T16:50:53+00:00"
   },
@@ -640,16 +740,6 @@
    "date": "2026-12-15T12:01:34+00:00"
   },
   {
-   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800",
-   "date": "2026-12-15T12:00:00+00:00"
-  },
-  {
    "title": "Fernando Alonso explains no Max Verstappen advice for Daytona debut",
    "url": "https://www.planetf1.com/news/fernando-alonso-max-verstappen-advice-daytona",
    "source": "PlanetF1",
@@ -668,36 +758,6 @@
    "summary": "Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
    "image": "https://cdn.mos.cms.futurecdn.net/irLNNbGC9mEpQToqm3vq8T-1920-80.png",
    "date": "2026-12-15T11:21:21+00:00"
-  },
-  {
-   "title": "Task Manager might have been telling you the wrong CPU speeds since last month, according to MS",
-   "url": "https://www.pcgamer.com/hardware/task-manager-might-have-been-telling-you-the-wrong-cpu-speeds-since-last-month-according-to-ms/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Task Manager is such a classic bit of Windows software, partly because it's easy to understand and simple. Simply open it up and get a glimpse of how your rig is running. That was until last month, when update KB5132265 (and later) appears to have borked CPU speed reporting. According to Microsoft , \"Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency. Other system monitoring tools might continue to report CPU frequency changes correctly.\" Though Task Manager is displaying the wrong speeds, Microsoft clarifies that this has no bearing on the actual operation of the CPU, and it…",
-   "image": "https://cdn.mos.cms.futurecdn.net/sM9ZgtUVQf9UdK3jNxtbAA-1920-80.jpg",
-   "date": "2026-12-15T11:17:08+00:00"
-  },
-  {
-   "title": "Nvidia confirms how to pronounce ‘en-vid-ee-uh’ after politicians kept getting it wrong at Jensen Huang’s congress hearing",
-   "url": "https://www.pcgamer.com/hardware/graphics-cards/nvidia-confirms-how-to-pronounce-en-vid-ee-uh-after-politicians-kept-getting-it-wrong-at-jensen-huangs-congress-hearing/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Nvidia CEO Jensen Huang's recent appearances in front of US government officials have taught us a few things. For one, the Nvidia chief doesn't appear to recall a lot of the details pertinent to the questioning, as per the recent transcript released from a closed-door interview . But they've also revealed that a surprising number of people, US senators included, don't know how to pronounce Nvidia . Which is something the company's official X account seems keen to clear up. ✅ en-VID-ee-uh❌ nuh-VID-ee-uh December 14, 2026 To be fair, it wasn't just Nvidia's name that was repeatedly mispronounced during the recent public hearing, and the media frenzy surrounding it. Senator Elizabeth Warren…",
-   "image": "https://cdn.mos.cms.futurecdn.net/tnVBJSEsdRiz5SYJ6bjDAL-1690-80.png",
-   "date": "2026-12-15T11:11:52+00:00"
-  },
-  {
-   "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
-   "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1455925032.jpg?resize=1200,675",
-   "date": "2026-12-15T11:00:00+00:00"
   },
   {
    "title": "Kannur: Social media influencer Amal found dead on railway track",
@@ -840,26 +900,6 @@
    "date": "2026-12-15T07:05:20+00:00"
   },
   {
-   "title": "Wanted: Permanent FIA steward as job advert emerges ahead of key F1 2027 change",
-   "url": "https://www.planetf1.com/news/fia-steward-jobs",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Formula 1 will begin a phased introduction of permanent stewards in 2027.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F10%2F02082612%2Ffia-logo-bahrain-gp-penalty.jpg",
-   "date": "2026-12-15T06:47:03+00:00"
-  },
-  {
-   "title": "Lewis Hamilton’s blunt Christian Horner admission resurfaces amid Ferrari rumours",
-   "url": "https://www.planetf1.com/news/lewis-hamilton-about-christian-horner-ferrari-rumours",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Lewis Hamilton and Christian Horner spent many a year as rivals, but Ferrari now has a team principal vacancy.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F14173801%2Flewis-hamilton-ferrari-water-bottle-planetf1.jpg",
-   "date": "2026-12-15T06:04:30+00:00"
-  },
-  {
    "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
    "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-fjord-movie-review-cristian-mungius-film-is-dressed-up-as-a-balanced-take-but-clearly-takes-a-side/article71814711.ece",
    "source": "The Hindu Cinema",
@@ -960,16 +1000,6 @@
    "date": "2026-12-15T01:09:31+00:00"
   },
   {
-   "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-   "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/oracle-logo.jpg?resize=1200,800",
-   "date": "2026-12-15T01:06:42+00:00"
-  },
-  {
    "title": "Thai founder takes airline-style room upgrades to Gulf hotels, customers first and capital later",
    "url": "https://e27.co/thai-founder-takes-airline-style-room-upgrades-to-gulf-hotels-customers-first-and-capital-later-20261213/",
    "source": "e27",
@@ -988,16 +1018,6 @@
    "summary": "Network School set out to show what happens when ambitious entrepreneurs live, learn and work together. Its experiment in Johor ended abruptly in July 2026, when Malaysian authorities revoked its business licence. Founded by American investor and former Coinbase executive Balaji Srinivasan, Network School brought together entrepreneurs, investors and digital nomads in Forest City, a development near Singapore. The project reflected Srinivasan’s broader vision of technology-driven communities organised around shared interests rather than geographical origins. The idea had appeal. Bring talented people together, provide the right environment and see what they create. But running a residential…",
    "image": "https://e27.co/wp-content/uploads/2026/10/4db02295-b53e-4d7d-9b15-d3dd4bb9b9a4.png",
    "date": "2026-12-15T01:00:40+00:00"
-  },
-  {
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
-   "date": "2026-12-15T00:46:47+00:00"
   },
   {
    "title": "‘In Waves’ movie review: A moving portrait of youth and grief",
@@ -1238,26 +1258,6 @@
    "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
    "date": "2026-12-13T21:14:00+00:00"
-  },
-  {
-   "title": "Full Results: 2026 Honolulu Marathon",
-   "url": "https://marathonhandbook.com/honolulu-marathon-2026-results/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Molly Seidel ran a negative split to finish third, 19 seconds behind defending champion Calli Hauger-Thackery, in the first marathon she has finished since 2023. The post Full Results: 2026 Honolulu Marathon appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Honolulu-Marathon-2-1.jpg",
-   "date": "2026-12-13T20:19:27+00:00"
-  },
-  {
-   "title": "Nadia Battocletti and Yann Schrub Win European Cross-Country Titles in Belgrade",
-   "url": "https://marathonhandbook.com/european-cross-country-championships-battocletti-schrub/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "The Olympic 10,000m silver medalist won in 25:47, and Schrub and Kwizera were both timed in 22:42 after a sprint to the line. The post Nadia Battocletti and Yann Schrub Win European Cross-Country Titles in Belgrade appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Nadia-Battocletti.jpg",
-   "date": "2026-12-13T20:04:24+00:00"
   },
   {
    "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
