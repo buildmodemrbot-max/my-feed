@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:55:52.494500+00:00",
+ "updated": "2026-12-16T03:32:41.579477+00:00",
  "categories": [
   {
    "id": "f1",
@@ -180,6 +180,46 @@
  ],
  "items": [
   {
+   "title": "The product is the influencer: What Vaseline’s best posts say about winning on social",
+   "url": "https://e27.co/the-product-is-the-influencer-what-vaselines-best-posts-say-about-winning-on-social-20261214/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Most heritage brands still believe they need someone else’s face to be interesting on social. A creator, a presenter, a dermatologist in a white coat. The last three months of UK skincare content suggest the opposite: the brand that won by a mile barely showed a person at all. You will have seen the story behind it. In August, a Korean creator’s pronunciation turned Vaseline into “Baseline”, and the brand leaned in with a mock rebrand. As Open Magazine argued at the time, the smart move was not inventing the meme. Vaseline joined it quickly, gave the creator the credit and let the community lead. That reading is right, but it stops at the stunt. What happened in the feed afterwards is the…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/e27-11.png",
+   "date": "2026-12-16T03:00:40+00:00"
+  },
+  {
+   "title": "Tesla’s real advantage in robots may begin after production starts",
+   "url": "https://e27.co/teslas-real-advantage-in-robots-may-begin-after-production-starts-20261215/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Tesla is reaching an unusual point in the development of its Optimus humanoid robot. It can begin manufacturing the machines before it has finished developing the capability that will make them valuable. On Tesla’s latest earnings call, Elon Musk said the company may need roughly 10,000 to 20,000 Optimus robots practising tasks so their experience can be used to improve the system. At the same time, Tesla is still developing the robot’s design, production process and artificial intelligence. The production line can therefore start producing robots while much of the work needed to turn those robots into dependable workers is still taking place. That is very different from the normal…",
+   "image": "https://e27.co/wp-content/uploads/2026/10/0.png",
+   "date": "2026-12-16T02:00:54+00:00"
+  },
+  {
+   "title": "The best lawyer for you may be on page four of Google. The Lawyer Guide wants to fix that",
+   "url": "https://e27.co/the-best-lawyer-for-you-may-be-on-page-four-of-google-the-lawyer-guide-wants-to-fix-that-20261211/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "Most people in Singapore shop for a lawyer the way they hunt for an emergency plumber: once or twice in a lifetime, under pressure, with a search bar as their only adviser. Type “divorce lawyer Singapore” and the first page fills up with sponsored links, directories and pages built to please Google’s algorithm. “You wouldn’t hire a conveyancing lawyer for a custody dispute,” says François Savard, co-founder of The Lawyer Guide. “Most people end up doing a quick Google search and finding whichever lawyer ranks first.” Lawyers have problems of their own. They cannot pay for referrals, and publicity rules ban touting, so nobody gets to call himself “the best”. The profession is also wrestling…",
+   "image": "https://e27.co/wp-content/uploads/2026/12/Francois-690-x-390.jpg",
+   "date": "2026-12-16T01:00:33+00:00"
+  },
+  {
+   "title": "My own AI caught my startup padding its signals, and most AI products are doing the same",
+   "url": "https://e27.co/my-own-ai-caught-my-startup-padding-its-signals-and-most-ai-products-are-doing-the-same-20261215/",
+   "source": "e27",
+   "category": "sg",
+   "sub": "",
+   "summary": "In the back of an ambulance, nobody cares how confident I sound. They care whether I’m right. And whatever I decide is written down, timestamped and checked. Forever. I’m a paramedic in Singapore. Alongside that work, I build OnTheRice, an AI platform that tries to spot what’s changing in the world before the crowd does. This week, my own AI caught my startup lying. The audit I didn’t want I asked my AI agent, a ChatGPT dot I named KJ Jr, one question. Are our signals real, or just headlines dressed up as signals? It went through our Signals page and came back with a verdict I’d rather not publish. Three items labelled “Live Signals”. None was fresh within 24 hours of the page’s own cutoff.…",
+   "image": "https://e27.co/wp-content/uploads/2026/10/a-2.png",
+   "date": "2026-12-16T01:00:31+00:00"
+  },
+  {
    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
    "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
    "source": "TechCrunch",
@@ -210,7 +250,7 @@
    "date": "2026-12-15T23:48:41+00:00"
   },
   {
-   "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
    "source": "TechCrunch",
    "category": "biz",
@@ -275,7 +315,7 @@
    "source": "TechCrunch",
    "category": "biz",
    "sub": "",
-   "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
    "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
    "date": "2026-12-15T20:49:47+00:00"
   },
@@ -1230,26 +1270,6 @@
    "date": "2026-12-14T03:00:43+00:00"
   },
   {
-   "title": "“Confidently wrong”: What SEA founders learnt after handing their businesses to AI agents",
-   "url": "https://e27.co/confidently-wrong-what-sea-founders-learnt-after-handing-their-businesses-to-ai-agents-20261209/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "If 2025 was the year every founder put “AI-powered” on the pitch deck, 2026 was the year AI showed up on the org chart. We asked 25 founders across Southeast Asia a simple question. Which part of your business did you hand over to AI or AI agents this year? What worked, what broke and what surprised you? And did it change roles or headcount on your team? We expected a parade of productivity statistics. What we got was closer to a confession booth. There is a 10-person team claiming to do the work of 50, and a CEO who has filled his entire C-suite with AI. One agent misquoted a price, lost money on the deal and took a beating from the customer. A meeting transcript put a parent’s words in…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/Agents_of_Chaos_listicle.jpeg",
-   "date": "2026-12-14T01:00:44+00:00"
-  },
-  {
-   "title": "Can the next employee maintain the AI workflow?",
-   "url": "https://e27.co/can-the-next-employee-maintain-the-ai-workflow-20261129/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "There’s a question I’ve started asking whenever someone shows off an internal AI workflow they’re proud of. I don’t ask how much time it saves or how accurate it is. I ask: if you left next month, who would keep this running? The pause that follows is usually a long one. 2026 was the year AI workflows stopped being experiments. Teams now run ticket routing, contract clause extraction, alert enrichment and weekly digests of customer feedback this way. Many of these were built from the bottom up, by one capable person who saw a tedious task and fixed it over a few evenings. That’s the good news. The bad news is that most were built the way side projects are built: quickly, on personal…",
-   "image": "https://e27.co/wp-content/uploads/2026/11/56b8242f-a5eb-4982-b6a8-bf2b95da23a3.png",
-   "date": "2026-12-14T01:00:03+00:00"
-  },
-  {
    "title": "Aston Martin ditch sponsor that supplies Israeli army",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1358,26 +1378,6 @@
    "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in Shanghai greenlit a framework for the 2030 power unit regulations, which confirm a return to V8 engines one year ahead of schedule. F1 will implement 2.1 litre turbocharged ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
    "date": "2026-12-11T09:31:08+00:00"
-  },
-  {
-   "title": "Sea is building the data centre its CEO said it didn’t need",
-   "url": "https://e27.co/sea-is-building-the-data-centre-its-ceo-said-it-didnt-need-20261211/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "A month ago, Forrest Li told investors that Sea would not pour money into concrete. On the group’s third-quarter earnings call, he said Sea Cloud would lean on partners and customer prepayments to fund its computing gear, and would build dedicated capacity only when customers made firm commitments. On Thursday, Sea signed a memorandum of intent with Singapore’s Economic Development Board (EDB) for a 40MW AI data centre on Jurong Island. It is the first facility the parent of Shopee, Garena and Monee will design and build itself. The commitment is more than SGD1.2 billion (about US$930 million) over ten years, with ground broken in early 2027 and operations starting by 2029. Also Read: Know…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/Sea_Data_centre.jpeg",
-   "date": "2026-12-11T08:52:00+00:00"
-  },
-  {
-   "title": "Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud",
-   "url": "https://e27.co/huawei-cloud-deepens-ecosystem-collaboration-in-asia-pacific-to-build-an-open-agentic-cloud-at-inspire-apac-2026-20261211/",
-   "source": "e27",
-   "category": "sg",
-   "sub": "",
-   "summary": "Dr. Peter Zhou, Director of the Board at Huawei and CEO of Huawei Cloud Huawei Cloud INSPIRE APAC 2026 concluded on December 10, 2026, in Singapore. At the event, Huawei Cloud launched a suite of enterprise-grade agent platforms and products for the APAC market, and teamed up with regional customers and partners to kick off the Huawei Cloud AgentArts Co-Innovation Program and the Huawei Cloud CodeArts Agent Accelerator Program. These initiatives aim to accelerate the large-scale adoption of industry agents and foster an open, thriving AI ecosystem across APAC. “APAC is a key market in Huawei Cloud’s global presence and one of the most dynamic regions for agentic AI innovation,” said Dr.…",
-   "image": "https://e27.co/wp-content/uploads/2026/12/photo2.jpg",
-   "date": "2026-12-11T08:00:22+00:00"
   },
   {
    "title": "Wheatley to become Aston Martin team principal",
