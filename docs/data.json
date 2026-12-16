@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:31:52.916561+00:00",
+ "updated": "2026-12-16T18:30:34.168353+00:00",
  "categories": [
   {
    "id": "f1",
@@ -144,8 +144,8 @@
   },
   {
    "source": "F1GuyDan's DRS Zone",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Marathon Handbook",
@@ -180,6 +180,266 @@
  ],
  "items": [
   {
+   "title": "Strava Is Scrapping Its Athlete Intelligence Summaries for an AI Chat",
+   "url": "https://marathonhandbook.com/strava-replacing-athlete-intelligence-ai-chat/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Strava CEO Mike Martin said the summaries were too basic for experienced athletes. The chat replacing them is in beta now, and getting in requires consent to Strava using your health data. The post Strava Is Scrapping Its Athlete Intelligence Summaries for an AI Chat appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/strava-1.jpg",
+   "date": "2026-12-16T18:29:21+00:00"
+  },
+  {
+   "title": "Horner receives Ecclestone Ferrari backing as first F1 2027 launch revealed – round-up",
+   "url": "https://www.planetf1.com/news/christian-horner-ferrari-backing-f1-2027-launch",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Your Wednesday F1 news round-up is go, go, go!",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F04%2F24153014%2Fchristian-horner-monaco-2025-planetf1.jpg",
+   "date": "2026-12-16T18:05:17+00:00"
+  },
+  {
+   "title": "Marathon's fantastic Symbiosis update sets the stage for a true Bungie comeback",
+   "url": "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "In a more perfect world, we'd be celebrating Marathon earning a proper spot on PC Gamer's GOTY list. But I knew better than to make a case for it to the wider group—not many of my coworkers played the best multiplayer FPS that came out this year, and several of those who did bounced off of it pretty hard. So I'm left to defend its honor as my 2026 personal pick. Honestly I wasn't sure my heart was in it either, because, after a passionate 80-hour love affair that culminated in a 90% review , I had barely fired Marathon up in months. Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game…",
+   "image": "https://cdn.mos.cms.futurecdn.net/5MZcYJv7KoVLMW7VULyf4X-1920-80.jpg",
+   "date": "2026-12-16T18:01:00+00:00"
+  },
+  {
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
+   "date": "2026-12-16T18:00:00+00:00"
+  },
+  {
+   "title": "IFFK 2026 | ‘No Paradise If You Are Killed by a Woman’ movie review: A war drama with a human core",
+   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-no-paradise-if-you-are-killed-by-a-woman-movie-review/article71823012.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "Norwegian-Kurdish director Halkawt Mustafa’s war drama No Paradise If You Are Killed by a Woman, screened in the World Cinema section at the 31st IFFK, follows sniper Vian in war-torn Mosul as she searches for her sister, Helin, amid ISIS atrocities",
+   "image": "https://th-i.thgim.com/public/incoming/bqf796/article71823205.ece/alternates/LANDSCAPE_1200/NO%20PARADISE%20IF%20YOU%20ARE%20KILLED%20BY%20A%20WOMAN.jpg",
+   "date": "2026-12-16T17:55:22+00:00"
+  },
+  {
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
+   "date": "2026-12-16T17:39:53+00:00"
+  },
+  {
+   "title": "Oscar 2027: Three India-set short films in Oscars shortlist",
+   "url": "https://www.thehindu.com/entertainment/movies/99th-academy-awards-shortlist-indian-shorts-we-were-here-getar-hero-advance-gondhal-angh-out-of-oscar-race/article71821839.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The country's official entry Gondhal and Naga film Angh didn't make the cut in the international feature film category",
+   "image": "https://th-i.thgim.com/public/entertainment/movies/i8kubc/article71821894.ece/alternates/LANDSCAPE_1200/Stills%20from%20%E2%80%98We%20Were%20Here%E2%80%99%20and%20%E2%80%98Getar%20Hero%E2%80%99",
+   "date": "2026-12-16T17:37:08+00:00"
+  },
+  {
+   "title": "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'",
+   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "We received a bagful of new information about The Witcher 4 in the wake of The Game Awards . Lady Gaga is in it! It's doubling down on Witcher schools! We'll meet the King that Ciri was once supposed to marry! But there's one detail CD Projekt has spilled that is clearly more important than any of these—The Witcher 4 is bringing back my favourite elven bad boy, Iorveth. The one-eyed, pointy-eared rebel was one of the key players in The Witcher 2: Assassins of Kings , regarded by many as the sequel's best character. Despite this, Iorveth never appeared in The Witcher 3: Wild Hunt . He was supposed to, originally, but the questline he would have featured in was cut, and Iorveth with it. Now…",
+   "image": "https://cdn.mos.cms.futurecdn.net/haVaswfiLqmtHRQckYVFiA-1920-80.jpg",
+   "date": "2026-12-16T17:33:09+00:00"
+  },
+  {
+   "title": "Over 50 million smartphones are forecast to get refurbished memory in 2027, and here's hoping us PC gamers benefit from the initiative",
+   "url": "https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Let's face it. It seems like the memory crisis is going to continue for at least a little while, and hardware manufacturers are going to have to make compromises until then. Some have opted for less speedy drives and memory modules; others for less capacious ones. But in 2027, it seems like 50 million smartphones might end up using refurbished memory to cut down costs. That's according to a report by Counterpoint Research , which estimates phones with refurbished memory will more than double in 2027, from 20 million in 2026. That means the global shipments of phones with refurbished memory would jump from 1.9% to 4.9%. The problem here is the pricing of memory, thanks to constrained supply.…",
+   "image": "https://cdn.mos.cms.futurecdn.net/WjZrVuAD5PzQc8q9V3fmZV-1920-80.jpg",
+   "date": "2026-12-16T17:26:19+00:00"
+  },
+  {
+   "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+   "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/12/fervo-geothermal-site-at-night.jpg?resize=1200,675",
+   "date": "2026-12-16T17:17:57+00:00"
+  },
+  {
+   "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
+   "url": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman before settling into a long media session. A new team principal will be named, but the impression is that Vigna, who ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVP44G0/s6/benedetto-vigna-ferrari-ceo-2.jpg",
+   "date": "2026-12-16T17:03:19+00:00"
+  },
+  {
+   "title": "Ferrari reveals name and launch date for 2027 F1 car",
+   "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello. The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with select media, including Autosport, at the Scuderia's headquarters in Maranello. F1 is holding its second mass ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdKWY/s6/lewis-hamilton-ferrari-2.jpg",
+   "date": "2026-12-16T17:00:02+00:00"
+  },
+  {
+   "title": "'Patching closes the door,' warns Bitdefender about MS server vulnerability: 'But it does not kick out attackers who already opened a window from inside the house'",
+   "url": "https://www.pcgamer.com/software/security/patching-closes-the-door-warns-bitdefender-about-ms-server-vulnerability-but-it-does-not-kick-out-attackers-who-already-opened-a-window-from-inside-the-house/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "As our Jacob recently pointed out, it sure feels like we're living in the middle of a cybersecurity apocalypse at the moment. One of the most recent high-profile incidents came in the form of a critical vulnerability discovered in Microsoft's .Net framework, nicknamed \" NemesIIS ,\" which admins rushed to patch as exploitations began last week. However, cybersecurity provider Bitdefender has warned that patching the hole is only the first step. In a blog post entitled \" Surviving NemesIIS is only phase one ,\" the company advises IT teams not to rest on their laurels. \"The attackers’ goal in this first phase was to implant backdoors, and a patch does not remove a backdoor,\" says Martin Zugec,…",
+   "image": "https://cdn.mos.cms.futurecdn.net/ApGqN9KfCL4Q8fk5ymeY8B-2560-80.jpg",
+   "date": "2026-12-16T16:56:55+00:00"
+  },
+  {
+   "title": "Cadillac F1 owners cleared from criminal investigation in United States",
+   "url": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September. Said complaint alleged that Walter used his organisations - TWG Global, alongside Delaware Life Insurance and ... Keep reading",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXywp56/s6/sergio-perez-cadillac-racing-2.jpg",
+   "date": "2026-12-16T16:49:01+00:00"
+  },
+  {
+   "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It's rather strange living in a post- Grand Theft Auto 6 world. After reaching astronomical heights of hype over the span of a decade, we finally got our hands on it last month. It's been a pretty surreal experience dipping into Leonida whenever I want, but it turns out I could have been playing it a lot earlier if I was the star of a Sony-backed TV show. During an interview with IGN for Avengers: Doomsday, actor Anthony Mackie (Falcon/Captain America) revealed that he's had access to GTA 6 for way longer than any of us mere mortals: \"Well, I have a number one show that's on Peacock and I co-produce with Sony, so I've had it for some time. It's a great game. I enjoyed it. I got it like…",
+   "image": "https://cdn.mos.cms.futurecdn.net/bvQL82yRZZPWDccAo5xwMT-1452-80.jpg",
+   "date": "2026-12-16T16:30:39+00:00"
+  },
+  {
+   "title": "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything",
+   "url": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Are you one of the several people excited for the next Nvidia Shield? If so, I have potentially good news for you. As reported by Android Authority , an update was recently made to the code for the Android Open Source Project that changes how Android devices handle Dolby Vision Video. This change was made by Nvidia engineers and references a \"darcy_nova.\" Then, over on the Cobalt GitHub , which powers the TV YouTube app, it references a new Nvidia Shield with \"darcy_nova\" in brackets, linking the code word to the device. Those YouTube fixes also reference the next Nvidia Shield as having 4 GB of memory, as well as using Android 16 (which rolled out earlier this year). That's a bump from…",
+   "image": "https://cdn.mos.cms.futurecdn.net/82YfSybWYwhPxQSN23VjUg-1280-80.jpg",
+   "date": "2026-12-16T16:11:55+00:00"
+  },
+  {
+   "title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
+   "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It's hard to believe that it's finally happening, but it's happening. Squadron 42 , the Star Citizen singleplayer campaign that was first announced as part of the game's Kickstarter in 2012, has announced a release date of June 30, 2027. Squadron 42 was described as \"a Wing Commander style\" game mode in that long-ago campaign , and it sure sounds like it. From today's announcement: \"Set in the year 2945, the United Empire of Earth faces an uncertain future as threats from outlaws and hostile alien forces emerge from the darkest reaches of space. As a new recruit in the UEE Navy, players are thrust into the heart of the conflict, stationed aboard a massive capital ship, where they’ll live…",
+   "image": "https://cdn.mos.cms.futurecdn.net/xujwArJRuRerpwz6BhxiUn-1920-80.jpg",
+   "date": "2026-12-16T16:06:15+00:00"
+  },
+  {
+   "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
+   "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "CDPR is continuing to develop the concept of Witcher schools in The Witcher 4 , after they played a significant role in the previous game—but they aren't really part of the books. The whole idea was spawned from a throwaway line in The Last Wish, which author Andrzej Sapkowski now considers a mistake . \"A single sentence about some 'school of the Wolf' mysteriously made its way into The Last Wish,\" Sapkowski explained in a Reddit AMA back in 2025. \"I later deemed it unworthy of development and narratively incorrect, even detrimental to the plot. Therefore, later I never included or referenced any Witcher Gryffindors or Slytherins again. Never.\" This hasn't turned CDPR off the idea, though,…",
+   "image": "https://cdn.mos.cms.futurecdn.net/h6CBcER4ecWGTSWuwNkjT-2560-80.jpg",
+   "date": "2026-12-16T16:05:42+00:00"
+  },
+  {
+   "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+   "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "That can fund a lot of nuclear weapons.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/11/north-korea-nuclear-crypto-theft.jpg?resize=1200,800",
+   "date": "2026-12-16T16:03:47+00:00"
+  },
+  {
+   "title": "Alex Dunne confirms next career move away from F1 in historic announcement",
+   "url": "https://www.planetf1.com/news/alex-dunne-f2-champion-indycar-move",
+   "source": "PlanetF1",
+   "category": "f1",
+   "sub": "pad",
+   "summary": "Alex Dunne is undertaking a first for a reigning Formula 2 champion.",
+   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F16155409%2Falex-dunne-celebration-f2-title-planetf1.jpg",
+   "date": "2026-12-16T15:55:37+00:00"
+  },
+  {
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
+   "date": "2026-12-16T15:54:58+00:00"
+  },
+  {
+   "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+   "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Echo-Show-16-Device-Hero-1080x1080-1.png?w=1080",
+   "date": "2026-12-16T15:43:42+00:00"
+  },
+  {
+   "title": "IFFK 2026 | The mother-daughter duo behind the dark mother-daughter drama Ouroboros",
+   "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-the-mother-daughter-duo-behind-the-dark-mother-daughter-drama-ouroboros/article71823638.ece",
+   "source": "The Hindu Cinema",
+   "category": "tamil",
+   "sub": "news",
+   "summary": "The film portrays a cold, indifferent and criminal-minded mother, just out of jail, and her young daughter, who accompanies her mother in a brutal coming-of-age journey. Agne Ditkovskyte plays the mother in the film directed by her real-life mother Tanya Lyutaeva",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/kzyx52/article71823614.ece/alternates/LANDSCAPE_1200/IMG_20261216_153700379.jpg",
+   "date": "2026-12-16T15:35:20+00:00"
+  },
+  {
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
+   "date": "2026-12-16T15:34:04+00:00"
+  },
+  {
+   "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
+   "url": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "It was very cool to be brought in on that, and also very aware of the expectation and the shoulders of giants that I'm stepping onto.\" Matthew Mercer Primarily, he's found working with Digital Extremes to be very positive: \"As people who have existed in the gaming space for a long time, it's sadly not that common to have a company like DE that has been so proactive in how it engages its community, being able to do everything it can to provide the best experience and the best quality without a lot of the kind of larger publisher rigmarole that we're often having to sift through. \"It was very cool to be brought in on that, and also very aware of the expectation and the shoulders of giants…",
+   "image": "https://cdn.mos.cms.futurecdn.net/p3wSvbTG6GrZHFzmGs7Vvc-1920-80.png",
+   "date": "2026-12-16T15:33:18+00:00"
+  },
+  {
+   "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
+   "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "EA is being merged with Savvy Games Group to create Savvy Entertainment, a new organisation that combines the games companies owned by Saudi Arabia's Public Investment Fund. Reported by Variety , Savvy Entertainment will be headed by Andrew Wilson, who will also remain CEO of EA. Savvy Entertainment will oversee everything from long-running EA series like Battlefield and EA FC, to mobile games like Pokémon Go developed and published by Scopely, which was acquired by the PIF in 2023. EA will continue to operate as a \"discrete company and brand\" under the new corporate structure, according to the report. Reports surrounding a potential merger between EA and Savvy Games Group began to…",
+   "image": "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-2560-80.jpg",
+   "date": "2026-12-16T15:30:34+00:00"
+  },
+  {
    "title": "Orange Collective has a new playbook for AI-native venture capital",
    "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
    "source": "TechCrunch",
@@ -206,7 +466,7 @@
    "category": "run",
    "sub": "",
    "summary": "Watch or listen to the latest episode of For Better Or For Worse below. More From For Better Or For Worse The post My Debut Marathon Reveal! (Only 12 Weeks Away) | For Better or For Worse appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/my-debut-marathon-reveal-only-12-weeks-away-for-better-or-for-worse-hDcphby55vg.jpg",
    "date": "2026-12-16T14:58:05+00:00"
   },
   {
@@ -360,16 +620,6 @@
    "date": "2026-12-16T11:44:28+00:00"
   },
   {
-   "title": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
-   "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Capcom's brilliantly weird sci-fi shooter Pragmata has passed 3 million copies sold, demonstrating that big-budget developers can actually make new things and have them be successful. The publisher announced the milestone in a press release , stating that sales of Pragmata had \"continued to show solid growth\", since the game launched on April 17. Most of these sales occurred within the first three months of launch, surpassing the 2.5 million mark in July. Pragmata was a big ol' gamble for Capcom, a throwback to the Xbox 360 era of linear third-person-shooters, distinguished by its peculiar infusion of hacking mechanics into its gunplay (and the fact that you spend most of the game with a…",
-   "image": "https://cdn.mos.cms.futurecdn.net/DxMSRZdDDPki4VkVe8oL3f-1920-80.jpg",
-   "date": "2026-12-16T11:38:46+00:00"
-  },
-  {
    "title": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’",
    "url": "https://www.planetf1.com/news/max-verstappen-gianpiero-lambiase-red-bull-radio-telling-off",
    "source": "PlanetF1",
@@ -478,16 +728,6 @@
    "summary": "CHENNAI: Actors from the 1980s came together at a beach resort in Mamallapuram on December 13 for the 13th edition of their annual reunion, titled ‘Class of 80s Reunion 2026’. Marking 17 years since the tradition began, the gathering brought together several prominent stars from the era for an evening of nostalgia and camaraderie. The reunion saw the participation of actors Rajkumar Sethupathy, Arjun, Jayaram, Naresh, Ramesh Aravind and Bhanuchander, along with actresses Suhasini Mani Ratnam, Khushbu Sundar, Revathy, Nadiya, Poornima Bhagyaraj, Ramya Krishnan, Shobana, Radha, Lissy Lakshmi, Sujatha Vijayakumar, Poonam Dhillon and Sumalatha. The artistes travelled from Chennai, Kerala,…",
    "image": "https://media.assettype.com/dt-next%2F2026-12-16%2Fclls36i6%2F1-17.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-16T09:27:00+00:00"
-  },
-  {
-   "title": "99th Academy Awards shortlist: Indian shorts ‘We Were Here’, ‘Getar Hero’ advance, ‘Gondhal’, ‘Angh’ out of Oscar race",
-   "url": "https://www.thehindu.com/entertainment/movies/99th-academy-awards-shortlist-indian-shorts-we-were-here-getar-hero-advance-gondhal-angh-out-of-oscar-race/article71821839.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "The final nominations for the 99th Academy Awards will be announced on January 21, 2027, with the ceremony scheduled to take place on March 14 at the Dolby Theatre in Los Angeles.",
-   "image": "https://th-i.thgim.com/public/entertainment/movies/i8kubc/article71821894.ece/alternates/LANDSCAPE_1200/Stills%20from%20%E2%80%98We%20Were%20Here%E2%80%99%20and%20%E2%80%98Getar%20Hero%E2%80%99",
-   "date": "2026-12-16T09:17:34+00:00"
   },
   {
    "title": "Lewis Hamilton former ally included in new Cadillac F1 departures – reports",
@@ -780,33 +1020,13 @@
    "date": "2026-12-15T23:35:00+00:00"
   },
   {
-   "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
-   "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "In mid-December every year Steam informs us how many hours we left Bongo Cat running for, or whichever second-screen game consumed way too much of our time over the previous 12 months. In a delightful swarm of infographics it breaks down how many achievements we unlocked, how many games we played, what genres and themes we leaned into, and the stark percentage of how much time we spent playing with controller versus keyboard + mouse. That last stat won't show up if you didn't bust out the controller much this year (mine only sees use in racing, fighting, and Yakuza games), but it does count Steam Deck hours. If you replayed Baldur's Gate 3 on the couch in 2026 that'll explain why suddenly…",
-   "image": "https://cdn.mos.cms.futurecdn.net/cJ5UsnAyeCLjdYB4U2CWYb-2560-80.jpg",
-   "date": "2026-12-15T23:32:02+00:00"
-  },
-  {
-   "title": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where they go from here",
-   "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "2026 was not a good year for 1047 Games. After cooking up a surprise hit in 2019 with Splitgate, the studio stumbled badly with Splitgate 2, and an effort to relaunch (and rename ) the game at the end of 2025 didn't turn things around. Its Titanfall-inspired followup Empulse , revealed in May 2026, showed some potential but failed to catch fire, and by August, amidst sagging player numbers and deep layoffs, work on both games was halted . In a post-mortem released today, 1047 Games co-founders Ian Proulx and Nicholas Bagamian shared their thoughts on how it all went so wrong after such a strong start, what they're doing to address it, and where the studio goes from here. It's a surprisingly…",
-   "image": "https://cdn.mos.cms.futurecdn.net/dzJKLFTFmMGxzUcBukbegk-1920-80.jpg",
-   "date": "2026-12-15T22:25:04+00:00"
-  },
-  {
    "title": "The Barkley Marathons Runner Who Cooked the Campfire Chicken Has Died",
    "url": "https://marathonhandbook.com/rich-limacher-barkley-marathons-dies/",
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
    "summary": "Rich Limacher started the Barkley 10 times, finished one loop and took over cooking the chicken served at the race's campfire. He died Dec. 11 after he was struck by a vehicle near his home. The post The Barkley Marathons Runner Who Cooked the Campfire Chicken Has Died appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Rich-Limacher.jpg",
    "date": "2026-12-15T22:17:04+00:00"
   },
   {
@@ -816,48 +1036,8 @@
    "category": "run",
    "sub": "",
    "summary": "The PTL will also start in Les Contamines, while the UTMB, CCC and OCC keep their Chamonix finishes under a plan that moves runners out of town without cutting the 10,000-runner field. The post UTMB Will Move Some Races Out of Chamonix From 2027 appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/utmb26-occ-fo-00-0104.jpg",
    "date": "2026-12-15T22:07:00+00:00"
-  },
-  {
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
-   "date": "2026-12-15T21:34:10+00:00"
-  },
-  {
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-   "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
-   "date": "2026-12-15T20:49:47+00:00"
-  },
-  {
-   "title": "Will a cuter robot get physical AI into homes faster?",
-   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
-   "date": "2026-12-15T20:28:45+00:00"
-  },
-  {
-   "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
-   "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Epic Games chief operating officer Daniel Vogel stirred things up recently by saying the \"decomposable features\" of Grand Theft Auto 6 are not \"out of the reach of AI,\" and further, that the process of creating such an experience would be relatively simple and quick. Vogel said on December 11 that the release of OpenAI's GPT-6.3 Astra \"marks a turning point in how 3D content is made.\" \"With models at this level, we’re watching a fundamental shift in artistic expression,\" Vogel wrote on X . \"We’re moving from hands on a mouse and keyboard to manually sculpt, push vertices, and texture, to a workflow where creativity is expressed first through sketches, quick paintings, or words (spoken or…",
-   "image": "https://cdn.mos.cms.futurecdn.net/AcdJAwhDDrMcgdCiMZLoN6-1920-80.jpg",
-   "date": "2026-12-15T20:18:58+00:00"
   },
   {
    "title": "Ferrari team principal favourite emerges as Hamilton reacts to Vasseur exit – round-up",
@@ -870,23 +1050,13 @@
    "date": "2026-12-15T20:02:02+00:00"
   },
   {
-   "title": "AI agents are running into a busywork problem",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675",
-   "date": "2026-12-15T19:48:51+00:00"
-  },
-  {
    "title": "A San Antonio Marathoner Was Diagnosed With Rhabdomyolysis After Blacking Out in the Final Mile",
    "url": "https://marathonhandbook.com/leroy-calk-san-antonio-marathon-rhabdomyolysis/",
    "source": "Marathon Handbook",
    "category": "run",
    "sub": "",
    "summary": "Leroy Calk was holding 6:00/mile pace toward a personal best when he went down 25.4 miles into the race on Dec. 6. Rhabdo is the same diagnosis named in two marathon deaths this fall. The post A San Antonio Marathoner Was Diagnosed With Rhabdomyolysis After Blacking Out in the Final Mile appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Leroy-Calk-.jpg",
    "date": "2026-12-15T19:29:04+00:00"
   },
   {
@@ -896,38 +1066,8 @@
    "category": "run",
    "sub": "",
    "summary": "The Athletics Integrity Unit added four years for tampering after the hospital and dispensary he said treated him reported no record of treating him. The post Kenyan Half-Marathoner Emmanuel Wafula Gets Eight-Year Ban for Testosterone and Tampering appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Emmanuel-Wafula.jpg",
    "date": "2026-12-15T19:24:40+00:00"
-  },
-  {
-   "title": "Jack Doohan issues Haas F1 2027 status update after Super Formula test",
-   "url": "https://www.planetf1.com/news/jack-doohan-haas-f1-2027-reserve-driver",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Jack Doohan spent the 2026 season as Haas's reserve driver.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F04%2F02154901%2Fjack-doohan-haas-f1-2026.jpg",
-   "date": "2026-12-15T19:19:55+00:00"
-  },
-  {
-   "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
-   "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Garry's Mod successor s&box had a rough launch back in April: riddled with bad reviews, lambasted by complaints about AI slop, and weighed down by the backlash to its odd-looking player characters, which resembled offputting sentient sausages. Since then, Facepunch Studios founder Garry Newman has been working to turn the ship around by addressing player complaints ( often at great length ), improving the platform's engine, deep-sixing the sausage people, and making s&box free to play much earlier than planned: today, in fact. You can get s&box for free on Steam as of this morning. Via email, Newman answered a few questions about player feedback to s&box's recent changes, what players can…",
-   "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-2560-80.jpg",
-   "date": "2026-12-15T19:07:27+00:00"
-  },
-  {
-   "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-   "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/spotify-audiobooks-dec-2026.png?resize=1200,458",
-   "date": "2026-12-15T18:55:14+00:00"
   },
   {
    "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
@@ -940,76 +1080,6 @@
    "date": "2026-12-15T18:51:14+00:00"
   },
   {
-   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The fund will value Stripe at $159 billion.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/06/money-grab-bryce.jpg?resize=1200,675",
-   "date": "2026-12-15T18:44:04+00:00"
-  },
-  {
-   "title": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
-   "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "ott",
-   "summary": "",
-   "image": "https://th-i.thgim.com/public/news/national/kerala/8lmzul/article71818657.ece/alternates/LANDSCAPE_1200/ottanjaval%20maram%202.jpg",
-   "date": "2026-12-15T18:10:28+00:00"
-  },
-  {
-   "title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
-   "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Subnautica 2 enjoyed a hugely successful early access launch, with Unknown Worlds' aquatic survival sim selling 5 million copies within its first two months on sale. But this success was by no means guaranteed, not least due to its remarkable pre-release drama that saw publisher Krafton fire Unknown Worlds' leadership in an apparent attempt to avoid paying a substantial bonus to the company, before being ordered to rehire the game's CEO by a judge, who also granted an extension on the studio's chances of qualifying for that bonus. In the end, it all turned out well for Unknown Worlds. But Subnautica 2's creative director, Anthony Gallegos, did have alternative plans for the game's story if…",
-   "image": "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg",
-   "date": "2026-12-15T17:50:41+00:00"
-  },
-  {
-   "title": "Brundle reacts to Fred Vasseur Ferrari exit as Hamilton-Leclerc dynamic addressed",
-   "url": "https://www.planetf1.com/news/fred-vasseur-ferrari-resignation-martin-brundle",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Martin Brundle has had his say as Fred Vasseur exits as Ferrari team principal.",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F15100605%2Ffred-vasseur-ferrari-drink-logo-planetf1.jpg",
-   "date": "2026-12-15T17:50:24+00:00"
-  },
-  {
-   "title": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
-   "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "What's up with Marvel Rivals ' competitive scene now? We've seen players using configs to cheat , a bounty system where players can sabotage streamers' matches, and some really confusing smurfing antics . Well, none of that is happening right now (at least not to my knowledge), instead we have something new to deal with: a throwing epidemic. Marvel Rivals players have reported an unusually high amount of teammates purposely throwing games, something that NetEase, to its credit, picked up on rather quickly. Notice on Disruptive Gameplay and Intentional Deranking in Competitive ModeWe've recently noticed players in the community reporting unusual losing streaks in Competitive Mode. Community…",
-   "image": "https://cdn.mos.cms.futurecdn.net/3GZ2XXkGAKsH5XsbcbMGLi-1920-80.png",
-   "date": "2026-12-15T17:39:14+00:00"
-  },
-  {
-   "title": "Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%",
-   "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Xbox has revealed the first project from its Xbox Labs division—a new version of its Game Pass for PC app which the company claims is significantly faster and less memory intensive. Xbox Labs was announced back in October by CEO Asha Sharma, in response to the recent rapid uptick in decompilation projects facilitated by AI coding tools like Claude. While Sharma avoided using the term \"AI\" in the press release, describing the role of Xbox Labs as \"to turn emerging ideas into things our players and developers can experience\", she noted that \"coding became the first major workload for agents because they can write, run, and test software,\" and that \"games share many of those same properties.\"…",
-   "image": "https://cdn.mos.cms.futurecdn.net/WC6bGUCypPXHqMYFTQMMSk-935-80.jpg",
-   "date": "2026-12-15T17:38:10+00:00"
-  },
-  {
-   "title": "Total War: Warhammer's new siege rework includes gates that fight back, rats climbing walls, and ghost units ignoring them entirely",
-   "url": "https://www.pcgamer.com/games/strategy/total-war-warhammers-new-siege-rework-includes-gates-that-fight-back-rats-climbing-walls-and-ghost-units-ignoring-them-entirely/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Total War: Warhammer's siege rework has been discussed for a long time, both by the community and in blog posts by Creative Assembly. Today, in the end of year Show and Tell livestream, we finally got a rundown of many of the features this rework is set to bring, as Milcho Vasilev, Lead Game Designer, explained what's coming ( at 44:45 in the stream ). Here are some of the most notable inclusions for me: No more pocket ladders : This feature of the rework has been talked about for a long time. Units can no longer run up to walls and whip out ladders, but will have to build them before a battle and roll them towards the walls, as in the historical games. We got a look at the different ladder…",
-   "image": "https://cdn.mos.cms.futurecdn.net/hLGhVMbjD5fg9bHiZ6Xjhb-2560-80.jpg",
-   "date": "2026-12-15T17:37:24+00:00"
-  },
-  {
    "title": "Verstappen race engineer Lambiase to join McLaren in July",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1018,16 +1088,6 @@
    "summary": "McLaren reach a deal with Red Bull for Max Verstappen's former race engineer Gianpiero Lambiase to join as their chief racing officer on 1 July next year.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d1c2/live/90626e00-f8a8-11f1-94a5-a7bbb50a8a75.jpg",
    "date": "2026-12-15T17:35:05+00:00"
-  },
-  {
-   "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/04/GettyImages-1387689268.jpg?resize=1200,800",
-   "date": "2026-12-15T17:25:56+00:00"
   },
   {
    "title": "Ferrari drivers react to Vasseur's exit",
@@ -1040,16 +1100,6 @@
    "date": "2026-12-15T16:59:28+00:00"
   },
   {
-   "title": "Total War: Warhammer 40k gives us our first look at the Aeldari and Orks going toe-to-toe, including Ghazghkull Thraka",
-   "url": "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Things have been relatively quiet on the Total War: Warhammer 40k front since Gamescom, but Creative Assembly has finally given us our first look at the Aeldari, plus a closer look at the Orks, in their end of year Show and Tell livestream. The segment in question showed off a clip compilation from three custom battles between the two factions (starting at 1:08:59 in the stream ), which Dave Petry, Battle Product Owner, gave some commentary on, clarifying that this is pre-alpha. It wasn't the most in depth look, but there are some notable things: Lots of units : We got to see Guardians, Howling Banshees, Dark Reapers, Grav Tanks, Support Weapon platforms, Rangers, Seer Council, a…",
-   "image": "https://cdn.mos.cms.futurecdn.net/8JbDZpsMvX9dN4oJG2MQ7o-2560-80.png",
-   "date": "2026-12-15T16:59:00+00:00"
-  },
-  {
    "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
    "url": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "source": "Autosport",
@@ -1058,16 +1108,6 @@
    "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi finale, culminating in victory with Max Verstappen - whom Lambiase has engineered since the Dutchman joined the squad in 2016. After serving a six-month spell of ... Keep reading",
    "image": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
    "date": "2026-12-15T16:42:19+00:00"
-  },
-  {
-   "title": "IFFK 2026 | ‘The Guest’ movie review: A visitor who keeps you guessing",
-   "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-the-guest-movie-review-a-visitor-who-keeps-you-guessing/article71814376.ece",
-   "source": "The Hindu Cinema",
-   "category": "tamil",
-   "sub": "news",
-   "summary": "A captivating character study of human behaviour, this dramedy draws viewers into a world where appearances and intentions are rather ambiguous",
-   "image": "https://th-i.thgim.com/public/incoming/vhmxed/article71814724.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-14%20at%2020.04.15.jpeg",
-   "date": "2026-12-15T16:21:44+00:00"
   },
   {
    "title": "Williams to unveil F1 2027 livery on date of 50th anniversary",
@@ -1096,7 +1136,7 @@
    "category": "run",
    "sub": "",
    "summary": "No medical examiner has ruled on either cause of death, and the national registry of race-day cardiac arrests has confirmed just one runner whose heart was stopped by the potassium spike rhabdomyolysis can cause. The post Doctors Doubt Rhabdomyolysis Caused the Deaths of Rachel Apa and Anthony Ellis appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Rhabdo.jpg",
    "date": "2026-12-15T13:15:10+00:00"
   },
   {
@@ -1106,7 +1146,7 @@
    "category": "run",
    "sub": "",
    "summary": "Returning runners took 17,087 of the 37,000 bibs before the draw, which closes Dec. 21. Last year about one entrant in three got in, far better odds than London or Chicago offer. The post The 2027 Valencia Marathon Ballot Opens With Fewer Places Than Last Year appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-NR.jpg",
    "date": "2026-12-15T13:11:50+00:00"
   },
   {
@@ -1196,7 +1236,7 @@
    "category": "run",
    "sub": "",
    "summary": "Juan Antonio Cuadrillero ran 1:08:24 on Sunday, 68 days after his 55th birthday, finishing 43 seconds inside the time Russia's Aleksandr Rogoten set in Valencia in October. The post A Spanish Masters Runner Sets an Over-55 Half-Marathon World Best in Seville appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Juan-Antonio-Cuadrillero-1.jpg",
    "date": "2026-12-15T01:20:09+00:00"
   },
   {
@@ -1206,7 +1246,7 @@
    "category": "run",
    "sub": "",
    "summary": "Marcus Forsman of Fulham Running Club won in 3:17:40 after 34 laps of IKEA Croydon, where the sofas were open for breaks and the finisher's medal came flat-packed. The post 120 Runners Ran a Full Marathon Inside a London IKEA Store appeared first on Marathon Handbook .",
-   "image": "",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Ikea-Marathon-2.jpg",
    "date": "2026-12-15T01:15:40+00:00"
   },
   {
@@ -1218,16 +1258,6 @@
    "summary": "[L-R] Aixel co-founders Muhammed Raheez, Jayesh Krishnan, and Nikhil Paul Every day, somewhere in India or the Gulf, a business owner pays Meta for a “conversion” that is really just a stranger typing “Hi” on WhatsApp. The ad dashboard counts it as a win. Three follow-ups later, the sales team finds out the stranger was only browsing. Nobody tells the algorithm. Aixel has built its business in that gap between what an ad platform counts and what a business actually earns. Nikhil Paul (CEO) co-founded the startup in 2025 with two partners who learnt the trade at fintechs OPEN, PayU and Citrus. Aixel connects marketing and sales data and sends real business outcomes back to Meta and Google,…",
    "image": "https://e27.co/wp-content/uploads/2026/12/Aixel_team.jpeg",
    "date": "2026-12-15T01:15:25+00:00"
-  },
-  {
-   "title": "Red Cross Volunteer Dies After Collapsing at the Monterrey Marathon",
-   "url": "https://marathonhandbook.com/monterrey-marathon-runner-death/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Elena Paniagua Blanco, 40, went down 37K into Sunday's race in northern Mexico. No cause of death has been given, and organizers separately stopped the race at 12:30 p.m. because of the heat. The post Red Cross Volunteer Dies After Collapsing at the Monterrey Marathon appeared first on Marathon Handbook .",
-   "image": "",
-   "date": "2026-12-15T01:09:31+00:00"
   },
   {
    "title": "Thai founder takes airline-style room upgrades to Gulf hotels, customers first and capital later",
@@ -1330,36 +1360,6 @@
    "date": "2026-12-13T09:15:24+00:00"
   },
   {
-   "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
-   "url": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed, however, is that Bearman did it with a prototype of the team’s new upside-down rear wing that wasn’t initially meant to be raced. It is a curious detail because the wing ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-   "date": "2026-12-12T17:04:09+00:00"
-  },
-  {
-   "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
-   "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "max",
-   "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the Dakar Rally for the second time in his career in January, while Max Verstappen will compete in the Rolex 24 at Daytona, which, following the Nurburgring 24 Hours, will mark his ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMdpo5K2/s6/fernando-alonso-aston-martin-f-3.jpg",
-   "date": "2026-12-12T14:00:02+00:00"
-  },
-  {
-   "title": "McLaren questions consistency in response to rejected right of review",
-   "url": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "category": "f1",
-   "sub": "race",
-   "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday, the FIA stewards handled McLaren's right of review petition against the Briton’s penalty, which lost him fourth to George Russell and cost McLaren enough points to slip behind ... Keep reading",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-12T11:40:02+00:00"
-  },
-  {
    "title": "FIA rejects McLaren bid to overturn Norris penalty",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport F1",
@@ -1388,16 +1388,6 @@
    "summary": "Aston Martin appoint former Audi team principal Jonathan Wheatley to lead their Formula 1 operations.",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b300/live/6022d100-f4d2-11f1-9160-45f9eb3457b6.jpg",
    "date": "2026-12-10T17:02:49+00:00"
-  },
-  {
-   "title": "The 2026 Golden Wheel Awards",
-   "url": "https://f1guydan.substack.com/p/the-2026-golden-wheel-awards",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "🏆 Welcome To The Award Ceremony Your votes are in & the 2026 Formula 1 season is officially in the books. That means it’s time to hand out awards to all the drivers who impressed you. Each winner was selected by the audience that voted in the Abu Dhabi Stat Pack. FYI, voting was conducted before the start of Sunday’s race, which means you won’t see Max Verstappen’s win in Abu Dhabi or Isack Hadjar’s pole in any of the results. Thanks for making the second annual Golden Wheel Awards a ton of fun. Now let’s get into the results! Thanks for reading F1GuyDan's DRS Zone! Subscribe for free to receive new posts and support my work. 1. Who was the top driver? 👏 3. Lando Norris, McLaren Norris…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4Dsk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5031!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4eb1dc0-4334-40e3-bd0b-1f5bd0e65e42_6000x4000.jpeg",
-   "date": "2026-12-10T16:14:07+00:00"
   },
   {
    "title": "McLaren to use new footage in £7.7m appeal",
@@ -1490,144 +1480,34 @@
    "date": "2026-12-07T10:00:24+00:00"
   },
   {
-   "title": "2026 Abu Dhabi F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-abu-dhabi-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Ferrari reveal launch date and name of 2027 challenger",
+   "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Yas Marina! 📍 Let’s give you a rundown of the circuit 📊 First race: 2009, won by Sebastian Vettel Laps: 58 Lap distance: 5.281km Race distance: 306.188km Corners: 16 Pirelli tyre range: C3-C4-C5 The Golden Wheel Awards 🏆 The 2026 season is nearly over, which means it’s time for the second annual Golden Wheel Awards where you can vote for the best drivers this season. VOTING IS NOW CLOSED. Who have been the top 3 drivers this season? Who has been the most…",
-   "image": "https://substackcdn.com/image/fetch/$s_!exHK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.6264:0.6816!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6722b8a0-0ee9-4e38-b6f4-2e530fe157ed_1800x1200.webp",
-   "date": "2026-11-30T18:31:51+00:00"
+   "sub": "pad",
+   "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Qualifying/2308389848.webp",
+   "date": ""
   },
   {
-   "title": "2026 Qatar F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-qatar-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Ferrari name key qualities required for new Team Principal",
+   "url": "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Lusail! 📍 Let’s give you a rundown of the circuit 📊 First race: 2021, won by Lewis Hamilton Laps: 57 Lap distance: 5.419km Race distance: 308.611km Corners: 16 Straight Mode Zones: 4 Pirelli tyre range: C1-C2-C3 Key Feats To Know 🔑 Grand slams at the circuit Max Verstappen at 2023 Qatar GP Furthest winning grid spot P3 by Max Verstappen in 2025 Lap Record: 1:22:384 by Lando Norris in 2024 Track Record: 1:19:387 by Oscar Piastri in 2025 Most Wins 🥇 Max…",
-   "image": "https://substackcdn.com/image/fetch/$s_!6cSz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2afc52-7061-426c-a653-c7896534af6b_1200x600.avif",
-   "date": "2026-11-24T12:04:51+00:00"
+   "sub": "pad",
+   "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has addressed the media for the first time since the shock departure of Fred Vasseur on Monday.",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Ferrari/GettyImages-2298470530.webp",
+   "date": ""
   },
   {
-   "title": "2026 Las Vegas F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-las-vegas-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
+   "title": "Why Antonelli felt his first win unlocked a new level",
+   "url": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
+   "source": "Formula 1",
    "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | Instagram Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Las Vegas! 📍 Let’s give you a rundown of the Las Vegas Strip circuit 📊 First race: 2023, won by Max Verstappen Laps: 50 Lap distance: 6.201km Race distance: 309.958km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit N/A Furthest winning grid spot P2 - Max Verstappen in 2023 & 2025 Lap Record: 1:33.365 by Max Verstappen in 2025 Track Record: 1:32.312 by George Russell in 2024 Most Wins 🥇 By Driver Max Verstappen - 2 George Russell - 1 By Team Red Bull - 2 Mercedes - 1…",
-   "image": "https://substackcdn.com/image/fetch/$s_!4haj!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b69b1b9-c630-4c53-a655-2e8e702597da_1536x1024.jpeg",
-   "date": "2026-11-15T13:23:19+00:00"
-  },
-  {
-   "title": "2026 Interlagos F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-interlagos-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Interlagos! 📍 Let’s give you a rundown of the circuit 📊 First race: 1973, won by Emerson Fittipaldi for Lotus Laps: 71 Lap distance: 4.309km Race distance: 305.879km Corners: 15 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Jacques Laffite in 1979 Mika Hakkinen in 1998 Furthest winning grid spot Max Verstappen - P17 (2024) Lap Record: 1:10:540 by Valtteri Bottas in 2018 Track Record:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!VNBu!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392f072e-9f2b-43e3-a146-dacf7df07aec_4033x2689.avif",
-   "date": "2026-11-04T19:26:53+00:00"
-  },
-  {
-   "title": "2026 Mexico F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-mexico-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Autódromo Hermanos Rodríguez ! 📍 Let’s give you a rundown of the circuit 📊 First race: 1963, won by Jim Clark for Lotus Laps: 71 Lap distance: 4.304km Race distance: 305.354km Corners: 17 Straight Mode Zones: 3 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit: 1963 - Jim Clark Furthest winning grid spot: P13 - Alain Prost at the 1990 Mexican GP with Ferrari Lap Record: 1:17:774 by Valtteri Bottas in 2021…",
-   "image": "https://substackcdn.com/image/fetch/$s_!X2Ib!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9b170da-5cce-4983-a137-769e3e953a8a_1200x960.webp",
-   "date": "2026-10-27T11:51:15+00:00"
-  },
-  {
-   "title": "2026 Austin F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austin-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Circuit of The Americas! 📍 Let’s give you a rundown of the circuit 📊 First race: 2012, won by Lewis Hamilton for McLaren Laps: 56 Lap distance: 5.513km Race distance: 308.405km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Grand slams at the circuit None Furthest winning grid spot P6 by Max Verstappen in 2023 Lap Record: 1:36:169 by Charles Leclerc in 2019 Track Record: 1:32:029 by Valtteri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!IjUs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a89fc63-efb9-4926-add7-e54e030071e0_2400x1600.jpeg",
-   "date": "2026-10-19T11:50:12+00:00"
-  },
-  {
-   "title": "2026 Singapore F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-singapore-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Singapore! 📍 Let’s give you a rundown of the circuit 📊 First race: 2008, won by Fernando Alonso for Renault Laps: 62 Lap distance: 4.927 km Race distance: 305.337 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C3-C4-C5 Key Feats To Know 🔑 Grand slams at the circuit Fernando Alonso in 2010 Sebastian Vettel in 2013 Furthest winning grid spot P15 by Fernando Alonso in 2008 Lap Record: 1:33.808 by Lewis Hamilton in 2025 Track…",
-   "image": "https://substackcdn.com/image/fetch/$s_!l2yT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa79cc4f2-cddd-4a41-ad46-0e8091a6cf98_3367x1894.avif",
-   "date": "2026-10-06T10:03:40+00:00"
-  },
-  {
-   "title": "2026 Malaysia F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-malaysia-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Sepang! 📍 Let’s give you a rundown of the circuit 📊 First race: 1999, won by Eddie Irvine for Ferrari Laps: 56 Lap distance: 5.543 km Corners: 15 Straight Mode Zones: 4 Pirelli tyre range: C2-C3-C4 Predict The Points Scorers In Perfect Order 🔮 Hello friends, no one predicted the correct order of points scorers last weekend for Baku. In fact, no one even predicted George Russell to win. Let’s run this back & see if anyone can perfectly…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Xbew!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff18068d7-1ba4-4fdd-b243-9a7863937013_4777x2687.jpeg",
-   "date": "2026-09-28T08:51:29+00:00"
-  },
-  {
-   "title": "2026 Baku F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-baku-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Azerbaijan! 📍 Here’s a rundown of the Baku circuit 📊 First race: 2016, won by Nico Rosberg for Mercedes Laps: 51 Lap distance: 6.003km Race distance: 306.049km Corners: 20 Straight Mode Zones: 2 Pirelli tyre range: C3-C4-C5 Predict The Points Scorers In Perfect Order 🔮 Hello friends. I wanted to try something new by creating a competition to see if anyone could perfectly predict the points scorers in Baku from P1 to P10. The tiebreaker…",
-   "image": "https://substackcdn.com/image/fetch/$s_!gty0!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aca05a5-318e-4cd3-a083-4c82a8128d18_1618x1080.jpeg",
-   "date": "2026-09-21T10:16:18+00:00"
-  },
-  {
-   "title": "2026 Madring F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-madring-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Hello, Apologies for no Stat Pack for Monza as I recently got married. Here is a condensed Stat Pack for Madrid as I am still trying to take a break after the wedding. The Stat Pack should return in full for Baku. Thanks for reading, Daniel Valente Welcome To Madrid! 📍 Let’s give you a rundown of the Madring circuit 📊 First race: 2026 Laps: 57 Lap distance: 5.416km Race distance: 308.524km Corners: 22 Straight Mode Zones: 2 Pirelli tyre range:…",
-   "image": "https://substackcdn.com/image/fetch/$s_!PmMz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d7645da-996c-40dd-b6af-74a1751e1837_2228x1588.png",
-   "date": "2026-09-09T09:21:15+00:00"
-  },
-  {
-   "title": "2026 Zandvoort F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-zandvoort-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Zandvoort! 📍 Let’s give you a rundown of the circuit 📊 First race: 1952, won by Alberto Ascari for Ferrari Laps: 72 Lap distance: 4.259km Race distance: 306.587km Corners: 14 Straight Mode Zones: 2 Pirelli tyre range: C2-C3-C4 Key Feats To Know 🔑 Furthest winning grid spot P10 by Rene Arnoux in 1983 for Ferrari P10 by Niki Lauda in 1985 for McLaren Lap Record: 1:11.097 by Lewis Hamilton in 2021 Track Record: 1:08.662 by Oscar Piastri…",
-   "image": "https://substackcdn.com/image/fetch/$s_!CUBU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc559f7ce-f348-4025-b773-03c11cfc7fa2_5163x2904.png",
-   "date": "2026-08-17T11:04:53+00:00"
-  },
-  {
-   "title": "2026 Hungary F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-hungary-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To The Hungaroring! 📍 Let’s give you a rundown of the Hungaroring circuit 📊 First race: 1986, won by Nelson Piquet for Williams Laps: 70 Lap distance: 4.381 km Race distance: 306.63 km Corners: 14 Straight Mode Zones: 4 Pirelli tyre range: C3, C4 & C5 Vote to keep them safe 🙏 Key Feats To Know 🔑 Furthest winning grid spot P14 by Jenson Button in 2006 Lap Record: 1:16.627 by Lewis Hamilton in 2020 Track Record: 1:13.447 by Lewis Hamilton…",
-   "image": "https://substackcdn.com/image/fetch/$s_!fdbT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdaf7c796-4572-4958-b8ec-93b020894874_1920x1080.jpeg",
-   "date": "2026-07-21T12:25:23+00:00"
-  },
-  {
-   "title": "2026 Spa F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-spa-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Spa! 📍 Let’s give you a rundown of the Spa circuit 📊 First race: 1950 by Juan Manuel Fangio for Alfa Romeo Laps: 44 Lap distance: 7.004 km Race distance: 308.052 km Corners: 19 Straight Mode Zones: 5 Pirelli tyre range: C2, C3 and C4 Key Feats To Know 🔑 Furthest winning grid spot P16 by Michael Schumacher in 1995 Lap Record: 1:44:701 by Sergio Perez in 2024 Track Record: 1:40:510 by Oscar Piastri in 2025 Most Wins 🥇 Most Wins By Team…",
-   "image": "https://substackcdn.com/image/fetch/$s_!lVWM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd47f6f0d-2680-47b6-a1fd-dadcb9587209_2394x1412.png",
-   "date": "2026-07-13T07:56:32+00:00"
-  },
-  {
-   "title": "2026 Austria F1 Stat Pack",
-   "url": "https://f1guydan.substack.com/p/2026-austria-f1-stat-pack",
-   "source": "F1GuyDan's DRS Zone",
-   "category": "f1",
-   "sub": "stats",
-   "summary": "Follow Me On : X | BlueSky | Threads | Instagram Make Sure to Get My Other F1 Analysis And Subscribe To Alerts At : theScore Support : Donate! Thanks for reading The DRS Zone by F1GuyDan! Subscribe for free to receive new posts and support my work. Welcome To Austria, The 1-Year Anniversary Of This Newsletter! 📍 It was June 23, 2025 that I launched this Stat Pack newsletter and I am amazed at the growth since then. What started as a small passion project has now racked up over 2500 subscribers & nearly 100,000 total views. Along the way, I’ve jinxed almost every driver & had a prayer circle for a few. Regardless, I hope you appreciate the effort & massive time investment that goes into…",
-   "image": "https://substackcdn.com/image/fetch/$s_!Yazk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f51b064-86fa-4aec-acec-25e7d25b458a_3000x2000.jpeg",
-   "date": "2026-06-22T08:59:57+00:00"
+   "sub": "race",
+   "summary": "In the latest episode of F1's Beyond The Grid podcast, Kimi Antonelli looked back at how his first Grand Prix victory kickstarted his title-winning 2026 campaign.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_Of_China/2266596317.webp",
+   "date": ""
   },
   {
    "title": "F1 fashion picks for the Christmas wardrobe wish list",
@@ -1647,6 +1527,16 @@
    "sub": "pad",
    "summary": "Esmee Kosterman will return for a sophomore F1 ACADEMY season in 2027.",
    "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/F1%20Academy/GettyImages-2291534823.webp",
+   "date": ""
+  },
+  {
+   "title": "The ultimate F1 Christmas gift guide for 2026",
+   "url": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
+   "source": "Formula 1",
+   "category": "f1",
+   "sub": "race",
+   "summary": "From official teamwear and LEGO sets to replica helmets, racing games and unforgettable Grand Prix experiences, we've rounded up a selection of gifts for the F1 fans in your life.",
+   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Lifestyle/ADHOC/f1%20christmas%20gift%20guide.webp",
    "date": ""
   },
   {
@@ -1687,46 +1577,6 @@
    "sub": "pad",
    "summary": "Formula 1 President & CEO Stefano Domenicali has written a letter to all F1 fans, celebrating an extraordinary 2026 season and thanking them for the passion that makes the sport so special.",
    "image": "https://media.formula1.com/image/upload/t_16by9South/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Stefano%20Domenicali,%20President%20&%20CEO%20of%20Formula%201.webp",
-   "date": ""
-  },
-  {
-   "title": "Which drivers made the overall 2026 Power Rankings list?",
-   "url": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "In an incredible sophomore season, it was Kimi Antonelli who walked away with the 2026 Drivers’ Championship title. But did the Italian also top the Power Rankings table? And who else impressed our judges over the course of the campaign? Check out the final leaderboard below…",
-   "image": "https://media.formula1.com/image/upload/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Power%20Rankings%202026/Power%20Rankings%20Hero%20Image%202026%20DISPLAY.webp",
-   "date": ""
-  },
-  {
-   "title": "Remembering Hazel Chapman, F1’s pioneering female team owner",
-   "url": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "F1.com looks back at the incredible story of Hazel Chapman, co-founder of Lotus with husband Colin.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/fom-website/2026/Miscellaneous/Historic/GettyImages-2231351521.webp",
-   "date": ""
-  },
-  {
-   "title": "Red Bull confirm departure of Lambiase as new structure announced",
-   "url": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "max",
-   "summary": "Following the departure of Gianpiero Lambiase, best known for his stint as Max Verstappen’s race engineer, Red Bull have unveiled their new racing structure for 2027 and beyond.",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Bahrain_in_Malaysia___Practice/2298164615.webp",
-   "date": ""
-  },
-  {
-   "title": "Williams announce 2027 season launch and livery reveal date",
-   "url": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
-   "source": "Formula 1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Williams have become the first team to confirm a date for their livery reveal ahead of the 2027 season.",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_2048/q_auto/v1740000001/trackside-images/2026/F1_Post_Season_Testing_in_Abu_Dhabi/2308795371.webp",
    "date": ""
   }
  ]
