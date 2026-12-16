@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:30:34.168353+00:00",
+ "updated": "2026-12-16T21:29:51.963833+00:00",
  "categories": [
   {
    "id": "f1",
@@ -135,7 +135,7 @@
   {
    "source": "PlanetF1",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "source": "BBC Sport F1",
@@ -180,6 +180,126 @@
  ],
  "items": [
   {
+   "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
+   "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "As soon as Path of Exile 2's full 1.0 release hit last week, a days-long race to level 100 began. While most people were taking their time in the campaign, there was a group of players blasting through it hoping to be the first to willingly delete their character for the title of Martyr of the First Edict. On Tuesday, ResurrectEndlessFlame became the first person in PoE 2 1.0 to hit level 100. They spent about 92 hours grinding XP, only just barely beating the second highest level player. They streamed it all on Twitch , where you can see them playing in a full group to farm as efficiently as possible. They didn't even bother using their final skill point, though. Instead, they went…",
+   "image": "https://cdn.mos.cms.futurecdn.net/3D7hAimEwyabT6uhmQv4CZ-1920-80.jpg",
+   "date": "2026-12-16T21:05:07+00:00"
+  },
+  {
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
+   "date": "2026-12-16T20:48:54+00:00"
+  },
+  {
+   "title": "Norwegian Mountaineer Wins the Antarctic Ice Marathon Two Years After His First Marathon",
+   "url": "https://marathonhandbook.com/antarctic-ice-marathon-2026-results/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Rune Hana, 42, ran 3:15:41 at Union Glacier, a time only the event record has beaten, and is staying on to climb Mount Vinson. American Joanna Moore won the women's race. The post Norwegian Mountaineer Wins the Antarctic Ice Marathon Two Years After His First Marathon appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Rune-Hana.jpg",
+   "date": "2026-12-16T20:42:33+00:00"
+  },
+  {
+   "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+   "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Valency-founder-Joshua-Bloom.jpg?resize=1200,916",
+   "date": "2026-12-16T20:40:08+00:00"
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
+   "date": "2026-12-16T20:40:00+00:00"
+  },
+  {
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
+   "date": "2026-12-16T20:38:07+00:00"
+  },
+  {
+   "title": "Marathon is getting a free 'Starter Edition' in early 2027",
+   "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Bungie's big Marathon push continues with the announcement of a free \"starter edition\" of the game that's set to launch in March 2027. The announcement comes a day after the conclusion of an \"open play week\" that provided free access to the game, which led to a significant uptick in players on Steam. \"We want to expand beyond a single week of open access in the future, which is why we’re excited to announce that a Free Starter Edition will be launching alongside our Evolved update next March,\" Bungie wrote today. \"This edition of the game will provide players with a free and easy entry point to join friends, get some loot, and try many of Marathon’s offerings across Tau Ceti IV, with the…",
+   "image": "https://cdn.mos.cms.futurecdn.net/dqZaALCQZnYquUqr5afbRF-2560-80.jpg",
+   "date": "2026-12-16T20:25:45+00:00"
+  },
+  {
+   "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+   "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/CSMini_Studio-4-1.jpg?w=1200",
+   "date": "2026-12-16T20:22:00+00:00"
+  },
+  {
+   "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
+   "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Google says it's \"heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" and as a result it has decided to walk back a policy change announced in November that would disable search functionality entirely for schools that opt out of its AI tools. It's not making the change entirely magnanimously, however. The reversal is part of a settlement with the US Federal Trade Commission that will also see Google pay $1 billion over allegations that it \"turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents' consent—despite promises that…",
+   "image": "https://cdn.mos.cms.futurecdn.net/uyEje6YtnET6euVcPGbG3P-2560-80.jpg",
+   "date": "2026-12-16T19:40:48+00:00"
+  },
+  {
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800",
+   "date": "2026-12-16T19:13:34+00:00"
+  },
+  {
+   "title": "Canada’s Prime Minister and Finland’s President Got Lost on a 6 a.m. Run at Trump’s Doral Resort",
+   "url": "https://marathonhandbook.com/carney-stubb-lost-run-doral/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "Mark Carney and Alexander Stubb started out an hour before sunrise on Monday, with Norway's prime minister in the group, on resort grounds nearly the size of Central Park. The post Canada’s Prime Minister and Finland’s President Got Lost on a 6 a.m. Run at Trump’s Doral Resort appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/Mark-Carney.jpg",
+   "date": "2026-12-16T18:36:26+00:00"
+  },
+  {
+   "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+   "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Tainted Grail: The Fall of Avalon is the best Elder Scrolls game that isn't an Elder Scrolls game: an open-world RPG based on Arthurian Legend, Tainted Grail takes the ball Bethesda left gathering dust in the corner for fifteen years and runs with it. It provides a similar first-person, open-world roleplaying experience, but in a world with a more distinctive fantasy flavour and some truly intriguing quests. Released in 2025, The Fall of Avalon thoroughly deserved a follow-up. But I didn't expect to see one quite so soon. Whatever's in the Tainted Grail must be some form of energy drink, because developer Questline has announced a new game due to release just two years after the last one.…",
+   "image": "https://cdn.mos.cms.futurecdn.net/KPNWYgUS5YhrwigwuYwG8c-1920-80.jpg",
+   "date": "2026-12-16T18:31:07+00:00"
+  },
+  {
    "title": "Strava Is Scrapping Its Athlete Intelligence Summaries for an AI Chat",
    "url": "https://marathonhandbook.com/strava-replacing-athlete-intelligence-ai-chat/",
    "source": "Marathon Handbook",
@@ -188,6 +308,16 @@
    "summary": "Strava CEO Mike Martin said the summaries were too basic for experienced athletes. The chat replacing them is in beta now, and getting in requires consent to Strava using your health data. The post Strava Is Scrapping Its Athlete Intelligence Summaries for an AI Chat appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/strava-1.jpg",
    "date": "2026-12-16T18:29:21+00:00"
+  },
+  {
+   "title": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
+   "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "A day before he delivered the most memorable acceptance speech in Game Awards history, I met with House House co-founder Jake Strasser to talk about Big Walk, which we've just named PC Gamer's 2026 Game of the Year . The co-op puzzle adventure sees up to 12 players explore an island modelled after Wilsons Promontory National Park park in Australia, solving puzzles with improvised communication methods: pointing, flailing, jumping up and down, accidentally throwing your flashlight over the edge of a cliff. Strasser and I talked about Big Walk's sublime ending, how the game came together over years of development, the secret behind the design of its oddly-shaped 'nubbins,' and what's next for…",
+   "image": "https://cdn.mos.cms.futurecdn.net/QHe3USurQBcto4JbZK8BUJ-1920-80.jpg",
+   "date": "2026-12-16T18:28:38+00:00"
   },
   {
    "title": "Horner receives Ecclestone Ferrari backing as first F1 2027 launch revealed – round-up",
@@ -480,16 +610,6 @@
    "date": "2026-12-16T14:13:02+00:00"
   },
   {
-   "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
-   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Path of Exile 2 stomped into 1.0 earlier this month, and what a monster launch it was. Grinding Gear's sequel reached a new peak concurrent of 682,000 players over the weekend according to SteamDB, while only Valve staples Dota 2 and Counter-Strike 2 beat it in terms of daily active users. Yet while it was a big launch, it wasn't a perfect one, and Grinding Gear has already identified numerous areas where the 1.0 version could do with some sprucing up. Chief among these is Path of Exile 2's 'Conquerors of Wraeclast' endgame mode, which essentially turns Path of Exile 2 into an RTS with army recruitment, tactical battles and sieges. As digital digestifs go, it's wildly ambitious. But in a…",
-   "image": "https://cdn.mos.cms.futurecdn.net/PhVjZbGy2wt3kcRcFUPNc7-2000-80.jpg",
-   "date": "2026-12-16T14:06:53+00:00"
-  },
-  {
    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
    "source": "TechCrunch",
@@ -510,16 +630,6 @@
    "date": "2026-12-16T13:51:16+00:00"
   },
   {
-   "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
-   "url": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "All good things must come to an end—a Colin the Caterpillar cake, that one season of True Detective, and now Vampire Survivors . I woke up today to see poncle's announcement that, five years since its release, it's preparing its last update for February of next year. \"Aren't you all surprised by our Final Update?\" Luca Galante, aka the Poncle and creator of Vampire Survivors, says in an update post . \"Honestly, I think that by now you should know we're stupid enough to announce something like this, so I'm actually not expecting to surprise anyone.\" (Image credit: poncle) You're right, I'm not very surprised, not even at the fact that Vampire Survivors' last update will be none other than a…",
-   "image": "https://cdn.mos.cms.futurecdn.net/X9yXbHMLjxpGzH46Tkohy-1920-80.png",
-   "date": "2026-12-16T13:49:23+00:00"
-  },
-  {
    "title": "Suriya, Jyotika warn public against misuse of their names for loans",
    "url": "https://www.dtnext.in/entertainment/cinema/suriya-jyotika-warn-public-against-misuse-of-their-names-for-loans",
    "source": "DT Next Cinema",
@@ -528,16 +638,6 @@
    "summary": "CHENNAI: Actors Suriya and Jyotika have issued a caution notice against individuals falsely using their names and those of their associated organisations to obtain loans and financial assistance. The notice, issued through their lawyers on behalf of the actors, 2D Entertainment Private Limited, Zhagaram LLP and Agaram Foundation, clarifies that they have not guaranteed or accepted responsibility for loans taken by individuals claiming to be their relatives, friends, business associates or representatives. It states that any financial guarantee will be valid only with explicit written authorisation from the actors or their organisations. Those providing money based on unauthorised claims…",
    "image": "https://media.assettype.com/dt-next%2Fimport%2Fimported%2Fimport%2FArticles%2F2021%2FNov%2F202111200623377393_PMK-leader-lodges-complaint-seeks-arrest-of-actor-Suriya-and_SECVPF.gif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "date": "2026-12-16T13:25:54+00:00"
-  },
-  {
-   "title": "Finally, the moment we've all been waiting for: Windows 11 gets a fresh new Run dialog box",
-   "url": "https://www.pcgamer.com/software/windows/finally-the-moment-weve-all-been-waiting-for-windows-11-gets-a-fresh-new-run-dialog-box/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "Well, it's here folks. The moment we've all been waiting for with bated breath. Windows 11 has a new Run dialog box. It looks rather dashing, if you ask me. PowerToys Product Manager Niels Laute shared the good news on X yesterday . The redesigned Run dialog is out of preview! If you haven't enabled it yet, give it a try.Here's how: https://t.co/gJZXPxVuP2 December 15, 2026 The corporate VP of Design and Research at Windows, Marcus Ash, also chipped in : \"Run helped us rethink how WinUI scales from full applications down to the smallest, most lightweight parts of Windows. It also served as an incubator for the underlying platform powering the new Search experience and the next wave of…",
-   "image": "https://cdn.mos.cms.futurecdn.net/6y4xYcFucugqcG98drKoRV-1920-80.jpg",
-   "date": "2026-12-16T13:02:01+00:00"
   },
   {
    "title": "F1 2027 car launch dates: Full schedule, Milan livery event and pre-season testing",
@@ -570,16 +670,6 @@
    "date": "2026-12-16T12:37:24+00:00"
   },
   {
-   "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/75gfSa2X3T2SC7CGCZCi6D-1920-80.png",
-   "date": "2026-12-16T12:13:09+00:00"
-  },
-  {
    "title": "'We Were Here' Oscars shortlist selection is mind-boggling: Pranav Bhasin",
    "url": "https://www.dtnext.in/entertainment/cinema/we-were-here-oscars-shortlist-selection-is-mind-boggling-pranav-bhasin",
    "source": "DT Next Cinema",
@@ -598,16 +688,6 @@
    "summary": "Williams celebrates its 50th anniversary in 2027.",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2025%2F11%2F19081544%2Fwilliams-logo-f1-2025.png",
    "date": "2026-12-16T11:52:40+00:00"
-  },
-  {
-   "title": "Downloads from Keychron Launcher 'may not have been genuine' between 5–9 December – now I've unlocked a new fear for keyboard and mouse web apps",
-   "url": "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "It might be tucked away as a response to one user's Reddit query, but Keychron has issued a pretty important statement about its Launcher web app: \"We have identified that during December 5–9, 2026 (UTC+8), some downloads of Keychron Assist and QMK Toolbox from our official Launcher download links may not have been genuine.\" This was revealed a week ago, but recently brought to our attention by another Redditor who shared the somewhat hidden-away comment. Keychron Launcher is the company's web-based app for managing your Keychron keyboard or mouse. Keychron Assist is a downloadable tool that gives some extra functionality to the Launcher, letting you assign app and URL launches to…",
-   "image": "https://cdn.mos.cms.futurecdn.net/y5ad3Ft7Zi6Z9SdDH6d4Z-1920-80.jpg",
-   "date": "2026-12-16T11:52:09+00:00"
   },
   {
    "title": "Yogi Babu to appear in 16 roles in Prabhudeva’s Moonwalk",
@@ -820,16 +900,6 @@
    "date": "2026-12-16T06:46:08+00:00"
   },
   {
-   "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-   "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/06/christina-cacioppo-disrupt-2181147432.jpg?resize=1200,844",
-   "date": "2026-12-16T06:45:18+00:00"
-  },
-  {
    "title": "2026 at e27: The year Southeast Asia’s tech ecosystem got honest",
    "url": "https://e27.co/2026-at-e27-the-year-southeast-asias-tech-ecosystem-got-honest-20261216/",
    "source": "e27",
@@ -930,16 +1000,6 @@
    "date": "2026-12-16T04:00:29+00:00"
   },
   {
-   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Muse app will be available only on iOS in India at launch",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-   "date": "2026-12-16T03:42:00+00:00"
-  },
-  {
    "title": "The product is the influencer: What Vaseline’s best posts say about winning on social",
    "url": "https://e27.co/the-product-is-the-influencer-what-vaselines-best-posts-say-about-winning-on-social-20261214/",
    "source": "e27",
@@ -980,46 +1040,6 @@
    "date": "2026-12-16T01:00:31+00:00"
   },
   {
-   "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-   "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mettle-capital-founders.jpg?resize=1200,800",
-   "date": "2026-12-16T00:30:00+00:00"
-  },
-  {
-   "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-   "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/04/Craig-Piggott_Halter-CEO.jpg?w=1200",
-   "date": "2026-12-16T00:28:40+00:00"
-  },
-  {
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-   "date": "2026-12-15T23:48:41+00:00"
-  },
-  {
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
-   "date": "2026-12-15T23:35:00+00:00"
-  },
-  {
    "title": "The Barkley Marathons Runner Who Cooked the Campfire Chicken Has Died",
    "url": "https://marathonhandbook.com/rich-limacher-barkley-marathons-dies/",
    "source": "Marathon Handbook",
@@ -1038,16 +1058,6 @@
    "summary": "The PTL will also start in Les Contamines, while the UTMB, CCC and OCC keep their Chamonix finishes under a plan that moves runners out of town without cutting the 10,000-runner field. The post UTMB Will Move Some Races Out of Chamonix From 2027 appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/utmb26-occ-fo-00-0104.jpg",
    "date": "2026-12-15T22:07:00+00:00"
-  },
-  {
-   "title": "Ferrari team principal favourite emerges as Hamilton reacts to Vasseur exit – round-up",
-   "url": "https://www.planetf1.com/news/ferrari-team-principal-contender-lewis-hamilton-reaction",
-   "source": "PlanetF1",
-   "category": "f1",
-   "sub": "pad",
-   "summary": "Off-season? What off-season? Your latest dose of F1 news is go, go, go!",
-   "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F09%2F01092429%2Ff1-ferrari-logo-2026-planetf1.jpg",
-   "date": "2026-12-15T20:02:02+00:00"
   },
   {
    "title": "A San Antonio Marathoner Was Diagnosed With Rhabdomyolysis After Blacking Out in the Final Mile",
@@ -1228,26 +1238,6 @@
    "summary": "Nearly every international online retailer (or those that provide international shipping) gets a cross-border return request from their customers because the product was faulty or the quality was poor. Around 19.1 per cent online return rate for fashion goods as per Fashion e-commerce worldwide Statista reports. Under three in ten international retailers explicitly list managing cross-border returns among their biggest operational barriers, with border delays and customs clearance rising as the prominent concern. If you are a logistics professional, supply chain manager, or operating as a cross-border eCommerce retailer, the following reasons are helpful to understand why handling…",
    "image": "https://e27.co/wp-content/uploads/2026/11/a921dd59-5eee-437d-9ef5-13890b69d998.png",
    "date": "2026-12-15T02:10:17+00:00"
-  },
-  {
-   "title": "A Spanish Masters Runner Sets an Over-55 Half-Marathon World Best in Seville",
-   "url": "https://marathonhandbook.com/juan-antonio-cuadrillero-over-55-half-marathon-world-best/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Juan Antonio Cuadrillero ran 1:08:24 on Sunday, 68 days after his 55th birthday, finishing 43 seconds inside the time Russia's Aleksandr Rogoten set in Valencia in October. The post A Spanish Masters Runner Sets an Over-55 Half-Marathon World Best in Seville appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Juan-Antonio-Cuadrillero-1.jpg",
-   "date": "2026-12-15T01:20:09+00:00"
-  },
-  {
-   "title": "120 Runners Ran a Full Marathon Inside a London IKEA Store",
-   "url": "https://marathonhandbook.com/ikea-marathon-croydon-results/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Marcus Forsman of Fulham Running Club won in 3:17:40 after 34 laps of IKEA Croydon, where the sofas were open for breaks and the finisher's medal came flat-packed. The post 120 Runners Ran a Full Marathon Inside a London IKEA Store appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Ikea-Marathon-2.jpg",
-   "date": "2026-12-15T01:15:40+00:00"
   },
   {
    "title": "Meta and Google see only their own gardens. Aixel is betting on the fence between them",
