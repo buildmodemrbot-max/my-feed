@@ -7,6 +7,8 @@
         {"id": "race", "name": "Race weekend", "keywords": ["grand prix", "qualifying", "practice", "fp1", "fp2", "fp3", "sprint", "tyres"]},
         {"id": "stats", "name": "Stats", "keywords": []},
         {"id": "pad", "name": "Paddock", "keywords": []}
+        {"id": "tech", "name": "Tech", "subs": []},
+        {"id": "stocks", "name": "Stocks", "subs": []},
       ]
     },
     {"id": "run", "name": "Running", "subs": []},
@@ -20,6 +22,7 @@
        ], "keywords": []}
   ],
   "sources": [
+    {"name": "Verstappen.com", "url": "https://news.verstappen.com/rss/nieuwsen.php", "category": "f1", "sub": "max", "force_sub": true},
     {"name": "DT Next Cinema", "url": "https://www.dtnext.in/api/v1/collections/entertainmentcinema-entertainment.rss", "category": "tamil", "sub": "news"},
     {"name": "The Hindu Cinema", "url": "https://www.thehindu.com/entertainment/movies/feeder/default.rss", "category": "tamil", "sub": "news"},
     {"name": "Formula 1", "url": "https://www.formula1.com/en/latest/all.xml", "category": "f1", "sub": "pad"},
@@ -34,6 +37,16 @@
     {"name": "PC Gamer", "url": "https://www.pcgamer.com/rss/", "category": "pc"},
     {"name": "e27", "url": "https://e27.co/feed/", "category": "sg"},
     {"name": "KrASIA", "url": "https://kr-asia.com/feed", "category": "sg"}
+        {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "category": "tech", "limit": 8},
+    {"name": "9to5Mac", "url": "https://9to5mac.com/feed/", "category": "tech", "limit": 8},
+    {"name": "Android Authority", "url": "https://www.androidauthority.com/feed/", "category": "tech", "limit": 8},
+    {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "category": "tech", "limit": 8},
+    {"name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "category": "tech", "limit": 5},
+    {"name": "MIT Tech Review AI", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "category": "tech", "limit": 5},
+    {"name": "CNBC Investing", "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html", "category": "stocks", "limit": 10},
+    {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/news/rssindex", "category": "stocks", "limit": 10},
+    {"name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories", "category": "stocks", "limit": 8},
+    {"name": "NVIDIA Blog", "url": "https://blogs.nvidia.com/feed/", "category": "stocks", "limit": 5},
   ],
   "settings": {"items_per_source": 15, "max_total": 300, "og_image_lookups_per_source": 6}
 }
