@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:29:51.963833+00:00",
+ "updated": "2026-12-17T00:38:30.745748+00:00",
  "categories": [
   {
    "id": "f1",
@@ -179,6 +179,86 @@
   }
  ],
  "items": [
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+   "date": "2026-12-17T00:21:58+00:00"
+  },
+  {
+   "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+   "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+   "image": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108",
+   "date": "2026-12-16T22:40:04+00:00"
+  },
+  {
+   "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "A horrifying discovery has just hit the World of Warcraft: Forever community. Thanks to a curious player who couldn't get over a \"weird spot\" on a Night Elf hairstyle, we now know what's actually hiding in there, and it's worse than you could ever imagine. For some quick context: The aberration in the Night Elf's pixie-cut hairstyle only shows up if you have WoW: Forever's high-definition models turned off. There's a patch of hair that doesn't really look like hair at all. I logged in and verified that it does indeed look weird, but I did not go as far as Reddit user VonVivianov did. \"That weird spot on this hairstyle has been bothering me for a while,\" they wrote. \"I decided to finally…",
+   "image": "https://cdn.mos.cms.futurecdn.net/mKSTvCNL7Mw2NM3STTN6qY-1920-80.jpg",
+   "date": "2026-12-16T22:36:48+00:00"
+  },
+  {
+   "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+   "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801",
+   "date": "2026-12-16T22:30:49+00:00"
+  },
+  {
+   "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+   "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+   "source": "PC Gamer",
+   "category": "pc",
+   "sub": "",
+   "summary": "Activision announced earlier this month that the Halo franchise will be carried into the future by Methodical Games , which is stepping in for Halo Studios following its gutting in the big Xbox \" reset \" that saw 3,200 people put out of work and four studios cut loose. Today Activision revealed that it's bringing back an old-time Halo guy to serve as Methodical's new narrative design director: CJ Cowan, who joined Bungie in 2003 and worked on early Halo games and the original Destiny. \"CJ Cowan is now narrative design director at Methodical Games, where he is helping shape the next Halo game for Activision. A 13-year veteran of Bungie, Cowan joined the studio in 2003 and was an early member…",
+   "image": "https://cdn.mos.cms.futurecdn.net/SLGMFExnW498xQC6pKYE6L-1920-80.jpg",
+   "date": "2026-12-16T22:24:36+00:00"
+  },
+  {
+   "title": "House Passes Bill That Would Cap NCAA Cross Country Teams at Three International Runners",
+   "url": "https://marathonhandbook.com/protect-college-sports-act-international-runners-cap/",
+   "source": "Marathon Handbook",
+   "category": "run",
+   "sub": "",
+   "summary": "The amended Protect College Sports Act would hold international athletes to 20 percent of every varsity roster from 2029, a limit both of this fall's NCAA cross country champions would have broken. The post House Passes Bill That Would Cap NCAA Cross Country Teams at Three International Runners appeared first on Marathon Handbook .",
+   "image": "https://marathonhandbook.com/wp-content/uploads/NCAA-Visas-3.jpg",
+   "date": "2026-12-16T22:10:02+00:00"
+  },
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
+   "date": "2026-12-16T22:01:11+00:00"
+  },
+  {
+   "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+   "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+   "source": "TechCrunch",
+   "category": "biz",
+   "sub": "",
+   "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/The-Factory-RLS.jpg?resize=1200,800",
+   "date": "2026-12-16T21:51:20+00:00"
+  },
   {
    "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
    "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
@@ -510,26 +590,6 @@
    "date": "2026-12-16T15:55:37+00:00"
   },
   {
-   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-   "date": "2026-12-16T15:54:58+00:00"
-  },
-  {
-   "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-   "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Echo-Show-16-Device-Hero-1080x1080-1.png?w=1080",
-   "date": "2026-12-16T15:43:42+00:00"
-  },
-  {
    "title": "IFFK 2026 | The mother-daughter duo behind the dark mother-daughter drama Ouroboros",
    "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-the-mother-daughter-duo-behind-the-dark-mother-daughter-drama-ouroboros/article71823638.ece",
    "source": "The Hindu Cinema",
@@ -538,46 +598,6 @@
    "summary": "The film portrays a cold, indifferent and criminal-minded mother, just out of jail, and her young daughter, who accompanies her mother in a brutal coming-of-age journey. Agne Ditkovskyte plays the mother in the film directed by her real-life mother Tanya Lyutaeva",
    "image": "https://th-i.thgim.com/public/news/national/kerala/kzyx52/article71823614.ece/alternates/LANDSCAPE_1200/IMG_20261216_153700379.jpg",
    "date": "2026-12-16T15:35:20+00:00"
-  },
-  {
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
-   "date": "2026-12-16T15:34:04+00:00"
-  },
-  {
-   "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
-   "url": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "It was very cool to be brought in on that, and also very aware of the expectation and the shoulders of giants that I'm stepping onto.\" Matthew Mercer Primarily, he's found working with Digital Extremes to be very positive: \"As people who have existed in the gaming space for a long time, it's sadly not that common to have a company like DE that has been so proactive in how it engages its community, being able to do everything it can to provide the best experience and the best quality without a lot of the kind of larger publisher rigmarole that we're often having to sift through. \"It was very cool to be brought in on that, and also very aware of the expectation and the shoulders of giants…",
-   "image": "https://cdn.mos.cms.futurecdn.net/p3wSvbTG6GrZHFzmGs7Vvc-1920-80.png",
-   "date": "2026-12-16T15:33:18+00:00"
-  },
-  {
-   "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
-   "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
-   "source": "PC Gamer",
-   "category": "pc",
-   "sub": "",
-   "summary": "EA is being merged with Savvy Games Group to create Savvy Entertainment, a new organisation that combines the games companies owned by Saudi Arabia's Public Investment Fund. Reported by Variety , Savvy Entertainment will be headed by Andrew Wilson, who will also remain CEO of EA. Savvy Entertainment will oversee everything from long-running EA series like Battlefield and EA FC, to mobile games like Pokémon Go developed and published by Scopely, which was acquired by the PIF in 2023. EA will continue to operate as a \"discrete company and brand\" under the new corporate structure, according to the report. Reports surrounding a potential merger between EA and Savvy Games Group began to…",
-   "image": "https://cdn.mos.cms.futurecdn.net/o9tP4wjvnzfaShCeWxMMZH-2560-80.jpg",
-   "date": "2026-12-16T15:30:34+00:00"
-  },
-  {
-   "title": "Orange Collective has a new playbook for AI-native venture capital",
-   "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/image-3.png?resize=1200,800",
-   "date": "2026-12-16T15:15:05+00:00"
   },
   {
    "title": "Lewis Hamilton ‘in contact’ with Christian Horner as Ferrari rumour mill in overdrive",
@@ -608,16 +628,6 @@
    "summary": "GianPiero Lambiase has officially departed Red Bull, as he prepares for a move to McLaren.",
    "image": "https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F12%2F16134511%2Fgianpiero-lambiase-red-bull-austin-paddock-planetf1.jpg",
    "date": "2026-12-16T14:13:02+00:00"
-  },
-  {
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "source": "TechCrunch",
-   "category": "biz",
-   "sub": "",
-   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
-   "date": "2026-12-16T14:00:00+00:00"
   },
   {
    "title": "IFFK 2026 | About An Intimate Matter  is an acutely observed drama on privacy violation",
@@ -1148,16 +1158,6 @@
    "summary": "No medical examiner has ruled on either cause of death, and the national registry of race-day cardiac arrests has confirmed just one runner whose heart was stopped by the potassium spike rhabdomyolysis can cause. The post Doctors Doubt Rhabdomyolysis Caused the Deaths of Rachel Apa and Anthony Ellis appeared first on Marathon Handbook .",
    "image": "https://marathonhandbook.com/wp-content/uploads/Rhabdo.jpg",
    "date": "2026-12-15T13:15:10+00:00"
-  },
-  {
-   "title": "The 2027 Valencia Marathon Ballot Opens With Fewer Places Than Last Year",
-   "url": "https://marathonhandbook.com/valencia-marathon-2027-ballot/",
-   "source": "Marathon Handbook",
-   "category": "run",
-   "sub": "",
-   "summary": "Returning runners took 17,087 of the 37,000 bibs before the draw, which closes Dec. 21. Last year about one entrant in three got in, far better odds than London or Chicago offer. The post The 2027 Valencia Marathon Ballot Opens With Fewer Places Than Last Year appeared first on Marathon Handbook .",
-   "image": "https://marathonhandbook.com/wp-content/uploads/Valencia-NR.jpg",
-   "date": "2026-12-15T13:11:50+00:00"
   },
   {
    "title": "Family Boy film review: Engaging tale of a missing phone and a broken relationship",
